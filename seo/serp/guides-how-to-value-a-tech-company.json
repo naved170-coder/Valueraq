@@ -33,6 +33,7 @@
   "10 Methods To Calculate Your Startup's Valuation"
  ],
  "collected": "2026-11-23",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+ "applied": "2026-11-29",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
+ "applied_note": "Added red-flag table (client concentration, key-person code risk, tech debt, provider dependence, churn) and two FAQs; rewrote meta."
 }

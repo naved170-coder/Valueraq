@@ -33,6 +33,7 @@
   "Average Ecommerce Conversion Rate"
  ],
  "collected": "2026-11-23",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+ "applied": "2026-11-29",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
+ "applied_note": "Added cost-per-order worked example linking conversion to ad spend and two FAQs; rewrote meta."
 }

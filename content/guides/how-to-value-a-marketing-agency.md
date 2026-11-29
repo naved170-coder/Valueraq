@@ -1,7 +1,7 @@
 ---
 title: How to Value a Marketing Agency
-meta_title: Marketing Agency Valuation Calculator: Worked Example
-meta_description: Value a marketing agency from its SDE, then adjust for retainers, client concentration and owner dependence. Worked example. Free calculator included.
+meta_title: Agency Valuation: 6-Driver Table + SDE Example
+meta_description: Value an owner-run agency from SDE, then see how six drivers move the price, from retainers to client mix. Worked example. Free calculator included.
 h1: How to Value a Marketing Agency
 section: Valuation
 cluster: valuation
@@ -10,7 +10,7 @@ page_type: article
 answer: A marketing agency is usually valued as a multiple of its yearly earnings, either seller's discretionary earnings (SDE) or EBITDA after paying a manager to replace the owner. The multiple then moves up or down with how much revenue is on retainer, how concentrated the clients are, and how much the agency depends on its owner.
 keywords: marketing agency valuation calculator, how to value a service business, how to value a marketing agency, agency valuation, value a digital agency
 published: 2026-11-17
-updated: 2026-11-17
+updated: 2026-11-29
 publish_at: 2026-11-17T01:00Z
 image: /static/img/articles/how-to-value-a-marketing-agency.png
 image_alt: Featured image for the guide on how to value a marketing agency
@@ -142,6 +142,21 @@ If every client has the owner's mobile number, the agency may lose clients when 
 
 Agencies often invoice after the work is done, so a lot of money may be owed by clients on the day of the sale. Ask how the contract treats unpaid invoices and how much cash the business needs to run. The [working capital](/glossary/working-capital/) page explains how buyers think about that.
 
+## Six value drivers at a glance
+
+Use this table to see which way each feature of your agency pushes the multiple. It shows direction only; the size of the move depends on the buyer and the deal.
+
+| Driver | Pushes the multiple up | Pushes it down | Show a buyer |
+|---|---|---|---|
+| Revenue type | Most income from monthly retainers | Mostly one-off projects | Monthly billing split by client for 12 months |
+| Client mix | Many clients, none dominant | One or two clients pay most of the bills | Revenue share by client |
+| Owner role | Team runs delivery and the owner manages | Owner does the sales and the client work | A written list of who does what |
+| Staff | Documented roles, stable team | Key people could leave with clients | Org chart and contracts |
+| Profit trend | Steady or rising for 12+ months | Falling or lumpy | Monthly profit and loss |
+| Tools and accounts | Agency owns its accounts and tools | Client accounts held in the owner's name | An asset and account list |
+
+A quick way to show the retainer share: if an agency bills $30,000 a month and $18,000 of it is on monthly retainers, retainers are $18,000 ÷ $30,000 = 60% of revenue. State the figure with the month-by-month list behind it, so a buyer can check it.
+
 ## A checklist before you list or make an offer
 
 - Twelve months of profit and loss, with a written list of add-backs.
@@ -175,6 +190,14 @@ Use SDE if the buyer will work in the business, and EBITDA if the buyer will hir
 ### Can I sell an agency if the owner does all the client work?
 
 You can, but expect a lower price or a longer handover. Moving client relationships to other people before you list is the single most useful step.
+
+### How do I show retainer revenue to a buyer?
+
+List each client with its monthly fee, start date and contract terms, then total the retainers and divide by total monthly revenue. Give 12 months so a buyer can see how steady it is.
+
+### Can a very small agency use this method?
+
+Yes. For an owner-run agency, SDE is the usual starting point, as in the worked example above. The calculation is the same; the buyer simply pays for the earnings that remain after the team is paid.
 
 ## Sources
 

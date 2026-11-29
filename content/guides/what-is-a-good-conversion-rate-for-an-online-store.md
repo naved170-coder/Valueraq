@@ -1,7 +1,7 @@
 ---
 title: What Is a Good Conversion Rate for an Online Store?
-meta_title: Good Ecommerce Conversion Rate? Find Yours (Example)
-meta_description: There is no single good ecommerce conversion rate: it depends on price, traffic mix and repeat buyers. Worked example, checklist. Free calculator included.
+meta_title: Good Ecommerce Conversion Rate? Formula & Value Impact
+meta_description: There is no single good ecommerce conversion rate. Get the formula, a cost-per-order check and what a half-point gain adds to value. Free calculator included.
 h1: What Is a Good Conversion Rate for an Online Store?
 section: Analysis
 cluster: ecommerce
@@ -10,7 +10,7 @@ page_type: article
 answer: A good conversion rate for an online store is one that is stable or rising for your own product, price and traffic mix. No single percentage fits every store, so compare your rate with your own past months and with each traffic source, not with a headline average.
 keywords: good ecommerce conversion rate, what is a good conversion rate, ecommerce conversion rate, online store conversion rate, how to calculate conversion rate
 published: 2026-11-23
-updated: 2026-11-22
+updated: 2026-11-29
 publish_at: 2026-11-23T01:00Z
 image: /static/img/articles/what-is-a-good-conversion-rate-for-an-online-store.png
 image_alt: What Is a Good Conversion Rate for an Online Store? (VALUERAQ guide)
@@ -132,6 +132,18 @@ When a store is for sale, a careful buyer looks at conversion rate for three thi
 - **Source of growth.** A rise driven by repeat customers and organic search looks more durable than one driven by a short discount campaign.
 - **Fit with the story.** If the listing says "growing", but the rate has slid while ad spend rose, the buyer will notice. Our guide to [ecommerce valuation](/guides/ecommerce-valuation/) covers what else buyers check.
 
+## Check conversion against ad spend
+
+Conversion rate is more useful next to cost. Take the first example store: 40,000 sessions and 800 orders, so 2.0%. Suppose $4,000 of the month's ad spend brought 10,000 of those sessions.
+
+1. Orders from ad traffic at the store's 2.0% rate: 10,000 × 2.0% = 200 orders.
+2. Cost per order: $4,000 ÷ 200 = **$20**.
+3. If the average order value is $60 and 30% of each sale is left as profit before ads, profit per order is $60 × 0.30 = $18.
+
+The ads then cost $2 more per order than the sale earns ($20 − $18). A rise to 2.5% gives 250 orders, a cost per order of $4,000 ÷ 250 = $16 and a profit per order after ads of $2. The same traffic, with a better rate, turns a loss into a small gain. The 30% is an assumption for this example; use your own figure.
+
+Buyers run this same check, which is why they ask for conversion by channel and not only the store-wide figure.
+
 ## Checklist: find out whether your rate is good
 
 1. Export at least 12 months of sessions and orders from your store and analytics.
@@ -168,6 +180,14 @@ No. A store can convert well and earn little profit if its margins are thin or i
 ### Can I just buy more traffic to grow?
 
 You can, but extra paid traffic often converts less well than traffic that already knows you, so the overall rate may dip while orders grow, as in the example above. Check whether each extra order still earns a profit after ad costs.
+
+### Do buyers care more about conversion rate or traffic?
+
+They look at both with profit. A high rate on very little traffic is hard to scale; a lot of traffic at a falling rate may be costing more than it earns. The cost-per-order check above shows which one you have.
+
+### How long should I track conversion rate before selling?
+
+Use full months, and keep at least 12 so a buyer can see the seasons and the trend.
 
 ## Sources
 

@@ -2,17 +2,87 @@
   "summary": "Wrote 1 article (turnkey online business) and 1 quick answer (good SaaS churn rate); neither is held. Only these two calendar topics that are not held and not articles-for-reference had saved research, so no more reference pages were written. Improving existing pages follows.",
   "model": "claude-sonnet-5-5",
   "items": [
-    {"path": "/guides/what-is-a-good-churn-rate-for-saas/", "action": "new", "type": "Quick answer", "score": 8.6,
-     "duplicate": "pass (closest: /glossary/churn/, /glossary/revenue-churn/, /guides/saas-metrics-buyers-check/)",
-     "images": "1 featured", "keywords": ["what is a good churn rate for saas", "good saas churn rate", "monthly churn benchmark"],
-     "serp": "used", "note": "Not held. No outside benchmark quoted; thresholds are VALUERAQ defaults from app/valuation.py. Release 29 Nov 19:00Z (30 Nov 12 am Pakistan)."},
-    {"path": "/guides/turnkey-online-business/", "action": "new", "type": "Article", "score": 8.6,
-     "duplicate": "pass (closest: /guides/how-to-buy-a-website/, /guides/how-to-spot-a-fake-website-listing/, /guides/red-flags-when-buying-a-website/)",
-     "images": "1 featured, 1 chart", "keywords": ["turnkey online business", "turnkey business for sale", "turnkey website for sale", "passive income online business"],
-     "serp": "used", "note": "Not held. Sources: SBA, BizBuySell (from sources.json, noted as skewed to larger sales). Release 30 Nov 01:00Z (6 am Pakistan)."}
+    {
+      "path": "/guides/what-is-a-good-churn-rate-for-saas/",
+      "action": "new",
+      "type": "Quick answer",
+      "score": 8.6,
+      "duplicate": "pass (closest: /glossary/churn/, /glossary/revenue-churn/, /guides/saas-metrics-buyers-check/)",
+      "images": "1 featured",
+      "keywords": [
+        "what is a good churn rate for saas",
+        "good saas churn rate",
+        "monthly churn benchmark"
+      ],
+      "serp": "used",
+      "note": "Not held. No outside benchmark quoted; thresholds are VALUERAQ defaults from app/valuation.py. Release 29 Nov 19:00Z (30 Nov 12 am Pakistan)."
+    },
+    {
+      "path": "/guides/turnkey-online-business/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/how-to-buy-a-website/, /guides/how-to-spot-a-fake-website-listing/, /guides/red-flags-when-buying-a-website/)",
+      "images": "1 featured, 1 chart",
+      "keywords": [
+        "turnkey online business",
+        "turnkey business for sale",
+        "turnkey website for sale",
+        "passive income online business"
+      ],
+      "serp": "used",
+      "note": "Not held. Sources: SBA, BizBuySell (from sources.json, noted as skewed to larger sales). Release 30 Nov 01:00Z (6 am Pakistan)."
+    },
+    {
+      "path": "/guides/how-to-value-a-marketing-agency/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/guides/how-to-value-a-tech-company/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/guides/what-is-a-good-conversion-rate-for-an-online-store/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/monthly-active-users/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/mrr/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    }
   ],
-  "tasks": ["duplicate_check", "research", "article", "reference_pages", "images", "serp_compare", "editorial_review", "gates", "scheduled", "link_check", "report"],
-  "checks": ["Tests: 134 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: checked by seo-check", "External links: not opened (web access refused); only sources.json sources cited"],
-  "improved": 0,
-  "notes": ["Web search and fetch were not used; research came from seo/serp/ and seo/sources.json.", "Remaining researched topics are articles or held pages; no further reference pages could be written without research."]
+  "tasks": [
+    "duplicate_check",
+    "research",
+    "article",
+    "reference_pages",
+    "images",
+    "serp_compare",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "link_check",
+    "report",
+    "improve"
+  ],
+  "checks": [
+    "Tests: 134 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: checked by seo-check",
+    "External links: not opened (web access refused); only sources.json sources cited"
+  ],
+  "improved": 5,
+  "notes": [
+    "Web search and fetch were not used; research came from seo/serp/ and seo/sources.json.",
+    "Remaining researched topics are articles or held pages; no further reference pages could be written without research."
+  ]
 }

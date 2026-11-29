@@ -1,7 +1,7 @@
 ---
 title: How to Value a Tech Company, Step by Step
-meta_title: Tech Company Valuation Calculator: 5 Steps + Examples
-meta_description: Value a small tech company in five steps: pick ARR or earnings, apply a range, adjust for risk. Two worked examples. Free calculator included.
+meta_title: Tech Company Valuation: SaaS, App & IT Firm (Examples)
+meta_description: Value a small tech company by type: ARR for SaaS, profit for apps and IT firms. Three worked examples and a red-flag table. Free calculator included.
 h1: How to Value a Tech Company, Step by Step
 section: Valuation
 cluster: valuation
@@ -10,7 +10,7 @@ page_type: article
 answer: A small tech company is valued by choosing the right base number (annual recurring revenue for subscription software, annual earnings for a services or product business), applying a multiple range, and then adjusting that range for growth, churn, margins, customer concentration, age and owner workload.
 keywords: tech company valuation calculator, service company valuation calculator, how to value a tech company, software company valuation, small tech business valuation
 published: 2026-11-20
-updated: 2026-11-20
+updated: 2026-11-29
 publish_at: 2026-11-20T01:00Z
 image: /static/img/articles/how-to-value-a-tech-company.png
 image_alt: How to Value a Tech Company, Step by Step (VALUERAQ guide)
@@ -178,6 +178,21 @@ VALUERAQ has no default range for services firms, so the multiples below are wha
 
 Each line is $180,000 times the multiple. Ask an accountant or a business broker for comparable sales before you set an asking price.
 
+## Red flags that lower a tech company's price
+
+These are the points that most often pull a multiple down for small software and IT businesses. Fix what you can before you sell, and be ready to explain the rest.
+
+| Red flag | Why a buyer worries | What helps |
+|---|---|---|
+| One client pays a large share of revenue | Losing them could remove a big part of the income | A signed contract and a plan to add clients |
+| The owner is the only one who knows the code | The product is at risk if the owner leaves | Documentation and a second person who can deploy |
+| Old code and unpatched systems | The buyer inherits the fix bill; see [technical debt](/glossary/technical-debt/) | A short list of known issues with cost estimates |
+| Costs rising faster than revenue | Profit is shrinking | A clear reason, such as a one-off project |
+| Revenue depends on one outside provider | A price or policy change can hit the margin | A tested way to switch provider |
+| Churn above 5% a month | Customers are leaving quickly | An explanation and a trend over 12 months |
+
+None of these makes a company unsellable, but each one is a reason for a buyer to ask for a lower price or a longer handover.
+
 ## What a buyer will ask to see
 
 A buyer of a tech company checks the same story from several angles. Have these ready:
@@ -215,6 +230,14 @@ Because buyers price risk. Churn, customer concentration, growth and owner workl
 ### Can I value a tech company that is not making a profit?
 
 Yes. Subscription businesses are often valued on ARR when profit is low or negative. The Corporate Finance Institute notes revenue-based multiples are used when a company has no positive EBITDA or net income, but that they ignore "profitability and cash flow generation" ([Corporate Finance Institute](https://corporatefinanceinstitute.com/resources/valuation/ev-to-revenue-multiple)). Expect buyers to push toward the low end of the range.
+
+### Can an IT services firm be valued like SaaS?
+
+Not usually. SaaS is valued on recurring revenue because it repeats by itself. A services firm earns from hours and projects, so buyers use earnings (SDE or EBITDA), as in worked example 3.
+
+### Which valuation method should I start with?
+
+Start with the one that matches how you earn: ARR for subscriptions, annual profit for apps, SDE or EBITDA for services. Then compare the result with a second method as a check.
 
 ## Sources
 

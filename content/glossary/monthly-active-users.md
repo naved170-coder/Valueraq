@@ -2,15 +2,15 @@
 title: What Is Monthly Active Users (MAU)?
 term: Monthly Active Users (MAU)
 aliases: monthly active users, mau, active users
-meta_title: What Are Monthly Active Users (MAU)? Definition & Example
-meta_description: Monthly active users (MAU) counts the people who use an app or product at least once in a month. See how it works, a worked example and what buyers check.
+meta_title: MAU Meaning: Formula, Stickiness Example & Buyer Checks
+meta_description: MAU counts distinct people active in a month. Get the formula, a stickiness example, revenue per active user and the three checks buyers run on it.
 h1: Monthly Active Users (MAU)
 definition: Monthly active users (MAU) is the number of distinct people who use an app, website or software product at least once during a calendar month, under a definition of "active" that the business sets.
 cluster: app
 page_type: reference
 keywords: monthly active users, mau, mau meaning, active users app, mau vs dau
 related: /glossary/traffic/, /glossary/retention-rate/, /glossary/churn/, /glossary/arpu/, /guides/app-valuation/, /tools/app-valuation/
-updated: 2026-10-19
+updated: 2026-11-29
 publish_at: 2026-10-18T19:00Z
 image: /static/img/articles/monthly-active-users.png
 image_alt: Featured image for the glossary entry What Is Monthly Active Users (MAU)
@@ -42,6 +42,20 @@ MAU shows how many people the product reaches, but it does not pay the bills on 
 VALUERAQ's [App Valuation Tool](/tools/app-valuation/) asks for MAU as an optional input. It does not change the estimate. The value is driven by profit, as described on the [methodology](/methodology/) page. Buyers still ask for MAU history because a shrinking user base often comes before falling revenue, and because it shows whether users stay; see [retention rate](/glossary/retention-rate/).
 
 A buyer will usually want the count from the analytics tool or the app store console, not from a spreadsheet the seller built, along with the exact definition of "active".
+
+## What a buyer checks
+
+| Check | Why |
+|---|---|
+| The rule for "active" | A stricter rule gives a lower count; two apps can only be compared on the same rule |
+| The source | Analytics or the app store console, not a seller's spreadsheet |
+| 12 months of MAU | A falling trend often shows up before falling revenue |
+
+## Frequently asked questions
+
+**Is MAU the same as downloads?** No. Downloads count installs once. MAU counts people who actually used the product in the month.
+
+**Is a higher MAU always better?** Not by itself. An app with 12,000 MAU earning $0.50 per user ($6,000 a month) is a different business from one with 3,000 MAU earning $2 per user, which is also $6,000.
 
 ## Related terms
 
