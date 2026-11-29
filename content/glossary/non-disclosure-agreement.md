@@ -2,15 +2,15 @@
 title: What Is a Non-Disclosure Agreement (NDA)?
 term: Non-Disclosure Agreement (NDA)
 aliases: nda, non-disclosure agreement, confidentiality agreement, non disclosure, ndas
-meta_title: What Is an NDA (Non-Disclosure Agreement)? Meaning & Example
-meta_description: A non-disclosure agreement (NDA) is a contract to keep shared information secret. See how it works when selling a business, an example and what buyers see.
+meta_title: NDA in a Business Sale: What to Share Before & After
+meta_description: An NDA is a contract to keep shared information private. See what a seller shares before and after signing, with an example, and why it matters in a sale.
 h1: Non-Disclosure Agreement (NDA)
 definition: A non-disclosure agreement (NDA), also called a confidentiality agreement, is a contract in which one or both sides promise to keep shared information private and to use it only for an agreed purpose, such as judging a business purchase.
 cluster: buying
 page_type: reference
 keywords: non-disclosure agreement, nda, confidentiality agreement business sale, nda for buyers
 related: /glossary/due-diligence/, /glossary/letter-of-intent/, /guides/digital-business-due-diligence/, /guides/what-documents-do-buyers-ask-for/, /guides/how-to-sell-a-website/
-updated: 2026-10-26
+updated: 2026-11-29
 publish_at: 2026-10-26T07:00Z
 image: /static/img/articles/non-disclosure-agreement.png
 image_alt: What Is a Non-Disclosure Agreement (NDA)? (VALUERAQ glossary)
@@ -35,6 +35,16 @@ A typical NDA covers:
 
 A seller lists a small SaaS business for sale. A buyer asks for customer-level subscription data. The seller sends an NDA, the buyer signs it, and the seller opens a read-only data room with the exports. The agreement says the buyer may share the files only with their accountant and must delete them within 30 days if no deal is signed. The terms are an illustration, not a standard.
 
+## What to share before and after the NDA
+
+| Stage | Usually shared | Usually held back |
+|---|---|---|
+| Public listing | Business type, age, rounded revenue and profit | Name, domain, customer names |
+| After the NDA | Monthly statements, traffic and customer data, supplier details | Logins and credentials |
+| After an offer is accepted | Account access for checking | Full admin rights until closing |
+
+The stages above show a common pattern, not a rule. Share only what the buyer needs at each step.
+
 ## Why it matters in a valuation
 
 Buyers cannot judge profit, churn or traffic without real records, and sellers will not share real records with strangers. A sensible NDA lets the checking happen. Some listing sites show only summary figures until a buyer signs, and release the detail afterward. See the [due diligence checklist](/guides/digital-business-due-diligence/) for what a buyer will want to see and [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
@@ -46,3 +56,9 @@ An NDA is a legal document and its effect differs by country and by wording. Hav
 ## Related terms
 
 [Due diligence](/glossary/due-diligence/) is the checking the NDA makes possible. A [letter of intent](/glossary/letter-of-intent/) sets out the main terms once the buyer is serious. A non-compete agreement limits what the seller can do after the sale, while an NDA limits what is said about the information.
+
+## Frequently asked questions
+
+**When should a buyer sign an NDA?** Before the seller shares anything that is not already public, such as the site's name or customer data.
+
+**Does an NDA stop a buyer from walking away?** No. It protects the information, not the deal.

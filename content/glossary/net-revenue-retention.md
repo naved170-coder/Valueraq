@@ -2,13 +2,13 @@
 title: What Is NRR (Net Revenue Retention)?
 term: NRR
 aliases: net revenue retention, net dollar retention, NDR
-meta_title: What Is NRR (Net Revenue Retention)? Formula & Example
-meta_description: Net revenue retention (NRR) shows how recurring revenue from existing customers changes over a period. Learn the formula, an example and how buyers read it.
+meta_title: NRR Formula: Worked 12-Month Example & GRR Compared
+meta_description: NRR shows whether existing customers pay more or less over a year. Get the formula, a 12-month example at three NRR levels and how it differs from GRR.
 h1: NRR (Net Revenue Retention)
 definition: Net revenue retention (NRR) is the percentage of recurring revenue from a group of existing customers that remains after a period, counting upgrades as well as downgrades and cancellations, and excluding new customers.
 cluster: saas
 related: /glossary/churn/, /glossary/mrr/, /glossary/arr/, /glossary/ltv/, /guides/saas-valuation/, /tools/saas-valuation/
-updated: 2026-10-02
+updated: 2026-11-29
 ---
 
 ## Formula
@@ -30,6 +30,18 @@ A SaaS business starts the year with $50,000 of [MRR](/glossary/mrr/). Over the 
 
 The existing customer base is paying 1% more than it was a year ago, before counting any new customers.
 
+## What NRR does to next year's MRR
+
+Start with $50,000 of MRR and add no new customers. The year-end MRR from those customers depends only on NRR:
+
+| NRR | Year-end MRR from today's customers | Change |
+|---|---|---|
+| 90% | $45,000 | −$5,000 |
+| 100% | $50,000 | $0 |
+| 110% | $55,000 | +$5,000 |
+
+At 90%, new sales must first add $5,000 of MRR just to get back to $50,000. At 110%, the business grows by $5,000 with no new customers. This is arithmetic, not a forecast.
+
 ## NRR vs gross revenue retention
 
 **Gross revenue retention (GRR)** leaves out expansion: (starting MRR − contraction − churned MRR) ÷ starting MRR. In the example, GRR = $46,500 ÷ $50,000 = 93%. GRR can never be above 100%.
@@ -48,3 +60,9 @@ For a small business, check how many customers produce the expansion. If one acc
 ## How {{BRAND}} uses it
 
 {{BRAND}}'s SaaS Valuation Tool adjusts for monthly churn and growth, and does not model NRR or expansion revenue directly. If your NRR is strong, show the calculation and the billing exports behind it in your listing, as buyers may give credit for it.
+
+## Frequently asked questions
+
+**Can NRR be above 100%?** Yes, when upgrades and added seats outweigh cancellations and downgrades.
+
+**Is NRR the same as churn?** No. Churn counts only what is lost. NRR also counts what existing customers add.

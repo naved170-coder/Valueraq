@@ -2,13 +2,13 @@
 title: What Is Open Rate?
 term: Open rate
 aliases: open rate, open rates, email open rate
-meta_title: What Is Open Rate? Definition, Formula & Why It Is Inflated
-meta_description: Open rate is the share of delivered emails recorded as opened. Learn the formula, why mail privacy features inflate it, and how newsletter buyers use it.
+meta_title: Open Rate vs Click Rate: Why Buyers Check Both
+meta_description: Open rate is the share of delivered emails recorded as opened, and it runs high. See the formula, a click-rate example and what newsletter buyers check instead.
 h1: Open Rate
 definition: Open rate is the percentage of delivered emails that are recorded as opened by their recipients.
 cluster: newsletter
 related: /glossary/conversion-rate/, /glossary/churn/, /guides/newsletter-valuation/, /tools/newsletter-valuation/, /businesses-for-sale/newsletters/
-updated: 2026-10-02
+updated: 2026-11-29
 ---
 
 ## Formula
@@ -38,6 +38,18 @@ More reliable evidence of engagement:
 - **Unsubscribe and spam-complaint rates.**
 - **Sales or sponsor results** that can be traced to an issue.
 
+## Open rate or revenue per subscriber?
+
+Take two newsletters with $6,000 of monthly revenue:
+
+| | Newsletter A | Newsletter B |
+|---|---|---|
+| Subscribers | 20,000 | 8,000 |
+| Reported open rate | 45% | 38% |
+| Revenue per subscriber | $6,000 ÷ 20,000 = $0.30 | $6,000 ÷ 8,000 = $0.75 |
+
+A looks stronger on open rate, but B earns 2.5 times more per subscriber ($0.75 ÷ $0.30). Buyers pay for earnings, so they check revenue per subscriber and clicks next to open rate.
+
 ## Why open rate matters when buying or selling
 
 Sponsors pay for attention, and paid subscribers renew only if they read. A buyer uses open rate, with the caveats above, to judge whether a list is active or padded with addresses that never engage.
@@ -47,3 +59,9 @@ When comparing newsletters, check that the figures cover the same period, come f
 ## How {{BRAND}} uses it
 
 The Newsletter Valuation Tool asks for the average open rate over the last 90 days. As a default assumption, an open rate under 25% reduces the multiple by 8%, 25% to 45% is the baseline, and above 45% adds 5%, with a note to check for inflation from privacy features. See the [newsletter valuation guide](/guides/newsletter-valuation/) and the [methodology](/methodology/#adjustments).
+
+## Frequently asked questions
+
+**What is a good open rate?** There is no single answer; it depends on the list and how opens are counted. Compare your own months with each other.
+
+**Should I show click rate to a buyer?** Yes. It is harder to inflate than open rate.

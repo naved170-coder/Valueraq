@@ -1,5 +1,5 @@
 {
-  "summary": "Wrote 1 article (turnkey online business) and 1 quick answer (good SaaS churn rate); neither is held. Only these two calendar topics that are not held and not articles-for-reference had saved research, so no more reference pages were written. Improving existing pages follows.",
+  "summary": "Wrote 1 article (turnkey online business) and 1 quick answer (good SaaS churn rate); neither is held. Only these two calendar topics that are not held and not articles-for-reference had saved research, so no more reference pages were written. Also improved 10 existing pages from saved research.",
   "model": "claude-sonnet-5-5",
   "items": [
     {
@@ -57,6 +57,31 @@
       "path": "/glossary/mrr/",
       "action": "improve",
       "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/net-revenue-retention/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/non-compete-agreement/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/non-disclosure-agreement/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/open-rate/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/operating-expenses/",
+      "action": "improve",
+      "note": "Added gap content from saved research; meta title and description rewritten for click-through."
     }
   ],
   "tasks": [
@@ -80,9 +105,10 @@
     "Internal links: checked by seo-check",
     "External links: not opened (web access refused); only sources.json sources cited"
   ],
-  "improved": 5,
+  "improved": 10,
   "notes": [
     "Web search and fetch were not used; research came from seo/serp/ and seo/sources.json.",
-    "Remaining researched topics are articles or held pages; no further reference pages could be written without research."
+    "Remaining researched topics are articles or held pages; no further reference pages could be written without research.",
+    "Improved 10 pages in two batches of five. 72 files in seo/serp/ are still unapplied for the morning check."
   ]
 }
