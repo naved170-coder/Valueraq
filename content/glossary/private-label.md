@@ -2,15 +2,15 @@
 title: What Is Private Label?
 term: Private Label
 aliases: private label, private-label, private label products, private label business
-meta_title: What Is Private Label? Definition, Example & Effect on Value
-meta_description: Private label means selling products made by another company under your own brand. See how it works, a margin example and the effect on store value.
+meta_title: What Is Private Label? Definition, Margin & Value
+meta_description: Private label means selling a manufacturer's products under your own brand. See a margin example, how it differs from dropshipping and what buyers check.
 h1: Private Label
 definition: Private label is a way of selling products made by another company under your own brand name, so the seller owns the brand and the customer relationship while a manufacturer makes the goods.
 cluster: ecommerce
 page_type: reference
 keywords: private label, what is private label, private label business, private label ecommerce value
 related: /guides/ecommerce-valuation/, /guides/amazon-fba-business-valuation/, /glossary/gross-margin/, /glossary/cost-of-goods-sold/, /glossary/dropshipping/, /tools/ecommerce-valuation/
-updated: 2026-10-24
+updated: 2026-11-30
 publish_at: 2026-10-24T07:00Z
 image: /static/img/articles/private-label.png
 image_alt: Featured image for the glossary entry What Is Private Label
@@ -34,6 +34,33 @@ Suppose the store earns $4,000 a month in net profit, or $48,000 a year. Using {
 ## Why it matters in a valuation
 
 A private label brand is something a buyer can take over: the brand name, the listings, the reviews and the supplier relationship. That is usually more transferable than a store that sells other people's brands. But a buyer will still ask who the manufacturer is, whether there is more than one, and whether the store depends on a single marketplace. See the [ecommerce valuation guide](/guides/ecommerce-valuation/) and the [Amazon FBA valuation guide](/guides/amazon-fba-business-valuation/) for how {{BRAND}}'s default rules treat channel concentration and fulfillment.
+
+## Private label vs dropshipping vs reselling
+
+| | Private label | Dropshipping | Reselling |
+|---|---|---|---|
+| Brand owned by seller | Yes | Usually no | No |
+| Holds inventory | Usually yes | No | Yes |
+| Product made by | A manufacturer to the seller's spec | A supplier's standard product | Another brand |
+| What a buyer takes over | Brand, listings, supplier link | Store and supplier link | Store and accounts |
+
+## What buyers check
+
+- **Supplier terms.** Who makes the product, whether there is a second supplier, and whether the tooling or design belongs to the seller.
+- **Channel concentration.** What share of sales comes from one marketplace; see [platform risk](/glossary/platform-risk/).
+- **Margins after fees.** Gross margin, then marketplace fees and advertising.
+- **Inventory.** Units on hand at cost, usually paid on top of the price.
+
+## Frequently asked questions
+
+### Is private label the same as white label?
+They are close. In both, another company makes the goods and the seller brands them. White label usually means a standard product sold by many brands, while private label is often made to the seller's own spec.
+
+### Do private label stores sell for more than dropshipping stores?
+A private label brand is usually easier to hand over because the buyer takes the brand and listings. Value still depends on profit and risk.
+
+### Does inventory count in the price?
+Inventory at cost is usually shown separately and paid on top of the multiple.
 
 ## Related terms
 

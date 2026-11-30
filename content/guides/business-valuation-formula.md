@@ -149,7 +149,7 @@ Quick lookup for online businesses:
 The longer version follows.
 
 - **A profitable store, content site, app or newsletter:** the earnings multiple, checked against asset value as a floor.
-- **Subscription software:** the revenue multiple on recurring revenue, checked against the earnings multiple. See [SaaS valuation multiples](/guides/saas-valuation-multiples/).
+- **Subscription software:** the revenue multiple on recurring revenue, checked against the earnings multiple. See [SaaS valuation multiples](/guides/saas-valuation-multiples/) and the main [SaaS valuation](/guides/saas-valuation/) guide.
 - **A business with losses:** asset value, plus a judgement about what a particular buyer could do with the audience or technology.
 - **A larger business with contracts and forecasts:** discounted cash flow, usually prepared by a professional.
 

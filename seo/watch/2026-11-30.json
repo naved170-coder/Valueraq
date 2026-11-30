@@ -1,1 +1,41 @@
-{"status":"ok","summary":"Morning check started; stop checks passed, work in progress.","checks":["Started"],"fixed":[],"needs_owner":[]}
+{
+ "status": "needs_owner",
+ "summary": "All checks passed and 5 more pages were improved, but competitor research for new pages runs out in about 5 days.",
+ "checks": [
+  "Last night's run: done (29 Nov: 1 article, 1 quick answer, 10 pages improved)",
+  "Queue: nothing missing for today's slots",
+  "Tests: 134 passed; seo-check 0 problems; audit 287 URLs, 0 critical, 0 warnings",
+  "Deploy: newest deploy live; no error-level log lines since 29 Nov 03:00 UTC",
+  "Live-site page check: skipped (not needed)",
+  "Task data honesty: last night's tasks match the repository",
+  "Calendar supply: 10 days with unwritten pages (not below 10, no new days added)",
+  "Held pages: 5 files with hold: yes",
+  "Article written: yes (turnkey online business)",
+  "Search figures: snapshot readable (last data 2026-11-28), Search Console averages not live ranks",
+  "Competitor research supply: 11 unwritten calendar topics have saved research, about 5 days of writing left",
+  "Improvement queue: 67 research files still unapplied"
+ ],
+ "fixed": [
+  "Improved 5 pages from competitor research: content/glossary/operating-income.md, organic-traffic.md, payback-period.md, platform-risk.md, private-label.md (new comparison tables, checks, FAQs, new titles and descriptions).",
+  "Ranking review: carried out 3 open actions (ids 3a5f6d843cc1, 187a9525aed8, 76b6fb388edd): linked the SaaS valuation main guide from three related guides with the search phrase."
+ ],
+ "needs_owner": [
+  "Competitor research runs out in about 5 days (around 5 Dec): ask Claude to collect the next pages"
+ ],
+ "weekly": {
+  "summary": "Steady publishing this week; Google clicks and impressions are rising slowly from a low base.",
+  "lines": [
+   "Pages published in the last 7 days: 15 (13 guides including quick answers, 2 glossary).",
+   "Pages held and still waiting for approval: 5.",
+   "Days with a missed run: 0 of the last 7.",
+   "Repairs made: 5 pages improved and 3 internal-link actions today; no broken links found (seo-check 0 problems).",
+   "Unwritten calendar days left: 10.",
+   "Next topics: how to buy a startup, how much is my YouTube channel worth, how to buy an Amazon FBA business.",
+   "Search Console, last 7 days against the 7 before: 11 clicks against 6, 4,879 impressions against 4,593. Last 28 days: 45 clicks, 19,075 impressions, average position 50.1 (no earlier 28-day figure in the snapshot).",
+   "Pages that appeared in Google in the last 28 days: 163.",
+   "Most-seen new searches: return on equity, equity value, intangible assets, roe formula, buying an online business checklist.",
+   "Searches in the 11 to 20 position group: 75; 21 to 50: 430. Titles for pages with many impressions and low click rate are being worked through by the daily improvements.",
+   "Calendar order left as it is: the next three researched, unheld topics are already first."
+  ]
+ }
+}

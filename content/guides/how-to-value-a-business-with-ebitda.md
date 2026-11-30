@@ -167,7 +167,7 @@ EBITDA is useful, but it can mislead. Four situations call for something else.
 
 **The business needs steady reinvestment.** EBITDA leaves out capital spending. A business that must keep replacing equipment or paying for large development work produces less cash than its EBITDA suggests.
 
-**It is a subscription software business.** SaaS and AI products are usually valued on annual recurring revenue with profit as a cross-check. See [SaaS valuation methods](/guides/saas-valuation-methods/).
+**It is a subscription software business.** SaaS and AI products are usually valued on annual recurring revenue with profit as a cross-check. See [SaaS valuation methods](/guides/saas-valuation-methods/) and the main [SaaS company valuation](/guides/saas-valuation/) guide.
 
 CFI also lists the limits of multiples in general: they oversimplify, and they depend on how comparable the other businesses are. It notes that the method "only considers the company's position for a certain time period" ([CFI](https://corporatefinanceinstitute.com/resources/valuation/multiples-analysis)). A single year of EBITDA misses a trend, so look at the last 12 months and the months before them.
 

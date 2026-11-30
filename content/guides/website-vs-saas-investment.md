@@ -33,7 +33,7 @@ Pick the one whose bad day you can survive and whose weekly work you will actual
 | Capital at risk if it fails | Lower entry price | Higher entry price |
 | Resale | Buyers are plentiful at small sizes | Fewer buyers, but higher multiples |
 
-Default ranges are published platform assumptions, not measured market statistics. See the [methodology](/methodology/) and [website vs SaaS valuation](/guides/website-vs-saas-valuation/) for how the two are priced.
+Default ranges are published platform assumptions, not measured market statistics. See the [methodology](/methodology/) and [website vs SaaS valuation](/guides/website-vs-saas-valuation/) for how the two are priced. For the full method, see the [valuation of a SaaS company](/guides/saas-valuation/).
 
 ## The case for a website
 
