@@ -2,15 +2,15 @@
 title: What Is Retention Rate?
 term: Retention Rate
 aliases: retention rate, customer retention rate, revenue retention
-meta_title: What Is Retention Rate? Definition, Formula & Example
-meta_description: Retention rate is the share of customers or revenue you keep over a period. See the formula, a worked example and why buyers check it before they pay.
+meta_title: Retention Rate: Formula, Example & What Buyers Want
+meta_description: Retention rate is the share of customers or revenue you keep. See the formula, how buyers read it for SaaS, apps and newsletters, and an example.
 h1: Retention Rate
 definition: Retention rate is the share of customers, or of recurring revenue, that a business keeps from the start of a period to the end of it.
 cluster: saas
 page_type: reference
 keywords: retention rate, customer retention rate, retention rate formula, revenue retention
 related: /glossary/churn/, /glossary/net-revenue-retention/, /glossary/mrr/, /glossary/expansion-revenue/, /guides/saas-valuation/
-updated: 2026-10-18
+updated: 2026-11-30
 publish_at: 2026-10-17T19:00Z
 image: /static/img/articles/retention-rate.png
 image_alt: Featured image for the glossary entry What Is Retention Rate
@@ -42,6 +42,31 @@ Retention measured over a longer period is always lower than over a shorter one.
 A buyer is paying for revenue that continues after the sale. Retention is the most direct evidence of that. Two businesses with the same [MRR](/glossary/mrr/) can be worth very different amounts if one loses 2% of customers a month and the other loses 8%.
 
 VALUERAQ's [SaaS valuation tool](/tools/saas-valuation/) does not ask for retention directly. It asks for monthly churn and moves the multiple up or down according to published bands, listed on the [methodology](/methodology/) page. Retention figures are only as good as the way they are counted, so a buyer will usually ask to see customer-level records.
+
+## How buyers read retention by business type
+
+| Business | What buyers look at |
+|---|---|
+| SaaS | Monthly customer churn and net revenue retention |
+| Mobile app | How many subscribers renew, and for how long users stay |
+| Newsletter | How many subscribers stay on the list and keep opening |
+| Store | Repeat purchases, which are not the same as retention |
+
+Ask for retention by sign-up month. An average can hide that newer customers leave faster.
+
+## Common questions
+
+### Is retention rate the same as 100% minus churn?
+
+For customers, yes, over the same period. Net revenue retention is different because it includes upgrades and downgrades.
+
+### What is a good retention rate?
+
+It depends on the product and the customers. Compare against the business's own history and VALUERAQ's published churn bands on the [methodology](/methodology/) page, not against a single number.
+
+### Can retention be over 100%?
+
+Only net revenue retention can, when upgrades outweigh cancellations. Customer retention cannot pass 100%.
 
 ## Related terms
 

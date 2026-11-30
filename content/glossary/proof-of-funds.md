@@ -2,15 +2,15 @@
 title: What Is Proof of Funds?
 term: Proof of Funds
 aliases: proof of funds, pof, proof of funds letter, evidence of funds
-meta_title: What Is Proof of Funds? Definition & Example for Buyers
-meta_description: Proof of funds is a document showing a buyer has the money to complete a purchase. See what it can include, an example and why sellers ask for it.
+meta_title: Proof of Funds: What Sellers Accept (With Example)
+meta_description: Proof of funds shows a seller you can pay. See what sellers accept, how to share it safely with account numbers hidden, and a worked example.
 h1: Proof of Funds
 definition: Proof of funds is a document, such as a bank statement or a letter from a financial institution, that shows a buyer has enough money available to pay the price of a purchase.
 cluster: buying
 page_type: reference
 keywords: proof of funds, proof of funds buying a business, proof of funds letter, buyer proof of funds
 related: /glossary/letter-of-intent/, /glossary/escrow/, /glossary/seller-financing/, /guides/how-to-finance-buying-an-online-business/, /guides/how-to-negotiate-buying-an-online-business/, /buyer-safety/
-updated: 2026-10-27
+updated: 2026-11-30
 publish_at: 2026-10-27T07:00Z
 image: /static/img/articles/proof-of-funds.png
 image_alt: What Is Proof of Funds? (VALUERAQ glossary)
@@ -42,6 +42,36 @@ Proof of funds does not change what a business is worth. It changes how seriousl
 It also affects the deal structure. If the buyer can show only part of the price, the sides may agree on [seller financing](/glossary/seller-financing/) for the rest, and the seller then needs to judge the buyer's ability to pay later too.
 
 Sellers should not treat proof of funds as a guarantee. A balance on a statement can change before closing, and the document is not a promise to pay. Paying through escrow is still the safer route. See [buyer safety](/buyer-safety/).
+
+## What online sellers usually accept
+
+Sellers of websites and apps rarely need more than the basics. A recent bank statement, a lender's letter for the financed part, or both is the usual request.
+
+| Document | Shows | Tip |
+|---|---|---|
+| Bank or brokerage statement | Cash available now | Use a recent one; hide account numbers |
+| Lender's letter | Loan available for the deal | Check the amount matches your offer |
+| Mix of both | Cash plus financing | Add the two and compare to the price |
+
+## How to share it safely
+
+- Black out account numbers, addresses and any balance beyond what is needed.
+- Send it only after a confidentiality agreement or inside the platform's private messages.
+- Never send a password, a login or a card number. Proof of funds never needs them.
+
+## Common questions
+
+### Do I need proof of funds to make an offer?
+
+Not always, but sellers often ask for it before they open their records. Having it ready speeds things up.
+
+### Is proof of funds the same as a loan approval?
+
+No. A statement shows money you hold. A lender's letter shows money you can borrow. A seller may accept either, or a mix.
+
+### Does it replace escrow?
+
+No. It shows you can pay. [Escrow](/glossary/escrow/) is how the payment is held safely until the assets are handed over.
 
 ## Related terms
 

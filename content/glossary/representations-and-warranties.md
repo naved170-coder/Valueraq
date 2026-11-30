@@ -2,15 +2,15 @@
 title: What Is Representations and Warranties?
 term: Representations and Warranties
 aliases: representations and warranties, reps and warranties, warranties
-meta_title: Representations and Warranties: Meaning & Example
-meta_description: Representations and warranties are the written statements a seller makes about a business in a sale contract. See how they work, with an example.
+meta_title: Representations & Warranties: Meaning, Examples
+meta_description: Representations and warranties are the seller’s written statements about a business. See typical ones for a website or SaaS sale, with an example.
 h1: Representations and Warranties
 definition: Representations and warranties are the statements of fact a seller makes in the purchase agreement about the business, such as who owns it, what it earns and what it owes, which the buyer relies on when agreeing the price.
 cluster: buying
 page_type: reference
 keywords: representations and warranties, reps and warranties, representations and warranties business sale, seller warranties
 related: /glossary/purchase-agreement/, /glossary/due-diligence/, /glossary/escrow/, /glossary/holdback/, /glossary/letter-of-intent/
-updated: 2026-11-26
+updated: 2026-11-30
 publish_at: 2026-10-30T07:00Z
 image: /static/img/articles/representations-and-warranties.png
 image_alt: What Is Representations and Warranties? (VALUERAQ glossary)
@@ -43,6 +43,30 @@ A buyer prices a business on what the seller says it is. Representations and war
 ## Disclosure schedules
 
 Sellers usually attach a list of exceptions to the statements, called a disclosure schedule. If a known issue is on the list, the matching statement is not breached. For example, a seller who says "there are no open disputes" should list the one chargeback case still being decided. Keeping a note of every issue found while preparing the [data room](/glossary/data-room/) makes this list easy to write, and it protects the seller as much as the buyer.
+
+## Typical statements in a website or SaaS sale
+
+| Statement | In plain words |
+|---|---|
+| Ownership | "I own the domain, code and content I am selling." |
+| Financials | "The revenue and profit I gave you match my records." |
+| Traffic and accounts | "I have not bought traffic or broken platform rules." |
+| Customers | "The customer and subscriber numbers are accurate." |
+| Claims | "No dispute or legal claim is open, except those listed." |
+
+## Common questions
+
+### Are warranties the same as a guarantee of results?
+
+No. They are promises about facts at the time of sale, not about how the business will perform afterwards.
+
+### What if I find a problem after closing?
+
+Check the agreement for the time limit and the way to make a claim. A [holdback](/glossary/holdback/) or [escrow](/glossary/escrow/) can make a claim easier to settle.
+
+### Should a seller worry about giving them?
+
+Sellers should only state what they know is true and list known issues on the disclosure schedule. If you are unsure of a fact, say so rather than guess.
 
 ## Related terms
 

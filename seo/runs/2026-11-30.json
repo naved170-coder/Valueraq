@@ -1,5 +1,5 @@
 {
-  "summary": "Wrote 1 article (how to buy a startup), not held. No researched reference pages were left, so none were written. Improvement step follows.",
+  "summary": "Wrote 1 article (how to buy a startup), not held; no researched reference pages were left. Improved 5 existing glossary pages from saved research so far.",
   "model": "claude-sonnet-5-5",
   "items": [
     {
@@ -17,6 +17,31 @@
       ],
       "serp": "used",
       "note": "Not held. Sources from sources.json only. Release 30 Nov 19:00Z (1 Dec 12 am Pakistan)."
+    },
+    {
+      "path": "/glossary/proof-of-funds/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/purchase-agreement/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/recurring-revenue/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/representations-and-warranties/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/retention-rate/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
     }
   ],
   "tasks": [
@@ -28,7 +53,8 @@
     "gates",
     "scheduled",
     "serp_compare",
-    "report"
+    "report",
+    "improve"
   ],
   "checks": [
     "Tests: 134 passed",
@@ -38,5 +64,5 @@
   "notes": [
     "No other calendar topic with saved research is an unwritten non-held reference page; reference pages skipped for lack of research."
   ],
-  "improved": 0
+  "improved": 5
 }
