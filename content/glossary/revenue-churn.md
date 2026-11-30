@@ -2,15 +2,15 @@
 title: What Is Revenue Churn?
 term: Revenue Churn
 aliases: revenue churn, gross revenue churn, net revenue churn, MRR churn, dollar churn
-meta_title: What Is Revenue Churn? Definition, Formula & Example
-meta_description: Revenue churn is the share of recurring revenue lost in a period. See gross vs net revenue churn, a worked example and why buyers of SaaS businesses check it.
+meta_title: Revenue Churn: Gross vs Net, With Example
+meta_description: Revenue churn is the share of recurring revenue lost in a month. See gross vs net churn, a worked example and how it affects a SaaS sale price.
 h1: Revenue Churn
 definition: Revenue churn is the share of a subscription business's recurring revenue that is lost in a period through cancellations and downgrades, usually measured monthly against the revenue at the start of that period.
 cluster: saas
 page_type: reference
 keywords: revenue churn, gross revenue churn, net revenue churn, mrr churn, revenue churn rate
 related: /glossary/churn/, /glossary/mrr/, /glossary/expansion-revenue/, /glossary/net-revenue-retention/, /glossary/retention-rate/, /tools/saas-valuation/, /guides/saas-valuation/
-updated: 2026-10-20
+updated: 2026-11-30
 publish_at: 2026-10-20T19:00Z
 image: /static/img/articles/revenue-churn.png
 image_alt: Featured image for the glossary entry What Is Revenue Churn
@@ -43,6 +43,32 @@ Gross churn of 5% a month compounds. Over 12 months, (1 − 0.05)¹² is about 0
 Recurring revenue is only worth what stays. Buyers of SaaS businesses ask for monthly revenue churn over at least a year, split into cancellations and downgrades, and they compare gross and net. A low gross figure shows customers rarely leave. A low net figure with a high gross one means the business depends on upgrades to cover steady losses.
 
 VALUERAQ's [SaaS valuation tool](/tools/saas-valuation/) asks for monthly churn and adjusts the multiple of annual recurring revenue (its default range is 2.0x to 5.0x, explained in the [methodology](/methodology/)). It does not model net revenue retention, so a business with strong expansion should explain that to buyers separately.
+
+## Gross vs net revenue churn
+
+| | Gross revenue churn | Net revenue churn |
+|---|---|---|
+| Counts | Cancellations and downgrades | Cancellations and downgrades, minus upgrades |
+| Can it go below 0%? | No | Yes, if upgrades are larger |
+| What buyers learn | How much revenue leaks | Whether upgrades cover the leak |
+
+## Effect on a sale price
+
+VALUERAQ's SaaS multiple is applied to annual recurring revenue, and monthly churn moves where a business sits in the default 2.0x to 5.0x range. Take $240,000 of ARR. At 2.0x it is $480,000. At 3.5x it is $840,000. At 5.0x it is $1,200,000. The gap between the low and high end is $720,000, which is why buyers look hard at churn. These are VALUERAQ default assumptions, not market data.
+
+## Common questions
+
+### Is revenue churn the same as customer churn?
+
+No. A business can lose 5% of customers but only 2% of revenue if the customers who left paid the least. See [churn](/glossary/churn/).
+
+### How many months of churn data do buyers want?
+
+At least a year, split by cancellations and downgrades, if you have it.
+
+### Does expansion hide a churn problem?
+
+It can. If gross churn is high but net churn is low, buyers will ask how long the upgrades can continue.
 
 ## Related terms
 

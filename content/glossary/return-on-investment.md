@@ -2,15 +2,15 @@
 title: What Is Return on Investment (ROI)?
 term: Return on Investment
 aliases: return on investment, ROI, roi formula, rate of return
-meta_title: What Is Return on Investment (ROI)? Formula & Example
-meta_description: ROI compares what you gain from an investment with what it cost. See the formula, a worked website example and how it differs from payback period.
+meta_title: ROI Formula: Buying a Website, Worked Example
+meta_description: ROI compares the gain on an investment with its cost. See the formula, an ROI table by price multiple for a website, and how it differs from payback.
 h1: Return on Investment (ROI)
 definition: Return on investment (ROI) is the gain from an investment divided by its cost, shown as a percentage, so that different purchases can be compared on one scale.
 cluster: analysis
 page_type: reference
 keywords: return on investment, roi, roi formula, what is roi
 related: /glossary/payback-period/, /glossary/profit-multiple/, /glossary/net-profit/, /glossary/sde/, /glossary/valuation-multiple/, /guides/how-to-buy-a-website/
-updated: 2026-11-03
+updated: 2026-11-30
 publish_at: 2026-11-04T13:00Z
 image: /static/img/articles/return-on-investment.png
 image_alt: What Is Return on Investment (ROI)? (VALUERAQ glossary)
@@ -45,6 +45,33 @@ Some points to keep in mind.
 - **It looks backwards.** The profit used is usually from the past twelve months. It is not a forecast.
 
 For the steps of a purchase, see [how to buy a website](/guides/how-to-buy-a-website/), and use a [valuation multiple](/glossary/valuation-multiple/) to check the price against the earnings.
+
+## ROI at common profit multiples
+
+For a business bought at a multiple of yearly profit, annual ROI is 1 ÷ the multiple (before any growth or decline).
+
+| Price multiple of yearly profit | Annual ROI | Payback period |
+|---|---|---|
+| 2.5x | 40.0% | 2.5 years |
+| 3.0x | 33.3% | 3.0 years |
+| 3.2x | 31.3% | 3.2 years |
+| 4.0x | 25.0% | 4.0 years |
+
+2.5x to 4.0x is VALUERAQ's default range for a website, described on the [methodology](/methodology/) page. It is not market data. For a full walkthrough, see [how to calculate ROI when buying a website](/guides/how-to-calculate-roi-when-buying-a-website/).
+
+## Common questions
+
+### Is ROI the same as payback period?
+
+They use the same figures upside down. ROI is a yearly percentage; [payback period](/glossary/payback-period/) is the number of years to earn the price back.
+
+### What profit should I use?
+
+Profit after any cost you will have to pay once you own the business, such as hiring someone to do the owner's job.
+
+### Is a higher ROI always better?
+
+No. A high ROI on a business that depends on one traffic source or one customer carries more risk than a lower one that does not.
 
 ## Related terms
 

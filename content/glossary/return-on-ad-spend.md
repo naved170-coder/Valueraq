@@ -2,15 +2,15 @@
 title: What Is Return on Ad Spend (ROAS)?
 term: Return on Ad Spend
 aliases: return on ad spend, ROAS, ad return, roas calculation
-meta_title: What Is Return on Ad Spend (ROAS)? Formula & Example
-meta_description: Return on ad spend (ROAS) is revenue earned per dollar spent on ads. See the formula, a worked example and why it differs from profit for buyers.
+meta_title: ROAS: Formula, Break-Even Table & Example
+meta_description: ROAS is revenue earned per ad dollar. See the formula, a break-even table by margin and why buyers look at profit after ads when a store is sold.
 h1: Return on Ad Spend (ROAS)
 definition: Return on ad spend (ROAS) is the revenue a business earns for each dollar it spends on advertising, found by dividing revenue from the ads by the ad cost.
 cluster: ecommerce
 page_type: reference
 keywords: return on ad spend, roas, roas formula, what is roas
 related: /guides/ecommerce-valuation/, /guides/shopify-store-valuation/, /glossary/gross-margin/, /glossary/cac/, /glossary/conversion-rate/, /glossary/click-through-rate/
-updated: 2026-10-25
+updated: 2026-11-30
 publish_at: 2026-10-25T13:00Z
 image: /static/img/articles/return-on-ad-spend.png
 image_alt: Featured image for the glossary entry What Is Return on Ad Spend
@@ -45,6 +45,33 @@ When reading a seller's numbers, buyers usually check:
 - **The share of sales from paid ads.** A high share is a [channel concentration](/guides/ecommerce-valuation/) risk.
 
 {{BRAND}}'s ecommerce tool values a store on profit, and the default rules reduce the multiple when most sales come from one channel. Related ideas are [customer acquisition cost](/glossary/cac/) and [conversion rate](/glossary/conversion-rate/).
+
+## Break-even ROAS by margin
+
+Break-even ROAS is 1 ÷ gross margin. Below it, ads lose money before any other cost.
+
+| Gross margin | Break-even ROAS |
+|---|---|
+| 20% | 5.0 |
+| 25% | 4.0 |
+| 40% | 2.5 |
+| 50% | 2.0 |
+
+A store with a 25% margin needs a ROAS above 4 just to cover its ads. That is why a "good" ROAS on one store can lose money on another.
+
+## Common questions
+
+### Is ROAS the same as profit?
+
+No. ROAS counts revenue. Profit is what is left after product cost, shipping, fees, refunds and ads.
+
+### Why do buyers check ad dependence?
+
+If most sales come from paid ads, profit depends on ad prices and on the account staying open. Buyers often pay a lower multiple for that risk.
+
+### Which ROAS should a seller show?
+
+Show the store's own order data next to the platform's figure, month by month, with ad spend inside the profit.
 
 ## Related terms
 

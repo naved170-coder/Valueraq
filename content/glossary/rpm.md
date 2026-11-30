@@ -2,15 +2,15 @@
 title: What Is Revenue per Thousand Visits (RPM)?
 term: Revenue per Thousand Visits (RPM)
 aliases: rpm, revenue per thousand visits, revenue per mille, page rpm, session rpm
-meta_title: What Is RPM (Revenue per 1,000 Visits)? Formula & Example
-meta_description: RPM is the revenue a website earns for every 1,000 visits. See the formula, a worked example and why buyers check RPM when valuing a content site.
+meta_title: RPM: Revenue per 1,000 Visits, Formula & Example
+meta_description: RPM is the revenue a website earns per 1,000 visits. See session vs page RPM and how buyers use RPM times traffic to check an income claim.
 h1: Revenue per Thousand Visits (RPM)
 definition: RPM, short for revenue per mille, is the amount a website earns for every 1,000 visits, found by dividing total revenue by visits and multiplying by 1,000.
 cluster: website
 page_type: reference
 keywords: revenue per thousand visits, rpm, what is rpm, website rpm, session rpm
 related: /glossary/traffic/, /glossary/organic-traffic/, /glossary/conversion-rate/, /guides/how-to-value-a-blog/, /guides/how-to-verify-website-traffic/, /tools/website-valuation/
-updated: 2026-10-19
+updated: 2026-11-30
 publish_at: 2026-10-19T19:00Z
 image: /static/img/articles/rpm.png
 image_alt: Featured image for the glossary entry What Is Revenue per Thousand Visits (RPM)
@@ -41,6 +41,34 @@ Buyers of content sites price on profit, so they want to know whether revenue wi
 - **Where could it grow?** A site with high traffic and a low RPM may have room to improve its layout or offers. A high RPM on thin traffic depends on a few pages.
 
 RPM is not a price on its own. VALUERAQ's [website valuation tool](/tools/website-valuation/) multiplies annual profit by a multiple (its default range is 2.5x to 4.0x, explained in the [methodology](/methodology/)), so RPM is best used to check that the revenue behind the profit is sound. See also [how to verify website traffic](/guides/how-to-verify-website-traffic/).
+
+## Session RPM vs page RPM
+
+| | Session RPM | Page RPM |
+|---|---|---|
+| Divides revenue by | Visits (sessions) | Page views |
+| Usually reported by | Analytics tools | Ad networks |
+| Compare to | Other session RPMs only | Other page RPMs only |
+
+If a visitor views two pages per session, page RPM is half of session RPM. Ask which one a seller quotes.
+
+## Check an income claim with RPM times traffic
+
+Revenue = visits ÷ 1,000 × RPM. A seller says a site earns $4,200 a month on 120,000 visits and a $35 RPM. Check: 120,000 ÷ 1,000 × $35 = $4,200. It matches. If the same claim came with a $45 RPM, the sum gives $5,400, so one of the three figures is wrong. Ask for the payment reports to see which.
+
+## Common questions
+
+### Is a high RPM always good?
+
+Not on thin traffic. A high RPM from a few pages is easy to lose.
+
+### Which RPM should I show a buyer?
+
+Show monthly RPM for at least 12 months, and say whether it is per session or per page.
+
+### Does RPM set the price?
+
+No. The price comes from profit and a multiple. RPM checks that the revenue is real.
 
 ## Related terms
 

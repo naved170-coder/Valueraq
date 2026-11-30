@@ -1,5 +1,5 @@
 {
-  "summary": "Wrote 1 article (how to buy a startup), not held; no researched reference pages were left. Improved 5 existing glossary pages from saved research so far.",
+  "summary": "Wrote 1 article (how to buy a startup), not held; no researched reference pages were left. Improved 10 existing glossary pages from saved research.",
   "model": "claude-sonnet-5-5",
   "items": [
     {
@@ -42,6 +42,31 @@
       "path": "/glossary/retention-rate/",
       "action": "improve",
       "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/return-on-ad-spend/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/return-on-investment/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/revenue-churn/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/revenue-multiple/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/rpm/",
+      "action": "improve",
+      "note": "Added gap content (table and FAQs) from saved research; meta title and description rewritten for click-through."
     }
   ],
   "tasks": [
@@ -64,5 +89,5 @@
   "notes": [
     "No other calendar topic with saved research is an unwritten non-held reference page; reference pages skipped for lack of research."
   ],
-  "improved": 5
+  "improved": 10
 }
