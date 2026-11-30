@@ -1,0 +1,42 @@
+{
+  "summary": "Wrote 1 article (how to buy a startup), not held. No researched reference pages were left, so none were written. Improvement step follows.",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/how-to-buy-a-startup/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/how-to-buy-a-saas-business/, /guides/buy-vs-build-saas/, /guides/how-much-is-my-startup-worth/)",
+      "images": "1 featured, 1 chart",
+      "keywords": [
+        "how to buy a startup",
+        "buy a startup",
+        "acquire a startup",
+        "buying a small saas"
+      ],
+      "serp": "used",
+      "note": "Not held. Sources from sources.json only. Release 30 Nov 19:00Z (1 Dec 12 am Pakistan)."
+    }
+  ],
+  "tasks": [
+    "duplicate_check",
+    "research",
+    "article",
+    "images",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "serp_compare",
+    "report"
+  ],
+  "checks": [
+    "Tests: 134 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems"
+  ],
+  "notes": [
+    "No other calendar topic with saved research is an unwritten non-held reference page; reference pages skipped for lack of research."
+  ],
+  "improved": 0
+}
