@@ -1,1 +1,26 @@
-{"status":"ok","summary":"Check started; stop checks passed, long work in progress.","checks":["Last night's run (30 Nov): present"],"fixed":[],"needs_owner":[]}
+{
+ "status": "needs_owner",
+ "summary": "All checks passed and 5 more pages were improved, but competitor research for new pages runs out in about 5 days.",
+ "checks": [
+  "Last night's run (30 Nov): done (1 article, 10 pages improved)",
+  "Queue: nothing missing for today's slots",
+  "Tests: 134 passed; seo-check 0 problems; audit 288 URLs, 0 critical, 0 warnings",
+  "Deploy: newest deploy live; no error-level log lines since 30 Nov 03:00 UTC",
+  "Live-site page check: skipped (not needed)",
+  "Task data honesty: last night's tasks match the repository",
+  "Calendar supply: was 9 days with unwritten pages (below 10), 3 new days added (84 to 86), now 12",
+  "Held pages: 5 files with hold: yes",
+  "Article written: yes (how to buy a startup)",
+  "Search figures: snapshot readable (last data 2026-11-29), Search Console averages, not live ranks",
+  "Competitor research supply: 10 unwritten calendar topics have saved research, about 5 days of writing left",
+  "Improvement queue: 52 research files still unapplied",
+  "Ranking review and weekly report: not due (Tuesday)"
+ ],
+ "fixed": [
+  "Improved 5 pages from competitor research: content/glossary/trailing-twelve-months.md, transition-period.md, year-over-year-growth.md, subscription-business-model.md, saas.md (new comparison tables, FAQs, new titles and descriptions).",
+  "Calendar topped up with 3 buyer/seller topics from the keyword list after the duplicate check: how to find online businesses to buy, how to sell software, how do you find out what a company is worth. They are in queue-new.json and wait for research."
+ ],
+ "needs_owner": [
+  "Competitor research runs out in about 5 days (around 6 Dec): ask Claude to collect the next pages, including the 3 newly added topics"
+ ]
+}

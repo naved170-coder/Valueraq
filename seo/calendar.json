@@ -3399,6 +3399,77 @@
      "tool_link": "/tools/saas-valuation/"
     }
    ]
+  },
+  {
+   "day": 84,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-find-online-businesses-to-buy",
+     "title": "How to Find Online Businesses to Buy",
+     "primary_keyword": "online businesses to buy",
+     "secondary_keywords": [
+      "buy internet business",
+      "buy online companies"
+     ],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Where listings come from, how to screen them in ten minutes, a shortlist table; link to /guides/how-to-buy-a-website/ and /guides/red-flags-when-buying-a-website/.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-01 keyword list, duplicate check passed)"
+    }
+   ]
+  },
+  {
+   "day": 85,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-sell-software",
+     "title": "How to Sell Software: Product Sale vs Company Sale",
+     "primary_keyword": "sell software",
+     "secondary_keywords": [
+      "how to sell a software product",
+      "sell a software business"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/saas-valuation/",
+     "brief": "One-off or licensed software versus subscription; what is sold, how it is priced; link to /guides/how-to-sell-a-saas-business/ and /guides/how-to-sell-an-app/.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-01 keyword list, duplicate check passed)"
+    }
+   ]
+  },
+  {
+   "day": 86,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Question answered",
+     "slug": "how-do-you-find-out-what-a-company-is-worth",
+     "title": "How Do You Find Out What a Company Is Worth?",
+     "primary_keyword": "how to find out the value of a company",
+     "secondary_keywords": [
+      "how to determine valuation"
+     ],
+     "cluster": "buying",
+     "section": "Quick answers",
+     "words": "300-600",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Direct answer first, then three quick methods for small online companies; link to /guides/business-valuation/.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-01 keyword list, duplicate check passed)"
+    }
+   ]
   }
  ],
  "parked": [

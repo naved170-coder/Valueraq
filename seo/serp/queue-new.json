@@ -648,5 +648,23 @@
   "kind": "guides",
   "query": "what is a good churn rate for saas",
   "collected": "2026-11-28"
+ },
+ {
+  "slug": "how-to-find-online-businesses-to-buy",
+  "kind": "guides",
+  "query": "online businesses to buy",
+  "day": 84
+ },
+ {
+  "slug": "how-to-sell-software",
+  "kind": "guides",
+  "query": "sell software",
+  "day": 85
+ },
+ {
+  "slug": "how-do-you-find-out-what-a-company-is-worth",
+  "kind": "guides",
+  "query": "how to find out the value of a company",
+  "day": 86
  }
 ]

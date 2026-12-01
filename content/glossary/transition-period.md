@@ -2,15 +2,15 @@
 title: What Is a Transition Period?
 term: Transition Period
 aliases: transition period, handover period, transition support, seller training period
-meta_title: What Is a Transition Period? Definition, Contents & Example
-meta_description: A transition period is the agreed time after a sale when the seller helps the buyer take over. See what it covers, an example and why it matters to value.
+meta_title: Transition Period: What It Covers & Example
+meta_description: A transition period is the agreed handover time after a sale. See typical contents, a worked hours example and how to write it into the agreement.
 h1: Transition Period
 definition: A transition period is an agreed stretch of time after closing during which the seller helps the buyer take over the business, by sharing knowledge, introducing contacts and answering questions.
 cluster: selling
 page_type: reference
 keywords: transition period, handover period, seller transition support, selling a website handover
 related: /glossary/due-diligence/, /glossary/earnout/, /glossary/asset-sale/, /guides/what-happens-after-you-sell-a-website/, /guides/how-to-transfer-a-website-to-a-new-owner/, /guides/deal-structures-for-online-business-sales/
-updated: 2026-10-28
+updated: 2026-12-01
 publish_at: 2026-10-27T19:00Z
 image: /static/img/articles/transition-period.png
 image_alt: What Is a Transition Period? (VALUERAQ glossary)
@@ -44,6 +44,30 @@ A business that depends on its owner is harder to hand over, and buyers know it.
 For a seller, agree the hours and the end date in writing so support does not drift on without limit. For a buyer, ask for the transition period to cover the tasks you are least sure about, and ask the seller to write them down early. Where part of the price depends on later results, such as an [earnout](/glossary/earnout/), take extra care that the seller's help and the buyer's control are both clearly described.
 
 Terms and tax treatment vary by country, so have a lawyer review the agreement.
+
+## Transition period checklist
+
+| Item to agree | Why it matters |
+|---|---|
+| Start and end date | Stops support drifting on without limit |
+| Weekly hour cap | Makes the seller's time predictable |
+| Named tasks | Puts the hardest handovers in writing |
+| Reply time | Sets how quickly questions get answered |
+| Extra-hours rate | Avoids a dispute when included time runs out |
+| Documents to hand over | Passwords, supplier contacts, process notes |
+
+## Frequently asked questions
+
+### How long is a transition period?
+It is negotiated deal by deal. The right length depends on how much of the business lives in the owner's head, so longer is sensible for owner-dependent businesses.
+
+### Is transition support included in the price?
+Often a set number of hours is included and extra hours are charged at an agreed rate. Whatever you decide, write it down.
+
+### Is a transition period the same as an earnout?
+No. A transition period is about the seller's help; an [earnout](/glossary/earnout/) is about part of the price depending on later results. Deals can use both.
+
+For the wider process, see [what happens after you sell a website](/guides/what-happens-after-you-sell-a-website/).
 
 ## Related terms
 

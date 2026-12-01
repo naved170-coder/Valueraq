@@ -2,15 +2,15 @@
 title: What Is Year-over-Year Growth?
 term: Year-over-Year Growth
 aliases: year-over-year growth, year over year, YoY growth, yoy
-meta_title: What Is Year-over-Year Growth? Definition, Formula & Example
-meta_description: Year-over-year growth compares a result with the same period a year earlier. See the formula, a worked example and how buyers use it to judge a business.
+meta_title: Year-over-Year Growth (YoY): Formula & Example
+meta_description: YoY growth compares a result with the same period a year earlier. See the formula, a worked example and how growth moves a business's multiple.
 h1: Year-over-Year Growth
 definition: Year-over-year (YoY) growth is the percentage change in a result, such as revenue or profit, compared with the same period one year earlier.
 cluster: analysis
 page_type: reference
 keywords: year-over-year growth, yoy growth, year over year revenue growth, revenue growth rate
 related: /glossary/trailing-twelve-months/, /glossary/seasonality/, /glossary/run-rate/, /glossary/mrr/, /glossary/revenue-multiple/, /guides/valuation-mistakes/
-updated: 2026-11-01
+updated: 2026-12-01
 publish_at: 2026-11-01T19:00Z
 image: /static/img/articles/year-over-year-growth.png
 image_alt: What Is Year-over-Year Growth? (VALUERAQ glossary)
@@ -50,6 +50,28 @@ Growth tells a buyer which way the business is heading, so it moves the price. I
 The 15% in the example falls in the "above +5% to +25%" band, so the multiple rises by 8%. A default midpoint of 3.5x becomes 3.5 × 1.08 = **3.78x**, before any other adjustment. These are the website's own assumptions, not market data. See the [methodology](/methodology/) for the full list.
 
 Two cautions apply. A single growth figure can hide a recent change of direction, so look at the monthly trend as well. And fast growth from a small base is easy to achieve and hard to repeat. Pair it with [trailing twelve months](/glossary/trailing-twelve-months/) revenue and ask what caused it.
+
+## YoY vs month-on-month growth
+
+| Comparison | Compares | Strength | Weakness |
+|---|---|---|---|
+| Year-over-year | Same period, 12 months apart | Removes most seasonality | Slow to show a recent turn |
+| Month-on-month | Each month with the one before | Shows momentum quickly | Seasonal swings look like trends |
+| [Trailing twelve months](/glossary/trailing-twelve-months/) | Latest 12 months against the prior 12 | Smooth, hard to flatter | Lags the latest quarter |
+
+## Frequently asked questions
+
+### How do I calculate YoY growth?
+Subtract last year's figure from this year's, divide by last year's figure, and multiply by 100.
+
+### Can YoY growth be negative?
+Yes. A negative figure means the result fell. Buyers will ask what caused it and whether it has stopped.
+
+### Is high YoY growth always good?
+Not automatically. Growth from a very small base is easy to achieve, and growth bought with heavy ad spend may not last. Buyers look at profit and the cause of growth too.
+
+### How far back should I compare?
+Use the same period last year. If the business is under a year old, YoY is not possible; show monthly figures instead.
 
 ## Related terms
 

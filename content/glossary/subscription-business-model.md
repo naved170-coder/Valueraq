@@ -2,15 +2,15 @@
 title: What Is a Subscription Business Model?
 term: Subscription Business Model
 aliases: subscription business model, subscription model, subscription business, subscription revenue model
-meta_title: Subscription Business Model: Types, Example & Value
-meta_description: Subscription business model explained: main types in one table, a worked MRR and churn example, and the metrics buyers check before they pay for it.
+meta_title: Subscription Business Model: Types & Example
+meta_description: A subscription business charges a repeating fee for access. See the main types, a worked MRR and churn example and what buyers check first.
 h1: Subscription Business Model
 definition: A subscription business model charges customers a repeating fee, such as monthly or yearly, for continued access to a product or service instead of a single payment for each purchase.
 cluster: analysis
 page_type: reference
 keywords: subscription business model, subscription model, subscription revenue, recurring revenue business
 related: /glossary/recurring-revenue/, /glossary/mrr/, /glossary/churn/, /glossary/saas/, /glossary/arr/, /guides/saas-metrics-buyers-check/
-updated: 2026-11-06
+updated: 2026-12-01
 publish_at: 2026-11-06T13:00Z
 image: /static/img/articles/subscription-business-model.png
 image_alt: What Is a Subscription Business Model? (VALUERAQ glossary)
@@ -78,6 +78,15 @@ Repeating payments make future income easier to predict. The advantage holds onl
 ### What is a good churn rate for a subscription business?
 
 There is no single answer, because it depends on price, customer size and plan length. Lower is better, and what matters to a buyer is whether churn is stable or rising. See [retention rate](/glossary/retention-rate/) for how to measure it.
+
+## Monthly vs annual billing
+
+| Billing | Cash timing | Cancellation | What buyers note |
+|---|---|---|---|
+| Monthly | Small payment each month | Easy at any time | Higher churn risk |
+| Annual | Full year paid upfront | Locked in until renewal | Steadier revenue, but check renewal rates |
+
+Revenue paid upfront for a year is not all earned on day one, so ask how the seller records it.
 
 ## Related terms
 

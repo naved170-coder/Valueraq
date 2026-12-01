@@ -2,15 +2,15 @@
 title: What Is Trailing Twelve Months (TTM)?
 term: Trailing Twelve Months (TTM)
 aliases: trailing twelve months, TTM, last twelve months, trailing 12 months
-meta_title: What Is Trailing Twelve Months (TTM)? Definition & Example
-meta_description: Trailing twelve months (TTM) is a business's results for the most recent 12 months. See how to calculate it, an example and why valuations rely on it.
+meta_title: Trailing Twelve Months (TTM): Formula & Example
+meta_description: TTM is a business's last 12 months of results. See the formula, a monthly example and how sellers and buyers use it to price an online business.
 h1: Trailing Twelve Months (TTM)
 definition: Trailing twelve months (TTM) is the total of a business's revenue or profit over the most recent 12 months, whatever month that period ends in.
 cluster: analysis
 page_type: reference
 keywords: trailing twelve months, ttm, last twelve months, what is ttm
 related: /glossary/run-rate/, /glossary/sde/, /glossary/valuation-multiple/, /guides/business-valuation/, /guides/digital-business-due-diligence/
-updated: 2026-10-07
+updated: 2026-12-01
 publish_at: 2026-10-07T13:00Z
 image: /static/img/articles/trailing-twelve-months.png
 image_alt: Featured image for the glossary entry What Is Trailing Twelve Months
@@ -58,6 +58,30 @@ Small businesses are usually valued as a [multiple](/glossary/valuation-multiple
 - **Switching periods.** A seller who quotes TTM revenue next to last year's costs is mixing periods. Both must cover the same months.
 
 For a business less than a year old, TTM doesn't exist yet. Sellers then quote a run rate, one recent month multiplied by 12, which carries more risk.
+
+## TTM vs last year vs run rate
+
+| Measure | Period covered | Best used for | Main risk |
+|---|---|---|---|
+| Trailing twelve months | Latest 12 full months | Pricing a business today | Hides a recent drop or surge inside the 12 months |
+| Last financial year | Previous calendar or tax year | Tax and accounts | Can be many months out of date |
+| [Run rate](/glossary/run-rate/) | One recent month × 12 | Businesses under a year old | One unusual month distorts it |
+
+## Frequently asked questions
+
+### Is TTM the same as LTM?
+Yes. Trailing twelve months and last twelve months mean the same thing; the shorthand differs by industry.
+
+### Do I use revenue or profit for TTM?
+Either, as long as you are consistent. Buyers of small online businesses usually price on TTM profit ([SDE](/glossary/sde/)) and check TTM revenue alongside it.
+
+### What if my business is under a year old?
+There is no TTM yet. Show the months you have and say plainly that any annual figure is a run rate, which buyers treat with more caution.
+
+### Does TTM include the current unfinished month?
+No. Use full months only, so every month in the total is complete and comparable.
+
+To see how TTM profit feeds a price, try the [website valuation tool](/tools/website-valuation/).
 
 ## Related terms
 
