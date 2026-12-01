@@ -1,22 +1,22 @@
 ---
-title: How Much Is My Website Worth? Seven Worked Examples
-meta_title: How Much Is My Website Worth? Value Table + 7 Examples
+title: Website Worth Examples: Seven Worked Valuations
+meta_title: Website Worth Examples: 7 Real Valuations + Value Table
 meta_description: See what a website is worth at $500 to $10,000 monthly profit, why online rules of thumb disagree, and seven worked examples. Check yours free in a minute.
-h1: How Much Is My Website Worth? Seven Worked Examples
+h1: Website Worth Examples: Seven Worked Valuations
 section: Valuation
 cluster: website
 order: 60
 page_type: article
 answer: A website that earns money is usually worth a multiple of its yearly profit. On VALUERAQ's default assumptions that is 2.5 to 4.0 times annual profit before adjustments, so a site that clears $2,400 a month starts at roughly $72,000 to $115,000. Age, growth, owner time and reliance on one traffic source then move the figure up or down.
-keywords: how much is my website worth, website worth calculator, value my website, website value estimator
+keywords: website worth examples, website valuation examples, website value examples
 published: 2026-10-06
 updated: 2026-11-19
 publish_at: 2026-10-06T01:00Z
 image: /static/img/articles/website-worth-examples.png
 image_alt: Featured image for the guide How Much Is My Website Worth, with seven worked examples
 score: 9.0
-related: /calculators/website-worth-calculator/, /tools/website-valuation/, /guides/website-valuation/, /guides/website-valuation-methods/, /glossary/sde/, /glossary/profit-multiple/
-cta: /calculators/website-worth-calculator/
+related: /tools/website-valuation/, /guides/website-valuation/, /guides/website-valuation-methods/, /glossary/sde/, /glossary/profit-multiple/
+cta: /tools/website-valuation/
 cta_text: Enter your own figures and get a low, midpoint and high value in under a minute.
 ---
 
@@ -40,7 +40,7 @@ If you only want a ballpark, find your average monthly profit in the table. The 
 
 "Profit" means what is left after every business cost but before you pay yourself. A site with revenue but no profit is not on this table; see example 7 below.
 
-For a figure that reflects your own site, enter your numbers in the [website worth calculator](/calculators/website-worth-calculator/). It takes about a minute and needs no sign-up.
+For a figure that reflects your own site, enter your numbers in the [website worth calculator](/tools/website-valuation/). It takes about a minute and needs no sign-up.
 
 ## The method in three lines
 
@@ -205,7 +205,7 @@ The guide to [increasing website value before selling](/guides/increase-website-
 2. Compare the latest three months of revenue with the same three months a year ago to get the trend.
 3. Check your analytics for the share of visits from your largest source.
 4. Count the hours you really spend each week.
-5. Enter the figures in the [website worth calculator](/calculators/website-worth-calculator/) for a quick answer, or in the full [website valuation tool](/tools/website-valuation/) to see every adjustment.
+5. Enter the figures in the [website worth calculator](/tools/website-valuation/) for a quick answer, or in the full [website valuation tool](/tools/website-valuation/) to see every adjustment.
 
 If you plan to sell, the guide to [selling a website](/guides/how-to-sell-a-website/) covers what to prepare.
 

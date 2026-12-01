@@ -87,8 +87,11 @@ On the 1st (Pakistan date), write only the first two missing pages of the day (t
 `seo/serp/` holds one file per existing page (`<kind>-<slug>.json`), collected in sessions with the owner: the search,
 the strongest competing pages, what they cover (`studied`) and our gaps (`gaps`). After writing the day's new pages:
 
-1. Take TEN files whose `applied` is `null`: `tools-` and `calculators-` first if any are unapplied, then guides before
-   glossary (they bring buyers and sellers), oldest `collected` first.
+1. Take TEN files whose `applied` is `null` and that have no `"deferred"` field: `tools-` and `calculators-` first if
+   any are unapplied, then guides before glossary (they bring buyers and sellers), oldest `collected` first. Files with
+   `"deferred"` are general accounting/finance terms that big finance sites own; skip them. If fewer than ten are
+   left, do the ones there are and write `"notes": "improvement research running out"` so the owner's next session
+   collects more (pages Google already shows at positions 4-30 come first).
    Write and push the day's report file before starting this step, so a long run never loses the record.
    Work in batches of five: after every five pages, run the gates, update the report (`"improved": <count so far>`)
    and push. If the run is running out of time or allowance, stop after the last pushed batch and say how many were

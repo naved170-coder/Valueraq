@@ -195,7 +195,7 @@ class TechnicalSEO(Base):
         self.assertIn("noindex", r.headers.get("X-Robots-Tag", ""))
 
     def test_structured_data_valid_everywhere(self):
-        for path in ("/", "/tools/", "/tools/saas-valuation/", "/calculators/website-worth-calculator/",
+        for path in ("/", "/tools/", "/tools/saas-valuation/", "/calculators/business-multiple-calculator/",
                      "/guides/website-valuation/", "/glossary/", "/glossary/arr/", "/faq/", "/about/",
                      "/businesses-for-sale/saas/", "/methodology/"):
             html = self.client.get(path).get_data(as_text=True)
@@ -1981,6 +1981,12 @@ class Rankings(Base):
         self.assertEqual(len(probs), 1)
         self.assertIn("widget-rate", probs[0])
         self.assertEqual(len(later), 2)
+
+    def test_merged_pages_redirect(self):
+        r = self.client.get("/calculators/website-worth-calculator/")
+        self.assertEqual(r.status_code, 301)
+        self.assertTrue(r.headers["Location"].endswith("/tools/website-valuation/"))
+        self.assertNotIn("website-worth-calculator", self.client.get("/calculators/").get_data(as_text=True))
 
     def test_keyword_on_two_pages_and_research_supply(self):
         from app import seoauto, content

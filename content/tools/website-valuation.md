@@ -1,7 +1,7 @@
 ---
 title: Website Valuation Tool
-h1: Website Valuation Tool
-answer: The Website Valuation Tool estimates what a content, affiliate, advertising or lead-generation website is worth by multiplying its annual net profit by a multiple, then adjusting that multiple for the site's age, growth, traffic concentration, monetization and the owner's workload. You enter the figures; the tool shows every step.
+h1: Website Worth Calculator and Valuation Tool
+answer: The Website Valuation Tool (our website worth calculator) estimates what a content, affiliate, advertising or lead-generation website is worth by multiplying its annual net profit by a multiple, then adjusting that multiple for the site's age, growth, traffic concentration, monetization and the owner's workload. You enter the figures; the tool shows every step.
 updated: 2026-11-05
 related: /guides/website-valuation/, /guides/revenue-vs-profit-multiples/, /guides/selling-digital-businesses/
 ---
@@ -93,6 +93,10 @@ Checkers that ask only for a web address can't see your profit. They estimate tr
 | Owner hours a week | Over 40 (−10%), 20 to 40 (−5%) | Under 10 (+5%) |
 | Monetization | Affiliate (−3%) | Own products or mixed income (+3%) |
 
+## Five ways to raise your website's worth
+
+Clean records, fewer owner hours, a second traffic source, a second income stream and fixing technical problems. The guide on [increasing website value before selling](/guides/increase-website-value-before-selling/) explains each, and [seven worked examples](/guides/website-worth-examples/) show how the numbers change.
+
 ## Limitations
 
 - The estimate is only as accurate as the figures entered. The tool does not connect to your analytics or accounts.
@@ -118,6 +122,10 @@ Revenue minus every cost of running the site (hosting, content, software, contra
 ### Can I value a website with no revenue?
 
 Not with this tool. Pre-revenue sites are usually priced on the cost of rebuilding them, their content, domain and audience, or strategic fit, which an earnings-based model can't estimate reliably.
+
+### Should I use revenue or profit?
+
+Profit. Two sites with the same revenue can have very different costs. See [revenue vs profit multiples](/guides/revenue-vs-profit-multiples/) for when revenue multiples are used instead.
 
 ### Is my data saved?
 

@@ -78,7 +78,7 @@ It is normally after tax. Small-business listings often quote profit before tax 
 
 ### Which profit figure do buyers use to price a website?
 
-Usually SDE, which starts from net profit and adds back the owner's pay and one-off or personal costs. Use the [website worth calculator](/calculators/website-worth-calculator/) to see the effect.
+Usually SDE, which starts from net profit and adds back the owner's pay and one-off or personal costs. Use the [website worth calculator](/tools/website-valuation/) to see the effect.
 
 ## Related terms
 

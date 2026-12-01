@@ -6,10 +6,10 @@ parts of the system (routing, linking, sitemaps, schema) need.
 
 TOOLS = [
     dict(key="website", slug="website-valuation", name="Website Valuation Tool",
-         meta_title="Free Website Valuation Tool: Instant Value, No Sign-Up",
-         description="Free: what is your website worth? Enter profit, age and traffic for a value range in about a minute, with every adjustment explained and a value table.",
+         meta_title="Free Website Worth Calculator & Valuation Tool, No Sign-Up",
+         description="Free: how much is your website worth? Enter monthly profit, age and traffic for a value range in a minute, with every adjustment explained. No sign-up.",
          short="Content, affiliate, ad and lead-gen sites",
-         category="websites", guide="/guides/website-valuation/", calculator="/calculators/website-worth-calculator/",
+         category="websites", guide="/guides/website-valuation/", calculator="/calculators/business-multiple-calculator/",
          glossary=["sde", "profit-multiple", "traffic"]),
     dict(key="saas", slug="saas-valuation", name="SaaS Valuation Tool",
          meta_title="Free SaaS Valuation Calculator: ARR Multiple, No Sign-Up",
@@ -48,11 +48,6 @@ for t in TOOLS:
     t["path"] = f"/tools/{t['slug']}/"
 
 CALCULATORS = [
-    dict(key="website_worth", slug="website-worth-calculator", name="Website Worth Calculator",
-         meta_title="Free Website Worth Calculator: Based on Profit, Not Guesses",
-         description="Free: most website worth calculators guess from your domain name. This one uses your monthly profit, the number buyers pay for, and shows the range instantly.",
-         short="Monthly profit × months-of-profit multiple", cluster="website",
-         tool="/tools/website-valuation/"),
     dict(key="saas_quick", slug="saas-valuation-calculator", name="SaaS Valuation Calculator",
          meta_title="Free ARR Multiple Calculator: SaaS Value in 3 Inputs",
          description="Free: enter MRR, growth and churn to see ARR, the adjusted ARR multiple and a value range, plus a value table from $60k to $1M ARR and 5 ways to raise it.",

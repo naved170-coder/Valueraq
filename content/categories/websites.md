@@ -1,7 +1,7 @@
 ---
 title: Websites for Sale
 updated: 2026-09-30
-related: /tools/website-valuation/, /calculators/website-worth-calculator/, /guides/website-valuation/
+related: /tools/website-valuation/, /guides/website-valuation/
 ---
 
 ## Buying a website: what you're actually buying

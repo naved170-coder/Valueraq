@@ -10,7 +10,7 @@ answer: There are six common ways to value a website: a multiple of annual profi
 published: 2026-10-04
 updated: 2026-11-27
 methodology_version: 1.0
-related: /tools/website-valuation/, /calculators/website-worth-calculator/, /guides/website-valuation/, /guides/revenue-vs-profit-multiples/, /guides/business-valuation/, /businesses-for-sale/websites/, /glossary/sde/, /glossary/profit-multiple/
+related: /tools/website-valuation/, /guides/website-valuation/, /guides/revenue-vs-profit-multiples/, /guides/business-valuation/, /businesses-for-sale/websites/, /glossary/sde/, /glossary/profit-multiple/
 cta: /tools/website-valuation/
 cta_text: See the profit-multiple method applied to your own figures with the free Website Valuation Tool.
 ---

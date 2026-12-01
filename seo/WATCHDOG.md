@@ -69,7 +69,9 @@ Never change `app/` code, `content/pages/`, prices, fees or tests.
   held (competitor, country, fee or tax) topic in any three days.
 
 - **Every morning: improve five more existing pages** (the evening run does ten; together 15 a day). Follow RUNBOOK
-  "Every day: improve ... existing pages" exactly, with five files whose `applied` is `null`, guides first. Run the gates,
+  "Every day: improve ... existing pages" exactly, with five files whose `applied` is `null` and that are not
+  `"deferred"`, guides first. If none are left, add "Improvement research has run out: ask Claude to collect research
+  for pages ranking 4-30" to `needs_owner`. Run the gates,
   record them in today's file under `fixed` as "Improved 5 pages from competitor research: <paths>", and push. If no
   unapplied files are left, say so in `checks`.
 

@@ -11,7 +11,7 @@ answer: Most small websites are valued by multiplying their annual net profit by
 published: 2026-09-30
 updated: 2026-11-25
 methodology_version: 1.0
-related: /tools/website-valuation/, /calculators/website-worth-calculator/, /businesses-for-sale/websites/, /guides/digital-business-due-diligence/, /guides/revenue-vs-profit-multiples/
+related: /tools/website-valuation/, /businesses-for-sale/websites/, /guides/digital-business-due-diligence/, /guides/revenue-vs-profit-multiples/
 cta: /tools/website-valuation/
 cta_text: Estimate your website's value with the free Website Valuation Tool. It shows the multiple and every adjustment.
 ---
