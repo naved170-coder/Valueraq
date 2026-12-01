@@ -1,5 +1,5 @@
 {
-  "summary": "Wrote 1 article (what to look for in an online business to buy), not held; no researched reference pages left; YouTube topic skipped for lack of a verified source. Improved 5 existing glossary pages from saved research.",
+  "summary": "Wrote 1 article (what to look for in an online business to buy), not held; no researched reference pages left; YouTube topic skipped for lack of a verified source. Improved 10 existing glossary pages from saved research.",
   "model": "claude-sonnet-5-5",
   "items": [
     {
@@ -47,6 +47,31 @@
       "path": "/glossary/seller-financing/",
       "action": "improve",
       "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/sponsorship-revenue/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/stock-sale/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/success-fee/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/technical-debt/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/traffic/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
     }
   ],
   "tasks": [
@@ -66,7 +91,7 @@
     "SEO audit: 0 critical, 0 warnings",
     "seo-check: 0 problems"
   ],
-  "improved": 5,
+  "improved": 10,
   "notes": [
     "No researched reference pages remain unwritten: glossary topics on the parked list (tangible assets, earnings per share etc.) have no saved research.",
     "Owner: collect research for how-to-find-online-businesses-to-buy, how-to-sell-software and how-do-you-find-out-what-a-company-is-worth, and add a YouTube/AdSense source to sources.json."

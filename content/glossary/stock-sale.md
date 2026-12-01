@@ -2,15 +2,15 @@
 title: What Is a Stock Sale?
 term: Stock Sale
 aliases: stock sale, share sale, sale of shares, stock purchase
-meta_title: What Is a Stock Sale? Definition & Example
-meta_description: In a stock sale the buyer purchases the owner's shares and so takes over the whole company. See how it works, an example, and how it differs from asset sales.
+meta_title: Stock Sale vs Asset Sale: Definition, Example & Differences
+meta_description: A stock sale transfers the whole company, with its debts and contracts. See an example and a table comparing it with an asset sale for buyers and sellers.
 h1: Stock Sale
 definition: A stock sale, also called a share sale, is a sale in which the buyer purchases the owner's shares in a company and so takes over the company itself, with its assets, contracts, accounts and liabilities.
 cluster: buying
 page_type: reference
 keywords: stock sale, stock sale vs asset sale, share sale business, buying a company's stock
 related: /glossary/asset-sale/, /glossary/due-diligence/, /glossary/purchase-agreement/, /glossary/escrow/, /glossary/letter-of-intent/, /guides/ways-to-sell-a-digital-business/
-updated: 2026-10-28
+updated: 2026-12-01
 publish_at: 2026-10-28T19:00Z
 image: /static/img/articles/stock-sale.png
 image_alt: What Is a Stock Sale? (VALUERAQ glossary)
@@ -45,6 +45,31 @@ A stock sale does not change what the business earns, but it changes what the bu
 The structure can also change how a deal is taxed for each side. That varies by country and by business structure, so the same headline price can leave different amounts after tax.
 
 Most small websites, apps and stores are sold as asset sales. A stock sale is more common when the company has many contracts, employees or licences that are hard to transfer one by one.
+
+## Stock sale vs asset sale
+
+| | Stock sale | Asset sale |
+|---|---|---|
+| What the buyer gets | The company, including contracts and history | Chosen assets only |
+| Liabilities | Come with the company | Left behind, unless the buyer agrees to take them |
+| Paperwork | Share transfer, often more legal work | Asset list and bills of sale |
+| Common for small online deals | Less common | More common |
+
+A buyer in a stock sale inherits unknown debts and disputes, so the checks in [due diligence](/glossary/due-diligence/) matter more. Tax treatment differs between the two and varies by country, so get advice from an accountant before choosing. See also [asset sale](/glossary/asset-sale/).
+
+## Frequently asked questions
+
+### What does a buyer own after a stock sale?
+
+The shares, and through them the whole company: its assets, contracts, accounts and liabilities.
+
+### Why do most small online deals use asset sales?
+
+The buyer takes what it wants and avoids unknown liabilities.
+
+### Do I need a lawyer for a stock sale?
+
+Yes. The SBA recommends an attorney review the sales agreement.
 
 ## Related terms
 
