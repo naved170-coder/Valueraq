@@ -2,13 +2,13 @@
 title: What Is SDE (Seller's Discretionary Earnings)?
 term: SDE
 aliases: seller's discretionary earnings, seller’s discretionary earnings, discretionary earnings
-meta_title: What Is SDE (Seller's Discretionary Earnings)? Example
-meta_description: SDE is a business's profit before the owner's pay and personal or one-off costs. Learn how to calculate it, which add-backs are acceptable, and how buyers use it.
+meta_title: SDE (Seller's Discretionary Earnings): Formula & Example
+meta_description: SDE = net profit + owner pay + personal and one-off costs. See a worked website example, valid add-backs and how a multiple turns SDE into a price.
 h1: SDE (Seller's Discretionary Earnings)
 definition: Seller's discretionary earnings (SDE) is a business's net profit before the owner's own pay and before personal or one-off expenses that a new owner wouldn't incur.
 cluster: analysis
 related: /glossary/ebitda/, /glossary/profit-multiple/, /tools/website-valuation/, /guides/business-valuation/
-updated: 2026-09-30
+updated: 2026-12-01
 ---
 
 ## Formula
@@ -40,3 +40,29 @@ Most small websites, newsletters, apps and stores are valued as a multiple of an
 ## SDE vs EBITDA
 
 SDE includes the owner's pay; [EBITDA](/glossary/ebitda/) deducts a market-rate salary for everyone. For the same business, SDE is higher, and SDE multiples are usually lower than EBITDA multiples.
+
+## From SDE to a price: worked example
+
+Using the $77,000 SDE above and VALUERAQ's default website range of 2.5 to 4.0 times yearly profit (our own default assumption, see [methodology](/methodology/)):
+
+| Multiple | Calculation | Indicative price |
+|---|---|---|
+| 2.5x | $77,000 × 2.5 | $192,500 |
+| 3.2x (midpoint) | $77,000 × 3.2 | $246,400 |
+| 4.0x | $77,000 × 4.0 | $308,000 |
+
+Be careful with add-backs. BizBuySell warns that "some add-backs can unrealistically overvalue the company." Ask for each one: will a new owner still pay this cost? Run your own figures through the free [Website Valuation Tool](/tools/website-valuation/).
+
+## Frequently asked questions
+
+### Is the owner's salary added back in SDE?
+
+Yes. SDE is profit before the owner's pay, because a buyer who runs the business takes that pay as income.
+
+### What is the difference between SDE and net profit?
+
+Net profit is after all costs, including the owner's pay. SDE adds back the owner's pay and personal or one-off costs.
+
+### Can I add back any cost I like?
+
+No. An add-back must be personal, one-off or something a new owner would not pay. Buyers will ask for receipts.

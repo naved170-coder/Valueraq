@@ -2,15 +2,15 @@
 title: What Is Run Rate?
 term: Run Rate
 aliases: run rate, run-rate, revenue run rate, annualized run rate
-meta_title: What Is Run Rate? Definition, Formula, Example & Risks
-meta_description: Run rate turns a recent month or quarter of revenue into a yearly figure. See the formula, an example and why buyers treat run-rate numbers with caution.
+meta_title: Run Rate: Formula, Example & Why Buyers Use TTM Instead
+meta_description: Run rate = a recent month x 12. See a worked example, why seasonal or spiky months mislead, and why buyers prefer trailing twelve months.
 h1: Run Rate
 definition: Run rate is an estimate of a business's yearly revenue or profit made by taking a recent short period, such as one month, and scaling it up to 12 months.
 cluster: analysis
 page_type: reference
 keywords: run rate, revenue run rate, annualized run rate, what is run rate
 related: /glossary/trailing-twelve-months/, /glossary/arr/, /glossary/mrr/, /glossary/valuation-multiple/, /guides/saas-valuation/
-updated: 2026-10-08
+updated: 2026-12-01
 publish_at: 2026-10-08T07:00Z
 image: /static/img/articles/run-rate.png
 image_alt: Featured image for the glossary entry What Is Run Rate
@@ -53,6 +53,32 @@ The Corporate Finance Institute lists three:
 - **One-off events get multiplied.** A launch, a promotion or a single large order becomes 12 of them.
 
 Two checks help. Ask for every month of the last year, not the latest one. Then ask what happened in the chosen month that might not repeat.
+
+## Run rate vs trailing twelve months: a seasonal example
+
+A store earns $5,000 a month for most of the year, but $20,000 in December.
+
+| Method | Calculation | Yearly figure |
+|---|---|---|
+| December run rate | $20,000 × 12 | $240,000 |
+| Typical month run rate | $5,000 × 12 | $60,000 |
+| Trailing twelve months | 11 × $5,000 + $20,000 | $75,000 |
+
+The December run rate is more than three times the real year ($240,000 ÷ $75,000 = 3.2). That is why a buyer asks for twelve months of figures and sets the price on [trailing twelve months](/glossary/trailing-twelve-months/), not on the best month.
+
+## Frequently asked questions
+
+### Is run rate the same as annual revenue?
+
+No. Annual revenue is what a business actually earned. Run rate is a projection that assumes the latest period repeats.
+
+### When is run rate useful?
+
+For steady, subscription-style revenue, where each month looks like the last. It is much less reliable for stores, ad-funded sites and anything seasonal.
+
+### What should I ask a seller who quotes run rate?
+
+Ask for each of the last twelve months, and ask what happened in the month used that might not repeat.
 
 ## Related terms
 

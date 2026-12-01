@@ -1,16 +1,74 @@
 {
-  "summary": "Wrote 1 article (what to look for in an online business to buy), not held; no researched reference pages were left and the YouTube topic was skipped for lack of a verified source.",
+  "summary": "Wrote 1 article (what to look for in an online business to buy), not held; no researched reference pages left; YouTube topic skipped for lack of a verified source. Improved 5 existing glossary pages from saved research.",
   "model": "claude-sonnet-5-5",
   "items": [
-    {"path": "/guides/what-to-look-for-in-an-online-business-to-buy/", "action": "new", "type": "Article", "score": 8.6,
-     "duplicate": "pass (closest: /guides/red-flags-when-buying-a-website/, /guides/how-to-buy-a-website/)",
-     "images": "1 featured, 1 chart", "serp": "used",
-     "keywords": ["what to look for when buying an online business", "good online business to buy", "signs of a good online business", "online business buying criteria"],
-     "note": "Not held. Sources from sources.json only. Release 2 Dec 01:00Z (2 Dec 6 am Pakistan)."},
-    {"path": "/guides/how-much-is-my-youtube-channel-worth/", "action": "skipped", "note": "Needs YouTube/AdSense transfer sources not in sources.json and web research was unavailable; left for a run with sources."}
+    {
+      "path": "/guides/what-to-look-for-in-an-online-business-to-buy/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/red-flags-when-buying-a-website/, /guides/how-to-buy-a-website/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": [
+        "what to look for when buying an online business",
+        "good online business to buy",
+        "signs of a good online business",
+        "online business buying criteria"
+      ],
+      "note": "Not held. Sources from sources.json only. Release 2 Dec 01:00Z (2 Dec 6 am Pakistan)."
+    },
+    {
+      "path": "/guides/how-much-is-my-youtube-channel-worth/",
+      "action": "skipped",
+      "note": "Needs YouTube/AdSense transfer sources not in sources.json and web research was unavailable; left for a run with sources."
+    },
+    {
+      "path": "/glossary/rule-of-40/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/run-rate/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/sde/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/seasonality/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/seller-financing/",
+      "action": "improve",
+      "note": "Added worked example, table and FAQs from saved research; meta title and description rewritten for click-through."
+    }
   ],
-  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "report", "serp_compare"],
-  "checks": ["Tests: 134 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems"],
-  "improved": 0,
-  "notes": ["No researched reference pages remain unwritten: glossary topics on the parked list (tangible assets, earnings per share etc.) have no saved research.", "Owner: collect research for how-to-find-online-businesses-to-buy, how-to-sell-software and how-do-you-find-out-what-a-company-is-worth, and add a YouTube/AdSense source to sources.json."]
+  "tasks": [
+    "duplicate_check",
+    "research",
+    "article",
+    "images",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "report",
+    "serp_compare",
+    "improve"
+  ],
+  "checks": [
+    "Tests: 134 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems"
+  ],
+  "improved": 5,
+  "notes": [
+    "No researched reference pages remain unwritten: glossary topics on the parked list (tangible assets, earnings per share etc.) have no saved research.",
+    "Owner: collect research for how-to-find-online-businesses-to-buy, how-to-sell-software and how-do-you-find-out-what-a-company-is-worth, and add a YouTube/AdSense source to sources.json."
+  ]
 }

@@ -2,13 +2,13 @@
 title: What Is Seller Financing?
 term: Seller financing
 aliases: seller financing, owner financing, seller note, vendor financing
-meta_title: What Is Seller Financing? Definition, Example & Risks
-meta_description: Seller financing means the seller lets the buyer pay part of the price over time. Learn how it works, a worked example and the risks for buyer and seller.
+meta_title: Seller Financing: How It Works, Example & Risks for Buyers
+meta_description: Seller financing lets you pay part of the price over time. See a worked repayment table with interest, how sellers stay protected, and the risks.
 h1: Seller Financing
 definition: Seller financing is an arrangement in which the seller of a business agrees to receive part of the purchase price in instalments after closing, in effect lending that part to the buyer.
 cluster: buying
 related: /glossary/earnout/, /glossary/escrow/, /glossary/letter-of-intent/, /guides/buying-digital-businesses/, /guides/selling-digital-businesses/
-updated: 2026-10-02
+updated: 2026-12-01
 ---
 
 ## How it works
@@ -46,6 +46,40 @@ Points a seller should check:
 - What security the note gives, and how practical it would be to enforce.
 
 When comparing offers, look at the amount paid at closing and the reliability of the rest, not only the headline price. A [letter of intent](/glossary/letter-of-intent/) should state these terms clearly.
+
+## Repayment example with interest
+
+Take the $60,000 seller note above, repaid over 24 months. Interest is agreed between the two sides, so these rates are examples only.
+
+| Interest rate | Total interest (simple, on $60,000 for 2 years) | Total repaid | Approx. monthly payment |
+|---|---|---|---|
+| 0% | $0 | $60,000 | $2,500 |
+| 5% | $60,000 × 0.05 × 2 = $6,000 | $66,000 | $2,750 |
+| 8% | $60,000 × 0.08 × 2 = $9,600 | $69,600 | $2,900 |
+
+Simple interest keeps the arithmetic easy. Real notes may reduce interest as the balance falls, so ask for a payment schedule.
+
+## How a seller stays protected
+
+- A written note signed by the buyer.
+- Security over the business assets, so they return if payments stop.
+- A fixed term with clear late-payment terms.
+
+An attorney should draft or review the note, as the SBA recommends for sales agreements.
+
+## Frequently asked questions
+
+### Is seller financing common in online business sales?
+
+It appears in many small deals, though terms vary. Ask early whether the seller is open to it.
+
+### Does the buyer still owe the money if the business fails?
+
+Yes. The note is a debt, unlike an [earnout](/glossary/earnout/), which depends on targets.
+
+### What should I check before accepting a seller note?
+
+The monthly payment against the profit, the interest, the security and what happens after a missed payment.
 
 ## Take advice
 
