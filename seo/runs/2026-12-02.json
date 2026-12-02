@@ -1,0 +1,45 @@
+{
+  "summary": "Wrote 1 article (how to buy an Amazon FBA business), not held; no researched reference pages left. Improvements in progress.",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/how-to-buy-an-amazon-fba-business/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.7,
+      "duplicate": "pass (closest: /guides/amazon-fba-business-valuation/, /guides/how-to-buy-an-ecommerce-business/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": [
+        "how to buy an amazon fba business",
+        "buy amazon fba business",
+        "amazon fba business for sale",
+        "buying an fba business checklist"
+      ],
+      "note": "Not held. Sources from sources.json only. Release 3 Dec 6 am Pakistan (2026-12-03T01:00Z)."
+    }
+  ],
+  "tasks": [
+    "duplicate_check",
+    "research",
+    "article",
+    "images",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "link_check",
+    "serp_compare",
+    "report"
+  ],
+  "checks": [
+    "Tests: 135 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken"
+  ],
+  "notes": [
+    "No researched reference pages (glossary or question pages) were left, so only the article was written.",
+    "Web research unavailable; used saved research and sources.json only."
+  ],
+  "improved": 0
+}
