@@ -2,8 +2,8 @@
 title: What Is the EV to EBITDA Multiple?
 term: EV to EBITDA Multiple
 aliases: EV/EBITDA, enterprise value to EBITDA, EBITDA multiple
-meta_title: EV to EBITDA Multiple: Formula & Worked Example
-meta_description: The EV to EBITDA multiple divides a company's enterprise value by its EBITDA. See the formula, a worked example and how to turn a multiple into a price.
+meta_title: EV to EBITDA Multiple vs SDE: Formula & Example
+meta_description: EV/EBITDA divides enterprise value by EBITDA. See the formula, why small online businesses are priced on SDE, and how to convert between the two.
 h1: EV to EBITDA Multiple
 definition: The EV to EBITDA multiple is a company's enterprise value divided by its EBITDA, and it shows how many years of EBITDA a buyer is paying for the whole business.
 cluster: analysis
@@ -14,7 +14,7 @@ image: /static/img/articles/ev-to-ebitda-multiple.png
 image_alt: Featured image for the glossary entry What Is the EV to EBITDA Multiple
 score: 8.6
 related: /glossary/enterprise-value/, /glossary/ebitda/, /glossary/valuation-multiple/, /glossary/sde/, /guides/sde-vs-ebitda/, /guides/how-to-value-a-business-with-ebitda/
-updated: 2026-11-12
+updated: 2026-12-02
 ---
 
 ## How it works
@@ -48,6 +48,16 @@ Three cautions apply to small online businesses:
 - **Source.** A multiple only means something if it comes from comparable deals. {{BRAND}}'s default profit multiples are platform assumptions, explained in the [methodology](/methodology/).
 
 For the full process, see [how to value a business with EBITDA](/guides/how-to-value-a-business-with-ebitda/), and compare the idea with a general [valuation multiple](/glossary/valuation-multiple/).
+
+## Why small online businesses are priced on SDE
+
+EBITDA is measured after an owner salary, so buyers of very small businesses use [SDE](/glossary/sde/), which adds that pay back: **SDE = EBITDA + owner's pay**.
+
+Take EBITDA of $80,000 after paying the owner $60,000 (made up). SDE is $80,000 + $60,000 = $140,000. At 3.0 times SDE the price is $420,000, which is $420,000 ÷ $80,000 = 5.25 times EBITDA. The same price, two very different multiples, so always ask which profit a multiple applies to.
+
+**Can I apply an EBITDA multiple to SDE?** No. It overstates the price.
+
+**Does {{BRAND}} use EV/EBITDA?** Its tools use profit multiples, set out in the [methodology](/methodology/).
 
 ## Related terms
 

@@ -1,5 +1,5 @@
 {
-  "summary": "Wrote 1 article (how to buy an Amazon FBA business), not held; no researched reference pages left. Improvements in progress.",
+  "summary": "Wrote 1 article (how to buy an Amazon FBA business), not held; no researched reference pages left. Improved 5 existing glossary pages from saved research.",
   "model": "claude-sonnet-5-5",
   "items": [
     {
@@ -17,6 +17,31 @@
         "buying an fba business checklist"
       ],
       "note": "Not held. Sources from sources.json only. Release 3 Dec 6 am Pakistan (2026-12-03T01:00Z)."
+    },
+    {
+      "path": "/glossary/deferred-revenue/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/discount-rate/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/equity-value/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/ev-to-ebitda-multiple/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/intangible-assets/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
     }
   ],
   "tasks": [
@@ -29,7 +54,8 @@
     "scheduled",
     "link_check",
     "serp_compare",
-    "report"
+    "report",
+    "improve"
   ],
   "checks": [
     "Tests: 135 passed",
@@ -41,5 +67,5 @@
     "No researched reference pages (glossary or question pages) were left, so only the article was written.",
     "Web research unavailable; used saved research and sources.json only."
   ],
-  "improved": 0
+  "improved": 5
 }

@@ -2,8 +2,8 @@
 title: What Is Equity Value?
 term: Equity Value
 aliases: equity value, value of equity, market capitalization, owners' value
-meta_title: Equity Value: Formula, Example & How It Differs from EV
-meta_description: Equity value is what the owners' share of a business is worth. See the formula, a worked example and how it differs from enterprise value in a sale.
+meta_title: Equity Value vs Price Paid: Formula & Sale Bridge
+meta_description: Equity value is the owners' share of a business: enterprise value minus debt plus cash. See a worked bridge to the price paid in a small online business sale.
 h1: Equity Value
 definition: Equity value is the value of the owners' share of a business, found by taking its enterprise value, subtracting its debt and adding its cash.
 cluster: analysis
@@ -14,7 +14,7 @@ image: /static/img/articles/equity-value.png
 image_alt: What Is Equity Value? (VALUERAQ glossary)
 score: 8.6
 related: /glossary/enterprise-value/, /glossary/debt-to-equity-ratio/, /glossary/book-value/, /glossary/valuation-multiple/, /glossary/ebitda/, /guides/how-to-value-a-tech-company/
-updated: 2026-11-19
+updated: 2026-12-02
 ---
 
 ## How it works
@@ -48,6 +48,16 @@ If the seller repays the loan from the sale and keeps the cash, the buyer is pay
 - **It is not book value.** [Book value](/glossary/book-value/) comes from the balance sheet at cost. Equity value comes from what a buyer will pay.
 
 For how to reach the earnings number and a range of multiples, see [how to value a tech company](/guides/how-to-value-a-tech-company/).
+
+## Equity value vs the price paid in a small sale
+
+A bridge shows why the headline price and the seller's net differ (made-up figures): enterprise value of $150,000 × 3.0 = $450,000; less a $60,000 loan repaid; plus $20,000 cash left in the business gives equity value of $410,000. A $15,000 working capital shortfall and $10,000 of deferred revenue taken on by the buyer leave $385,000 before costs and tax.
+
+Say whether the price is "cash-free and debt-free", and agree the [working capital](/glossary/working-capital/) level before signing.
+
+**Is equity value the same as the sale price?** Only with no debt, no spare cash and no adjustments.
+
+**Can it be negative?** Yes, if debts exceed the value of the whole business.
 
 ## Related terms
 

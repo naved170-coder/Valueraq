@@ -2,8 +2,8 @@
 title: What Is Intangible Assets?
 term: Intangible Assets
 aliases: intangible assets, intangible asset, intangibles
-meta_title: Intangible Assets: Definition, Examples & Value
-meta_description: Intangible assets have value but no physical form, like a brand, domain or customer list. See examples and a worked example for online businesses.
+meta_title: Intangible Assets: Examples & What Buyers Check
+meta_description: Intangible assets have value but no physical form. See the ones you buy with an online business, what buyers check on each and a worked price split.
 h1: Intangible Assets
 definition: Intangible assets are things a business owns that have value but no physical form, such as its brand, domain names, software, content, customer lists and other intellectual property.
 cluster: analysis
@@ -14,7 +14,7 @@ image: /static/img/articles/intangible-assets.png
 image_alt: Featured image for the glossary entry What Is Intangible Assets
 score: 8.6
 related: /glossary/goodwill/, /glossary/amortization/, /glossary/asset-based-valuation/, /glossary/liquidation-value/, /glossary/balance-sheet/, /glossary/asset-sale/
-updated: 2026-11-20
+updated: 2026-12-02
 ---
 
 ## How it works
@@ -54,6 +54,19 @@ Intangible assets are $30,000 + $18,000 + $7,000 + $3,000 = $58,000, or $58,000 
 - **They are hard to price on their own.** That is why most small online businesses are valued on earnings, not on a sum of parts. See [asset-based valuation](/glossary/asset-based-valuation/) and [liquidation value](/glossary/liquidation-value/) for the asset view.
 - **They can be written off over time.** Accounting often spreads the cost of some intangibles over their useful life through [amortization](/glossary/amortization/). Ask an accountant how it applies.
 - **They fall into the price split.** In an [asset sale](/glossary/asset-sale/), the contract divides the price across the assets, which can affect each side's tax.
+
+## What a buyer checks on each intangible asset
+
+- **Domain name:** registered to the seller, not a past partner.
+- **Content:** written or licensed by the seller, with contractor rights assigned in writing.
+- **Brand:** who owns the name, logo and any trademark.
+- **Code and apps:** repository access and licences.
+- **Email list:** how it was collected and whether a new owner may use it.
+- **Rankings:** traffic by page and source over 12 months.
+
+Buyers value the earnings first, then check the earnings rest on assets the seller really owns. A missing right on one asset is a reason to renegotiate that line in the contract.
+
+**Is goodwill an intangible asset?** Yes: the part of the price for things that cannot be listed, such as reputation. See [goodwill](/glossary/goodwill/).
 
 ## Related terms
 

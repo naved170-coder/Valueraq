@@ -2,8 +2,8 @@
 title: What Is a Discount Rate in Valuation?
 term: Discount Rate
 aliases: discount rate, discount rate in valuation, required rate of return, hurdle rate
-meta_title: What Is a Discount Rate? Formula, Example & Effect on Value
-meta_description: A discount rate is the yearly return a buyer needs, used to turn future cash into today's value. See the formula and how the rate changes value.
+meta_title: Discount Rate in Valuation: Formula & Online Example
+meta_description: A discount rate is the yearly return a buyer needs. See the formula, how it links to the multiple, and why small online businesses carry high rates.
 h1: Discount Rate in Valuation
 definition: A discount rate is the yearly return a buyer requires for taking the risk of an investment, used to convert future cash flows into their value today.
 cluster: analysis
@@ -14,7 +14,7 @@ image: /static/img/articles/discount-rate.png
 image_alt: Featured image for the glossary entry What Is a Discount Rate in Valuation
 score: 8.6
 related: /glossary/discounted-cash-flow/, /glossary/free-cash-flow-to-firm/, /glossary/capitalization-rate/, /glossary/profit-multiple/, /glossary/cash-flow/, /glossary/valuation-multiple/
-updated: 2026-11-15
+updated: 2026-12-02
 ---
 
 ## How it works
@@ -44,6 +44,22 @@ The rate is the weakest part of a DCF. The cash forecast is a guess, and the rat
 Risks that push a buyer's rate up include [key person risk](/glossary/key-person-risk/), one channel supplying most of the traffic, [customer concentration](/glossary/customer-concentration/), and short or uneven records.
 
 There is a link to multiples too. A [profit multiple](/glossary/profit-multiple/) of 3 means the buyer expects to earn the price back in about three years if profit holds. A buyer who wants a faster payback pays a lower multiple, which is the same as using a higher discount rate. See also [capitalization rate](/glossary/capitalization-rate/), the flat-income version of the same idea. {{BRAND}} uses published default multiple ranges instead of a discount rate, as the [methodology](/methodology/) explains.
+
+## Why small online businesses carry high discount rates
+
+Owner dependence, one traffic source, one platform and a short record each raise the return a buyer asks for. For flat income the link to the multiple is: **multiple ≈ 1 ÷ (discount rate − growth)**. The figures are made up.
+
+| Discount rate | Growth | Multiple | Price on $90,000 profit |
+|---|---|---|---|
+| 40% | 0% | 2.5 | $225,000 |
+| 33% | 0% | 3.0 | $270,000 |
+| 25% | 0% | 4.0 | $360,000 |
+
+Cutting owner dependence can justify a lower rate and so a higher multiple.
+
+**Is it the same as an interest rate?** No. A lender charges interest; the discount rate is the return an owner requires for the risk.
+
+**Does {{BRAND}} use one?** No. It uses published default multiple ranges, explained in the [methodology](/methodology/).
 
 ## Related terms
 
