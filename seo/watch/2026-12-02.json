@@ -1,7 +1,21 @@
 {
-  "status": "ok",
-  "summary": "Morning check started; stop checks passed, work in progress.",
-  "checks": [],
-  "fixed": [],
+  "status": "fixed",
+  "summary": "All checks passed; improved 5 more glossary pages from saved research.",
+  "checks": [
+    "Last night's run (2026-12-01): done, 1 article + 10 improvements",
+    "Queue: today's 01:00Z article is written and scheduled; later slots are written by tonight's run",
+    "Tests: 135 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 0 critical, 0 warnings",
+    "Deploy: newest deploy live, no error log lines since last check",
+    "Rankings snapshot read (latest 2026-12-01, Google figures ready; not a ranking-review day)",
+    "Task data: last night's tasks match the repository",
+    "Calendar supply: 11 unwritten days; 45 competitor research files cover them",
+    "Article written last night: yes (what-to-look-for-in-an-online-business-to-buy); the YouTube channel worth topic was skipped for lack of a verified source",
+    "Unapplied improvement research left: 10 glossary pages"
+  ],
+  "fixed": [
+    "Improved 5 pages from competitor research: glossary/unit-economics, glossary/valuation-multiple, glossary/working-capital, glossary/app-store-optimization, glossary/asset-based-valuation"
+  ],
   "needs_owner": []
 }

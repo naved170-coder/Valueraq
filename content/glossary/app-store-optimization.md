@@ -2,8 +2,8 @@
 title: What Is App Store Optimization?
 term: App Store Optimization
 aliases: ASO, app store optimisation, app store SEO
-meta_title: App Store Optimization (ASO): Definition & Example
-meta_description: App store optimization is improving an app's listing so more people find it and install it. See what ASO covers, a worked example and why buyers care.
+meta_title: App Store Optimization (ASO): Definition & Buyer Checklist
+meta_description: App store optimization improves an app's listing so more people find and install it. See what ASO covers, a worked example and what a buyer asks about it.
 h1: App Store Optimization
 definition: App store optimization (ASO) is the work of improving an app's store listing, such as its title, keywords, description, screenshots and ratings, so that more people find the app in store search and more of those who see it install it.
 cluster: apps
@@ -14,7 +14,7 @@ image: /static/img/articles/app-store-optimization.png
 image_alt: Featured image for the glossary entry What Is App Store Optimization
 score: 8.6
 related: /glossary/organic-traffic/, /glossary/conversion-rate/, /glossary/monthly-active-users/, /glossary/platform-risk/, /guides/app-valuation/, /guides/how-to-sell-an-app/
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 ## How it works
@@ -42,6 +42,31 @@ Buyers of apps ask where users come from. An app that gets most of its installs 
 The same facts show a risk. Store ranking depends on the store's own rules, and a change there can move installs overnight, which is a form of [platform risk](/glossary/platform-risk/). A buyer will ask for the store's search and install reports for at least 12 months, alongside [monthly active users](/glossary/monthly-active-users/) and revenue records.
 
 If you are selling, keep a record of what you changed in the listing and when, and the effect it had. Read [how to sell an app](/guides/how-to-sell-an-app/) and the [app valuation guide](/guides/app-valuation/) for how these numbers feed the price. To see what listing and install numbers do to an app's value, try the free [mobile apps for valuations tool](/tools/app-valuation/).
+
+## What transfers with the app
+
+Buyers want to know which listing assets they will actually own after the sale:
+
+- **The listing text and images:** title, subtitle, description, icon and screenshots.
+- **The developer account or the app transfer:** each store has its own transfer process, so check it before agreeing a date.
+- **Ratings and reviews:** these normally stay with the app listing, but confirm this with the store's current rules.
+- **Records:** the store's search, view and install reports for at least 12 months, plus a log of listing changes.
+
+Keyword rankings are not owned. They are a result of the store's rules, and they can change after a sale.
+
+## Frequently asked questions
+
+### Does ASO replace paid advertising?
+
+No. Many apps use both. ASO improves how many visitors find and install the app without paying per install, and paid ads add visitors on top.
+
+### How long does ASO take to show results?
+
+It varies. Change one thing at a time and watch the store's own reports for several weeks, so you can tell what caused any change.
+
+### Does good ASO raise an app's sale price?
+
+It can help indirectly. Installs from store search are cheaper to keep than paid installs, and buyers tend to trust them more. The [app valuation guide](/guides/app-valuation/) shows how installs and revenue feed the price.
 
 ## Related terms
 

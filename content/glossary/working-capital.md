@@ -2,15 +2,15 @@
 title: What Is Working Capital?
 term: Working Capital
 aliases: working capital, net working capital, NWC
-meta_title: What Is Working Capital? Definition, Formula & Example
-meta_description: Working capital is current assets minus current liabilities. See the formula, a worked example and why it matters when you buy or sell an online business.
+meta_title: Working Capital: Formula, Example & Sale Checklist
+meta_description: Working capital is current assets minus current liabilities. See the formula, an online store example and a checklist for what to settle when you buy or sell.
 h1: Working Capital
 definition: Working capital is the money a business has available for day-to-day operations, found by subtracting what it owes in the short term from the short-term assets it holds, such as cash, inventory and money owed by customers.
 cluster: analysis
 page_type: reference
 keywords: working capital, what is working capital, working capital formula, net working capital
 related: /glossary/cash-flow/, /glossary/net-profit/, /glossary/asset-sale/, /glossary/due-diligence/, /glossary/letter-of-intent/
-updated: 2026-10-12
+updated: 2026-12-02
 publish_at: 2026-10-12T19:00Z
 image: /static/img/articles/working-capital.png
 image_alt: What Is Working Capital? (VALUERAQ glossary)
@@ -50,6 +50,28 @@ Many small online businesses are sold as an [asset sale](/glossary/asset-sale/),
 - **Is the business starved of cash?** A buyer who must immediately fund stock or pay down supplier debt has less left for growth.
 
 Write the treatment of stock, cash and unpaid bills into the [letter of intent](/glossary/letter-of-intent/) and check the figures during [due diligence](/glossary/due-diligence/). Services businesses and most content sites hold little inventory, so working capital is often small for them.
+
+## Checklist when you buy or sell an online business
+
+- Say in writing whether cash in the bank is included in the price.
+- Say whether stock is included, and how it will be counted on the closing day.
+- List unpaid supplier bills, refunds and taxes, and name who pays each one.
+- Count stock and compare it with the records before the deal closes.
+- For a services or content business with little stock, confirm that working capital is small and note why.
+
+## Frequently asked questions
+
+### Is working capital the same as cash?
+
+No. It also counts stock and money owed by customers, and it subtracts what the business owes in the short term. A business can hold cash and still have negative working capital.
+
+### Do website sales include working capital?
+
+Often not. Many small sales are asset sales that cover the site, brand and accounts. Anything else, such as stock or cash, has to be agreed in writing.
+
+### What is negative working capital?
+
+It means short-term bills exceed short-term assets. A buyer must then fund the gap, so it can lower the price the buyer will offer.
 
 ## Related terms
 

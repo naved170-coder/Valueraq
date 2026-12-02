@@ -2,8 +2,8 @@
 title: What Is Asset-Based Valuation?
 term: Asset-Based Valuation
 aliases: asset-based valuation, asset based valuation, assets approach, asset approach, net asset value method
-meta_title: What Is Asset-Based Valuation? Formula & Example
-meta_description: Asset-based valuation prices a business as its assets minus its liabilities. See the formula, a worked example and when it suits an online business.
+meta_title: Asset-Based Valuation: Formula, Example & When to Use
+meta_description: Asset-based valuation prices a business as assets minus liabilities. See the formula, a worked example and when it gives a floor price for an online business.
 h1: Asset-Based Valuation
 definition: Asset-based valuation is a way of valuing a business by adding up the value of everything it owns and subtracting everything it owes.
 cluster: analysis
@@ -14,7 +14,7 @@ image: /static/img/articles/asset-based-valuation.png
 image_alt: Featured image for the glossary entry What Is Asset-Based Valuation
 score: 8.6
 related: /glossary/book-value/, /glossary/fair-market-value/, /glossary/goodwill/, /glossary/asset-sale/, /glossary/discounted-cash-flow/, /glossary/valuation-multiple/
-updated: 2026-11-15
+updated: 2026-12-02
 ---
 
 ## How it works
@@ -48,6 +48,24 @@ If the same store earns $24,000 a year in profit, a buyer using a multiple of 3 
 Online businesses usually own few physical assets, so counting assets undervalues them. A website's worth lies in its traffic, audience and profit, not in its servers. That is why most are priced on earnings with a [valuation multiple](/glossary/valuation-multiple/).
 
 Asset-based valuation is still useful in three cases: a business with little or no profit, where earnings give no useful number; a business being closed, where assets are sold one by one; and an [asset sale](/glossary/asset-sale/), where the buyer takes chosen assets rather than the company. It also gives a floor against which to test an earnings-based price. {{BRAND}}'s tools do not estimate asset value, and say so on the [methodology](/methodology/) page for loss-making businesses.
+
+## Quick test: is it a floor for your business?
+
+Add up what the business owns at resale value and subtract what it owes. If that figure is far below the price a buyer would pay on earnings, the assets are a floor, not the price. This is typical when most of the value is traffic, audience or recurring customers. If the figure is close to or above the earnings price, the business may be worth more broken up than kept running, and the assets are the better guide.
+
+## Frequently asked questions
+
+### Is asset-based valuation good for an online business?
+
+Usually only as a floor. Most online businesses own few physical assets, so earnings or recurring revenue give a better price.
+
+### Should I count the domain and brand as assets?
+
+Yes, if you can put a fair value on them. Be ready to show how you got the figure, because buyers will question a number with no support.
+
+### Does asset-based valuation include goodwill?
+
+Not by itself. The gap between an earnings-based price and the asset value is what accountants call [goodwill](/glossary/goodwill/).
 
 ## Related terms
 
