@@ -2,15 +2,15 @@
 title: What Is the LTV to CAC Ratio?
 term: LTV to CAC Ratio
 aliases: LTV:CAC, LTV to CAC, LTV/CAC, lifetime value to customer acquisition cost
-meta_title: LTV to CAC Ratio: Formula, Worked Example & Table
-meta_description: The LTV to CAC ratio compares what a customer is worth with what it cost to win them. See the formula, a worked example, a ratio table and how buyers read it.
+meta_title: LTV to CAC Ratio: Formula, Table & How Buyers Read It
+meta_description: LTV to CAC compares what a customer is worth with the cost of winning them. See the formula, a worked example, payback table and the trap in tiny ad spend.
 h1: LTV to CAC Ratio
 definition: The LTV to CAC ratio divides the gross profit an average customer is expected to generate (LTV) by the cost of winning that customer (CAC), showing how much a business gets back for each dollar spent on acquisition.
 cluster: saas
 page_type: reference
 keywords: ltv to cac ratio, ltv:cac, ltv cac ratio formula, customer lifetime value to cac
 related: /glossary/ltv/, /glossary/cac/, /glossary/churn/, /glossary/payback-period/, /glossary/gross-margin/, /guides/saas-metrics-buyers-check/
-updated: 2026-11-10
+updated: 2026-12-02
 publish_at: 2026-11-10T19:00Z
 image: /static/img/articles/ltv-to-cac-ratio.png
 image_alt: Featured image for the glossary entry What Is the LTV to CAC Ratio
@@ -67,6 +67,10 @@ Not always. A very high ratio can mean the business is spending too little to gr
 ### Should LTV use revenue or gross profit?
 
 Gross profit. Revenue ignores the cost of serving the customer, so it overstates what each customer is worth.
+
+## When a high ratio misleads
+
+A ratio of 32 from $25 of CAC sounds excellent, but if the business spends almost nothing on marketing, the number rests on a handful of easy customers. Before trusting it, a buyer asks whether the spend includes founder time and contractors, whether the same channel can absorb more spend at the same cost, and whether customers from recent months churn like older ones. A ratio of 4 on proven, fully counted spend is often more believable than 32 on a tiny sample.
 
 ## Related terms
 

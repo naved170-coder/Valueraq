@@ -2,8 +2,8 @@
 title: What Is Liquidation Value?
 term: Liquidation Value
 aliases: liquidation value, liquidation price, forced sale value
-meta_title: Liquidation Value: Meaning, Formula & Example
-meta_description: Liquidation value is what a business's assets would raise in a quick sale, after debts. See the formula, a worked example and how it differs from fair value.
+meta_title: Liquidation Value of a Website or Store: Formula & Example
+meta_description: Liquidation value is the floor price if a business must close. See the formula and a worked example for a website or online store with stock and a domain.
 h1: Liquidation Value
 definition: Liquidation value is the net amount a business's assets would raise if they were sold quickly, usually below their normal market worth, after the business's debts are paid.
 cluster: analysis
@@ -14,7 +14,7 @@ image: /static/img/articles/liquidation-value.png
 image_alt: Featured image for the glossary entry What Is Liquidation Value
 score: 8.6
 related: /glossary/asset-based-valuation/, /glossary/fair-market-value/, /glossary/book-value/, /glossary/goodwill/, /glossary/balance-sheet/, /glossary/asset-sale/
-updated: 2026-11-20
+updated: 2026-12-02
 ---
 
 ## How it works
@@ -49,6 +49,14 @@ On its books the store looks like it is worth $55,000 − $25,000 = $30,000. In 
 - **It matters most when earnings are weak.** A loss-making business is often priced on its assets, because an earnings multiple cannot value a loss. See [asset-based valuation](/glossary/asset-based-valuation/).
 - **It leaves out [goodwill](/glossary/goodwill/).** The reputation, audience and customer relationships that make a business worth buying are hard to sell in a rush.
 - **It is not a price to pay.** A buyer who pays liquidation value for a working business is asking for a deep discount, and a seller should expect a higher number from an [asset sale](/glossary/asset-sale/) of a business that is still earning.
+
+## Liquidation value of a website or online store
+
+For an online business the floor comes from what can be sold quickly: stock, the domain, content and the email list. Rankings and reputation rarely fetch much in a rush. A buyer or lender may look at this number when profit has gone, so an owner should know it. Compare it with what the business earns: if yearly profit multiplied by a multiple gives far more than the floor, the business is worth more running than closed.
+
+**Does liquidation value include goodwill?** No. Goodwill is the premium for a working business.
+
+**Is it the lowest possible price?** It is a reasonable floor, not a guarantee, because rushed sales can go lower.
 
 ## Related terms
 

@@ -2,15 +2,15 @@
 title: What Is a Recurring Revenue Multiple?
 term: Recurring Revenue Multiple
 aliases: recurring revenue multiples, ARR multiple, MRR multiple, subscription revenue multiple
-meta_title: Recurring Revenue Multiple: Definition & Worked Example
-meta_description: A recurring revenue multiple prices a subscription business as a number times yearly recurring revenue. See the formula, a worked example and what moves it.
+meta_title: Recurring Revenue Multiple: Formula & Churn Example
+meta_description: A recurring revenue multiple prices a subscription business as a number times yearly recurring revenue. See a worked example and how churn moves the number.
 h1: Recurring Revenue Multiple
 definition: A recurring revenue multiple is the number a subscription business's yearly recurring revenue is multiplied by to estimate its value, for example 3.5 times annual recurring revenue.
 cluster: saas
 page_type: reference
 keywords: recurring revenue multiple, arr multiple, mrr multiple, subscription business valuation multiple
 related: /glossary/arr/, /glossary/mrr/, /glossary/recurring-revenue/, /glossary/revenue-multiple/, /glossary/net-revenue-retention/, /guides/saas-valuation-multiples/
-updated: 2026-11-11
+updated: 2026-12-02
 publish_at: 2026-11-12T07:00Z
 image: /static/img/articles/recurring-revenue-multiple.png
 image_alt: Featured image for the glossary entry What Is a Recurring Revenue Multiple
@@ -51,3 +51,11 @@ Two businesses with the same ARR can deserve very different multiples. What usua
 | Owner dependence | Runs without the founder | Founder does the key work |
 
 The multiple is a starting point for negotiation, not a verdict. A buyer will usually ask for a customer list with start dates, monthly revenue by customer and a record of cancellations, then check that the ARR you quote matches payments received. If the figures do not tie, expect the multiple, or the price, to come down. Sellers who prepare these records before listing usually negotiate from a stronger position. See [SaaS valuation multiples](/guides/saas-valuation-multiples/) for the full walkthrough, and compare it with the plain [revenue multiple](/glossary/revenue-multiple/).
+
+## How churn changes the price
+
+Take $120,000 of ARR with the 3.5 midpoint: $420,000. If churn is high and the buyer drops the multiple to 2.0, the price is $240,000, a $180,000 gap. Steady retention, many small customers and a founder who is not needed day to day argue for the higher end. Try your own numbers in the free SaaS valuation tool.
+
+## Related terms
+
+[ARR](/glossary/arr/), [MRR](/glossary/mrr/), [revenue multiple](/glossary/revenue-multiple/), [net revenue retention](/glossary/net-revenue-retention/).

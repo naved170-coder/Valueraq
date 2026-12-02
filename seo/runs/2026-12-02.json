@@ -1,5 +1,5 @@
 {
-  "summary": "Wrote 1 article (how to buy an Amazon FBA business), not held; no researched reference pages left. Improved 5 existing glossary pages from saved research.",
+  "summary": "Wrote 1 article (how to buy an Amazon FBA business), not held; no researched reference pages left. Improved 10 existing glossary pages from saved research.",
   "model": "claude-sonnet-5-5",
   "items": [
     {
@@ -42,6 +42,31 @@
       "path": "/glossary/intangible-assets/",
       "action": "improve",
       "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/liquidation-value/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/ltv-to-cac-ratio/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/normalized-earnings/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/purchase-price-allocation/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
+    },
+    {
+      "path": "/glossary/recurring-revenue-multiple/",
+      "action": "improve",
+      "note": "Added worked example, table/checklist and FAQs from saved research; meta title and description rewritten for click-through."
     }
   ],
   "tasks": [
@@ -61,11 +86,13 @@
     "Tests: 135 passed",
     "SEO audit: 0 critical, 0 warnings",
     "seo-check: 0 problems",
-    "Internal links: 0 broken"
+    "Internal links: 0 broken",
+    "Improved 10 pages in 2 batches of 5"
   ],
   "notes": [
     "No researched reference pages (glossary or question pages) were left, so only the article was written.",
-    "Web research unavailable; used saved research and sources.json only."
+    "Web research unavailable; used saved research and sources.json only.",
+    "All ten unapplied improvement files are now done; the owner's next research session should collect more."
   ],
-  "improved": 5
+  "improved": 10
 }

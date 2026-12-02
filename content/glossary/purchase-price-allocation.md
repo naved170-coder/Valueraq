@@ -2,15 +2,15 @@
 title: What Is Purchase Price Allocation?
 term: Purchase Price Allocation
 aliases: price allocation, allocation of purchase price, PPA
-meta_title: Purchase Price Allocation: Definition & Simple Example
-meta_description: Purchase price allocation splits the price of a business sale across the assets bought. See how it works, a simple example and why both sides care.
+meta_title: Purchase Price Allocation: Online Business Example
+meta_description: Purchase price allocation splits a sale price across the assets bought. See a worked split for a domain, content, stock and goodwill, and why both sides care.
 h1: Purchase Price Allocation
 definition: Purchase price allocation is the split of the total price paid for a business across the assets acquired, such as stock, equipment, domain names, software and goodwill.
 cluster: buying
 page_type: reference
 keywords: purchase price allocation, what is purchase price allocation, price allocation asset sale
 related: /glossary/asset-sale/, /glossary/goodwill/, /glossary/purchase-agreement/, /glossary/working-capital/, /guides/deal-structures-for-online-business-sales/
-updated: 2026-11-11
+updated: 2026-12-02
 publish_at: 2026-11-12T13:00Z
 image: /static/img/articles/purchase-price-allocation.png
 image_alt: Featured image for the glossary entry What Is Purchase Price Allocation
@@ -55,3 +55,15 @@ Sellers should expect the buyer to ask for supporting values for stock and equip
 ## Take advice
 
 Tax treatment depends on the country, the deal structure and your situation. {{BRAND}} does not give tax advice. Ask an accountant to review the allocation before you sign, and see [deal structures for online business sales](/guides/deal-structures-for-online-business-sales/) for how asset and share sales differ.
+
+## Allocation in an online business sale
+
+A buyer and seller typically list the domain, content, code, stock, customer list, a non-compete promise and goodwill as separate lines. Each line needs support: a stock report for inventory, proof of ownership for the domain and content. The split goes in the agreement and both sides should report it the same way. This is general information, not tax advice, and rules differ in the US, UK, Canada and Australia, so ask an accountant before signing.
+
+**Does allocation change the price?** No, only how the price is divided.
+
+**Who proposes the split?** Often the buyer, and the seller reviews it.
+
+## Related terms
+
+[Asset sale](/glossary/asset-sale/), [goodwill](/glossary/goodwill/), [purchase agreement](/glossary/purchase-agreement/), [working capital](/glossary/working-capital/).

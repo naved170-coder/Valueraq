@@ -2,15 +2,15 @@
 title: What Are Normalized Earnings?
 term: Normalized Earnings
 aliases: normalised earnings, adjusted earnings, normalized profit, adjusted profit
-meta_title: Normalized Earnings: Definition, Example & Adjustments
-meta_description: Normalized earnings are profit with one-offs and owner-specific costs adjusted out. See the steps, a worked example and what buyers accept or reject.
+meta_title: Normalized Earnings: Worked P&L Example (SDE & EBITDA)
+meta_description: Normalized earnings adjust profit for one-offs and owner costs. See a worked small online P&L, how it becomes SDE or EBITDA and which add-backs buyers accept.
 h1: Normalized Earnings
 definition: Normalized earnings are a business's profit after removing one-off items and adjusting unusual or owner-specific costs, so the figure shows what the business earns in a typical year under a new owner.
 cluster: analysis
 page_type: reference
 keywords: normalized earnings, normalized earnings definition, adjusted earnings, normalized profit example
 related: /glossary/add-backs/, /glossary/sde/, /glossary/ebitda/, /guides/how-to-calculate-sde/, /guides/sde-vs-ebitda/, /guides/valuation-mistakes/
-updated: 2026-11-11
+updated: 2026-12-02
 publish_at: 2026-11-11T19:00Z
 image: /static/img/articles/normalized-earnings.png
 image_alt: Featured image for the glossary entry What Are Normalized Earnings
@@ -45,6 +45,20 @@ At the midpoint ecommerce multiple of 2.7 in {{BRAND}}'s default range, that is 
 A multiple only means something when it is applied to a profit figure everyone agrees is typical. Sellers like to adjust upward and buyers adjust downward, so the number gets argued over. The best defense is a list with a receipt or contract for each line.
 
 BizBuySell warns that [some add-backs can unrealistically overvalue the company](https://www.bizbuysell.com/learning-center/article/add-backs-sde/). Adjustments that are real, documented and clearly one-off are usually accepted. Normal advertising, regular wages and recurring software costs relabeled as "growth" usually are not.
+
+## From normalized earnings to SDE or EBITDA
+
+Start from the example's $59,200. Say the owner took $50,000 in pay.
+
+| Measure | Calculation | Amount |
+|---|---|---|
+| Normalized earnings | from above | $59,200 |
+| SDE (owner's pay added back) | $59,200 + $50,000 | $109,200 |
+| EBITDA-style (fair $40,000 salary charged) | $109,200 − $40,000 | $69,200 |
+
+Buyers who will run the business use SDE. Buyers who hire a manager use the lower, salaried figure. Keep a receipt or contract for every adjustment.
+
+**Is normalizing the same as adding back?** Add-backs are one type; normalizing also removes one-off gains.
 
 ## Related terms
 
