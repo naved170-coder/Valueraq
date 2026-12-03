@@ -10,7 +10,7 @@ page_type: article
 answer: To sell a Shopify store, gather 12 months of sales, cost and ad records, clean up the stock and supplier accounts, price the store as yearly profit times a multiple plus sellable stock at cost, write a factual listing, answer buyer checks with evidence, agree terms in writing and close through escrow before handing over every account in an agreed order.
 keywords: sell shopify store
 published: 2026-10-16
-updated: 2026-11-26
+updated: 2026-12-03
 publish_at: 2026-10-16T07:00Z
 image: /static/img/articles/how-to-sell-a-shopify-store.png
 image_alt: Featured image for the guide on how to sell a Shopify store
@@ -159,7 +159,7 @@ If you are paid partly later, for example through an [earnout](/glossary/earnout
 - Relying on a single sales channel without saying so.
 - Promising results the buyer will get. Describe the past, not the future.
 
-For the wider steps that apply to any store, see how to [sell my ecommerce business](/guides/how-to-sell-an-ecommerce-business/).
+For the wider steps that apply to any store, from counting stock to supplier handover, see our [sell ecommerce business guide](/guides/how-to-sell-an-ecommerce-business/).
 
 ## Frequently asked questions
 

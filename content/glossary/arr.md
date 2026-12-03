@@ -8,7 +8,7 @@ h1: ARR (Annual Recurring Revenue)
 definition: Annual recurring revenue (ARR) is the yearly value of a business's active subscription contracts, usually calculated as monthly recurring revenue (MRR) multiplied by 12.
 cluster: saas
 related: /glossary/mrr/, /glossary/churn/, /tools/saas-valuation/, /calculators/saas-valuation-calculator/
-updated: 2026-11-23
+updated: 2026-12-03
 ---
 
 ## Formula
@@ -64,7 +64,7 @@ Counting the setup fees would overstate ARR by $36,000.
 
 ## From ARR to a price
 
-{{BRAND}}'s default range for SaaS is 2.0x to 5.0x ARR, with a midpoint of 3.5x, before adjustments for growth, churn, margin and other risks (see the [methodology](/methodology/)). On the $264,000 ARR in the example above, the unadjusted range is $528,000 to $1,320,000, with a midpoint of $924,000. These are default assumptions, not market data, and a real offer reflects the adjustments.
+{{BRAND}}'s default range for SaaS is 2.0x to 5.0x ARR, with a midpoint of 3.5x, before adjustments for growth, churn, margin and other risks (see the [methodology](/methodology/)). On the $264,000 ARR in the example above, the unadjusted range is $528,000 to $1,320,000, with a midpoint of $924,000. These are default assumptions, not market data, and a real offer reflects the adjustments. See how the adjustments work in the [valuation of a SaaS company](/guides/saas-valuation/).
 
 ## Frequently asked questions
 

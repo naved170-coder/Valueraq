@@ -1,7 +1,31 @@
 {
-  "status": "ok",
-  "summary": "Morning self-check started; the three gates passed.",
-  "checks": ["Tests: 135 passed", "seo-check: 0 problems", "SEO audit: 0 critical, 0 warnings"],
-  "fixed": [],
-  "needs_owner": []
+  "status": "needs_owner",
+  "summary": "The site checks passed and three ranking improvements were made, but saved research is running out.",
+  "checks": [
+    "Last night's run (2026-12-02): done, 1 article + 10 improvements",
+    "Queue: today's 6 am Pakistan article is written; the 12 pm and 6 pm slots are empty because no researched reference pages are left",
+    "Tests: 135 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 0 critical, 0 warnings",
+    "Deploy: newest deploy was live at the check; no error log lines since the last check",
+    "Pages live check: snapshot not read, skipped",
+    "Task data: last night's article, image, release time and 10 improved pages match the repository",
+    "Calendar supply: 10 days still have unwritten pages (18 pages); 8 of those pages have competitor research",
+    "Pages held for approval (held files in the repository): 5",
+    "Article written last night: yes (how to buy an Amazon FBA business)",
+    "Improvement research left: none, so the 5 morning page improvements were not done",
+    "Rankings snapshot read (logged 2026-12-02, Google figures to 2026-12-01; positions are Search Console averages, not live ranks)",
+    "Ranking review: skipped 'how AI helps buyers evaluate a business' because the target page is about valuing an AI business and does not answer that search",
+    "Ranking review: some open actions still point to the old website worth calculator address, which was merged into the website valuation tool; they were left alone"
+  ],
+  "fixed": [
+    "Ranking action: linked 'website worth checker' to the website valuation tool from the website valuation and valuation methods guides",
+    "Ranking action: linked 'sell ecommerce business' to the ecommerce selling guide from the ecommerce buying guide and the Shopify selling guide",
+    "Ranking action: linked 'valuation of a SaaS company' to the SaaS valuation guide from the ARR and MRR glossary pages"
+  ],
+  "needs_owner": [
+    "Competitor research runs out in 4 days (around 7 December): ask Claude to collect the next pages, including glossary and question pages because none are left.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30.",
+    "5 of the 8 researched topics will stay hidden after writing until you press Approve in Admin, Approvals."
+  ]
 }

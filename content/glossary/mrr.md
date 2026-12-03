@@ -8,7 +8,7 @@ h1: MRR (Monthly Recurring Revenue)
 definition: Monthly recurring revenue (MRR) is the predictable subscription revenue a business expects to receive each month from its active customers.
 cluster: saas
 related: /glossary/arr/, /glossary/churn/, /tools/saas-valuation/, /guides/saas-valuation/, /glossary/run-rate/, /guides/saas-metrics-buyers-check/
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 ## Formula
@@ -59,7 +59,7 @@ Clean MRR is $8,000 + $500 + $900 = **$9,400**, not $17,100. At ARR (MRR × 12),
 
 ## Why MRR matters for valuation
 
-MRR is the input to [ARR](/glossary/arr/) (MRR × 12), which is the base of most SaaS valuations. Its month-by-month trend shows growth and [churn](/glossary/churn/) more clearly than annual figures. The [SaaS Valuation Tool](/tools/saas-valuation/) asks for current MRR.
+MRR is the input to [ARR](/glossary/arr/) (MRR × 12), which is the base of most SaaS valuations. Its month-by-month trend shows growth and [churn](/glossary/churn/) more clearly than annual figures. The [SaaS Valuation Tool](/tools/saas-valuation/) asks for current MRR. For the whole method, see [valuation of a SaaS company](/guides/saas-valuation/).
 
 MRR is a current figure. To turn a recent period into an annual one, see [run rate](/glossary/run-rate/); for the other numbers buyers ask for, see [SaaS metrics buyers check](/guides/saas-metrics-buyers-check/).
 

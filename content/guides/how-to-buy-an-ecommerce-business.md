@@ -10,7 +10,7 @@ page_type: article
 answer: To buy an ecommerce business, screen listings by profit and sales channel, rebuild the profit figure from source reports, count the stock before you pay for it, check the supplier and ad account history, agree terms in writing and pay through escrow. The stock is normally paid for on top of the earnings-based price.
 keywords: buy ecommerce business, buying a business online, ecommerce business for sale, ecommerce stores for sale, online stores for sale
 published: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 publish_at: 2026-11-01T01:00Z
 image: /static/img/articles/how-to-buy-an-ecommerce-business.png
 image_alt: Featured image for the guide on how to buy an ecommerce business, covering stock, suppliers and transfer
@@ -214,6 +214,8 @@ Write down what you changed and when, so a drop in sales can be traced to its ca
 - **Ignoring the main channel's rules.** If the account cannot move to you, the store may lose its sales.
 - **Skipping the second supplier question.** One supplier is a single point of failure.
 - **Rushing the first 90 days.** Keep what worked, and change one thing at a time.
+
+Selling rather than buying? Our [sell ecommerce business guide](/guides/how-to-sell-an-ecommerce-business/) shows what to prepare before a buyer arrives.
 
 ## Frequently asked questions
 

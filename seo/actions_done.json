@@ -163,5 +163,20 @@
     "id": "76b6fb388edd",
     "date": "2026-11-30",
     "note": "Linked to /guides/saas-valuation/ with the search phrase from the business valuation formula, EBITDA valuation and website vs SaaS investment guides"
+  },
+  {
+    "id": "d711ceaff380",
+    "date": "2026-12-03",
+    "note": "Linked 'website worth checker' to /tools/website-valuation/ from the website valuation and valuation methods guides"
+  },
+  {
+    "id": "cc0a59a9492b",
+    "date": "2026-12-03",
+    "note": "Linked 'sell ecommerce business' to /guides/how-to-sell-an-ecommerce-business/ from the ecommerce buying guide and the Shopify selling guide"
+  },
+  {
+    "id": "e9862b4bad58",
+    "date": "2026-12-03",
+    "note": "Linked 'valuation of SaaS company' to /guides/saas-valuation/ from the ARR and MRR glossary pages"
   }
 ]
