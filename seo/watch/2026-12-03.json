@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "summary": "Morning self-check started; the three gates passed.",
+  "checks": ["Tests: 135 passed", "seo-check: 0 problems", "SEO audit: 0 critical, 0 warnings"],
+  "fixed": [],
+  "needs_owner": []
+}
