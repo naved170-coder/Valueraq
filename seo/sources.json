@@ -217,6 +217,63 @@
     "Median sale price: $825,000; median asking price: $850,000; median 71 days on market."
    ],
    "notes": "BizBuySell listings skew to larger, broker-sold businesses; say so when quoting. Figures read via page summary on 2026-11-04; re-check on the page before quoting exact numbers."
+  },
+  {
+   "id": "yt-owners",
+   "title": "YouTube Help, Change channel owners and managers with a Brand Account",
+   "url": "https://support.google.com/youtube/answer/4628007?hl=en&co=GENIE.Platform%3DDesktop",
+   "verified": "2026-12-03",
+   "quotes": [
+    "To do so, you must have been an owner for 7 days or more.",
+    "An account must have one primary owner."
+   ],
+   "facts": []
+  },
+  {
+   "id": "yt-permissions",
+   "title": "YouTube Help, Migrate from Brand Account user access to channel permissions",
+   "url": "https://support.google.com/youtube/answer/9367690?hl=en",
+   "verified": "2026-12-03",
+   "quotes": [
+    "Can't transfer ownership to other users."
+   ],
+   "facts": [
+    "Opting out of channel permissions is advised only to complete a channel transfer."
+   ]
+  },
+  {
+   "id": "yt-adsense",
+   "title": "YouTube Help, Change your linked AdSense for YouTube account",
+   "url": "https://support.google.com/youtube/answer/7367146?hl=en",
+   "verified": "2026-12-03",
+   "quotes": [
+    "you can only change your linked AdSense for YouTube account once every 32 days."
+   ],
+   "facts": []
+  },
+  {
+   "id": "yt-strikes",
+   "title": "YouTube Help, Community Guidelines strike basics",
+   "url": "https://support.google.com/youtube/answer/2802032?hl=en",
+   "verified": "2026-12-03",
+   "quotes": [
+    "may result in your channel being permanently removed from YouTube."
+   ],
+   "facts": [
+    "First strike: 1 week without posting; second within 90 days: 2 weeks; each strike expires 90 days after issue."
+   ]
+  },
+  {
+   "id": "yt-monetization",
+   "title": "YouTube Help, Channel monetization policies",
+   "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+   "verified": "2026-12-03",
+   "quotes": [
+    "Our reused content policy applies to your channel as a whole."
+   ],
+   "facts": [
+    "The repetitious content policy was renamed inauthentic content."
+   ]
   }
  ]
 }

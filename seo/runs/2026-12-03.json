@@ -1,0 +1,50 @@
+{
+  "summary": "Wrote 1 article (how much is my YouTube channel worth), not held. No researched reference pages and no unused improvement research were left, so 0 existing pages were improved.",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/how-much-is-my-youtube-channel-worth/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.8,
+      "duplicate": "pass (closest: /guides/newsletter-valuation/, /guides/business-valuation/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": [
+        "how much is my youtube channel worth",
+        "youtube channel valuation",
+        "youtube channel worth calculator",
+        "sell a youtube channel"
+      ],
+      "note": "Not held. Five YouTube Help pages opened and added to sources.json. Release 4 Dec 6 am Pakistan (2026-12-04T01:00Z)."
+    }
+  ],
+  "tasks": [
+    "duplicate_check",
+    "research",
+    "article",
+    "images",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "link_check",
+    "serp_compare",
+    "report",
+    "improve"
+  ],
+  "checks": [
+    "Tests: 135 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken",
+    "External links: 5 YouTube Help pages opened; the BizBuySell link was taken from sources.json and not reopened"
+  ],
+  "notes": [
+    "Improvement research running out: none is left unused, so none of the ten daily page improvements could be done. Please run a research session (pages Google shows at positions 4-30 first).",
+    "No researched reference pages are left, so only the article was written.",
+    "The Gulf buying guide and the Flippa alternatives page had been skipped many times, so both were moved to the end of the calendar.",
+    "VALUERAQ has no YouTube valuation tool or default multiple; the article says so and uses the website range as a labelled assumption.",
+    "Gunicorn could not be installed in the run environment; the other requirements installed and all gates passed."
+  ],
+  "improved": 0
+}
