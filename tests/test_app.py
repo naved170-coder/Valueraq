@@ -1693,6 +1693,67 @@ class LaunchOffer(Base):
         self.assertNotIn("Pro is free for everyone", self.client.get("/pricing/").get_data(as_text=True))
 
 
+class AgentTeam(Base):
+    """Admin → Agents: reads agents/runs/*.json, records approvals and the pause switch, emails the report once."""
+
+    SAMPLE = None
+
+    def setUp(self):
+        super().setUp()
+        import json, re, tempfile
+        from app import agents
+        self.tmp = tempfile.mkdtemp()
+        self._old = agents.RUNS_DIR
+        agents.RUNS_DIR = self.tmp
+        md = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "agents", "REHAN.md")).read()
+        self.sample = json.loads(re.search(r"```json\n(.*?)```", md, re.S).group(1))
+        with open(os.path.join(self.tmp, "2026-12-05.json"), "w") as fh:
+            json.dump(self.sample, fh)
+
+    def tearDown(self):
+        from app import agents
+        agents.RUNS_DIR = self._old
+        super().tearDown()
+
+    def test_runbook_example_passes_the_check(self):
+        from app import agents
+        self.assertEqual(agents.validate(self.sample), [])
+        bad = dict(self.sample, usage={"opus": 2}, log=[{"agent": "Bob", "text": "x"}])
+        self.assertTrue(agents.validate(bad))
+
+    def test_dashboard_approve_and_pause(self):
+        self.signup("admin@example.com")
+        page = self.client.get("/admin/agents/").get_data(as_text=True)
+        for name in ("Rehan", "Webster", "Ranker", "Pixel", "Sage", "Scout"):
+            self.assertIn(name, page)
+        self.assertIn("Add a short FAQ under the pricing table", page)
+        self.assertIn("Is the listing page or pricing page the bigger leak?".lower()[:20], page.lower())
+        r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="approved", id="2026-12-05-1"),
+                             follow_redirects=True).get_data(as_text=True)
+        self.assertIn("Rehan will act on it", r)
+        self.assertIn("Nothing waiting.", r)
+        with self.app.app_context():
+            self.assertEqual(db.query("SELECT decision FROM agent_decisions WHERE id='2026-12-05-1'", one=True)["decision"], "approved")
+        r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="pause"), follow_redirects=True).get_data(as_text=True)
+        self.assertIn("All agents are paused", r)
+        r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="resume"), follow_redirects=True).get_data(as_text=True)
+        self.assertNotIn("All agents are paused", r)
+
+    def test_dashboard_hidden_from_users_and_report_page(self):
+        self.signup()
+        self.assertEqual(self.client.get("/admin/agents/").status_code, 404)
+
+    def test_report_emailed_once(self):
+        from unittest import mock
+        from app import agents
+        with self.app.app_context(), self.app.test_request_context(), mock.patch("app.mailer.agents_daily_report") as m:
+            self.assertTrue(agents.send_report_once())
+            self.assertFalse(agents.send_report_once())
+            self.assertEqual(m.call_count, 1)
+            self.assertTrue(agents.log_metrics_once())
+            self.assertFalse(agents.log_metrics_once())
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -2483,6 +2544,67 @@ class LaunchOffer(Base):
             from app import auth
             self.assertIsNone(auth.pro_free_until())
         self.assertNotIn("Pro is free for everyone", self.client.get("/pricing/").get_data(as_text=True))
+
+
+class AgentTeam(Base):
+    """Admin → Agents: reads agents/runs/*.json, records approvals and the pause switch, emails the report once."""
+
+    SAMPLE = None
+
+    def setUp(self):
+        super().setUp()
+        import json, re, tempfile
+        from app import agents
+        self.tmp = tempfile.mkdtemp()
+        self._old = agents.RUNS_DIR
+        agents.RUNS_DIR = self.tmp
+        md = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "agents", "REHAN.md")).read()
+        self.sample = json.loads(re.search(r"```json\n(.*?)```", md, re.S).group(1))
+        with open(os.path.join(self.tmp, "2026-12-05.json"), "w") as fh:
+            json.dump(self.sample, fh)
+
+    def tearDown(self):
+        from app import agents
+        agents.RUNS_DIR = self._old
+        super().tearDown()
+
+    def test_runbook_example_passes_the_check(self):
+        from app import agents
+        self.assertEqual(agents.validate(self.sample), [])
+        bad = dict(self.sample, usage={"opus": 2}, log=[{"agent": "Bob", "text": "x"}])
+        self.assertTrue(agents.validate(bad))
+
+    def test_dashboard_approve_and_pause(self):
+        self.signup("admin@example.com")
+        page = self.client.get("/admin/agents/").get_data(as_text=True)
+        for name in ("Rehan", "Webster", "Ranker", "Pixel", "Sage", "Scout"):
+            self.assertIn(name, page)
+        self.assertIn("Add a short FAQ under the pricing table", page)
+        self.assertIn("Is the listing page or pricing page the bigger leak?".lower()[:20], page.lower())
+        r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="approved", id="2026-12-05-1"),
+                             follow_redirects=True).get_data(as_text=True)
+        self.assertIn("Rehan will act on it", r)
+        self.assertIn("Nothing waiting.", r)
+        with self.app.app_context():
+            self.assertEqual(db.query("SELECT decision FROM agent_decisions WHERE id='2026-12-05-1'", one=True)["decision"], "approved")
+        r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="pause"), follow_redirects=True).get_data(as_text=True)
+        self.assertIn("All agents are paused", r)
+        r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="resume"), follow_redirects=True).get_data(as_text=True)
+        self.assertNotIn("All agents are paused", r)
+
+    def test_dashboard_hidden_from_users_and_report_page(self):
+        self.signup()
+        self.assertEqual(self.client.get("/admin/agents/").status_code, 404)
+
+    def test_report_emailed_once(self):
+        from unittest import mock
+        from app import agents
+        with self.app.app_context(), self.app.test_request_context(), mock.patch("app.mailer.agents_daily_report") as m:
+            self.assertTrue(agents.send_report_once())
+            self.assertFalse(agents.send_report_once())
+            self.assertEqual(m.call_count, 1)
+            self.assertTrue(agents.log_metrics_once())
+            self.assertFalse(agents.log_metrics_once())
 
 
 if __name__ == "__main__":

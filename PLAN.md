@@ -43,7 +43,7 @@ revenue comes from Pro, Featured listings and sale commissions.
 | 1 | This shared plan file | Done 2026-12-04 |
 | 2 | Conversion audit against Flippa, Acquire, Empire Flippers (report: "VALUERAQ Conversion Audit" doc, 10 findings). Naveed approved 2–9 on 2026-12-04; 3, 4, 6, 7, 8 built. | In progress |
 | 3 | Listings bottleneck: get sellers listing. Key flow: valuation result → "List it free in one click" → follow-up email. Method to be decided by Naveed (he rejected the founding-seller/free-Pro plan on 2026-11-07). | Waiting for Naveed |
-| 4 | Agent team (section 6), built as an upgrade of the existing daily SEO run and morning self-check | After step 2 |
+| 4 | Agent team (section 6): Rehan's evening run (agents/REHAN.md) + Admin → Agents. Ranker = existing SEO run and self-check | Built 2026-12-04 |
 | 5 | Daily money-chain report with weekly targets | With step 4 |
 
 Budget for steps 1 to 4: run inside Naveed's $20 Claude plan. Only if the weekly limit stops work more than once,
@@ -84,7 +84,6 @@ Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is alr
 - 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
 - 2026-12-04 — Sale fees: Naveed decided to keep "no commission" for now (config SALE_FEE_*). If fees are switched on later, change config and /fees/ together.
-- 2026-12-04 — Agent team and Agents dashboard: mockup approved by Naveed 2026-12-04; build (step 4).
 - 2026-12-04 — Follow-up email to people who value a business but don't list: not built yet (needs their email; only for signed-in users).
 - 2026-12-04 — Step 4: build the agent team and Admin → Agents dashboard (after mockup approval).
 - 2026-11-23 — Raise daily improvements of existing pages from competitor research to 15 a day.
@@ -138,3 +137,10 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   (no duplicate pages).
 - 2026-12-04 — Keyword view (approved, admin area): article keywords on Approvals and SEO reports are bold, one size
   larger, with monthly searches on hover or tap.
+- 2026-12-04 — Agent team built (mockup approved): agents/REHAN.md runbook for Rehan's evening run (9:40 pm Pakistan
+  time, scheduled task), Admin → Agents dashboard (team cards, last-run activity, approvals with Approve/Reject, Pause
+  all, daily reports by date, money-chain figures, allowance used per model), daily report emailed once per run,
+  figures logged daily for the run (agents-metrics), decisions and pause logged for the run (agent-decision,
+  agents-paused), `manage.py agents-check`. Ranker stays the existing SEO run and self-check. 4 new tests; 151 pass.
+- 2026-12-04 — SEO research top-up: research for the 6 remaining calendar articles and 8 older guides; 3 general
+  finance guides marked deferred.

@@ -382,3 +382,22 @@ def login_code(to, code, purpose="login"):
             f"<p>It works for {minutes} minutes. If you didn't ask for this, someone may know your password: "
             "change it in Account &gt; Settings.</p>")
     return send(to, f"Your {current_app.config['BRAND']} login code", text, html)  # the code stays out of the subject, which is logged
+
+
+def agents_daily_report(r, pending_n=0):
+    c = current_app.config
+    url = c["SITE_URL"] + "/admin/agents/?date=" + r["date"]
+    did = []
+    for name, info in (r.get("agents") or {}).items():
+        for d in (info or {}).get("did", [])[:4]:
+            did.append(f"{name}: {d}")
+    nxt = r.get("next") or []
+    text = (f"Daily report from Rehan for {r['date']}\n\n{r.get('summary', '')}\n\nDone:\n" + "\n".join(f"- {d}" for d in did)
+            + ("\n\nTomorrow:\n" + "\n".join(f"- {n}" for n in nxt) if nxt else "")
+            + (f"\n\n{pending_n} proposal(s) wait for your Approve or Reject." if pending_n else "") + f"\n\n{url}")
+    html = (f"<p><b>{_html.escape(r.get('summary', ''))}</b></p><p>Done:</p><ul>"
+            + "".join(f"<li>{_html.escape(d)}</li>" for d in did) + "</ul>"
+            + ("<p>Tomorrow:</p><ul>" + "".join(f"<li>{_html.escape(n)}</li>" for n in nxt) + "</ul>" if nxt else "")
+            + (f"<p><b>{pending_n} proposal(s) wait for your Approve or Reject.</b></p>" if pending_n else "")
+            + _btn(url, "Open Agents dashboard"))
+    return send(_admins(), f"VALUERAQ daily report from Rehan, {r['date']}", text, html)

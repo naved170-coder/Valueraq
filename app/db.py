@@ -316,6 +316,20 @@ CREATE TABLE IF NOT EXISTS rate_hits (           -- shared by all server workers
 );
 CREATE INDEX IF NOT EXISTS rate_hits_lookup ON rate_hits(bucket, k, ts);
 
+CREATE TABLE IF NOT EXISTS agent_decisions (     -- Naveed's Approve / Reject on agent proposals (Admin → Agents)
+    id TEXT PRIMARY KEY,
+    decision TEXT NOT NULL,
+    decided_by TEXT,
+    decided_at INTEGER NOT NULL,
+    title TEXT
+);
+
+CREATE TABLE IF NOT EXISTS agent_state (         -- small switches for the agent team, e.g. paused
+    key TEXT PRIMARY KEY,
+    value TEXT,
+    updated_at INTEGER
+);
+
 CREATE TABLE IF NOT EXISTS seo_alerts (          -- one "daily SEO run missed" email per day
     day TEXT PRIMARY KEY,
     sent_at INTEGER NOT NULL

@@ -692,6 +692,9 @@ def start_scheduler(app):
                     send_alert_once()
                     send_owner_items_once()
                     send_research_low_once()
+                    from . import agents
+                    agents.log_metrics_once()
+                    agents.send_report_once()
                     # Only one worker should announce: claim the ten-minute slot through the database.
                     slot = "indexnow:" + time.strftime("%Y%m%d%H") + str(int(time.strftime("%M")) // 10)
                     conn = db.get_db()

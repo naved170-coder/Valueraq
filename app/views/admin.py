@@ -5,7 +5,7 @@ import json
 
 from flask import Blueprint, Response, abort, current_app, flash, g, redirect, render_template, request, url_for
 
-from .. import activity, analytics, audit, auth, catalog, content, db, linkgraph, gsc, marketplace as M, rankings, redirects, seoauto
+from .. import activity, agents, analytics, audit, auth, catalog, content, db, linkgraph, gsc, marketplace as M, rankings, redirects, seoauto
 from ..seo import log_change
 
 bp = Blueprint("admin", __name__, url_prefix="/admin")
@@ -655,6 +655,36 @@ def task_data(month=None):
         abort(404)
     names = [(m, seoauto.task_grid(m)["name"]) for m in months]
     return render_template("admin/task_data.html", grid=grid, months=names, current=months[0], section="taskdata")
+
+
+# ---------------------------------------------------------------- agent team (Admin → Agents)
+@bp.route("/agents/", methods=["GET", "POST"])
+@auth.admin_required
+def agents_view():
+    if request.method == "POST":
+        act = request.form.get("action", "")
+        if act in ("approved", "rejected"):
+            pid = request.form.get("id", "")
+            if agents.decide(pid, act, g.user["email"]):
+                activity.record("admin_agent_" + act, target=pid)
+                flash("Approved. Rehan will act on it in tonight's run." if act == "approved" else "Rejected. Rehan has been told.", "ok")
+            else:
+                flash("That proposal could not be found.", "error")
+        elif act in ("pause", "resume"):
+            agents.set_paused(act == "pause", g.user["email"])
+            activity.record("admin_agents_" + act)
+            flash("All agents paused. Tonight's run will stop at the start." if act == "pause" else "Agents resumed.", "ok")
+        return redirect(url_for("admin.agents_view"))
+    dates = agents.run_dates()
+    date = request.args.get("date") or (dates[0] if dates else None)
+    rep = agents.run(date) if date else None
+    if date and not rep and request.args.get("date"):
+        abort(404)
+    last = agents.latest()
+    return render_template("admin/agents.html", last=last, rep=rep, dates=dates[:30], cards=agents.card_states(last),
+                           pending=agents.pending(), decided=[p for p in agents.proposals() if p["decision"]][:10],
+                           paused=agents.is_paused(), next_run=agents.next_run_local(), usage=agents.usage_month(),
+                           m1=agents.metrics(1), m7=agents.metrics(7), team=agents.TEAM, section="agents")
 
 
 # ---------------------------------------------------------------- rankings (Search Console history)

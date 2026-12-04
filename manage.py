@@ -4,6 +4,7 @@
   python manage.py create-admin EMAIL    # create or promote an admin (prompts for password)
   python manage.py audit                 # run the SEO acceptance audit; exit 1 on critical issues
   python manage.py seo-check              # check timed pages against the content rules; exit 1 on any problem
+  python manage.py agents-check DATE     # check an agent run report (agents/runs/DATE.json); exit 1 on any problem
   python manage.py expire-featured       # clear featured flags past their end date (run daily)
 """
 import getpass
@@ -61,6 +62,15 @@ def main(argv):
             for p in problems:
                 print("  [problem]", p)
             print(f"{len(problems)} problem(s) in timed pages.")
+            return 1 if problems else 0
+        if cmd == "agents-check":
+            from app import agents
+            date = argv[1] if len(argv) > 1 else (agents.run_dates() or [""])[0]
+            r = agents.run(date)
+            problems = agents.validate(r) if r else [f"agents/runs/{date}.json not found or not valid JSON"]
+            for p in problems:
+                print("  [problem]", p)
+            print(f"{len(problems)} problem(s) in agents/runs/{date}.json.")
             return 1 if problems else 0
         if cmd == "backup":
             from app import backup

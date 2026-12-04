@@ -1,0 +1,86 @@
+{% extends "admin/_layout.html" %}
+{% block admin %}
+<div class="agents-head">
+  <div>
+    <h1>Agents</h1>
+    <p class="meta-line"><span class="tag">{{ (last and last.phase) or 'Phase 1: Website improvement' }}</span>
+      <span>Last run: {% if last %}<b>{{ last.date|human_date }}</b>{% if last.status != 'done' %} ({{ last.status }}){% endif %}{% else %}not yet{% endif %}</span>
+      <span>Next run: <b>{{ next_run.strftime('%a %d %b, %I:%M %p') }}</b> Pakistan time</span></p>
+  </div>
+  <form method="post"><input type="hidden" name="csrf" value="{{ csrf_token() }}">
+    {% if paused %}<button class="btn" name="action" value="resume">Resume all agents</button>
+    {% else %}<button class="btn ghost" name="action" value="pause">Pause all agents</button>{% endif %}
+  </form>
+</div>
+{% if paused %}<div class="alert bad" role="status"><b>All agents are paused.</b> Tonight's run will stop at the start until you press Resume.</div>{% endif %}
+
+<div class="stat-row mt">
+  <div class="stat"><small>Visitors (24 h)</small><b>{{ m1.visitors }}</b></div>
+  <div class="stat"><small>Valuations (24 h)</small><b>{{ m1.valuations }}</b></div>
+  <div class="stat"><small>Sign-ups (7 days)</small><b>{{ m7.signups }}</b></div>
+  <div class="stat"><small>Live listings</small><b>{{ m1.listings_live }}</b></div>
+  <div class="stat"><small>Paying members</small><b>{{ m1.paid }}</b></div>
+  <div class="stat {{ 'warn' if pending else 'ok' }}"><small>Waiting for you</small><b>{{ pending|length }}</b></div>
+</div>
+<p class="hint">Allowance used this month (agent calls, inside your Claude plan, no extra cost): Haiku {{ usage.haiku }} · Sonnet {{ usage.sonnet }} · Opus {{ usage.opus }}</p>
+
+<section class="section" aria-labelledby="team-h"><h2 id="team-h" class="section-title">The team</h2>
+<div class="agent-cards">
+{% for c in cards %}
+  <details class="agent-card {{ c.status }}">
+    <summary>
+      <span class="agent-av" style="background:{{ c.colour }}">{{ c.name[0] }}</span>
+      <span class="agent-who"><b>{{ c.name }}</b><small>{{ c.role }}</small></span>
+      <span class="agent-light"><i></i>{{ {'done':'Done','working':'Working','waiting':'Waiting','idle':'Idle','error':'Error','paused':'Paused'}.get(c.status, c.status|capitalize) }}</span>
+    </summary>
+    <p class="agent-now"><small>Last work</small>{{ c.now }}</p>
+    <p class="agent-facts"><span class="tag">{{ c.model_used or c.model }}</span><span>Tasks: <b>{{ c.tasks }}</b></span></p>
+    <p class="hint">{{ c.job }}</p>
+    {% if last %}<ul class="agent-log">{% for e in last.log if e.agent == c.name %}<li><time>{{ e.t }}</time> {{ e.text }}</li>{% else %}<li>No entries in the last run.</li>{% endfor %}</ul>{% endif %}
+  </details>
+{% endfor %}
+</div>
+</section>
+
+<div class="grid agents-two">
+<section aria-labelledby="feed-h"><h2 id="feed-h" class="section-title">Activity in the last run</h2>
+{% if last and last.log %}
+<ul class="agent-feed">
+  {% for e in last.log %}<li class="{{ 'talk' if e.talk }}"><time>{{ e.t }}</time><b>{{ e.agent }}</b><span>{{ e.text }}{% if e.model %} <span class="muted small">({{ e.model }})</span>{% endif %}</span></li>{% endfor %}
+</ul>
+<p class="hint">Gold rows are agents consulting each other.</p>
+{% else %}<p class="muted">No run yet. The first run starts at {{ next_run.strftime('%I:%M %p') }} Pakistan time.</p>{% endif %}
+</section>
+
+<section aria-labelledby="ap-h"><h2 id="ap-h" class="section-title">Approvals</h2>
+<p class="hint">Nothing that changes the live site or spends money happens without you.</p>
+{% for p in pending %}
+  <div class="panel agent-ap">
+    <p class="meta-line"><b>{{ p.agent or 'Rehan' }}</b><span class="tag">{{ {'live_site':'Live site','spend':'Spends money','other':'Other'}[p.kind] }}</span><span class="muted">{{ p.date|human_date }}</span></p>
+    <p><b>{{ p.title }}</b></p>
+    {% if p.why %}<p class="hint">{{ p.why }}</p>{% endif %}
+    <form method="post" class="row"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="id" value="{{ p.id }}">
+      <button class="btn small" name="action" value="approved">Approve</button><button class="btn small ghost" name="action" value="rejected">Reject</button></form>
+  </div>
+{% else %}<p class="muted">Nothing waiting.</p>{% endfor %}
+{% if decided %}<details class="mt"><summary>Recently decided</summary><ul>{% for p in decided %}<li>{{ p.title }}: <b>{{ p.decision }}</b></li>{% endfor %}</ul></details>{% endif %}
+</section>
+</div>
+
+<section class="section" aria-labelledby="rep-h"><h2 id="rep-h" class="section-title">Daily reports from Rehan</h2>
+{% if dates %}
+<p class="dates">{% for d in dates %}<a class="tag{{ ' current' if rep and rep.date == d }}" href="?date={{ d }}">{{ d|human_date }}</a> {% endfor %}</p>
+{% if rep %}
+<div class="panel agent-report">
+  <h3>{{ rep.date|human_date }}{% if rep.status != 'done' %} ({{ rep.status }}){% endif %}</h3>
+  <p><b>{{ rep.summary }}</b></p>
+  <h4>Done</h4>
+  <ul>{% for n, info in rep.agents.items() %}{% for d in (info.did or []) %}<li><b>{{ n }}:</b> {{ d }}</li>{% endfor %}{% endfor %}</ul>
+  {% if rep.figures %}<h4>Figures</h4><dl class="kv">{% for k, v in rep.figures.items() %}<dt>{{ k|replace('_',' ')|capitalize }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>{% endif %}
+  <h4>Allowance used</h4><p>Haiku {{ rep.usage.haiku or 0 }} · Sonnet {{ rep.usage.sonnet or 0 }} · Opus {{ rep.usage.opus or 0 }}{% if rep.opus_reason %} (Opus: {{ rep.opus_reason }}){% endif %}</p>
+  {% if rep.next %}<h4>Plan for the next run</h4><ul>{% for n in rep.next %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+</div>
+{% endif %}
+{% else %}<p class="muted">The first report appears after tonight's run and is emailed to you.</p>{% endif %}
+</section>
+{% endblock %}
