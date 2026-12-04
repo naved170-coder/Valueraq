@@ -3475,6 +3475,74 @@
      "images": "1 featured image + 1 or 2 charts"
     }
    ]
+  },
+  {
+   "day": 88,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-buy-a-dropshipping-business",
+     "title": "How to Buy a Dropshipping Business",
+     "primary_keyword": "drop ship business for sale",
+     "secondary_keywords": [],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/ecommerce-valuation/",
+     "brief": "Supplier, margin, ad-spend and refund checks, what transfers, a worked price example; link to /glossary/dropshipping/ and /guides/how-to-buy-an-ecommerce-business/ without repeating it.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-04 keyword list, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 89,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-sell-a-marketplace-website",
+     "title": "How to Sell a Marketplace Website",
+     "primary_keyword": "marketplace website for sale",
+     "secondary_keywords": [
+      "marketplace business for sale"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/",
+     "brief": "What buyers check in a two-sided site (supply, demand, take rate, repeat use), what to prepare and transfer. Distinct from /guides/how-to-choose-a-business-marketplace/.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-04 keyword list, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 90,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "online-businesses-for-sale-under-5000",
+     "title": "Online Businesses for Sale Under $5,000: What to Expect",
+     "primary_keyword": "online businesses for sale under $5 000",
+     "secondary_keywords": [],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "What a small budget can realistically buy, checks, extra costs, worked example using VALUERAQ's default ranges; no promises of returns.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-04 keyword list, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
   }
  ],
  "parked": [

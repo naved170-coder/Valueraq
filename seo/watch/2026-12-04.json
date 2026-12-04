@@ -1,7 +1,29 @@
 {
- "status": "ok",
- "summary": "Morning self-check started.",
- "checks": [],
- "fixed": [],
- "needs_owner": []
+ "status": "needs_owner",
+ "summary": "The site checks passed and three topics were added to the calendar, but saved research is nearly used up.",
+ "checks": [
+  "Last night's run (2026-12-03): done, 1 article, 0 improvements (no improvement research left)",
+  "Queue: today's 6 am Pakistan article is written; the 12 pm and 6 pm slots are empty because no researched reference pages are left, so no catch-up run was done",
+  "Tests: 135 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 290 URLs, 0 critical, 0 warnings",
+  "Deploy: newest deploy live; no error-level log lines since 3 Dec 03:00 UTC",
+  "Pages live check: snapshot not read, skipped",
+  "Task data: last night's article, images and release time match the repository",
+  "Article written last night: yes (how much is my YouTube channel worth)",
+  "Calendar supply: 9 days had unwritten pages before today's addition, 12 after",
+  "Pages held for approval (held files in the repository): 5",
+  "Competitor research supply: 7 unwritten topics have saved research (5 of them held), about 3 days by the two-per-day count",
+  "Improvement research left: none, so the 5 morning page improvements were not done",
+  "Rankings snapshot read (logged 3 Dec, Google figures to 2 Dec)",
+  "Ranking review: not due today (Friday)"
+ ],
+ "fixed": [
+  "Calendar had fewer than 10 unwritten days: added 3 buyer and seller topics (buying a dropshipping business, selling a marketplace website, online businesses for sale under $5,000), all waiting for research"
+ ],
+ "needs_owner": [
+  "Competitor research runs out in about 3 days (around 7 December): ask Claude to collect the next pages, including the 3 topics added today and some glossary and question pages. Only 2 of the researched topics can go live without your approval.",
+  "Improvement research has run out: ask Claude to collect research for pages ranking 4-30.",
+  "5 of the 7 researched topics will stay hidden after writing until you press Approve in Admin, Approvals."
+ ]
 }
