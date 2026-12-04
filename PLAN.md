@@ -1,0 +1,117 @@
+# VALUERAQ master plan
+
+**Read this file first.** Every Claude chat, scheduled run and agent working on VALUERAQ reads this file before
+starting, and updates it before finishing. It is the single source of truth for rules, targets, the TODO list and
+the WORKDONE list. If anything here conflicts with an older chat, this file wins. Only Naveed changes the rules.
+
+Owner: Naveed Anjum (not technical; reads on his phone). Business: Advent Business Consultax LLC (US).
+Site: https://www.valueraq.com, Flask/Python on Render, auto-deploys from `main`.
+Last updated: 2026-12-04
+
+---
+
+## 1. Goal
+
+Make money from VALUERAQ: valuation tools bring visitors, the marketplace turns them into sellers and buyers,
+revenue comes from Pro, Featured listings and sale commissions.
+
+## 2. Standing rules (never break these)
+
+1. **Approval first.** Never change the site before Naveed approves. Say what will change and wait for "yes".
+2. **TODO and WORKDONE.** Every new request goes into the TODO list (section 7) with a date. When done, move it to
+   WORKDONE (section 8) with the date. When Naveed asks for pending work, show both lists.
+3. **Keep costs low.** No paid services that need human work. Cheapest model that does the job well
+   (see section 5). No paid ads.
+4. **No reminders needed.** Planned work runs automatically. A run that cannot finish must still leave a report
+   (see `seo/RUNBOOK.md`). Silence is never acceptable.
+5. **SEO quality.** Before writing any new content, compare the top 5 Google results for its keyword, then write
+   something more valuable. Use the word "Free" in Google titles and descriptions where true.
+6. **Never edit without approval:** policy pages (`content/pages/`), prices, fees, commission, or `app/` code
+   from an automatic run.
+7. **Plain English** in everything shown to Naveed. Short, no jargon.
+
+## 3. Targets
+
+- Google click-through rate above **10%**.
+- Main markets: **USA, UK, Canada, Australia** (US English, US dollars).
+- Money chain to report every day: visitors → valuation tool uses → sign-ups → listings → paid plans and sales.
+
+## 4. The plan (agreed 2026-12-04)
+
+| Step | What | Status |
+|---|---|---|
+| 1 | This shared plan file | Done 2026-12-04 |
+| 2 | Conversion audit against Flippa, Acquire, Empire Flippers (home, pricing, listing pages, tool → sign-up path, trust, phone speed), then build approved fixes. Done in chat with Naveed, not by agents. | Next |
+| 3 | Listings bottleneck: get sellers listing. Key flow: valuation result → "List it free in one click" → follow-up email. Method to be decided by Naveed (he rejected the founding-seller/free-Pro plan on 2026-11-07). | Waiting for Naveed |
+| 4 | Agent team (section 6), built as an upgrade of the existing daily SEO run and morning self-check | After step 2 |
+| 5 | Daily money-chain report with weekly targets | With step 4 |
+
+Budget for steps 1 to 4: run inside Naveed's $20 Claude plan. Only if the weekly limit stops work more than once,
+he may move to the bigger Max plan for one month. Use Sonnet for building and fixing; Opus only for big decisions
+(pricing, strategy, audit findings).
+
+## 5. Model rules
+
+- **Haiku:** research, collecting pages, checks, data tidying, short copy.
+- **Sonnet:** building, fixing, writing articles, normal decisions.
+- **Opus:** only big decisions, and the reason is written in the report.
+
+## 6. Agent team (approved idea 2026-12-04, build after step 2)
+
+Runs as scheduled Claude tasks inside the $20 plan (once or twice a day), not on the API.
+Rehan runs each time and calls in the others only when there is work for them.
+
+| Agent | Role | Usual model |
+|---|---|---|
+| Rehan | CEO: plans the day, splits the budget, assigns work, checks results, daily report to Naveed | Sonnet |
+| Webster | Website: audit against competitors, find and fix issues (after approval) | Sonnet |
+| Ranker | SEO: everything search; takes over the daily SEO run | Haiku / Sonnet |
+| Pixel | Content and design: articles, images, social posts | Haiku / Sonnet |
+| Sage | Strategist: second opinion on Rehan's decisions | Sonnet |
+| Scout | Research only, cheapest | Haiku |
+
+- Priority now: **phase 1, website** (make visitors want to pay). Once the website is good:
+  **SEO first, website second, content third.** Rehan may suggest changes.
+- Agents consult each other but never undo each other's work.
+- Anything that changes the live site or spends money goes to Admin → Agents → Approvals.
+- Admin → Agents dashboard: mockup approved for review on 2026-12-04 (sample data). Under option 2 it shows
+  usage and run times instead of dollars.
+
+## 7. TODO list (open items)
+
+Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is already done or no longer wanted.
+
+- 2026-12-04 — Step 2: conversion audit and fixes.
+- 2026-12-04 — Step 3: decide how to get the first listings.
+- 2026-12-04 — Step 4: build the agent team and Admin → Agents dashboard (after mockup approval).
+- 2026-11-23 — Raise daily improvements of existing pages from competitor research to 15 a day.
+- 2026-11-07 — Some free offer for the first 2 to 3 months to gather data (the proposed plan was rejected; new idea needed).
+- 2026-11-04 — DataForSEO (live Google positions, about $3 to $6 a month after a $50 deposit): not decided.
+- 2026-10-07 — Confirm the Search Console service account was added as a Full user and "Fetch now" shows Connected.
+- 2026-10-06 — Keyword view (keywords in bold, search volume on hover): admin area or public pages? Not decided.
+- 2026-10-06 — Blog index at /blog/: check whether it is live; approve if not.
+- 2026-10-04 — Payments: allow any payment method, not only Stripe (asked about Payoneer Checkout).
+- 2026-10-04 — Planned fees, not live: 3% seller + 1.5% buyer commission, $500 minimum; Escrow.com fee + 1%.
+- 2026-10-04 — Stop buyers and sellers dealing directly to skip the fee (messages must hide contact details).
+- 2026-10-02 — Phase 2 §9 new revenue streams: waiting on payment provider.
+- 2026-10-02 — Comparable sales database and market index: on hold until there is sales data.
+- 2026-10-02 — PostgreSQL move: left for now.
+
+## 8. WORKDONE list
+
+Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
+
+- 2026-10-01 to 10-02 — Sign-up/login fixes, pricing page, six valuation tools improved, Settings tab, Resend email,
+  Cloudflare R2 daily backups, watchlists, messaging, seller analytics, verification badges, Phase 2 sections.
+- 2026-10-04 — Social links, Google Analytics with cookie notice, contact details, refund and six policy pages,
+  core guides, yearly price changes, LLC named as owner, slogan.
+- 2026-10-05 to 10-20 — SEO automation: daily run, approvals, reports, content calendar, Task data,
+  morning self-check, Search Console connection, Rankings.
+- 2026-11-04 to 11-23 — Title rewrites for click-through, top-5 comparison rule, targets set.
+- 2026-12-04 — PLAN.md created (this file).
+
+## 9. How to update this file
+
+- Add new requests to section 7 with today's date (Pakistan time).
+- When something is done, delete it from section 7 and add one line to section 8 with the date.
+- Change sections 2, 3 or 5 only when Naveed says so.
