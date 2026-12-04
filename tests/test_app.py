@@ -1669,6 +1669,30 @@ class ProFeatures(Base):
             self.assertEqual(len(rankings.cannibalisation(qp)), 1)
 
 
+class LaunchOffer(Base):
+    """Pro free for every signed-in account until PRO_FREE_UNTIL."""
+
+    def test_pro_free_for_signed_in_until_date(self):
+        self.app.config["PRO_FIRST_LOOK_HOURS"] = 72
+        self.app.config["PRO_FREE_UNTIL"] = "2099-03-01"
+        l = self.make_listing(title="Launch offer SaaS for dental clinics")
+        path = M.listing_path(l)
+        anon = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Create a free account to see it", anon)
+        self.assertIn("Pro is free for everyone until", self.client.get("/pricing/").get_data(as_text=True))
+        self.signup("offer@example.com")
+        self.assertIn("Launch offer SaaS for dental clinics", self.client.get(path).get_data(as_text=True))
+        self.assertIn("Pro free until", self.client.get("/account/").get_data(as_text=True))
+
+    def test_offer_ends(self):
+        self.app.config["PRO_FREE_UNTIL"] = "2020-03-01"
+        self.signup("late@example.com")
+        with self.app.test_request_context():
+            from app import auth
+            self.assertIsNone(auth.pro_free_until())
+        self.assertNotIn("Pro is free for everyone", self.client.get("/pricing/").get_data(as_text=True))
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -1804,7 +1828,8 @@ Body text for the test page. It links to the [methodology](/methodology/).
         self.assertIn("One article written.", idx)
         day = self.client.get("/admin/seo-reports/2031-04-30/").get_data(as_text=True)
         self.assertIn('href="/guides/zz-test-timed/"', day)
-        self.assertIn("test keyword one, test keyword two", day)
+        self.assertIn('<b class="kw" tabindex="0" title="Search volume not in our keyword files">test keyword one</b>, ', day)
+        self.assertIn(">test keyword two</b>", day)
         self.assertIn("Goes live 2 May 2031, 12:00 am", day)          # 19:00 UTC is midnight in Pakistan
         self.assertIn("Updated figures", day)
         csv_text = self.client.get("/admin/seo-reports/export.csv").get_data(as_text=True)
@@ -2434,6 +2459,30 @@ class ProFeatures(Base):
             self.assertEqual(rankings.cannibalisation(qp), [])
             qp["how much is my website worth\t/guides/website-worth-examples/"] = dict(clicks=0, impressions=20, position=30.0)
             self.assertEqual(len(rankings.cannibalisation(qp)), 1)
+
+
+class LaunchOffer(Base):
+    """Pro free for every signed-in account until PRO_FREE_UNTIL."""
+
+    def test_pro_free_for_signed_in_until_date(self):
+        self.app.config["PRO_FIRST_LOOK_HOURS"] = 72
+        self.app.config["PRO_FREE_UNTIL"] = "2099-03-01"
+        l = self.make_listing(title="Launch offer SaaS for dental clinics")
+        path = M.listing_path(l)
+        anon = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Create a free account to see it", anon)
+        self.assertIn("Pro is free for everyone until", self.client.get("/pricing/").get_data(as_text=True))
+        self.signup("offer@example.com")
+        self.assertIn("Launch offer SaaS for dental clinics", self.client.get(path).get_data(as_text=True))
+        self.assertIn("Pro free until", self.client.get("/account/").get_data(as_text=True))
+
+    def test_offer_ends(self):
+        self.app.config["PRO_FREE_UNTIL"] = "2020-03-01"
+        self.signup("late@example.com")
+        with self.app.test_request_context():
+            from app import auth
+            self.assertIsNone(auth.pro_free_until())
+        self.assertNotIn("Pro is free for everyone", self.client.get("/pricing/").get_data(as_text=True))
 
 
 if __name__ == "__main__":

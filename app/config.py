@@ -28,6 +28,8 @@ class Config:
     # Pro "first look": new listings are visible only to Pro (and trial) buyers for this many hours,
     # and only Pro saved-search alerts go out at once. 0 switches it off.
     PRO_FIRST_LOOK_HOURS = 72
+    # Launch offer: every signed-in account gets Pro free until this date (UTC, YYYY-MM-DD). Empty = off.
+    PRO_FREE_UNTIL = os.environ.get("PRO_FREE_UNTIL", "2027-03-01")
     BRAND_DESCRIPTION = (
         "VALUERAQ is a digital business intelligence platform and marketplace. "
         "It provides free valuation tools for websites, SaaS, AI businesses, apps, "
@@ -178,6 +180,7 @@ class TestConfig(Config):
     GSC_SERVICE_ACCOUNT_JSON = ""
     SEO_FEED_TOKEN = ""
     REQUIRE_EMAIL_VERIFICATION = False
+    PRO_FREE_UNTIL = ""        # launch offer off in tests unless a test switches it on
     PRO_FIRST_LOOK_HOURS = 0   # most tests publish and view at once; the ProFeatures tests switch it on
     TURNSTILE_SITE_KEY = ""
     TURNSTILE_SECRET = ""

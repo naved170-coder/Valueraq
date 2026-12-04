@@ -81,17 +81,14 @@ Rehan runs each time and calls in the others only when there is work for them.
 
 Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is already done or no longer wanted.
 
-- 2026-12-04 — Naveed: post the two community posts in marketing/community-posts.md (Indie Hackers, r/SaaS); then two posts a week (approved 2c).
 - 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
-- 2026-12-04 — Naveed: approve the 5 held SEO topics in Admin → Approvals.
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
-- 2026-12-04 — Sale fees: the site says "no commission" today (config SALE_FEE_*). If the planned 3% + 1.5% is switched on, change config and /fees/ together.
+- 2026-12-04 — Sale fees: Naveed decided to keep "no commission" for now (config SALE_FEE_*). If fees are switched on later, change config and /fees/ together.
+- 2026-12-04 — Agent team and Agents dashboard: mockup approved by Naveed 2026-12-04; build (step 4).
 - 2026-12-04 — Follow-up email to people who value a business but don't list: not built yet (needs their email; only for signed-in users).
 - 2026-12-04 — Step 4: build the agent team and Admin → Agents dashboard (after mockup approval).
 - 2026-11-23 — Raise daily improvements of existing pages from competitor research to 15 a day.
-- 2026-11-07 — Some free offer for the first 2 to 3 months to gather data (the proposed plan was rejected; new idea needed).
-- 2026-11-04 — DataForSEO (live Google positions, about $3 to $6 a month after a $50 deposit): not decided.
-- 2026-10-06 — Keyword view (keywords in bold, search volume on hover): admin area or public pages? Not decided.
+- 2026-12-04 — DataForSEO: Naveed said not now.
 - 2026-10-04 — Payments: allow any payment method, not only Stripe (asked about Payoneer Checkout).
 - 2026-10-04 — Planned fees, not live: 3% seller + 1.5% buyer commission, $500 minimum; Escrow.com fee + 1%.
 - 2026-10-04 — Stop buyers and sellers dealing directly to skip the fee (messages must hide contact details).
@@ -133,3 +130,11 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - Add new requests to section 7 with today's date (Pakistan time).
 - When something is done, delete it from section 7 and add one line to section 8 with the date.
 - Change sections 2, 3 or 5 only when Naveed says so.
+- 2026-12-04 — Naveed approved the held SEO topics in Admin → Approvals.
+- 2026-12-04 — Launch offer (approved): Pro free for every signed-in account until 1 March 2027 (config PRO_FREE_UNTIL);
+  banners on pricing, account, first-look page, deal check and marketplace; visitors without an account are asked to sign up.
+- 2026-12-04 — Community posts: Naveed can't post them; approved publishing as guides instead. Both guides
+  (affiliate-website-valuation, saas-valuation) already hold the same worked examples in fuller form, so nothing added
+  (no duplicate pages).
+- 2026-12-04 — Keyword view (approved, admin area): article keywords on Approvals and SEO reports are bold, one size
+  larger, with monthly searches on hover or tap.

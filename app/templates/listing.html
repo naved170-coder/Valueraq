@@ -30,7 +30,8 @@
           <p class="hint">Based only on revenue, profit and age as given by the seller. A full valuation with growth, traffic and risk can move the range. <a href="{{ tool.path }}">Run the full valuation</a>.</p>
           {% else %}
           <p>See whether this asking price is low, fair or high against {{ BRAND }}'s own valuation range for these figures.</p>
-          {% if user %}<form method="post" action="/account/trial/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="next" value="{{ request.path }}"><button class="btn small" type="submit">Try Pro free for {{ cfg.TRIAL_DAYS }} days</button></form>
+          {% if pro_free_until %}<a class="btn small" href="/signup/?next={{ request.path|urlencode }}">Create a free account: Pro is free until {{ pro_free_until|datetime_utc|replace(' 00:00','') }}</a>
+          {% elif user %}<form method="post" action="/account/trial/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="next" value="{{ request.path }}"><button class="btn small" type="submit">Try Pro free for {{ cfg.TRIAL_DAYS }} days</button></form>
           {% else %}<a class="btn small" href="/signup/?next={{ request.path|urlencode }}">Try Pro free for {{ cfg.TRIAL_DAYS }} days</a>{% endif %}
           {% endif %}
         </div>

@@ -522,3 +522,8 @@ form.inline{display:inline;margin:0}
 .first-look-facts { display: flex; gap: 2rem; margin-top: 1rem; }
 .first-look-facts div { display: grid; }
 .first-look-facts small { color: var(--muted); font-size: .8rem; }
+.promo-banner { margin: 1.2rem 0; padding: .9rem 1.1rem; border-radius: var(--r); background: var(--accent); color: #fff; }
+.promo-banner a { color: #fff; }
+.kw { font-weight: 700; font-size: 1.08em; color: var(--ink); cursor: help; }
+.kw-vol { display: none; }
+.kw:hover + .kw-vol, .kw:focus + .kw-vol { display: inline; margin-left: .3em; padding: 0 .35em; border-radius: 4px; background: var(--accent); color: #fff; font-size: .8em; }

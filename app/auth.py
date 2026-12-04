@@ -31,10 +31,26 @@ def _expire_trial(u):
         g.user = db.query("SELECT * FROM users WHERE id = ?", (u["id"],), one=True)
 
 
+def pro_free_until():
+    """End of the 'Pro free for everyone' launch offer as a UTC timestamp, or None when it is off or over."""
+    import datetime as _dt
+    from flask import current_app
+    day = (current_app.config.get("PRO_FREE_UNTIL") or "").strip()
+    if not day:
+        return None
+    try:
+        end = _dt.datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=_dt.timezone.utc).timestamp()
+    except ValueError:
+        return None
+    return end if end > db.now() else None
+
+
 def is_premium(u=None):
     u = u if u is not None else g.get("user")
     if not u:
         return False
+    if pro_free_until():
+        return True
     if u["plan"] == "pro" and u["subscription_status"] in ("active", "trialing", "past_due"):
         return True
     if u["plan"] == "trial" and (u["trial_ends_at"] or 0) > db.now():

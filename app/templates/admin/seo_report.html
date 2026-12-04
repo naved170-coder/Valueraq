@@ -1,4 +1,5 @@
 {% extends "admin/_layout.html" %}
+{% from "admin/_kw.html" import kw_list with context %}
 {% block admin %}
 <p><a href="/admin/seo-reports/">← All SEO reports</a></p>
 <h1>SEO report: {{ r.date|human_date }}</h1>
@@ -11,7 +12,7 @@
     <td>{% if i.path %}<a href="{{ i.path }}" target="_blank" rel="noopener">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}{% if i.type %}<br><span class="muted">{{ i.type }}</span>{% endif %}{% if i.duplicate %}<br><span class="muted">Duplicate check: {{ i.duplicate }}</span>{% endif %}{% if i.images %}<br><span class="muted">Images: {{ i.images }}</span>{% endif %}</td>
     <td>{{ {'new': 'New page', 'refresh': 'Updated', 'fix': 'Fixed'}.get(i.action or 'new', i.action) }}{% if i.note %}<br><span class="muted">{{ i.note }}</span>{% endif %}</td>
     <td>{{ i.words or '' }}</td><td>{{ i.score or '' }}</td>
-    <td>{{ i.keywords|join(', ') }}</td>
+    <td>{{ kw_list(i.keywords) }}</td>
     <td>{% if i.state == 'waiting' %}<a href="/admin/approvals/">{{ i.state_label }}</a>{% else %}{{ i.state_label }}{% endif %}</td>
   </tr>
   {% endfor %}

@@ -14,6 +14,21 @@ OVERRIDE_FIELDS = ["meta_title", "meta_description", "h1", "canonical_url", "rob
                    "og_description", "og_image", "schema_extra"]
 
 
+def kw_volume(keyword):
+    """Monthly Google searches for a keyword: Keyword Planner file first, then the imported keyword table."""
+    k = (keyword or "").strip().lower()
+    v = rankings.search_volumes().get(k)
+    if v:
+        return v
+    row = db.query("SELECT search_volume FROM keywords WHERE lower(keyword)=? AND search_volume IS NOT NULL", (k,), one=True)
+    return "{:,}".format(row["search_volume"]) if row else ""
+
+
+@bp.context_processor
+def _kw_tools():
+    return dict(kw_volume=kw_volume)
+
+
 @bp.context_processor
 def _seo_banner():
     """Every admin page shows a banner when a daily SEO run was missed, and a count of pages awaiting approval."""

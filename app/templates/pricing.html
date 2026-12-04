@@ -57,6 +57,9 @@
   </div>
 </div>
 
+{% if pro_free_until %}
+<div class="promo-banner"><b>Launch offer: Pro is free for everyone until {{ pro_free_until|datetime_utc|replace(' 00:00','') }}.</b> {% if user %}It's already switched on for your account.{% else %}Just <a href="/signup/">create a free account</a>, no card needed.{% endif %}</div>
+{% endif %}
 {{ fee_compare() }}
 <section class="section" id="compare" aria-labelledby="compare-h">
   <h2 id="compare-h">Compare all features</h2>

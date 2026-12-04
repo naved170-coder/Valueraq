@@ -10,10 +10,12 @@
       <div><small>Profit / mo</small><b>{{ l.monthly_profit|money(l.currency, true) }}</b></div>
     </div>
     <div class="row mt">
-      {% if user %}<form method="post" action="/account/trial/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="next" value="{{ request.path }}"><button class="btn" type="submit">Start the {{ cfg.TRIAL_DAYS }}-day free trial</button></form>
+      {% if pro_free_until and not user %}<a class="btn" href="/signup/?next={{ request.path|urlencode }}">Create a free account to see it</a>
+      {% elif user %}<form method="post" action="/account/trial/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="next" value="{{ request.path }}"><button class="btn" type="submit">Start the {{ cfg.TRIAL_DAYS }}-day free trial</button></form>
       {% else %}<a class="btn" href="/signup/?next={{ request.path|urlencode }}">Start the {{ cfg.TRIAL_DAYS }}-day free trial</a>{% endif %}
       <a class="btn ghost" href="{{ c.path }}">Browse open listings</a>
     </div>
+    {% if pro_free_until %}<p class="mt"><b>Pro is free for everyone until {{ pro_free_until|datetime_utc|replace(' 00:00','') }}.</b> No card needed.</p>{% endif %}
     <p class="muted small mt">Pro also sends saved-search alerts the moment a matching business is listed, and shows whether each asking price is fair against our valuation range. <a href="/pricing/">See Pro</a>.</p>
   </header>
 </div>

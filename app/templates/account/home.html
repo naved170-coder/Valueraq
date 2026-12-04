@@ -4,7 +4,7 @@
 <div class="wrap">
   {% include "account/_nav.html" %}
   <header class="page-head"><h1>Hello{% if user.name %}, {{ user.name }}{% endif %}</h1>
-    <p class="meta-line"><span>Plan: <b>{{ {'free':'Free','trial':'Pro trial','pro':'Pro'}[user.plan] }}</b>{% if trial_days is not none %} · {{ trial_days }} day{{ '' if trial_days == 1 else 's' }} left{% endif %}</span></p>
+    <p class="meta-line"><span>Plan: <b>{{ {'free':'Free','trial':'Pro trial','pro':'Pro'}[user.plan] }}</b>{% if trial_days is not none %} · {{ trial_days }} day{{ '' if trial_days == 1 else 's' }} left{% endif %}{% if pro_free_until and user.plan != 'pro' %} · <b>Pro free until {{ pro_free_until|datetime_utc|replace(' 00:00','') }}</b> (launch offer){% endif %}</span></p>
   </header>
   {% if steps_done < steps|length %}
   <section class="panel start" aria-labelledby="start-h">
@@ -14,7 +14,7 @@
     </ul>
   </section>
   {% endif %}
-  {% if user.plan == 'free' and not user.trial_used %}
+  {% if user.plan == 'free' and not user.trial_used and not pro_free_until %}
   <div class="panel"><h2>Try Pro free for {{ cfg.TRIAL_DAYS }} days</h2><p class="muted">See new listings {{ cfg.PRO_FIRST_LOOK_HOURS }} hours early, get instant alerts and a deal check on every listing. No card needed.</p>
     <form method="post" action="/account/trial/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button class="btn" type="submit">Start free trial</button></form></div>
   {% endif %}

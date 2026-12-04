@@ -1,0 +1,2 @@
+{# Article keywords: bold and one size larger, monthly searches on hover (requested 2026-10-06). #}
+{% macro kw_list(kws) %}{% for k in kws or [] %}{% set v = kw_volume(k) %}<b class="kw" tabindex="0" title="{{ 'Monthly searches (US): ' ~ v if v else 'Search volume not in our keyword files' }}">{{ k }}</b>{% if v %}<span class="kw-vol">{{ v }}</span>{% endif %}{{ ', ' if not loop.last }}{% endfor %}{% endmacro %}

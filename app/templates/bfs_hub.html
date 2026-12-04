@@ -15,7 +15,7 @@
   </div>
   {% endif %}
   {% if first_look %}
-  <div class="first-look-note"><b>{{ first_look }} new listing{{ '' if first_look == 1 else 's' }} in Pro first look.</b> Pro members see new businesses {{ cfg.PRO_FIRST_LOOK_HOURS }} hours before everyone else. <a href="/pricing/">Try Pro free</a></div>
+  <div class="first-look-note"><b>{{ first_look }} new listing{{ '' if first_look == 1 else 's' }} in Pro first look.</b> Pro members see new businesses {{ cfg.PRO_FIRST_LOOK_HOURS }} hours before everyone else. {% if pro_free_until %}<a href="/signup/">Create a free account: Pro is free until {{ pro_free_until|datetime_utc|replace(' 00:00','') }}</a>{% else %}<a href="/pricing/">Try Pro free</a>{% endif %}</div>
   {% endif %}
   <h2 id="categories" class="section-title{% if not counts %} mt{% endif %}">Browse by type</h2>
   <div class="grid">

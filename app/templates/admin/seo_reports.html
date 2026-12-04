@@ -1,4 +1,5 @@
 {% extends "admin/_layout.html" %}
+{% from "admin/_kw.html" import kw_list with context %}
 {% block admin %}
 <div class="row"><h1>SEO reports</h1><a class="btn quiet" href="/admin/seo-reports/calendar/">Content calendar</a><a class="btn quiet" href="/admin/seo-reports/export.csv">Download all as a spreadsheet (CSV)</a></div>
 <p class="lede">One entry for each day the SEO run worked. Tap a date to see what was written or fixed, with a link to each page and the keywords it targets.</p>
@@ -48,7 +49,7 @@
   <thead><tr><th>Goes live</th><th>Page</th><th>Type</th><th>Keywords</th></tr></thead>
   <tbody>
   {% for d in upcoming %}
-  <tr><td>{{ local_time(d.publish_ts) }}</td><td><a href="{{ d.path }}" target="_blank" rel="noopener">{{ d.title }}</a>{% if d.held %} <span class="tag">needs approval</span>{% endif %}</td><td>{{ 'Article' if d.kind == 'guides' else 'Reference page' }}</td><td>{{ (d.keywords or [])|join(', ') }}</td></tr>
+  <tr><td>{{ local_time(d.publish_ts) }}</td><td><a href="{{ d.path }}" target="_blank" rel="noopener">{{ d.title }}</a>{% if d.held %} <span class="tag">needs approval</span>{% endif %}</td><td>{{ 'Article' if d.kind == 'guides' else 'Reference page' }}</td><td>{{ kw_list(d.keywords) }}</td></tr>
   {% endfor %}
   </tbody>
 </table></div>
