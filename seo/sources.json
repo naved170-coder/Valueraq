@@ -274,6 +274,84 @@
    "facts": [
     "The repetitious content policy was renamed inauthentic content."
    ]
+  },
+  {
+   "id": "cra-selling",
+   "title": "Canada Revenue Agency, Selling a business",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/changes-your-business/selling-a-business.html",
+   "verified": "2026-12-04",
+   "quotes": [
+    "This election cannot be made if you sell only one or more assets of your business",
+    "If the business you are selling has employees, you must close your payroll account."
+   ],
+   "facts": [
+    "Joint GST/HST election on sale of a business; buyer needs at least 90% of the property needed to carry it on.",
+    "Recapture or terminal loss of CCA may arise; Class 14.1 replaced eligible capital property from 2017."
+   ]
+  },
+  {
+   "id": "cra-gst-14-4",
+   "title": "Canada Revenue Agency, GST/HST Memorandum 14-4",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/14-4/sale-a-business-part-a-business.html",
+   "verified": "2026-12-04",
+   "quotes": [],
+   "facts": [
+    "If the supplier is a registrant the recipient must be too; election does not cover services rendered by supplier or property by lease or licence."
+   ]
+  },
+  {
+   "id": "cra-gst44",
+   "title": "Canada Revenue Agency, Form GST44",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/gst44.html",
+   "verified": "2026-12-04",
+   "quotes": [
+    "Use this form to elect to not have GST/HST apply to the sale of a business or part of a business."
+   ],
+   "facts": []
+  },
+  {
+   "id": "cra-25400",
+   "title": "Canada Revenue Agency, Line 25400 capital gains deduction",
+   "url": "https://www.canada.ca/line-25400",
+   "verified": "2026-12-04",
+   "quotes": [],
+   "facts": [
+    "LCGE $1,250,000 for 2025 (shown as under proposed changes), for QSBC shares and qualified farm or fishing property."
+   ]
+  },
+  {
+   "id": "cra-restrictive",
+   "title": "Canada Revenue Agency, Restrictive covenant",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/changes-your-business/selling-a-business/restrictive-covenant.html",
+   "verified": "2026-12-04",
+   "quotes": [
+    "Any amount received or receivable for a restrictive covenant will be treated as ordinary income for income tax purposes."
+   ],
+   "facts": [
+    "Exceptions exist; page marked as under review."
+   ]
+  },
+  {
+   "id": "pm-capgains",
+   "title": "Prime Minister of Canada, cancellation of capital gains tax increase",
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2025/03/21/prime-minister-mark-carney-cancels-proposed-capital-gains-tax-increase",
+   "verified": "2026-12-04",
+   "quotes": [
+    "cancel the proposed hike in the capital gains inclusion rate"
+   ],
+   "facts": [
+    "Maintains LCGE increase to $1,250,000."
+   ]
+  },
+  {
+   "id": "pipeda-7-2",
+   "title": "Justice Laws, PIPEDA section 7.2",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/section-7.2.html",
+   "verified": "2026-12-04",
+   "quotes": [],
+   "facts": [
+    "Conditions for sharing personal information in business transactions; not for deals mainly about acquiring personal information."
+   ]
   }
  ]
 }

@@ -1,0 +1,20 @@
+{
+ "summary": "Wrote 1 article (selling an online business in Canada), held for your approval in Admin, Approvals. No researched reference pages and no unused improvement research are left, so 0 existing pages were improved.",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  {"path": "/guides/selling-an-online-business-in-canada/", "action": "new", "type": "Article", "score": 8.8,
+   "duplicate": "pass (closest: /guides/selling-an-online-business-from-the-uk/, /guides/how-to-sell-a-website/)",
+   "images": "1 featured, 2 charts", "serp": "used",
+   "keywords": ["sell online business canada", "selling a business in canada tax", "sell my website canada"],
+   "note": "HELD: states Canadian tax and privacy rules from government pages. Release 5 Dec 6 am Pakistan (2026-12-05T01:00Z) once approved."}
+ ],
+ "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "report", "improve"],
+ "checks": ["Tests: 145 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken", "External links: Canadian government and law pages opened tonight; the SBA link was taken from sources.json"],
+ "notes": [
+  "Please approve (or reject) the Canada article in Admin, Approvals. An accountant's read is worthwhile: the CRA page gives the $1,250,000 exemption limit as a proposed change for 2025, and its restrictive covenant page says it is under review.",
+  "Improvement research running out: no unused files are left (only deferred general finance terms), so 0 pages were improved. Please run a research session, pages Google shows at positions 4-30 first.",
+  "No researched reference pages are left, so only the article was written.",
+  "Web search worked tonight; 7 official sources were added to seo/sources.json."
+ ],
+ "improved": 0
+}
