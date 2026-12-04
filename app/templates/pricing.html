@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "partials/macros.html" import related as related_block %}
 {% from "partials/pricing.html" import period_switch, prices, save_pct %}
+{% from "partials/selling.html" import fee_compare with context %}
 {% set pm = cfg.PLANS.pro_monthly.price_usd %}{% set py = cfg.PLANS.pro_yearly.price_usd %}
 {% set fm = cfg.FEATURED_PLANS.featured_monthly.price_usd %}{% set fy = cfg.FEATURED_PLANS.featured_yearly.price_usd %}
 {% block main %}
@@ -53,6 +54,7 @@
   </div>
 </div>
 
+{{ fee_compare() }}
 <section class="section" id="compare" aria-labelledby="compare-h">
   <h2 id="compare-h">Compare all features</h2>
   <p class="muted">Featured listing is an add-on for a listing, so you can use it with either Free or Pro.</p>

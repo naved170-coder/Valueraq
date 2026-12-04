@@ -1,5 +1,6 @@
 """Marketplace: category landing pages, pagination, facets, listings, selling and inquiries."""
 import datetime
+import json
 import math
 
 from flask import Blueprint, abort, current_app, flash, g, redirect, render_template, request, url_for
@@ -361,8 +362,11 @@ def sell():
                     description="List a website, SaaS, AI business, app, newsletter or ecommerce store for sale on VALUERAQ.",
                     robots="noindex, follow", template="form")
     if not g.get("user"):
-        return render_page("sell_intro.html", meta)
+        return render_page("sell_intro.html", meta, nxt=request.full_path.rstrip("?"))
     data, errors = {}, {}
+    prefilled = False
+    if request.method == "GET" and request.args.get("from") == "valuation":
+        data, prefilled = _prefill_from_valuation(), True
     if request.method == "POST":
         if auth.honeypot_tripped() or auth.rate_limited("listing", 10, 86400):
             abort(429)
@@ -410,8 +414,29 @@ def sell():
             if l["quality_flags"]:
                 flash("Fix the items flagged on your listing to help it pass review and appear in search engines.", "ok")
             return redirect(url_for("account.listings"))
-    return render_page("sell.html", meta, data=data, errors=errors, cats=catalog.CATEGORIES,
+    return render_page("sell.html", meta, data=data, errors=errors, prefilled=prefilled, cats=catalog.CATEGORIES,
                        models=catalog.BUSINESS_MODELS, editing=None, **form_context(data))
+
+
+def _prefill_from_valuation():
+    """Figures carried over from a valuation result (see public.listing_prefill_url). Only safe numbers."""
+    data = {}
+    cat = request.args.get("category")
+    if cat in catalog.CATS_BY_SLUG:
+        data["category"] = cat
+    for f in ("asking_price", "monthly_revenue", "monthly_profit", "age_years"):
+        v = request.args.get(f, "")
+        try:
+            num = float(v)
+        except ValueError:
+            continue
+        if num < 0 and f != "monthly_profit":
+            continue
+        data[f] = round(num, 1) if f == "age_years" else int(num)
+    rev, prof = data.get("monthly_revenue"), data.get("monthly_profit")
+    if rev is not None and prof is not None and 0 <= prof <= rev:
+        data["expenses"] = json.dumps({"other": rev - prof})   # the form works profit out as revenue minus costs
+    return data
 
 
 def form_context(data):

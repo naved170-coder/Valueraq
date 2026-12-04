@@ -4,6 +4,7 @@
   <p class="eyebrow">Sell</p>
   <h1>List your business</h1>
   <p class="lede">Listing is free. Our team reviews every listing before it goes live and may ask for evidence of the figures.</p>
+  {% if prefilled %}<p class="alert">We've filled in the figures from your valuation, with the asking price set to its midpoint. Check them, then add a title and description.</p>{% endif %}
 </div>
 <div class="wrap narrow-wide">{% include "partials/listing_form.html" %}</div>
 {% endblock %}

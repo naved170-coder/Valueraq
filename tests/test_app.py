@@ -1538,6 +1538,52 @@ class PreLaunchAcceptance(Base):
             self.assertEqual(db.query("SELECT COUNT(*) n FROM events WHERE name='organic_landing'", one=True)["n"], 1)
 
 
+class ConversionAudit(Base):
+    """December 2026 conversion audit: list-it-free from results, fee comparison, trust strip, richer cards."""
+
+    def test_result_offers_listing_with_figures_carried_through_signup(self):
+        r = self.client.post("/tools/result/saas/", data={k: str(v) for k, v in V.EXAMPLES["saas"].items()},
+                             headers={"Accept": "application/json"})
+        html = r.get_json()["html"]
+        self.assertIn("List this business free", html)
+        m = re.search(r'href="(/sell/\?from=valuation[^"]+)"', html)
+        self.assertTrue(m)
+        url = m.group(1).replace("&amp;", "&")
+        self.assertIn("category=saas", url)
+        self.assertIn("monthly_profit=9000", url)
+        anon = self.client.get(url).get_data(as_text=True)
+        self.assertIn("/signup/?next=/sell/%3Ffrom%3Dvaluation", anon)
+        self.signup()
+        form = self.client.get(url).get_data(as_text=True)
+        self.assertIn("filled in the figures from your valuation", form)
+        self.assertIn('value="20000"', form)   # revenue
+        self.assertIn('value="11000"', form)   # costs, so the form shows $9,000 profit
+        self.assertIn('value="964000"', form)  # asking price = valuation midpoint
+
+    def test_prefill_ignores_bad_values(self):
+        self.signup()
+        page = self.client.get("/sell/?from=valuation&category=nope&monthly_revenue=abc&asking_price=-5")
+        self.assertEqual(page.status_code, 200)
+        self.assertNotIn('value="-5"', page.get_data(as_text=True))
+
+    def test_fee_comparison_and_trust_strip(self):
+        pricing = self.client.get("/pricing/").get_data(as_text=True)
+        self.assertIn("What a seller keeps from a $100,000 sale", pricing)
+        self.assertIn("$85,000", pricing)
+        self.assertIn("$89,971", pricing)
+        home = self.client.get("/").get_data(as_text=True)
+        self.assertIn("Get a free valuation", home)
+        self.assertIn("List your business free", home)
+        self.assertIn("trust-strip", home)
+        self.assertNotIn("valuations run", home)  # hidden until the count is large enough
+
+    def test_listing_card_shows_revenue_and_multiple(self):
+        self.make_listing(asking_price=162000, monthly_revenue=6200, monthly_profit=4500)
+        page = self.client.get("/marketplace/").get_data(as_text=True)
+        self.assertIn("Revenue / mo", page)
+        self.assertIn("3.0×", page)
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -2172,6 +2218,52 @@ class StaticAssets(Base):
         for p in ("/static/css/site.css", "/static/js/v.js", "/static/js/calc.js", "/static/brand/favicon.svg",
                   "/static/brand/valueraq-logo.png", "/static/og/valueraq-default.png"):
             self.assertEqual(self.client.get(p).status_code, 200, p)
+
+
+class ConversionAudit(Base):
+    """December 2026 conversion audit: list-it-free from results, fee comparison, trust strip, richer cards."""
+
+    def test_result_offers_listing_with_figures_carried_through_signup(self):
+        r = self.client.post("/tools/result/saas/", data={k: str(v) for k, v in V.EXAMPLES["saas"].items()},
+                             headers={"Accept": "application/json"})
+        html = r.get_json()["html"]
+        self.assertIn("List this business free", html)
+        m = re.search(r'href="(/sell/\?from=valuation[^"]+)"', html)
+        self.assertTrue(m)
+        url = m.group(1).replace("&amp;", "&")
+        self.assertIn("category=saas", url)
+        self.assertIn("monthly_profit=9000", url)
+        anon = self.client.get(url).get_data(as_text=True)
+        self.assertIn("/signup/?next=/sell/%3Ffrom%3Dvaluation", anon)
+        self.signup()
+        form = self.client.get(url).get_data(as_text=True)
+        self.assertIn("filled in the figures from your valuation", form)
+        self.assertIn('value="20000"', form)   # revenue
+        self.assertIn('value="11000"', form)   # costs, so the form shows $9,000 profit
+        self.assertIn('value="964000"', form)  # asking price = valuation midpoint
+
+    def test_prefill_ignores_bad_values(self):
+        self.signup()
+        page = self.client.get("/sell/?from=valuation&category=nope&monthly_revenue=abc&asking_price=-5")
+        self.assertEqual(page.status_code, 200)
+        self.assertNotIn('value="-5"', page.get_data(as_text=True))
+
+    def test_fee_comparison_and_trust_strip(self):
+        pricing = self.client.get("/pricing/").get_data(as_text=True)
+        self.assertIn("What a seller keeps from a $100,000 sale", pricing)
+        self.assertIn("$85,000", pricing)
+        self.assertIn("$89,971", pricing)
+        home = self.client.get("/").get_data(as_text=True)
+        self.assertIn("Get a free valuation", home)
+        self.assertIn("List your business free", home)
+        self.assertIn("trust-strip", home)
+        self.assertNotIn("valuations run", home)  # hidden until the count is large enough
+
+    def test_listing_card_shows_revenue_and_multiple(self):
+        self.make_listing(asking_price=162000, monthly_revenue=6200, monthly_profit=4500)
+        page = self.client.get("/marketplace/").get_data(as_text=True)
+        self.assertIn("Revenue / mo", page)
+        self.assertIn("3.0×", page)
 
 
 if __name__ == "__main__":

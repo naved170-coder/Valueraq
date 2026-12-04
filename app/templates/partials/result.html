@@ -55,8 +55,14 @@
 <p><b>Confidence: {{ r.confidence }}.</b> {% for c in r.confidence_reasons %}{{ c }} {% endfor %}</p>
 
 {% if not ex and not (report is defined and report) %}
+{% if list_url is defined and list_url %}
+<div class="sell-cta no-print">
+  <div><b>Thinking of selling?</b> List this business free. Your figures are already filled in, and {{ BRAND }} charges {% if cfg.SALE_FEE_SELLER_PCT %}only {{ cfg.SALE_FEE_SELLER_PCT }}% when it sells{% else %}no commission when it sells{% endif %}.</div>
+  <a class="btn" href="{{ list_url }}">List this business free</a>
+</div>
+{% endif %}
 <div class="row no-print">
-  <a class="btn" href="/account/reports/new/">Get the detailed report</a>
+  <a class="btn{% if list_url is defined and list_url %} quiet{% endif %}" href="/account/reports/new/">Get the detailed report</a>
   {% if t is defined and t %}<a class="btn quiet" href="{{ t.path }}#calc-h" data-new-valuation>Value another business</a>{% endif %}
   <span class="hint">Free account. Adds a sensitivity table, a due-diligence checklist and a saved, printable copy.</span>
 </div>

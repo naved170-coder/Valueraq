@@ -61,7 +61,9 @@
   {% if l.headline %}<p class="muted">{{ l.headline }}</p>{% endif %}
   <div class="facts">
     <div><small>{{ 'Was asking' if sold else 'Asking' }}</small><b>{{ l.asking_price|money(l.currency, true) }}</b></div>
+    <div><small>Revenue / mo</small><b>{{ l.monthly_revenue|money(l.currency, true) if l.monthly_revenue else '—' }}</b></div>
     <div><small>Profit / mo</small><b>{{ l.monthly_profit|money(l.currency, true) }}</b></div>
+    <div><small>Multiple</small><b>{% if l.asking_price and l.monthly_profit and l.monthly_profit > 0 %}{{ '%.1f'|format(l.asking_price / (l.monthly_profit * 12)) }}×{% else %}—{% endif %}</b></div>
     <div><small>Age</small><b>{{ l.age_years|num(1) if l.age_years else '—' }}{% if l.age_years %} yr{% endif %}</b></div>
   </div>
 </a>

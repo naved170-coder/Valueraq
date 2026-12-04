@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "partials/macros.html" import range_bar %}
+{% from "partials/selling.html" import trust_strip with context %}
 {% block main %}
 <section class="hero">
   <div class="wrap hero-grid">
@@ -7,7 +8,9 @@
       <p class="eyebrow">Digital business valuation · Marketplace</p>
       <h1>{{ meta.h1 }}</h1>
       <p class="slogan">{{ cfg.SLOGAN }}</p>
+      <div class="row hero-cta"><a class="btn big" href="/tools/">Get a free valuation</a><a class="btn big ghost" href="/sell/">List your business free</a></div>
       <p class="lede">{{ BRAND }} estimates the value of websites, SaaS, AI businesses, apps, newsletters and ecommerce stores from the figures you enter, using a methodology we publish in full. You can also browse and list digital businesses for sale.</p>
+      <p class="small muted">Or go straight to a tool for your type of business:</p>
       <nav class="type-picker" aria-label="Choose a business type">
         {% for t in nav_tools %}
         <a href="{{ t.path }}"><b>{{ t.name|replace(' Valuation Tool','')|replace(' Business','') }}</b><span>{{ t.short }}</span></a>
@@ -31,6 +34,7 @@
   </div>
 </section>
 
+<div class="wrap">{{ trust_strip(valuations) }}</div>
 <section class="section paths" aria-labelledby="paths-h">
   <div class="wrap">
     <h2 id="paths-h">What would you like to do?</h2>

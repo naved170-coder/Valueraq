@@ -1,0 +1,30 @@
+{# Fee comparison and trust strip, shared by the home, pricing and sell pages. #}
+
+{% macro fee_compare(sale=100000) %}
+{% set pct = cfg.SALE_FEE_SELLER_PCT %}{% set fee = [sale * pct / 100, cfg.SALE_FEE_MIN_USD if pct else 0]|max %}
+<section class="section fee-compare" id="fees-compared" aria-labelledby="fees-compared-h">
+  <h2 id="fees-compared-h">What a seller keeps from a {{ sale|money }} sale</h2>
+  <div class="table-wrap">
+  <table class="fee-table">
+    <thead><tr><th scope="col">Marketplace</th><th scope="col" class="r">Seller keeps</th><th scope="col">Fee when it sells</th><th scope="col">Listing fee</th></tr></thead>
+    <tbody>
+      <tr class="us"><th scope="row">{{ BRAND }}</th><td class="r num" data-l="Seller keeps"><b>{{ (sale - fee)|money }}</b></td><td data-l="Fee when it sells">{% if pct %}{{ pct }}%{% if cfg.SALE_FEE_MIN_USD %}, min. {{ cfg.SALE_FEE_MIN_USD|money }}{% endif %}{% else %}None{% endif %}</td><td data-l="Listing fee">Free</td></tr>
+      <tr><th scope="row">Flippa <span class="muted small">(self-service)</span></th><td class="r num" data-l="Seller keeps">{{ (sale - sale * 0.10 - 29)|money }}</td><td data-l="Fee when it sells">10%</td><td data-l="Listing fee">From $29, even if unsold</td></tr>
+      <tr><th scope="row">Empire Flippers</th><td class="r num" data-l="Seller keeps">{{ (sale - [sale * 0.15, 10000]|max)|money }}</td><td data-l="Fee when it sells">15%, min. $10,000</td><td data-l="Listing fee">None</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted small">Other marketplaces' fees as published on their own websites, checked 4 December 2026. {% if cfg.SALE_FEE_BUYER_PCT %}Buyers on {{ BRAND }} pay {{ cfg.SALE_FEE_BUYER_PCT }}% at completion. {% endif %}Escrow, legal and transfer costs are extra on every marketplace. <a href="/fees/">All {{ BRAND }} fees</a>.</p>
+</section>
+{% endmacro %}
+
+{% macro trust_strip(valuations=0) %}
+<ul class="trust-strip" aria-label="Why owners use {{ BRAND }}">
+  {% if valuations and valuations >= cfg.TRUST_MIN_VALUATIONS %}<li><b>{{ '{:,}'.format(valuations) }}</b> valuations run</li>{% endif %}
+  <li><b>{% if cfg.SALE_FEE_SELLER_PCT %}{{ cfg.SALE_FEE_SELLER_PCT }}%{% else %}No{% endif %} commission</b> when you sell</li>
+  <li><b>Every listing reviewed</b> before it goes live</li>
+  <li><b>Website ownership</b> checked</li>
+  <li><b>Published methodology</b>, every step shown</li>
+  <li><b>US company:</b> Advent Business Consultax LLC</li>
+</ul>
+{% endmacro %}

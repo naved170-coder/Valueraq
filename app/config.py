@@ -17,6 +17,14 @@ class Config:
     # --- Brand & entity -------------------------------------------------
     BRAND = os.environ.get("BRAND_NAME", "VALUERAQ")
     SLOGAN = "All valuation features, at much lower fees than the leading marketplaces."
+    # --- Sale fees: what VALUERAQ takes when a business sells (shown in the fee comparison) ---
+    # Today: no commission. The planned fees (3% seller, 1.5% buyer, $500 minimum) are not switched on;
+    # change these three numbers only when the owner decides, and update /fees/ at the same time.
+    SALE_FEE_SELLER_PCT = 0
+    SALE_FEE_BUYER_PCT = 0
+    SALE_FEE_MIN_USD = 0
+    # Show the "valuations run" count on the home page only once it is large enough to help.
+    TRUST_MIN_VALUATIONS = 250
     BRAND_DESCRIPTION = (
         "VALUERAQ is a digital business intelligence platform and marketplace. "
         "It provides free valuation tools for websites, SaaS, AI businesses, apps, "
@@ -153,7 +161,7 @@ class Config:
     # --- Performance ---------------------------------------------------------
     PUBLIC_CACHE_SECONDS = 300
     CDN_CACHE_SECONDS = 300        # short, so edits and deploys show within minutes
-    STATIC_VERSION = os.environ.get("STATIC_VERSION", "21")
+    STATIC_VERSION = os.environ.get("STATIC_VERSION", "22")
 
 
 class TestConfig(Config):

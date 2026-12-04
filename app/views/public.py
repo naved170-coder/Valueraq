@@ -21,6 +21,7 @@ def home():
     counts = {r["category"]: r["n"] for r in db.query(
         "SELECT category, COUNT(*) n FROM listings WHERE status='published' AND is_test=0 GROUP BY category")}
     guides = content.list_docs("guides")[:6]
+    valuations = db.query("SELECT COUNT(*) n FROM events WHERE name='valuation_generated'", one=True)["n"]
     meta = PageMeta(
         path="/",
         title="Digital Business Valuation & Marketplace",
@@ -31,7 +32,8 @@ def home():
         template="home",
     )
     meta.schema.append(schema.web_page("/", meta.title, meta.description))
-    return render_page("home.html", meta, example=example, ex_inputs=ex_inputs, counts=counts, guides=guides)
+    return render_page("home.html", meta, example=example, ex_inputs=ex_inputs, counts=counts, guides=guides,
+                       valuations=valuations)
 
 
 # ---------------------------------------------------------------- tools
@@ -104,6 +106,21 @@ def _example_tokens(html, r):
     return re.sub(r"\[\[ex:([a-z_]+)\]\]", sub, html)
 
 
+def listing_prefill_url(t, x, r):
+    """Link from a valuation result to the listing form with the figures already filled in."""
+    from urllib.parse import urlencode
+    rev = x.get("monthly_revenue") if x.get("monthly_revenue") is not None else x.get("mrr")
+    q = {"from": "valuation", "category": t["category"]}
+    for k, v in (("monthly_revenue", rev), ("monthly_profit", x.get("monthly_profit")),
+                 ("age_years", x.get("age_years"))):
+        if v is not None:
+            q[k] = ("%g" % v) if k == "age_years" else int(round(v))
+    mid = (r.get("value") or {}).get("mid")
+    if mid:
+        q["asking_price"] = int(round(mid, -2))
+    return "/sell/?" + urlencode(q)
+
+
 @bp.post("/tools/result/<key>/")
 def tool_result(key):
     """Calculation endpoint. JSON for the enhanced form; a noindex HTML page otherwise."""
@@ -125,7 +142,7 @@ def tool_result(key):
                                field_specs=[(k, V.F[k]) for k in V.TOOL_INPUTS[key]]), 422
     session["last_valuation"] = {"tool": key, "inputs": x}
     analytics.server_event("valuation_generated", {"tool": key, "confidence": r["confidence"]})
-    html = render_template("partials/result.html", r=r, t=t)
+    html = render_template("partials/result.html", r=r, t=t, list_url=listing_prefill_url(t, x, r))
     if wants_json:
         return jsonify(ok=True, html=html, value=r["value"])
     return render_template("result_page.html", t=t, r=r, html=html)
