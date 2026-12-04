@@ -318,7 +318,12 @@ def listing_action(lid):
             from .market_account import notify_saved_searches, notify_watchers
             notify_watchers(lid, old_status=before["status"])
             if action == "published" and not before["published_at"]:
-                notify_saved_searches(lid)  # only the first time a listing goes live
+                # only the first time a listing goes live; while Pro first look is on, Pro buyers hear first
+                if M.first_look_hours():
+                    notify_saved_searches(lid, audience="pro")
+                else:
+                    db.execute("UPDATE listings SET public_alert_at=? WHERE id=?", (db.now(), lid))
+                    notify_saved_searches(lid)
         if l and before and before["status"] != action and action in ("published", "rejected"):
             seller = db.query("SELECT email FROM users WHERE id=?", (l["seller_id"],), one=True)
             if seller:

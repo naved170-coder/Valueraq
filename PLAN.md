@@ -81,9 +81,9 @@ Rehan runs each time and calls in the others only when there is work for them.
 
 Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is already done or no longer wanted.
 
-- 2026-12-04 — Audit item 2 / Step 3: how to win the first listings. Options sent (a: valuation → list, built; b: "already on Flippa? add it here free"; c: founder-community posts; d: direct invites). Waiting for Naveed's pick.
-- 2026-12-04 — Audit item 5: what Pro adds. Options sent (early access 48h, instant alerts, Pro seller badge + free Featured week, valuation certificate PDF). Waiting for Naveed's pick.
-- 2026-12-04 — Audit item 9: Google brand recognition. Needs a Search Console screenshot (query contains "valueraq") and OK to create Product Hunt, Crunchbase, Indie Hackers profiles.
+- 2026-12-04 — Naveed: post the two community posts in marketing/community-posts.md (Indie Hackers, r/SaaS); then two posts a week (approved 2c).
+- 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
+- 2026-12-04 — Naveed: approve the 5 held SEO topics in Admin → Approvals.
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
 - 2026-12-04 — Sale fees: the site says "no commission" today (config SALE_FEE_*). If the planned 3% + 1.5% is switched on, change config and /fees/ together.
 - 2026-12-04 — Follow-up email to people who value a business but don't list: not built yet (needs their email; only for signed-in users).
@@ -91,7 +91,6 @@ Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is alr
 - 2026-11-23 — Raise daily improvements of existing pages from competitor research to 15 a day.
 - 2026-11-07 — Some free offer for the first 2 to 3 months to gather data (the proposed plan was rejected; new idea needed).
 - 2026-11-04 — DataForSEO (live Google positions, about $3 to $6 a month after a $50 deposit): not decided.
-- 2026-10-07 — Confirm the Search Console service account was added as a Full user and "Fetch now" shows Connected.
 - 2026-10-06 — Keyword view (keywords in bold, search volume on hover): admin area or public pages? Not decided.
 - 2026-10-04 — Payments: allow any payment method, not only Stripe (asked about Payoneer Checkout).
 - 2026-10-04 — Planned fees, not live: 3% seller + 1.5% buyer commission, $500 minimum; Escrow.com fee + 1%.
@@ -119,6 +118,15 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   trust strip on home and sell pages, valuations count shown only once it reaches 250 (#6); home hero buttons
   "Get a free valuation" and "List your business free", header now "Free valuation" and "Sell free" (#7);
   listing cards show revenue and profit multiple (#8). 4 new tests; 139 tests pass.
+- 2026-12-04 — Search Console confirmed connected (daily data in the logs); removed from TODO.
+- 2026-12-04 — Approved 2a/b/c, 5 and the competing-pages fix. Built: "Already listed on Flippa, Acquire or Empire
+  Flippers? Add it here free" on home, sell intro and sell form (2b); Pro gets 72-hour first look at new listings
+  (hidden from others, from search and the sitemap until then; config PRO_FIRST_LOOK_HOURS), instant saved-search
+  alerts (others get theirs when the listing opens), and a deal check on every listing comparing the asking price
+  with our valuation range (free users see a locked box); pricing, compare table, account page and /fees/ updated (5);
+  the website-worth "competition" was the old /calculators/website-worth-calculator/ address already merged on
+  2026-12-01, so the rankings check now counts a redirected page as the page it moved to (no more false alerts);
+  first two community posts written in marketing/community-posts.md (2c). 6 new tests; 145 tests pass.
 
 ## 9. How to update this file
 

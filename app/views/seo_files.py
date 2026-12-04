@@ -59,7 +59,8 @@ def entries(group):
                 out.append((abs_url(path), iso(r["updated_at"])))
     if group == "listings":
         rows = db.query("SELECT id, slug, category, updated_at FROM listings WHERE status='published' AND is_test=0 "
-                        "AND indexable=1 AND sitemap_included=1 ORDER BY published_at DESC LIMIT ?", (MAX_URLS,))
+                        "AND indexable=1 AND sitemap_included=1" + M.public_filter(viewer_has_pro=False)
+                        + " ORDER BY published_at DESC LIMIT ?", (MAX_URLS,))
         for r in rows:
             path = M.listing_path(r)
             if override_sitemap_state(path):

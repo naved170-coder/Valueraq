@@ -29,6 +29,22 @@ def _load_redirects(app):
     return _redirect_cache
 
 
+_first_look_check = {"at": 0.0}
+
+
+def _release_first_look_now_and_then(app):
+    """At most every 10 minutes per worker: send waiting saved-search alerts for listings whose Pro first look ended."""
+    t = time.time()
+    if app.config.get("TESTING") or t - _first_look_check["at"] < 600:
+        return
+    _first_look_check["at"] = t
+    try:
+        from .views.market_account import release_first_look
+        release_first_look()
+    except Exception as e:  # never let an alert problem break a page view
+        app.logger.error("first look release error: %s", e)
+
+
 def _file_redirects():
     """Permanent redirects kept in the repository, so a merged page's old address keeps working."""
     import json
@@ -109,6 +125,7 @@ def create_app(config_object=Config, **overrides):
             return None
         auth.load_user()
         auth.check_csrf()
+        _release_first_look_now_and_then(app)
         return None
 
     @app.after_request

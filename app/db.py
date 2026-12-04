@@ -570,8 +570,11 @@ MIGRATIONS = [
     ("listings", "info_reminded_at", "INTEGER"),
     # Accounts must confirm their email before listing or messaging; accounts that existed before count as confirmed.
     ("users", "email_verified_at", "INTEGER"),
+    # Pro first look (Dec 2026): when the saved-search alerts for buyers without Pro were sent.
+    ("listings", "public_alert_at", "INTEGER"),
 ]
-BACKFILL = {("users", "email_verified_at"): "UPDATE users SET email_verified_at=created_at"}
+BACKFILL = {("users", "email_verified_at"): "UPDATE users SET email_verified_at=created_at",
+            ("listings", "public_alert_at"): "UPDATE listings SET public_alert_at=published_at WHERE published_at IS NOT NULL"}
 
 
 def _migrate(db):

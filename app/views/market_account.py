@@ -190,15 +190,21 @@ def delete_search(sid):
     return redirect(url_for("market_account.watchlist"))
 
 
-def notify_saved_searches(listing_id):
-    """Email each buyer whose saved search matches a newly published listing (one email per buyer)."""
+def notify_saved_searches(listing_id, audience="all"):
+    """Email each buyer whose saved search matches a newly published listing (one email per buyer).
+
+    audience: "pro" at publish time while Pro first look is on, "free" when the listing opens to everyone,
+    "all" when first look is off."""
     from ..filters import money
     l = db.query("SELECT * FROM listings WHERE id=?", (listing_id,), one=True)
     if not l or l["status"] != "published" or l["is_test"]:
         return 0
     sent, seen = 0, set()
-    for s in db.query("SELECT s.*, u.email FROM saved_searches s JOIN users u ON u.id=s.user_id ORDER BY s.id"):
+    for s in db.query("SELECT s.*, u.email, u.plan, u.subscription_status, u.trial_ends_at, u.role "
+                      "FROM saved_searches s JOIN users u ON u.id=s.user_id ORDER BY s.id"):
         if s["user_id"] in seen or s["user_id"] == l["seller_id"] or not search_matches(s, l):
+            continue
+        if audience != "all" and auth.is_premium(s) != (audience == "pro"):
             continue
         seen.add(s["user_id"])
         price = f"Asking {money(l['asking_price'], l['currency'])}" if l["asking_price"] else "Price on request"
@@ -207,6 +213,23 @@ def notify_saved_searches(listing_id):
         mailer.search_alert(s["email"], search_label(s), l["title"], M.listing_path(l), price)
         sent += 1
     return sent
+
+
+def release_first_look():
+    """Send the saved-search alerts for buyers without Pro once a listing's first look has ended.
+    Safe to call often and from several workers: each listing is claimed with one UPDATE."""
+    if not M.first_look_hours():
+        return 0
+    n = 0
+    for l in db.query("SELECT id FROM listings WHERE status='published' AND is_test=0 AND public_alert_at IS NULL "
+                      "AND published_at IS NOT NULL AND published_at<=?", (int(M.first_look_cutoff()),)):
+        cur = db.get_db().execute("UPDATE listings SET public_alert_at=? WHERE id=? AND public_alert_at IS NULL",
+                                  (db.now(), l["id"]))
+        db.get_db().commit()
+        if cur.rowcount == 1:
+            notify_saved_searches(l["id"], audience="free")
+            n += 1
+    return n
 
 
 # ---------------------------------------------------------------- messages

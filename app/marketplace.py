@@ -252,3 +252,58 @@ def implied_multiples(l):
     if l["asking_price"] and l["monthly_revenue"]:
         out["revenue"] = round(l["asking_price"] / (l["monthly_revenue"] * 12), 2)
     return out
+
+
+# ---------------------------------------------------------------- Pro first look
+def first_look_hours():
+    from flask import current_app
+    return int(current_app.config.get("PRO_FIRST_LOOK_HOURS") or 0)
+
+
+def first_look_cutoff():
+    """Listings published after this moment are still in Pro first look."""
+    return db.now() - first_look_hours() * 3600
+
+
+def in_first_look(l):
+    return bool(first_look_hours() and l["status"] == "published" and l["published_at"]
+                and l["published_at"] > first_look_cutoff())
+
+
+def first_look_ends(l):
+    return (l["published_at"] or 0) + first_look_hours() * 3600
+
+
+def public_filter(col="published_at", viewer_has_pro=None):
+    """Extra SQL for listing queries: hides first-look listings from viewers without Pro."""
+    if not first_look_hours():
+        return ""
+    if viewer_has_pro is None:
+        from . import auth
+        viewer_has_pro = auth.is_premium()
+    if viewer_has_pro:
+        return ""
+    return f" AND ({col} IS NULL OR {col}<={int(first_look_cutoff())})"
+
+
+def deal_check(l, tool_key):
+    """Compare the asking price with VALUERAQ's own valuation range for the listing's figures."""
+    from . import valuation as V
+    if not l["asking_price"] or not l["monthly_profit"] or l["monthly_profit"] <= 0:
+        return None
+    rev_key = "mrr" if tool_key in ("saas", "ai") else "monthly_revenue"
+    raw = {rev_key: l["monthly_revenue"], "monthly_profit": l["monthly_profit"], "age_years": l["age_years"]}
+    try:
+        x = V.parse_inputs(tool_key, {k: str(v) for k, v in raw.items() if v is not None})
+        r = V.value_business(tool_key, x)
+    except Exception:
+        return None
+    v, price = r["value"], l["asking_price"]
+    if price < v["low"]:
+        verdict, tone = "Priced below our range", "good"
+    elif price > v["high"]:
+        verdict, tone = "Priced above our range", "warn"
+    else:
+        verdict, tone = "Within our range", "ok"
+    return dict(verdict=verdict, tone=tone, low=v["low"], mid=v["mid"], high=v["high"],
+                vs_mid=round((price - v["mid"]) / v["mid"] * 100) if v["mid"] else None, tool=tool_key)

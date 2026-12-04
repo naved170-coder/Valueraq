@@ -1584,6 +1584,91 @@ class ConversionAudit(Base):
         self.assertIn("3.0×", page)
 
 
+class ProFeatures(Base):
+    """Pro (Dec 2026): 72-hour first look, instant alerts for Pro, deal check; cannibalisation ignores merged pages."""
+
+    def setUp(self):
+        super().setUp()
+        self.app.config["PRO_FIRST_LOOK_HOURS"] = 72
+
+    def _buyer(self, email, pro):
+        with self.app.app_context():
+            from app import auth
+            uid = auth.create_user(email, "buyer-pass-123")
+            if pro:
+                db.execute("UPDATE users SET plan='trial', trial_ends_at=? WHERE id=?", (db.now() + 86400, uid))
+            db.execute("INSERT INTO saved_searches(user_id, category, created_at) VALUES (?,?,?)", (uid, "saas", db.now()))
+            return uid
+
+    def test_new_listing_hidden_from_free_and_shown_to_pro(self):
+        l = self.make_listing(title="Brand new scheduling SaaS for dentists")
+        path = M.listing_path(l)
+        page = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Pro members see it first", page)
+        self.assertNotIn("Brand new scheduling SaaS for dentists", self.client.get("/marketplace/").get_data(as_text=True))
+        self.assertIn("in Pro first look", self.client.get("/businesses-for-sale/").get_data(as_text=True))
+        with self.app.app_context():
+            self.assertNotIn(path, self.client.get("/sitemap-listings.xml").get_data(as_text=True))
+        self.signup("pro@example.com")
+        self.client.post("/account/trial/", data=dict(csrf=self.csrf()))
+        page = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Brand new scheduling SaaS for dentists", page)
+        self.assertIn("Pro first look.", page)
+
+    def test_listing_opens_to_everyone_after_first_look(self):
+        l = self.make_listing(title="Older scheduling SaaS for dentists")
+        with self.app.app_context():
+            db.execute("UPDATE listings SET published_at=? WHERE id=?", (db.now() - 73 * 3600, l["id"]))
+        self.assertIn("Older scheduling SaaS for dentists", self.client.get("/marketplace/").get_data(as_text=True))
+
+    def test_alerts_pro_first_free_after_release(self):
+        from unittest import mock
+        with self.app.app_context():
+            from app import auth
+            auth.create_user("seller@example.com", "seller-pass-123")   # the listing's seller is the first user
+        l = self.make_listing(title="Alert test SaaS for dental clinics")
+        self._buyer("pro-buyer@example.com", True)
+        self._buyer("free-buyer@example.com", False)
+        with self.app.app_context(), self.app.test_request_context(), mock.patch("app.mailer.search_alert") as sa:
+            from app.views.market_account import notify_saved_searches, release_first_look
+            notify_saved_searches(l["id"], audience="pro")
+            self.assertEqual([c.args[0] for c in sa.call_args_list], ["pro-buyer@example.com"])
+            sa.reset_mock()
+            self.assertEqual(release_first_look(), 0)   # still in first look
+            db.execute("UPDATE listings SET published_at=? WHERE id=?", (db.now() - 73 * 3600, l["id"]))
+            self.assertEqual(release_first_look(), 1)
+            self.assertEqual([c.args[0] for c in sa.call_args_list], ["free-buyer@example.com"])
+            self.assertEqual(release_first_look(), 0)   # sent once only
+
+    def test_deal_check_locked_for_free_and_shown_for_pro(self):
+        l = self.make_listing(title="Deal check SaaS for dental clinics")
+        with self.app.app_context():
+            db.execute("UPDATE listings SET published_at=? WHERE id=?", (db.now() - 80 * 3600, l["id"]))
+        path = M.listing_path(l)
+        free = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Deal check", free)
+        self.assertIn("Try Pro free", free)
+        self.assertNotIn("our range", free)
+        self.signup("dealpro@example.com")
+        self.client.post("/account/trial/", data=dict(csrf=self.csrf()))
+        pro = self.client.get(path).get_data(as_text=True)
+        self.assertRegex(pro, r"(Within|above|below) our range")
+
+    def test_pricing_lists_new_pro_features(self):
+        page = self.client.get("/pricing/").get_data(as_text=True)
+        self.assertIn("First look", page)
+        self.assertIn("Deal check", page)
+
+    def test_cannibalisation_ignores_merged_page(self):
+        from app import rankings
+        qp = {"how much is my website worth\t/tools/website-valuation/": dict(clicks=0, impressions=30, position=40.0),
+              "how much is my website worth\t/calculators/website-worth-calculator/": dict(clicks=0, impressions=25, position=50.0)}
+        with self.app.app_context():
+            self.assertEqual(rankings.cannibalisation(qp), [])
+            qp["how much is my website worth\t/guides/website-worth-examples/"] = dict(clicks=0, impressions=20, position=30.0)
+            self.assertEqual(len(rankings.cannibalisation(qp)), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -2264,6 +2349,91 @@ class ConversionAudit(Base):
         page = self.client.get("/marketplace/").get_data(as_text=True)
         self.assertIn("Revenue / mo", page)
         self.assertIn("3.0×", page)
+
+
+class ProFeatures(Base):
+    """Pro (Dec 2026): 72-hour first look, instant alerts for Pro, deal check; cannibalisation ignores merged pages."""
+
+    def setUp(self):
+        super().setUp()
+        self.app.config["PRO_FIRST_LOOK_HOURS"] = 72
+
+    def _buyer(self, email, pro):
+        with self.app.app_context():
+            from app import auth
+            uid = auth.create_user(email, "buyer-pass-123")
+            if pro:
+                db.execute("UPDATE users SET plan='trial', trial_ends_at=? WHERE id=?", (db.now() + 86400, uid))
+            db.execute("INSERT INTO saved_searches(user_id, category, created_at) VALUES (?,?,?)", (uid, "saas", db.now()))
+            return uid
+
+    def test_new_listing_hidden_from_free_and_shown_to_pro(self):
+        l = self.make_listing(title="Brand new scheduling SaaS for dentists")
+        path = M.listing_path(l)
+        page = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Pro members see it first", page)
+        self.assertNotIn("Brand new scheduling SaaS for dentists", self.client.get("/marketplace/").get_data(as_text=True))
+        self.assertIn("in Pro first look", self.client.get("/businesses-for-sale/").get_data(as_text=True))
+        with self.app.app_context():
+            self.assertNotIn(path, self.client.get("/sitemap-listings.xml").get_data(as_text=True))
+        self.signup("pro@example.com")
+        self.client.post("/account/trial/", data=dict(csrf=self.csrf()))
+        page = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Brand new scheduling SaaS for dentists", page)
+        self.assertIn("Pro first look.", page)
+
+    def test_listing_opens_to_everyone_after_first_look(self):
+        l = self.make_listing(title="Older scheduling SaaS for dentists")
+        with self.app.app_context():
+            db.execute("UPDATE listings SET published_at=? WHERE id=?", (db.now() - 73 * 3600, l["id"]))
+        self.assertIn("Older scheduling SaaS for dentists", self.client.get("/marketplace/").get_data(as_text=True))
+
+    def test_alerts_pro_first_free_after_release(self):
+        from unittest import mock
+        with self.app.app_context():
+            from app import auth
+            auth.create_user("seller@example.com", "seller-pass-123")   # the listing's seller is the first user
+        l = self.make_listing(title="Alert test SaaS for dental clinics")
+        self._buyer("pro-buyer@example.com", True)
+        self._buyer("free-buyer@example.com", False)
+        with self.app.app_context(), self.app.test_request_context(), mock.patch("app.mailer.search_alert") as sa:
+            from app.views.market_account import notify_saved_searches, release_first_look
+            notify_saved_searches(l["id"], audience="pro")
+            self.assertEqual([c.args[0] for c in sa.call_args_list], ["pro-buyer@example.com"])
+            sa.reset_mock()
+            self.assertEqual(release_first_look(), 0)   # still in first look
+            db.execute("UPDATE listings SET published_at=? WHERE id=?", (db.now() - 73 * 3600, l["id"]))
+            self.assertEqual(release_first_look(), 1)
+            self.assertEqual([c.args[0] for c in sa.call_args_list], ["free-buyer@example.com"])
+            self.assertEqual(release_first_look(), 0)   # sent once only
+
+    def test_deal_check_locked_for_free_and_shown_for_pro(self):
+        l = self.make_listing(title="Deal check SaaS for dental clinics")
+        with self.app.app_context():
+            db.execute("UPDATE listings SET published_at=? WHERE id=?", (db.now() - 80 * 3600, l["id"]))
+        path = M.listing_path(l)
+        free = self.client.get(path).get_data(as_text=True)
+        self.assertIn("Deal check", free)
+        self.assertIn("Try Pro free", free)
+        self.assertNotIn("our range", free)
+        self.signup("dealpro@example.com")
+        self.client.post("/account/trial/", data=dict(csrf=self.csrf()))
+        pro = self.client.get(path).get_data(as_text=True)
+        self.assertRegex(pro, r"(Within|above|below) our range")
+
+    def test_pricing_lists_new_pro_features(self):
+        page = self.client.get("/pricing/").get_data(as_text=True)
+        self.assertIn("First look", page)
+        self.assertIn("Deal check", page)
+
+    def test_cannibalisation_ignores_merged_page(self):
+        from app import rankings
+        qp = {"how much is my website worth\t/tools/website-valuation/": dict(clicks=0, impressions=30, position=40.0),
+              "how much is my website worth\t/calculators/website-worth-calculator/": dict(clicks=0, impressions=25, position=50.0)}
+        with self.app.app_context():
+            self.assertEqual(rankings.cannibalisation(qp), [])
+            qp["how much is my website worth\t/guides/website-worth-examples/"] = dict(clicks=0, impressions=20, position=30.0)
+            self.assertEqual(len(rankings.cannibalisation(qp)), 1)
 
 
 if __name__ == "__main__":

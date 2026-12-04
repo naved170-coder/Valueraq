@@ -14,6 +14,9 @@
     <div class="row"><a class="btn" href="/sell/">List your business free</a><a class="btn quiet" href="#categories">Get an email when one is listed</a></div>
   </div>
   {% endif %}
+  {% if first_look %}
+  <div class="first-look-note"><b>{{ first_look }} new listing{{ '' if first_look == 1 else 's' }} in Pro first look.</b> Pro members see new businesses {{ cfg.PRO_FIRST_LOOK_HOURS }} hours before everyone else. <a href="/pricing/">Try Pro free</a></div>
+  {% endif %}
   <h2 id="categories" class="section-title{% if not counts %} mt{% endif %}">Browse by type</h2>
   <div class="grid">
     {% for c in cats %}

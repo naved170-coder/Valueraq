@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap">
+  <header class="page-head">
+    <div class="row"><span class="tag">{{ c.name|replace(' for Sale','') }}</span><span class="tag good">Pro first look</span></div>
+    <h1>New listing: Pro members see it first</h1>
+    <p class="lede">This {{ c.singular }} was listed recently. Pro members can see it now; it opens to everyone on <b>{{ opens|datetime_utc }} UTC</b>.</p>
+    <div class="facts first-look-facts">
+      <div><small>Asking</small><b>{{ l.asking_price|money(l.currency, true) if l.asking_price else 'On request' }}</b></div>
+      <div><small>Profit / mo</small><b>{{ l.monthly_profit|money(l.currency, true) }}</b></div>
+    </div>
+    <div class="row mt">
+      {% if user %}<form method="post" action="/account/trial/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="next" value="{{ request.path }}"><button class="btn" type="submit">Start the {{ cfg.TRIAL_DAYS }}-day free trial</button></form>
+      {% else %}<a class="btn" href="/signup/?next={{ request.path|urlencode }}">Start the {{ cfg.TRIAL_DAYS }}-day free trial</a>{% endif %}
+      <a class="btn ghost" href="{{ c.path }}">Browse open listings</a>
+    </div>
+    <p class="muted small mt">Pro also sends saved-search alerts the moment a matching business is listed, and shows whether each asking price is fair against our valuation range. <a href="/pricing/">See Pro</a>.</p>
+  </header>
+</div>
+{% endblock %}

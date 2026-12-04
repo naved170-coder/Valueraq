@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/selling.html" import fee_compare, trust_strip with context %}
+{% from "partials/selling.html" import fee_compare, trust_strip, cross_list with context %}
 {% block main %}
 <div class="wrap">
   <header class="page-head">
@@ -14,6 +14,7 @@
     <li><h2 class="h3">Submit the listing</h2><p>Add revenue, profit, age and a clear description. Your website address and contact details stay private.</p></li>
     <li><h2 class="h3">Review and publish</h2><p>We check the listing against our <a href="/marketplace-rules/">marketplace rules</a>, then publish it. Buyers contact you through your account.</p></li>
   </ol>
+  {{ cross_list() }}
   {{ fee_compare() }}
   <p class="mt">Read <a href="/guides/selling-digital-businesses/">how to sell a digital business</a> for preparation tips.</p>
 </div>

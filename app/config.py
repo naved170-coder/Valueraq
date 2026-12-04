@@ -25,6 +25,9 @@ class Config:
     SALE_FEE_MIN_USD = 0
     # Show the "valuations run" count on the home page only once it is large enough to help.
     TRUST_MIN_VALUATIONS = 250
+    # Pro "first look": new listings are visible only to Pro (and trial) buyers for this many hours,
+    # and only Pro saved-search alerts go out at once. 0 switches it off.
+    PRO_FIRST_LOOK_HOURS = 72
     BRAND_DESCRIPTION = (
         "VALUERAQ is a digital business intelligence platform and marketplace. "
         "It provides free valuation tools for websites, SaaS, AI businesses, apps, "
@@ -175,5 +178,6 @@ class TestConfig(Config):
     GSC_SERVICE_ACCOUNT_JSON = ""
     SEO_FEED_TOKEN = ""
     REQUIRE_EMAIL_VERIFICATION = False
+    PRO_FIRST_LOOK_HOURS = 0   # most tests publish and view at once; the ProFeatures tests switch it on
     TURNSTILE_SITE_KEY = ""
     TURNSTILE_SECRET = ""

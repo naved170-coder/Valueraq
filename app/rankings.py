@@ -308,11 +308,32 @@ def _by(win, col):
                  position=round(r["pw"] / r["i"], 1) if r["i"] else None) for r in rows]
 
 
+def _redirect_targets():
+    """Old address -> page it now redirects to (merged pages), so a merged page isn't reported as a rival."""
+    from . import _file_redirects
+    m = dict(_file_redirects())
+    try:
+        m.update({r["from_path"]: r["to_path"] for r in db.query("SELECT from_path, to_path FROM redirects")})
+    except Exception:
+        pass
+    return m
+
+
 def cannibalisation(qp):
+    targets = _redirect_targets()
     by_q = {}
     for k, v in qp.items():
         q, p = k.split("\t", 1)
-        by_q.setdefault(q, []).append((p, v))
+        p = targets.get(p, p)
+        rows = by_q.setdefault(q, {})
+        if p in rows:   # the old address and the page it moved to count as one page
+            a = rows[p]
+            imp = a["impressions"] + v["impressions"]
+            pos = ((a["position"] or 0) * a["impressions"] + (v["position"] or 0) * v["impressions"]) / imp if imp else None
+            rows[p] = dict(clicks=a["clicks"] + v["clicks"], impressions=imp, position=round(pos, 1) if pos else None)
+        else:
+            rows[p] = dict(v)
+    by_q = {q: list(rows.items()) for q, rows in by_q.items()}
     out = []
     for q, rows in by_q.items():
         total = sum(v["impressions"] for _, v in rows)

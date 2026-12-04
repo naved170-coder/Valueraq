@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "partials/macros.html" import range_bar %}
-{% from "partials/selling.html" import trust_strip with context %}
+{% from "partials/selling.html" import trust_strip, cross_list with context %}
 {% block main %}
 <section class="hero">
   <div class="wrap hero-grid">
@@ -70,6 +70,7 @@
       </a>
       {% endfor %}
     </div>
+    {{ cross_list() }}
     <p class="row mt"><a class="btn" href="/sell/">List your business</a><a class="btn ghost" href="/guides/buying-digital-businesses/">How to buy an online business</a></p>
   </div>
 </section>

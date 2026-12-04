@@ -50,7 +50,7 @@ def _filtered_query(category=None):
     if a.get("verified") == "1":
         where.append("verification!='unverified'")
     sort = catalog.SORTS.get(a.get("sort") or "newest", catalog.SORTS["newest"])[1]
-    return " AND ".join(where), args, f"is_featured DESC, {sort}, id DESC"
+    return " AND ".join(where) + M.public_filter(), args, f"is_featured DESC, {sort}, id DESC"
 
 
 def _page(where, args, order, page):
@@ -67,16 +67,21 @@ def _page(where, args, order, page):
 # ---------------------------------------------------------------- hub
 @bp.get("/businesses-for-sale/")
 def hub():
+    pf = M.public_filter()
     counts = {r["category"]: r["n"] for r in db.query(
-        "SELECT category, COUNT(*) n FROM listings WHERE status='published' AND is_test=0 GROUP BY category")}
-    recent = _decorate(db.query("SELECT * FROM listings WHERE status='published' AND is_test=0 "
-                                "ORDER BY published_at DESC LIMIT 6"))
+        "SELECT category, COUNT(*) n FROM listings WHERE status='published' AND is_test=0" + pf + " GROUP BY category")}
+    recent = _decorate(db.query("SELECT * FROM listings WHERE status='published' AND is_test=0" + pf +
+                                " ORDER BY published_at DESC LIMIT 6"))
+    first_look = 0
+    if pf:
+        first_look = db.query("SELECT COUNT(*) n FROM listings WHERE status='published' AND is_test=0 AND published_at>?",
+                              (int(M.first_look_cutoff()),), one=True)["n"]
     # §8: recently sold. 'sold' is a public status (marketplace.PUBLIC_STATUSES), so these
     # pages already exist; this surfaces them. The section hides itself when empty, so it
     # costs nothing while the marketplace is still filling.
     sold = _decorate(db.query("SELECT * FROM listings WHERE status='sold' AND is_test=0 "
                               "ORDER BY updated_at DESC LIMIT 3"))
-    live = "l.status='published' AND l.is_test=0"
+    live = "l.status='published' AND l.is_test=0" + M.public_filter("l.published_at")
     featured = _decorate(db.query(f"SELECT l.* FROM listings l WHERE {live} AND l.is_featured=1 "
                                   "ORDER BY l.published_at DESC LIMIT 3"))
     since = (datetime.datetime.now(datetime.timezone.utc).date() - datetime.timedelta(days=29)).isoformat()
@@ -99,7 +104,7 @@ def hub():
                                               [(c["name"], c["path"]) for c in catalog.CATEGORIES]))
     return render_page("bfs_hub.html", meta, cats=catalog.CATEGORIES, counts=counts, recent=recent,
                        sold=sold, doc=doc, featured=featured, most_viewed=most_viewed, most_saved=most_saved,
-                       top_cats=top_cats)
+                       top_cats=top_cats, first_look=first_look)
 
 
 # ---------------------------------------------------------------- category pages
@@ -208,6 +213,15 @@ def listing(cat, slug_id):
         abort(404)
     if request.path != canonical_path:
         return redirect(canonical_path, 301)
+    if M.in_first_look(l) and not is_owner and not auth.is_premium():
+        c0 = catalog.CATS_BY_SLUG.get(l["category"])
+        meta = PageMeta(path=canonical_path, title="Pro first look", robots="noindex, follow",
+                        description="This listing is in Pro first look.", template="listing")
+        meta.noindex_reason = "Pro first look"
+        resp = current_app.make_response(render_page("first_look.html", meta, l=l, c=c0,
+                                                     opens=M.first_look_ends(l)))
+        resp.headers["Cache-Control"] = "no-cache"
+        return resp
 
     c = catalog.CATS_BY_SLUG.get(l["category"])
     facts = M.facts(l)
@@ -229,11 +243,13 @@ def listing(cat, slug_id):
     tool = catalog.TOOLS_BY_KEY[c["tool"]]
     rel = linkgraph.related_for(canonical_path, explicit=[c["path"], tool["path"], "/guides/digital-business-due-diligence/",
                                                           "/verification/"], cluster=linkgraph.CAT_CLUSTER[l["category"]])
-    similar = _decorate(db.query("SELECT * FROM listings WHERE category=? AND status='published' AND is_test=0 AND id!=? "
-                                 "ORDER BY published_at DESC LIMIT 3", (l["category"], l["id"])))
+    similar = _decorate(db.query("SELECT * FROM listings WHERE category=? AND status='published' AND is_test=0 AND id!=?"
+                                 + M.public_filter() + " ORDER BY published_at DESC LIMIT 3", (l["category"], l["id"])))
+    has_pro = auth.is_premium()
+    deal = M.deal_check(l, c["tool"]) if l["status"] == "published" else None
     resp = current_app.make_response(render_page(
         "listing.html", meta, l=l, c=c, facts=facts, desc=desc_public, tool=tool, related=rel,
-        similar=similar, is_owner=is_owner, mult=M.implied_multiples(l), saved=_is_saved(u, l["id"]),
+        similar=similar, is_owner=is_owner, deal=deal, has_pro=has_pro, in_first_look=M.in_first_look(l), mult=M.implied_multiples(l), saved=_is_saved(u, l["id"]),
         breakdown={"segments": listing_info.segments(l), "costs": listing_info.expense_rows(l)},
         dd=insights.due_diligence(l, bool(l["ownership_verified_at"])) if l["status"] == "published" else None))
     resp.headers["Cache-Control"] = "no-cache"  # every view reaches the app: accurate view counts, instant updates

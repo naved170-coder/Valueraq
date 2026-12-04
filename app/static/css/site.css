@@ -510,3 +510,15 @@ form.inline{display:inline;margin:0}
 }
 .hero .type-picker { margin-top: .4rem; }
 .hero .lede + .small { margin-top: 1rem; }
+.cross-list { margin: 1.5rem 0; padding: 1.1rem 1.2rem; border-radius: var(--r); background: color-mix(in srgb, var(--accent) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); display: grid; gap: .5rem; justify-items: start; }
+.cross-list p { margin: 0; max-width: 62ch; }
+.deal-check { margin-top: 1rem; padding: .9rem 1rem; border-radius: var(--r); border: 1px solid var(--rule); background: var(--surface); }
+.deal-check h3 { display: flex; gap: .5rem; align-items: center; margin-bottom: .3rem; }
+.deal-check p { margin: .3rem 0; }
+.deal-check.good { border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+.deal-check.warn { border-color: #d9a227; }
+.deal-check.locked { background: color-mix(in srgb, var(--accent) 6%, var(--surface)); }
+.first-look-note { margin: 1rem 0; padding: .8rem 1rem; border-radius: var(--r); border: 1px dashed var(--accent); }
+.first-look-facts { display: flex; gap: 2rem; margin-top: 1rem; }
+.first-look-facts div { display: grid; }
+.first-look-facts small { color: var(--muted); font-size: .8rem; }

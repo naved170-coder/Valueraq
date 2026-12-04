@@ -5,7 +5,7 @@ import re
 from flask import (Blueprint, abort, flash, g, jsonify, redirect, render_template, request,
                    session)
 
-from .. import analytics, auth, catalog, content, db, linkgraph, schema, valuation as V
+from .. import analytics, auth, catalog, content, db, linkgraph, marketplace as M, schema, valuation as V
 from ..seo import PageMeta, abs_url, iso
 from . import render_page
 
@@ -19,7 +19,8 @@ def home():
     ex_inputs = V.parse_inputs(ex_tool, {k: str(v) for k, v in V.EXAMPLES[ex_tool].items()})
     example = V.value_business(ex_tool, ex_inputs)
     counts = {r["category"]: r["n"] for r in db.query(
-        "SELECT category, COUNT(*) n FROM listings WHERE status='published' AND is_test=0 GROUP BY category")}
+        "SELECT category, COUNT(*) n FROM listings WHERE status='published' AND is_test=0"
+        + M.public_filter() + " GROUP BY category")}
     guides = content.list_docs("guides")[:6]
     valuations = db.query("SELECT COUNT(*) n FROM events WHERE name='valuation_generated'", one=True)["n"]
     meta = PageMeta(
@@ -449,7 +450,7 @@ def search():
                 results.append((score, info["title"], path, (doc.meta_description or doc.definition) if doc else ""))
         like = f"%{q}%"
         for l in db.query("SELECT id, slug, category, title, headline FROM listings WHERE status='published' "
-                          "AND is_test=0 AND (title LIKE ? OR headline LIKE ? OR description LIKE ?) LIMIT 20",
+                          "AND is_test=0 AND (title LIKE ? OR headline LIKE ? OR description LIKE ?)" + M.public_filter() + " LIMIT 20",
                           (like, like, like)):
             results.append((2, l["title"], f"/marketplace/{l['category']}/{l['slug']}-{l['id']}/", l["headline"] or ""))
         results.sort(key=lambda r: -r[0])
