@@ -1,0 +1,44 @@
+{
+ "page": "guides/how-accurate-is-a-business-valuation-calculator",
+ "query": "how accurate is a business valuation calculator",
+ "results": [
+  "wipfli.com are business valuation online calculators accurate",
+  "aicpa-cima.com online BV calculators may not be suitable",
+  "smallbiztrends.com business valuation calculators",
+  "pcecompanies.com calculators not the value they seem",
+  "auxocapitaladvisors.com calculator accuracy"
+ ],
+ "studied": [
+  {
+   "url": "aicpa-cima.com/resources/article/online-bv-calculators-may-not-be-suitable-for-realistic-valuations",
+   "words": 0,
+   "has": [
+    "members-only; intro says quick formulas ignore factors"
+   ],
+   "figures": "none visible"
+  },
+  {
+   "url": "wipfli.com/insights/articles/vflt-are-business-valuation-online-calculators-accurate",
+   "words": 0,
+   "has": [
+    "accounting-firm view: calculators miss normalisation and risk"
+   ],
+   "figures": "from search snippet only"
+  }
+ ],
+ "gaps": [
+  "Our page is short (752 words) against long accounting-firm articles; expand to ~1,200 words with a table 'what a calculator can and can't see' (normalised earnings, add-backs, customer concentration, platform risk, deal terms)",
+  "Add 'calculator vs professional valuation vs broker opinion' comparison: cost, time, when each is right (competitors push paid valuers; we can be neutral)",
+  "Add how accurate our own tool is designed to be: a range, not a point, and that the range width reflects input uncertainty; link to methodology",
+  "Add a short section on how sale prices compare with asking prices and why a calculator value is not a sale price",
+  "FAQ: 'Why do two calculators give different values?'"
+ ],
+ "titles": [
+  "Are Business Valuation Online Calculators Accurate?",
+  "Online BV calculators may not be suitable for realistic valuations",
+  "Business Valuation Calculators: Not the Value They Seem to Be"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

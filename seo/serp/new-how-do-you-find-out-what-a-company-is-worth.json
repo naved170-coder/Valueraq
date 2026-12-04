@@ -1,0 +1,34 @@
+{
+ "page": "how-do-you-find-out-what-a-company-is-worth",
+ "query": "how to find out the value of a company",
+ "results": [
+  "blog.hubspot.com how to value a company",
+  "xero.com guides value a company",
+  "uschamber.com calculating business valuation",
+  "entrepreneur.com how to value a business",
+  "simplybusiness.co.uk how to value a business"
+ ],
+ "studied": [
+  {
+   "url": "xero.com/us/guides/value-a-company",
+   "words": 2700,
+   "has": [
+    "9 methods with formulas and examples",
+    "when to hire a valuer",
+    "valuer fees $5k-$20k+, 4-8 weeks",
+    "FAQ"
+   ],
+   "figures": "earnings multiples 2x-10x, revenue 0.5x-10x, unsourced"
+  }
+ ],
+ "gaps": [
+  "This is a short reference page (300-600 words): answer in the first two sentences: profit (or SDE) times a multiple for small private firms, share price times shares for listed firms",
+  "Three quick routes: listed company (market cap and enterprise value), small private business (SDE/EBITDA multiple), online business (profit or ARR multiple) with one line each",
+  "Mini worked example for an online business, link to our free valuation tools and the business valuation guide",
+  "Note that online assets (domains, accounts, email lists) and platform dependence change the multiple, which the big guides skip",
+  "Avoid repeating our longer business-valuation guide; link to it for depth"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

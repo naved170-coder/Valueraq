@@ -1,0 +1,39 @@
+{
+ "page": "guides/website-flipping-guide",
+ "query": "website flipping",
+ "results": [
+  "quicksprout.com how to start a website flipping business",
+  "entrepreneur.com website flipping side hustle",
+  "zenbusiness.com website flipping",
+  "nichepursuits.com flipping websites",
+  "fourweekmba.com website flipping"
+ ],
+ "studied": [
+  {
+   "url": "quicksprout.com/how-to-start-a-website-flipping-business/",
+   "words": 3000,
+   "has": [
+    "5 steps: find, buy, transfer, improve, sell",
+    "24-48x monthly profit",
+    "hold 6-12 months",
+    "risks: toxic links, spam history, one traffic source"
+   ],
+   "figures": "no ROI or cost breakdown; multiples undated"
+  }
+ ],
+ "gaps": [
+  "Add a simple flip return calculation (buy price + costs + time -> sale price) showing return after fees and taxes, which no ranking page gives; keep it labelled as an illustration",
+  "Add a transfer step section (domain, hosting, analytics, ad/affiliate accounts, email) since the top page treats it as a full step",
+  "Add contract points for the buy side: non-compete, asset list, training period, escrow release",
+  "Add a 'first 90 days after buying' improvement plan with the changes that raise sale price most",
+  "FAQ: 'How long should you hold a site before selling?' and 'Is website flipping still profitable?' (answer honestly with risks)"
+ ],
+ "titles": [
+  "How to Start a Website Flipping Business in 5 Simple Steps",
+  "How to Start a Website-Flipping Side Hustle",
+  "Website Flipping: A Comprehensive Guide"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

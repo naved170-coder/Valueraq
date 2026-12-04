@@ -1,0 +1,42 @@
+{
+ "page": "guides/how-to-buy-an-app",
+ "query": "how to buy an app",
+ "results": [
+  "adapty.io how to buy a mobile app",
+  "flippa.com how to buy a mobile app",
+  "feinternational.com how to find apps for sale",
+  "revenuecat.com how to sell an app",
+  "designer-daily.com how to buy a profitable app"
+ ],
+ "studied": [
+  {
+   "url": "adapty.io/blog/how-to-buy-a-mobile-app/",
+   "words": 4500,
+   "has": [
+    "revenue multiples by category",
+    "benchmarks: DAU/MAU >20%, churn <8-10%, refunds <5%",
+    "worked example",
+    "guest ad-account access",
+    "code review",
+    "subscriptions and reviews transfer with the app",
+    "FAQ: small apps $1k-$10k, 4-12 weeks to close"
+   ],
+   "figures": "benchmarks unsourced; vendor-promotional"
+  }
+ ],
+ "gaps": [
+  "Add a benchmarks box buyers can check against (retention, churn, refund rate, DAU/MAU), labelled as rules of thumb with sources where we have them",
+  "Add how active subscriptions behave after an App Store or Google Play transfer (they move with the app; payouts switch at transfer date) and the revenue cut-off date to agree in the contract",
+  "Add 'what doesn't transfer' (developer account history, some in-app purchase setups, third-party SDK accounts) and how to plan for it",
+  "Add typical time to close and budget for a small app in the Key takeaway",
+  "Keep Step 5 transfer rules; make sure Apple and Google differences are listed side by side"
+ ],
+ "titles": [
+  "How to buy a mobile app: a complete guide",
+  "How to Buy a Mobile App",
+  "How to Find Apps for Sale"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

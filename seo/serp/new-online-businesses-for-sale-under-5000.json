@@ -1,0 +1,35 @@
+{
+ "page": "online-businesses-for-sale-under-5000",
+ "query": "online businesses for sale under $5 000",
+ "results": [
+  "nichepursuits.com online businesses for sale under 5000",
+  "onlinebusiness.com",
+  "microns.io online businesses under 5k",
+  "investors.club price range",
+  "empireflippers.com what size business"
+ ],
+ "studied": [
+  {
+   "url": "nichepursuits.com/online-businesses-for-sale-under-5000/",
+   "words": 2000,
+   "has": [
+    "types of business at this price",
+    "where to find them",
+    "pros and cons",
+    "verification steps"
+   ],
+   "figures": "no price multiples; last updated 2022; affiliate bias"
+  }
+ ],
+ "gaps": [
+  "Set honest expectations: what $5,000 typically buys (small content sites, micro-SaaS, starter stores) and roughly how much monthly profit that implies at common multiples; worked example",
+  "Why tiny listings carry more risk: unvetted, faked screenshots, traffic bots, one-person know-how",
+  "Verification checklist for small deals: read-only analytics access, live payout dashboards via screen share, domain age, content originality",
+  "Hidden costs: hosting, tools, content, time; why cheap sites need work",
+  "Safe payment: escrow even for small amounts, never pay by gift card or crypto to strangers",
+  "Mention that some marketplaces list small businesses free; avoid naming competitors' fees"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

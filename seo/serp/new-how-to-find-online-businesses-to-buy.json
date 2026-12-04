@@ -1,0 +1,35 @@
+{
+ "page": "how-to-find-online-businesses-to-buy",
+ "query": "online businesses to buy",
+ "results": [
+  "shopify.com blog buy online business",
+  "entrepreneur.com 4 ways to find an online business for sale",
+  "feinternational.com how to find an online business for sale",
+  "uschamber.com how to find businesses for sale",
+  "oberlo.com buying an online business"
+ ],
+ "studied": [
+  {
+   "url": "feinternational.com/blog/how-to-find-an-online-business-for-sale-fe-international",
+   "words": 1250,
+   "has": [
+    "marketplaces vs auctions vs brokers vs direct outreach",
+    "pros and cons of each",
+    "shill bidding warning",
+    "escrow recommended"
+   ],
+   "figures": "user and sale counts from 2021, not current; says '4 options' then lists 3"
+  }
+ ],
+ "gaps": [
+  "A sourcing map by budget: under $10k, $10k-$100k, $100k+ and where each type of deal usually appears (marketplaces, brokers, direct, communities)",
+  "Off-market sourcing step by step: finding sites in a niche, checking ownership, a short polite first message, what to ask first",
+  "A red-flag checklist for listings (traffic spikes, one traffic source, unverifiable revenue, new domains, copied content)",
+  "How to compare a listing's price using a profit multiple, with a worked example and a link to our free tools",
+  "Due-diligence checklist and escrow basics, financing options (seller financing, earn-outs, SBA for larger deals) and typical timelines",
+  "A real FAQ (competitor has an empty FAQ heading); keep figures sourced and dated"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

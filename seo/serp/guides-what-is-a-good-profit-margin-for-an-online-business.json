@@ -1,0 +1,40 @@
+{
+ "page": "guides/what-is-a-good-profit-margin-for-an-online-business",
+ "query": "profit margin online business",
+ "results": [
+  "shopify.com what is a good profit margin",
+  "sell.amazon.com calculate profit margins",
+  "amasty.com good profit margin ecommerce",
+  "useamp.com good profit margin ecommerce",
+  "smallbiztrends.com what is a good profit margin"
+ ],
+ "studied": [
+  {
+   "url": "shopify.com/ie/blog/what-is-a-good-profit-margin",
+   "words": 1950,
+   "has": [
+    "3 margin types",
+    "retail gross 30-50% and net 2-10% (unsourced)",
+    "US retail net 2.8-3.5% 2001-2022 (Forrester)",
+    "small business net 7-10% 'by some estimates'",
+    "3-question FAQ incl. markup"
+   ],
+   "figures": "no ecommerce-specific benchmarks"
+  }
+ ],
+ "gaps": [
+  "Add a compact benchmark table by online business type (content site, SaaS, ecommerce, newsletter, app) with a sourced or clearly labelled 'typical range', and say plainly where no official data exists (competitor admits SBA has none)",
+  "Add markup vs margin in one short section with a conversion line (50% markup = 33% margin), since 'markup' is a top FAQ on the ranking page",
+  "Put the direct answer for 'good net margin for an online business' in the first two lines of Key takeaway",
+  "Add an FAQ: 'What is the average profit margin for a small online business?' with the honest answer and our range",
+  "Rewrite meta_title/meta_description: exact phrase first, mention benchmarks by business type and the free calculator"
+ ],
+ "titles": [
+  "What Is a Good Profit Margin? (2026)",
+  "What's a Good Profit Margin for Ecommerce?",
+  "How to calculate margins for ecommerce products"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

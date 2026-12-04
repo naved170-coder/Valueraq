@@ -1,0 +1,38 @@
+{
+ "page": "guides/how-to-buy-a-domain-name",
+ "query": "how to buy a domain name",
+ "results": [
+  "techradar.com how to buy a domain name that is already taken",
+  "godaddy.com buy a domain someone else owns",
+  "namecheap.com buying registered domain names",
+  "ionos.com desired domain already registered",
+  "networksolutions.com buy taken domain name"
+ ],
+ "studied": [
+  {
+   "url": "namecheap.com/blog/buying-registered-domain-names/",
+   "words": 600,
+   "has": [
+    "search resale",
+    "contact form on parked page",
+    "WHOIS contact",
+    "try another extension"
+   ],
+   "figures": "no prices; no escrow, auth code or transfer lock"
+  }
+ ],
+ "gaps": [
+  "Our page is short (778 words); expand with a 'buying a domain someone already owns' section: RDAP/WHOIS lookup, privacy-protected owners, contacting via parked page or broker",
+  "Add escrow for domains and the transfer steps: unlock, auth/EPP code, registrar transfer or push, and the 60-day transfer lock after registration or ownership change (ICANN rule)",
+  "Add how to judge a fair price (length, extension, comparable sales, type-in traffic) with a clearly labelled example",
+  "Add trademark check before buying a taken name",
+  "FAQ: 'How much does it cost to buy a domain someone owns?' with honest ranges"
+ ],
+ "titles": [
+  "How to buy a domain name that is already taken",
+  "How to Buy a Domain Name That's Already Registered"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

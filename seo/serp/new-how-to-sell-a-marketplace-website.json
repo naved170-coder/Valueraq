@@ -1,0 +1,35 @@
+{
+ "page": "how-to-sell-a-marketplace-website",
+ "query": "marketplace website for sale",
+ "results": [
+  "flippa.com marketplaces valuation multiples",
+  "acquire.com marketplaces for sale",
+  "finmodelslab.com sell marketplace startup",
+  "theygotacquired.com sell business marketplace",
+  "bizbuysell.com sell ecommerce business guide"
+ ],
+ "studied": [
+  {
+   "url": "flippa.com/blog/marketplaces-valuation-multiples-what-do-you-need-to-evaluate/",
+   "words": 1900,
+   "has": [
+    "GMV defined",
+    "profit vs revenue multiples",
+    "adjusters for growth, margins, concentration, owner hours",
+    "FAQ"
+   ],
+   "figures": "median 2.02x profit; some internal inconsistencies (owner hours 10 vs 15)"
+  }
+ ],
+ "gaps": [
+  "Explain marketplace metrics buyers check, each with a formula and example: GMV, take rate, net revenue, liquidity (share of listings that sell), repeat rate, buyer/seller churn",
+  "Show why take rate x GMV is the revenue that matters, not GMV",
+  "Marketplace-specific diligence: disputes and fraud rate, payout/escrow flows, payment processor accounts, seller agreements, trust and safety work",
+  "Transfer mechanics: domain, payment processor (usually a new account), user data and privacy notice, seller contracts",
+  "Worked example turning metrics into a price; sale timeline; how to prepare 12 months ahead",
+  "Avoid quoting another marketplace's private data; use our own method and link to our tools"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

@@ -1,0 +1,36 @@
+{
+ "page": "guides/how-to-value-a-membership-site",
+ "query": "membership site valuation",
+ "results": [
+  "memberpress.com sell your membership website",
+  "thinkific.com how to price a membership site",
+  "paidmembershipspro.com price a membership site",
+  "liquidweb.com membership site ROI",
+  "magazine.wharton.upenn.edu guide to online business valuation"
+ ],
+ "studied": [
+  {
+   "url": "memberpress.com/blog/sell-your-membership-website/",
+   "words": 900,
+   "has": [
+    "12x-20x monthly profit example ($500/mo -> $6k-$10k)",
+    "marketplace mentions"
+   ],
+   "figures": "never names churn, MRR or LTV; a reader comment asks how subscriptions transfer and is not answered"
+  }
+ ],
+ "gaps": [
+  "Add a section 'How active subscriptions move to a new owner': gateway account transfer vs new account and members re-subscribing, what that does to churn in the handover month, and why buyers discount for it",
+  "Add member-data handling at sale: privacy notice, consent, exporting the member list and payment tokens (tokens usually can't move between gateway accounts)",
+  "Add LTV in one line with formula and a tie-in to the worked example (ARPU / monthly churn)",
+  "State the monthly-profit multiple range used in our worked example in Key takeaway so it answers 'what multiple' immediately",
+  "FAQ: 'Can I sell my membership site without losing members?'"
+ ],
+ "titles": [
+  "How to Sell Your Membership Website",
+  "How to Price a Membership Site"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

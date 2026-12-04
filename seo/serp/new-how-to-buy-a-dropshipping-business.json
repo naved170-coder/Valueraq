@@ -1,0 +1,35 @@
+{
+ "page": "how-to-buy-a-dropshipping-business",
+ "query": "drop ship business for sale",
+ "results": [
+  "ecommerce-platforms.com how to buy a dropshipping business",
+  "crazyegg.com buying a dropshipping business",
+  "avada.io find dropshipping stores for sale",
+  "koala-apps.io find business for sale",
+  "dodropshipping.com premade dropshipping stores"
+ ],
+ "studied": [
+  {
+   "url": "crazyegg.com/blog/buying-a-dropshipping-business",
+   "words": 1900,
+   "has": [
+    "traffic dependence red flag",
+    "supplier concentration",
+    "order history check",
+    "automation tools"
+   ],
+   "figures": "unsourced '90% of stores fail in 120 days'; no multiples or margins"
+  }
+ ],
+ "gaps": [
+  "Separate real dropshipping businesses from 'premade/starter stores' with no sales; explain why starter stores are not businesses",
+  "How they're valued: profit multiple, usually lower than stores holding their own brand, and why (supplier and ad risk); worked example",
+  "Risks the competitors skip: chargebacks and refunds, payment processor holds, ad account bans, supplier price rises, shipping times, product-policy violations",
+  "Due-diligence checklist: Shopify/payment payouts, ad account history and spend, supplier agreements and whether they transfer, refund rate, return policy",
+  "Transfer checklist: store, domain, supplier accounts, email list, ad pixels; escrow",
+  "Working capital: budget for ad spend and refunds on top of the price"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

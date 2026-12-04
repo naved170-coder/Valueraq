@@ -1,0 +1,42 @@
+{
+ "page": "guides/how-to-transfer-a-shopify-store",
+ "query": "transfer shopify store ownership",
+ "results": [
+  "help.shopify.com selling your Shopify store",
+  "help.shopify.com transferring store ownership (partners)",
+  "coursera.org transfer shopify store",
+  "popupsmart.com transfer shopify ownership",
+  "community.shopify.com ownership transfer threads"
+ ],
+ "studied": [
+  {
+   "url": "help.shopify.com/en/manual/your-account/sell-store",
+   "words": 900,
+   "has": [
+    "Settings > General > Transfer store",
+    "deactivate Shopify Payments first",
+    "transfer custom domain too",
+    "Capital/Credit blocks transfer",
+    "empty Shopify Balance",
+    "same billing currency rule",
+    "prep checklist: contacts, payouts, tax details, PayPal, export payout history",
+    "transition can take days to months"
+   ],
+   "figures": "official requirements"
+  }
+ ],
+ "gaps": [
+  "Our page is short (745 words); add the exact official path and requirements from Shopify's help page, quoted accurately and dated, with the help page in sources",
+  "Add a 'blocked transfer' troubleshooting section: Shopify Capital/Credit, Balance not emptied, Payments not deactivated, billing currency mismatch, and what each party does",
+  "Add the recipient side: accept the email, log in, accept store, then re-verify payments",
+  "Add a short seller vs buyer checklist table",
+  "FAQ: 'Why is my Shopify transfer still showing the old owner?' (common community question)"
+ ],
+ "titles": [
+  "Selling your Shopify store",
+  "How to Transfer Your Shopify Store to Another Account"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

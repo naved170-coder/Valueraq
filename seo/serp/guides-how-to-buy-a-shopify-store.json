@@ -1,0 +1,37 @@
+{
+ "page": "guides/how-to-buy-a-shopify-store",
+ "query": "how to buy a shopify store",
+ "results": [
+  "crazyegg.com how to buy a shopify store",
+  "avada.io how to buy a shopify store",
+  "shopify.com how to buy business shopify exchange",
+  "sellbrite.com shopify exchange",
+  "northone.com how to buy a shopify store"
+ ],
+ "studied": [
+  {
+   "url": "crazyegg.com/blog/how-to-buy-a-shopify-store/",
+   "words": 1600,
+   "has": [
+    "broker-led 5 steps",
+    "seller makes buyer admin in ~3 business days",
+    "don't change payment/shipping settings until escrow ends"
+   ],
+   "figures": "no prices or multiples"
+  }
+ ],
+ "gaps": [
+  "Add Shopify's own transfer requirements from its help page (seller must deactivate Shopify Payments before transferring to a new owner; custom domain must move too; stores with Shopify Capital or Credit can't transfer; new owner pays outstanding bills) and link the help page in sources",
+  "Add a 'what to change on day one vs after escrow' list (passwords and notification emails first; payment and payout settings after escrow)",
+  "Add app and theme licence check: which paid apps and themes are tied to the seller's account",
+  "FAQ: 'Can a Shopify store with Shopify Capital be sold?'",
+  "Keep our 10-point check; make sure the Key takeaway answers the price question with a multiple range"
+ ],
+ "titles": [
+  "How to Buy a Shopify Store",
+  "How to buy a business on Shopify Exchange"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+}

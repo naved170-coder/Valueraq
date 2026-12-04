@@ -1,0 +1,41 @@
+{
+ "page": "how-to-sell-software",
+ "query": "sell software",
+ "results": [
+  "blog.hubspot.com SaaS sales guide",
+  "colorlib.com how to sell software",
+  "payhip.com how to sell software online",
+  "pipedrive.com enterprise software sales",
+  "manchesterdigital.com selling your software 101"
+ ],
+ "studied": [
+  {
+   "url": "manchesterdigital.com/post/dave-francis-consulting/selling-your-software-a-101-guide",
+   "words": 1300,
+   "has": [
+    "B2B buyer behaviour",
+    "outreach tips"
+   ],
+   "figures": "no multiples, fees or timelines"
+  },
+  {
+   "url": "blog.hubspot.com/sales/saas-sales-ultimate-guide",
+   "words": 2500,
+   "has": [
+    "selling software subscriptions to customers"
+   ],
+   "figures": "sales tips, not M&A"
+  }
+ ],
+ "gaps": [
+  "Most results are about selling software to customers; our page must answer both meanings up front in two short sections: selling copies/licences vs selling the software business itself",
+  "Product (asset) sale vs company (share) sale: what transfers (code, IP, domains, customers, contracts), who usually prefers which, and tax differences in plain words (not tax advice)",
+  "Valuation basics: ARR multiples for SaaS, profit multiples for one-off licence software, with a worked example and link to our SaaS tool",
+  "IP and code checks buyers run: ownership of code, open-source licences, contractor IP assignment, documentation",
+  "Sale process and timeline with steps; where to list; transition period and earn-outs",
+  "FAQ: can I sell the code but keep the company, how long it takes, what documents are needed"
+ ],
+ "collected": "2026-12-04",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}
