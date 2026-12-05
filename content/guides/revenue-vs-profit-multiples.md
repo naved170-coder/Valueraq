@@ -1,7 +1,7 @@
 ---
 title: Revenue vs Profit Multiples
 meta_title: Revenue vs Profit Multiples: Which to Use? (Table)
-meta_description: Revenue multiples suit SaaS, profit multiples suit most small sites and stores. See one price converted four ways, plus when to use which. Free calculator included.
+meta_description: Revenue vs profit multiples: revenue suits SaaS, profit suits most small sites and stores. See one price converted four ways. Free calculator included.
 h1: Revenue Multiples vs Profit Multiples
 section: Comparisons
 cluster: analysis

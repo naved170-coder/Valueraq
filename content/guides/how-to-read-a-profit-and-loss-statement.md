@@ -1,6 +1,6 @@
 ---
 title: How Do You Read a Profit and Loss Statement When Buying a Business?
-meta_title: Read a P&L Before Buying: Sample, SDE Bridge, Red Flags
+meta_title: Read a Profit and Loss Statement: Sample, SDE Bridge, Flags
 meta_description: Read a profit and loss statement like a buyer: a sample P&L with questions for each line, a profit-to-SDE example and a table of red flags to watch for.
 h1: How Do You Read a Profit and Loss Statement When Buying a Business?
 section: Quick answers

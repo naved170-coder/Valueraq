@@ -1,7 +1,7 @@
 ---
 title: How Do You Value a Business That Makes No Profit?
 meta_title: How to Value a Business With No Profit: Methods Compared
-meta_description: No profit yet? Compare four ways buyers value it: revenue, profit after cuts, assets and cost to rebuild, with a table, worked example and FAQ.
+meta_description: How to value a business with no profit: compare four ways buyers do it (revenue, profit after cuts, assets, rebuild cost) with a table and worked example.
 h1: How Do You Value a Business That Makes No Profit?
 section: Quick answers
 cluster: analysis

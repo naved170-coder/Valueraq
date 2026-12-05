@@ -1,7 +1,7 @@
 ---
 title: How to Sell a SaaS Business: Steps, Timeline and Documents
 meta_title: Sell a SaaS Business: Buyers, Timeline & Documents
-meta_description: Sell your SaaS for a fair price: buyer types, an example timeline, deal structures, customer data handover and the documents buyers want. Free SaaS tool.
+meta_description: Sell a SaaS business for a fair price: buyer types, an example timeline, deal structures, data handover and the documents buyers want. Free SaaS tool.
 h1: How to Sell a SaaS Business: Steps, Timeline and Documents
 section: Selling
 cluster: saas

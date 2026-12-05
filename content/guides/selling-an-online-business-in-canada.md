@@ -1,7 +1,7 @@
 ---
 title: Selling an Online Business in Canada: Tax, Steps and Paperwork
 meta_title: Sell Online Business Canada: Tax Steps (Worked Example)
-meta_description: Sell your Canadian online business with a clear plan: GST/HST election, capital gains, CRA accounts and a $192,000 example. List free, no commission.
+meta_description: Sell online business Canada: a clear plan with GST/HST election, capital gains, CRA accounts and a $192,000 example. List free, no commission.
 h1: Selling an Online Business in Canada: Tax, Steps and Paperwork
 section: Selling
 cluster: selling

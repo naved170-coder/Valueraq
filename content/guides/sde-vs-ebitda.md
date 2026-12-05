@@ -1,7 +1,7 @@
 ---
 title: SDE vs EBITDA
 meta_title: SDE vs EBITDA: Side-by-Side Example and When to Use Each
-meta_description: See one profit and loss converted to SDE and EBITDA side by side, why the multiples differ and which one fits your business. Free multiple calculator.
+meta_description: SDE vs EBITDA: see one profit and loss converted to both side by side, why the multiples differ and which fits your business. Free multiple calculator.
 h1: SDE vs EBITDA
 section: Comparisons
 cluster: analysis

@@ -1,7 +1,7 @@
 ---
 title: How Do You Buy a Domain Name?
 meta_title: How to Buy a Domain Name, Even If It's Taken (Checklist)
-meta_description: Register a free name, or buy a taken one from its owner. Compare 4 routes, see how to set a price limit, check trademarks and pay safely through escrow.
+meta_description: How to buy a domain name: register a free one, or buy a taken one from its owner. Compare 4 routes, set a price limit, check trademarks and pay by escrow.
 h1: How Do You Buy a Domain Name?
 section: Quick answers
 cluster: domains

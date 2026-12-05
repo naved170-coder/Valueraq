@@ -1,7 +1,7 @@
 ---
 title: Nine Mistakes People Make When Valuing an Online Business
-meta_title: 9 Business Valuation Mistakes: Cost of Each + Fixes
-meta_description: Nine business valuation mistakes, what each costs in dollars and how to fix it, plus the price of overpricing or underpricing. Free tools included.
+meta_title: Online Business Valuation: 9 Mistakes, Cost of Each + Fixes
+meta_description: Online business valuation mistakes: nine errors, what each costs in dollars and how to fix it, plus the price of over or underpricing. Free tools included.
 h1: Nine Mistakes People Make When Valuing an Online Business
 section: Valuation
 cluster: analysis

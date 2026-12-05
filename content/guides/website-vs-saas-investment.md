@@ -1,7 +1,7 @@
 ---
 title: Website vs SaaS as an Investment
 meta_title: Website vs SaaS Investment: $100k Example
-meta_description: Buying a website or a SaaS? See the same $100,000 spent on each, payback in years, risks side by side and a fit table to choose. Free tools included.
+meta_description: Website vs SaaS investment: see the same $100,000 spent on each, payback in years, risks side by side and a fit table to choose. Free tools included.
 h1: Website vs SaaS as an Investment
 section: Comparisons
 cluster: analysis

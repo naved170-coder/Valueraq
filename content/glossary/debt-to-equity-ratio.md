@@ -3,7 +3,7 @@ title: What Is Debt-to-Equity Ratio?
 term: Debt-to-Equity Ratio
 aliases: debt to equity ratio, D/E ratio, debt-equity ratio, gearing
 meta_title: Debt-to-Equity Ratio: Formula, Example & Meaning
-meta_description: Debt-to-equity compares what a business owes with what its owners have put in. See the formula, a worked example and how buyers read the result.
+meta_description: The debt-to-equity ratio compares what a business owes with what its owners put in. See the formula, a worked example and how buyers read the result.
 h1: Debt-to-Equity Ratio
 definition: The debt-to-equity ratio is a measure of how a business is financed, found by dividing its total liabilities by its owners' equity, which shows how many dollars it owes for every dollar the owners hold in it.
 cluster: analysis

@@ -1,7 +1,7 @@
 ---
 title: How Accurate Is a Business Valuation Calculator?
 meta_title: How Accurate Is a Business Valuation Calculator? (Test It)
-meta_description: A calculator gives a range, not a price. See what it can't see, a worked input error, calculator vs appraisal and a 5-minute test. Free calculator included.
+meta_description: A business valuation calculator gives a range, not a price. See what it can't see, a worked input error, calculator vs appraisal and a 5-minute test.
 h1: How Accurate Is a Business Valuation Calculator?
 section: Quick answers
 cluster: analysis

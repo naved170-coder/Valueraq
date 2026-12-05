@@ -1,7 +1,7 @@
 ---
 title: How to Value a Blog or Content Website
-meta_title: Blog Valuation: Value Table & Worked Examples
-meta_description: Value a blog from its monthly profit: value table, page-concentration risk, exit options and what to do if it earns nothing. Free blog value tool.
+meta_title: How to Value a Blog: Value Table & Worked Examples
+meta_description: How to value a blog from its monthly profit: value table, page-concentration risk, exit options and what to do if it earns nothing. Free blog value tool.
 h1: How to Value a Blog or Content Website
 section: Valuation
 cluster: website

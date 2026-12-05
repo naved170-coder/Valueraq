@@ -1,7 +1,7 @@
 ---
 title: How to Buy an Amazon FBA Business: Checks, Price and Handover
 meta_title: How to Buy an Amazon FBA Business (Checklist + Example)
-meta_description: Work out a fair price from profit and stock, run the account checks and plan the handover. Includes a worked purchase, tick-box checklist and timeline.
+meta_description: How to buy an Amazon FBA business: work out a fair price from profit and stock, run account checks and plan the handover. Worked purchase and checklist.
 h1: How to Buy an Amazon FBA Business: Checks, Price and Handover
 section: Buying
 cluster: buying

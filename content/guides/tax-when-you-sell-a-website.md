@@ -1,7 +1,7 @@
 ---
 title: Do You Pay Tax When You Sell a Website?
-meta_title: Do You Pay Tax When You Sell a Website? What to Ask
-meta_description: Often yes, but it depends on your country and how you own the site. See how the price split matters, with a worked example and an adviser checklist.
+meta_title: Tax on Selling a Website: Do You Pay It? What to Ask
+meta_description: Tax on selling a website: often yes, but it depends on your country and how you own the site. See how the price split matters, an example and a checklist.
 h1: Do You Pay Tax When You Sell a Website?
 section: Quick answers
 cluster: selling

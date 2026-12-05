@@ -1,7 +1,7 @@
 ---
 title: Website vs SaaS Valuation
 meta_title: Website vs SaaS Valuation: Side-by-Side Example
-meta_description: Why websites sell on profit and SaaS on ARR. See churn arithmetic, a side-by-side worked example and a buyer-checks table. Free calculators, no sign-up.
+meta_description: Website vs SaaS valuation: websites sell on profit, SaaS on ARR. See churn arithmetic, a side-by-side worked example and a buyer-checks table. Free tools.
 h1: Website vs SaaS Valuation
 section: Comparisons
 cluster: analysis

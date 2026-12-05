@@ -1,7 +1,7 @@
 ---
 title: Should You Sell Your Online Business or Keep It?
 meta_title: Should I Sell My Online Business? Sell vs Keep
-meta_description: Sell or keep your online business? Compare a sale price with three years of profit kept, then use the decision checklist. Check its value free.
+meta_description: Should I sell my online business? Compare a sale price with three years of profit kept, then use the decision checklist. Check its value free.
 h1: Should You Sell Your Online Business or Keep It?
 section: Quick answers
 cluster: selling

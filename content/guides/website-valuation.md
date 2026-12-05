@@ -1,7 +1,7 @@
 ---
 title: How to Value a Website
 meta_title: How to Value a Website: 5 Methods + Worked Example
-meta_description: Most sites are priced at 2.5 to 4 times yearly profit. Compare 5 valuation methods and see one site valued 3 ways. Free calculator included.
+meta_description: How to value a website: most sites are priced at 2.5 to 4 times yearly profit. Compare 5 valuation methods and see one site valued 3 ways. Free calculator.
 h1: How to Value a Website
 section: Valuation
 cluster: website

@@ -1,7 +1,7 @@
 ---
 title: How Seasonality Affects the Value of an Online Business
 meta_title: Seasonal Business Valuation: Example and Checklist
-meta_description: Value a seasonal online business on trailing 12 months, not the peak. See a month-by-month example, what each figure does to price and a listing checklist.
+meta_description: Seasonal business valuation uses trailing 12 months, not the peak. See a month-by-month example, what each figure does to price and a listing checklist.
 h1: How Seasonality Affects the Value of an Online Business
 section: Valuation
 cluster: analysis

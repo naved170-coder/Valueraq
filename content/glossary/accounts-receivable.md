@@ -3,7 +3,7 @@ title: What Are Accounts Receivable?
 term: Accounts Receivable
 aliases: accounts receivable, receivables, AR, trade receivables
 meta_title: Accounts Receivable Meaning: Example & Valuation
-meta_description: Accounts receivable is money customers owe you for work already delivered. See how it works, a worked example and how buyers treat it in a sale.
+meta_description: Accounts receivable meaning: money customers owe you for work already delivered. See how it works, a worked example and how buyers treat it in a sale.
 h1: Accounts Receivable
 definition: Accounts receivable is the money customers owe a business for goods or services it has already delivered but has not yet been paid for.
 cluster: analysis

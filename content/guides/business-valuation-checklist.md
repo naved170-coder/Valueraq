@@ -1,7 +1,7 @@
 ---
 title: Business Valuation Checklist for Online Businesses (Documents + Data)
 meta_title: Business Valuation Checklist: 30 Documents (Online)
-meta_description: Which documents does a valuation need? A 30-item checklist for online businesses, what buyers must see and a worked example. Free calculator included.
+meta_description: Use this business valuation checklist of 30 documents for online businesses: what buyers must see and a worked example. Free calculator included.
 h1: Business Valuation Checklist for Online Businesses (Documents + Data)
 section: Valuation
 cluster: valuation

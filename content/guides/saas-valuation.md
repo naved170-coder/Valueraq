@@ -1,7 +1,7 @@
 ---
 title: How to Value a SaaS Business
 meta_title: How to Value a SaaS Business: Metrics + Worked Example
-meta_description: Small SaaS is often priced at 2 to 5 times ARR. See the 7 metrics buyers check and a worked example with the maths. Free calculator included.
+meta_description: How to value a SaaS business: small SaaS is often priced at 2 to 5 times ARR. See the 7 metrics buyers check and a worked example. Free calculator included.
 h1: How to Value a SaaS Business
 section: Valuation
 cluster: saas

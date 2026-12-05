@@ -1,7 +1,7 @@
 ---
 title: Red Flags When Buying a Website: What to Check Before You Pay
-meta_title: Red Flags When Buying a Website: 14 Checks + SEO Traps
-meta_description: Spot the warning signs before you pay: a flag-by-flag check table, backlink and SEO traps, scam patterns and a worked example. Free buyer checklist.
+meta_title: Buying a Website Red Flags: 14 Checks + SEO Traps
+meta_description: Buying a website red flags to spot before you pay: a check table, backlink and SEO traps, scam patterns and a worked example. Free buyer checklist.
 h1: Red Flags When Buying a Website: What to Check Before You Pay
 section: Buying
 cluster: buying

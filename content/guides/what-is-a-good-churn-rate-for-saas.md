@@ -1,7 +1,7 @@
 ---
 title: What Is a Good Churn Rate for SaaS?
 meta_title: What Is a Good Churn Rate for SaaS? (Value Table)
-meta_description: Under 2% monthly churn is strong; 2% to 5% is typical; above 5% hurts price. See the yearly-loss table and a worked example. Free calculator included.
+meta_description: What is a good churn rate for SaaS? Under 2% monthly is strong, 2% to 5% typical, above 5% hurts price. Yearly-loss table and worked example. Free calculator.
 h1: What Is a Good Churn Rate for SaaS?
 section: Quick answers
 cluster: saas

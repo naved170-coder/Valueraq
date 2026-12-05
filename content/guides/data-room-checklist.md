@@ -1,7 +1,7 @@
 ---
 title: Data Room Checklist for Selling an Online Business
-meta_title: Data Room Checklist: 30 Items + Folder Tree
-meta_description: Build your data room before you list: 30 items in 5 folders, a ready-made folder tree, staged sharing and a printable checklist. Use it before buyers ask.
+meta_title: Due Diligence Data Room Checklist: 30 Items + Folders
+meta_description: A due diligence data room checklist: 30 items in 5 folders, a ready-made folder tree and staged sharing. Build it before buyers ask. Printable.
 h1: Data Room Checklist for Selling an Online Business
 section: Selling
 cluster: selling

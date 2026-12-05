@@ -1,7 +1,7 @@
 ---
 title: How to Buy an App: What to Check Before You Pay
 meta_title: How to Buy an App: 12 Checks + Apple vs Google Transfer
-meta_description: Check payouts, subscribers, installs and transfer rules before you pay, with Apple vs Google compared and a priced example. Free calculator included.
+meta_description: How to buy an app: check payouts, subscribers, installs and transfer rules before you pay, with Apple vs Google compared and an example. Free calculator.
 h1: How to Buy an App: What to Check Before You Pay
 section: Buying
 cluster: app

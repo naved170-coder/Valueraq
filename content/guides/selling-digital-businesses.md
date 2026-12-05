@@ -1,8 +1,8 @@
 ---
 title: How to Sell a Digital Business
 keywords: how to sell an online business, how to sell a business, how to sell a digital business, sell my online business
-meta_title: How to Sell an Online Business: 8-Step Plan and Seller Checklist
-meta_description: Sell your website or online business in eight steps, with time per step, a seller checklist and links to each guide. Free value check included.
+meta_title: How to Sell an Online Business: 8-Step Plan & Checklist
+meta_description: How to sell an online business in eight steps, with time per step, a seller checklist and links to each guide. Free value check included.
 h1: How to Sell a Digital Business
 section: Selling
 cluster: selling

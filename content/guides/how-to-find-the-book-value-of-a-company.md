@@ -1,7 +1,7 @@
 ---
 title: How Do You Find the Book Value of a Company?
-meta_title: How to Find Book Value of a Company (Worked Example)
-meta_description: Book value is total assets minus total liabilities, read from the balance sheet. See a worked example and why online businesses sell above book value.
+meta_title: How to Find the Book Value of a Company (Worked Example)
+meta_description: How to find the book value of a company: total assets minus total liabilities. See a worked example and why online businesses sell above book value.
 h1: How Do You Find the Book Value of a Company?
 section: Quick answers
 cluster: analysis

@@ -1,7 +1,7 @@
 ---
 title: How Do You Calculate SDE?
 meta_title: How to Calculate SDE: Worksheet, Add-Back Table, Example
-meta_description: Calculate SDE line by line from your profit and loss. Worksheet, add-backs buyers accept or reject, and 4 ways to raise it. Free calculator included.
+meta_description: How to calculate SDE line by line from your profit and loss: worksheet, add-backs buyers accept or reject, and 4 ways to raise it. Free calculator included.
 h1: How Do You Calculate SDE?
 section: Quick answers
 cluster: analysis

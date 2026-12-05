@@ -1,7 +1,7 @@
 ---
 title: How Do You Find Out What a Business Is Worth?
-meta_title: What Is My Business Worth? Method Table & Checklist
-meta_description: Find out what a business is worth in three steps, with a table to pick the right method, a self-check list and a worked example. Free calculator included.
+meta_title: How to Find Out How Much a Business Is Worth (3 Steps)
+meta_description: How to find out how much a business is worth in three steps, with a method table, a self-check list and a worked example. Free calculator included.
 h1: How Do You Find Out What a Business Is Worth?
 section: Quick answers
 cluster: analysis

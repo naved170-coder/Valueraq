@@ -1,7 +1,7 @@
 ---
 title: How Much Is My YouTube Channel Worth? Profit Multiples and Transfer Risks
 meta_title: How Much Is My YouTube Channel Worth? (Worked Example)
-meta_description: Price your channel from yearly profit, not subscribers. You get a worked $60,000-profit example, a risk checklist and the ownership transfer steps.
+meta_description: How much is my YouTube channel worth? Price it from yearly profit, not subscribers, with a worked $60,000-profit example, risk checklist and transfer steps.
 h1: How Much Is My YouTube Channel Worth? Profit Multiples and Transfer Risks
 section: Valuation
 cluster: valuation

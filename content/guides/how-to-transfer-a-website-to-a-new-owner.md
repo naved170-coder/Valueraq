@@ -1,7 +1,7 @@
 ---
 title: How Do You Transfer a Website to a New Owner?
-meta_title: Transfer a Website to a New Owner: Checklist & Table
-meta_description: Transfer a website step by step: domain, hosting, accounts, email, in the right order. Includes a handover checklist and a table by site type.
+meta_title: Transfer Website Ownership to a New Owner: Checklist
+meta_description: Transfer website ownership step by step: domain, hosting, accounts and email in the right order, with a handover checklist and a table by site type.
 h1: How Do You Transfer a Website to a New Owner?
 section: Quick answers
 cluster: selling

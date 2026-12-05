@@ -2,8 +2,8 @@
 title: What Is CAC (Customer Acquisition Cost)?
 term: CAC
 aliases: customer acquisition cost
-meta_title: What Is CAC? Formula, Worked Example & Buyer View
-meta_description: CAC is what it costs to win one new customer. See the formula, a blended vs paid example, a payback table and how buyers compare CAC with lifetime value.
+meta_title: Customer Acquisition Cost (CAC): Formula & Buyer View
+meta_description: Customer acquisition cost (CAC) is what it costs to win one new customer. See the formula, a blended vs paid example, a payback table and how buyers read it.
 h1: CAC (Customer Acquisition Cost)
 definition: Customer acquisition cost (CAC) is the average amount a business spends on sales and marketing to win one new paying customer.
 cluster: analysis

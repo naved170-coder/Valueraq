@@ -1,7 +1,7 @@
 ---
 title: Financial Due Diligence Checklist for Buying an Online Business
 meta_title: Financial Due Diligence Checklist: Red Flags Table
-meta_description: Verify an online business before you pay: a checklist, a red-flags table with how to check each, and what to do with findings. Free calculator included.
+meta_description: Use this financial due diligence checklist to verify an online business before you pay: red-flags table and next steps for findings. Free calculator included.
 h1: Financial Due Diligence Checklist for Buying an Online Business
 section: Buying
 cluster: buying

@@ -1,6 +1,6 @@
 ---
 title: How to Value a Shopify Store
-meta_title: How Much Is My Shopify Store Worth? Free Checklist
+meta_title: Shopify Store Valuation: Factors Table & Worked Example
 meta_description: Shopify store valuation with a factors table, a Shopify vs FBA comparison, a sale-prep timeline and a worked example. Free value check in a minute.
 h1: How to Value a Shopify Store
 section: Valuation

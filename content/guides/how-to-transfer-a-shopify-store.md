@@ -1,7 +1,7 @@
 ---
 title: How Do You Transfer a Shopify Store?
-meta_title: How to Transfer a Shopify Store: What Moves & What Doesn't
-meta_description: Transferring a Shopify store means more than a settings change. See a table of what moves and what you rebuild, the order of steps and a 30-day checklist.
+meta_title: Transfer Shopify Store Ownership: What Moves, What Doesn't
+meta_description: Transfer Shopify store ownership the right way: a table of what moves and what you rebuild, the order of steps and a 30-day checklist.
 h1: How Do You Transfer a Shopify Store?
 section: Quick answers
 cluster: ecommerce

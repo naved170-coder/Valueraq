@@ -1,7 +1,7 @@
 ---
 title: How to Value a Membership Site
-meta_title: How to Value a Membership Site (2.5x to 4x Profit Examples)
-meta_description: Membership sites often start at 2.5x to 4x yearly profit in our model, then churn moves it. See worked examples, LTV and a handover plan. Free tool included.
+meta_title: Membership Site Valuation: 2.5x to 4x Profit Examples
+meta_description: Membership site valuation often starts at 2.5x to 4x yearly profit in our model, then churn moves it. See worked examples, LTV and a handover plan.
 h1: How to Value a Membership Site
 section: Valuation
 cluster: valuation

@@ -1,7 +1,7 @@
 ---
 title: Buy vs Build a SaaS Business
-meta_title: Buy vs Build a SaaS Business: Cost Example & Table
-meta_description: Buy an existing SaaS business or build your own? See a $5,000 MRR cost example, a decision table and when each path wins. Free calculator included.
+meta_title: Buy vs Build SaaS: $5,000 MRR Cost Example & Table
+meta_description: Buy vs build SaaS: should you buy an existing business or build your own? See a $5,000 MRR cost example and a decision table. Free calculator included.
 h1: Buy vs Build a SaaS Business
 section: Buying
 cluster: saas

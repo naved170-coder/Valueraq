@@ -1,7 +1,7 @@
 ---
 title: How to Prove Your Revenue to a Buyer
-meta_title: Proof of Revenue for a Buyer: Reconciliation Example
-meta_description: Show buyers your revenue: a worked reconciliation of dashboard, bank and profit and loss, exports by income source and safe-sharing steps.
+meta_title: Proof of Revenue Website Checks: Reconciliation Example
+meta_description: Proof of revenue website buyers accept: a worked reconciliation of dashboard, bank and profit and loss, exports by income source and safe-sharing steps.
 h1: How to Prove Your Revenue to a Buyer
 section: Guides
 cluster: selling

@@ -1,7 +1,7 @@
 ---
 title: Valuing a Business on Revenue: When It Works and When It Misleads
-meta_title: Value a Business on Revenue: When It Works (Table)
-meta_description: Valuing a business on revenue works for recurring income, not thin margins. See 3 businesses with equal revenue priced very differently. Free calculator.
+meta_title: Business Value Based on Revenue: When It Works (Table)
+meta_description: Business value based on revenue works for recurring income, not thin margins. See 3 businesses with equal revenue priced very differently. Free calculator.
 h1: Valuing a Business on Revenue: When It Works and When It Misleads
 section: Valuation
 cluster: analysis

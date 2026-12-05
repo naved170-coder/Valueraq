@@ -3,7 +3,7 @@ title: What Is a Subscription Business Model?
 term: Subscription Business Model
 aliases: subscription business model, subscription model, subscription business, subscription revenue model
 meta_title: Subscription Business Model: Types & Example
-meta_description: A subscription business charges a repeating fee for access. See the main types, a worked MRR and churn example and what buyers check first.
+meta_description: A subscription business model charges a repeating fee for access. See the main types, a worked MRR and churn example and what buyers check first.
 h1: Subscription Business Model
 definition: A subscription business model charges customers a repeating fee, such as monthly or yearly, for continued access to a product or service instead of a single payment for each purchase.
 cluster: analysis

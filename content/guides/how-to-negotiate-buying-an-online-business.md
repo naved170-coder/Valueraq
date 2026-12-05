@@ -1,7 +1,7 @@
 ---
 title: How Do You Negotiate the Price of an Online Business?
-meta_title: Negotiate an Online Business Price (Sample Offer)
-meta_description: Negotiate buying an online business with a worked offer, sample wording, a table of levers besides price and signs to walk away. Free calculator included.
+meta_title: Negotiate Buying a Business: Sample Offer, Levers, Walk-Away
+meta_description: Negotiate buying a business online with a worked offer, sample wording, a table of levers besides price and signs to walk away. Free calculator included.
 h1: How Do You Negotiate the Price of an Online Business?
 section: Quick answers
 cluster: buying

@@ -1,7 +1,7 @@
 ---
 title: How to Sell a Shopify Store
 meta_title: How to Sell a Shopify Store: Checklist & Example
-meta_description: Sell your Shopify store in 8 steps: a records checklist, a priced example with stock, and a table of what moves to the buyer. Free valuation tool.
+meta_description: Sell a Shopify store in 8 steps: a records checklist, a priced example with stock and a table of what moves to the buyer. Free valuation tool.
 h1: How to Sell a Shopify Store
 section: Selling
 cluster: ecommerce

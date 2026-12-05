@@ -1,7 +1,7 @@
 ---
 title: What Multiple Do Websites Sell For?
-meta_title: What Multiple Do Websites Sell For? Table by Model
-meta_description: See the multiple by business model, a sold-listing benchmark next to our 2.5 to 4.0 range, and what moves a site up or down. Free calculator.
+meta_title: Website Valuation Multiple: What Do Websites Sell For?
+meta_description: The website valuation multiple by business model: see a sold-listing benchmark next to our 2.5 to 4.0 range and what moves a site up or down. Free calculator.
 h1: What Multiple Do Websites Sell For?
 section: Quick answers
 cluster: website

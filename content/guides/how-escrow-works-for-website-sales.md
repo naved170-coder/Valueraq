@@ -1,7 +1,7 @@
 ---
 title: How Does Escrow Work When You Buy or Sell a Website?
-meta_title: How Escrow Works for a Website Sale: Steps & Checklist
-meta_description: Escrow holds the buyer's money until the site is delivered. See the 6 steps and who does what, a safe-escrow check and an inspection checklist.
+meta_title: Escrow for a Website Sale: How It Works, Steps & Checklist
+meta_description: Escrow for a website sale holds the buyer's money until the site is delivered. See the 6 steps, who does what, a safe-escrow check and an inspection list.
 h1: How Does Escrow Work When You Buy or Sell a Website?
 section: Quick answers
 cluster: buying

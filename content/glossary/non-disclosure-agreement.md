@@ -2,8 +2,8 @@
 title: What Is a Non-Disclosure Agreement (NDA)?
 term: Non-Disclosure Agreement (NDA)
 aliases: nda, non-disclosure agreement, confidentiality agreement, non disclosure, ndas
-meta_title: NDA in a Business Sale: What to Share Before & After
-meta_description: An NDA is a contract to keep shared information private. See what a seller shares before and after signing, with an example, and why it matters in a sale.
+meta_title: Non-Disclosure Agreement (NDA) in a Business Sale
+meta_description: A non-disclosure agreement (NDA) is a contract to keep shared information private. See what a seller shares before and after signing, with an example.
 h1: Non-Disclosure Agreement (NDA)
 definition: A non-disclosure agreement (NDA), also called a confidentiality agreement, is a contract in which one or both sides promise to keep shared information private and to use it only for an agreed purpose, such as judging a business purchase.
 cluster: buying

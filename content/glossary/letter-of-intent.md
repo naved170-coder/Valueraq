@@ -2,7 +2,7 @@
 title: What Is a Letter of Intent (LOI)?
 term: LOI
 aliases: letter of intent, letters of intent, Letter of intent
-meta_title: What Is an LOI? Definition, Sample Terms & Example
+meta_title: Letter of Intent (LOI): Definition, Sample Terms & Example
 meta_description: A letter of intent (LOI) sets out the main terms of a proposed business purchase before the final contract. See sample terms, binding clauses and an example.
 h1: LOI (Letter of Intent)
 definition: A letter of intent (LOI) is a short document in which a buyer sets out the main terms on which they propose to buy a business, before detailed checks and the final sale contract.

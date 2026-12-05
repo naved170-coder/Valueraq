@@ -3,7 +3,7 @@ title: What Is Amortization?
 term: Amortization
 aliases: amortization, amortize, amortised, amortization expense
 meta_title: Amortization Meaning: Two Uses, With Examples
-meta_description: Amortization spreads the cost of an intangible asset, or the repayment of a loan, over time. See both meanings, a worked example and how buyers treat it.
+meta_description: Amortization meaning: spreading the cost of an intangible asset, or a loan repayment, over time. See both uses, a worked example and how buyers treat it.
 h1: Amortization
 definition: Amortization is the spreading of a cost over time, either the cost of a non-physical asset such as a software license or a purchased domain over its useful life, or the repayment of a loan in scheduled installments.
 cluster: analysis

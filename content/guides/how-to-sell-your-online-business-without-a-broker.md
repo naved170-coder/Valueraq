@@ -1,7 +1,7 @@
 ---
 title: How to Sell an Online Business Without a Broker
-meta_title: Sell Without a Broker: Checklist + Scam Safety Steps
-meta_description: Selling without a broker? Use this checklist with a commission example, scam and payment-fraud checks, NDA steps and a broker decision table.
+meta_title: Sell My Company Online Without a Broker: Safety Checklist
+meta_description: Sell my company online without a broker: a checklist with a commission example, scam and payment-fraud checks, NDA steps and a broker decision table.
 h1: How to Sell an Online Business Without a Broker
 section: Selling
 cluster: selling

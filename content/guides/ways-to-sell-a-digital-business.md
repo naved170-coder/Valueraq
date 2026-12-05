@@ -1,7 +1,7 @@
 ---
 title: Broker vs Marketplace vs Selling Directly
-meta_title: Broker vs Marketplace vs Direct: Which Fits Your Sale
-meta_description: Compare selling a digital business through a broker, a marketplace or directly, with a size-based fit table and a checklist. List free on VALUERAQ.
+meta_title: Ways to Sell a Digital Business: Broker vs Marketplace
+meta_description: Ways to sell a digital business: through a broker, a marketplace or directly, with a size-based fit table and a checklist. List free on VALUERAQ.
 h1: Broker vs Marketplace vs Selling Directly
 section: Comparisons
 cluster: selling

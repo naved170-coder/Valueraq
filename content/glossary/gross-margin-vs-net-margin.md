@@ -3,7 +3,7 @@ title: Gross Margin vs Net Margin: What Is the Difference?
 term: Gross Margin vs Net Margin
 aliases: gross margin vs net margin, gross vs net margin, gross profit margin vs net profit margin, difference between gross and net margin
 meta_title: Gross Margin vs Net Margin: Difference & Example
-meta_description: Gross margin counts only direct costs; net margin counts every cost. See both formulas, a worked example with numbers and what buyers read in each.
+meta_description: Gross margin vs net margin: gross counts only direct costs, net counts every cost. See both formulas, a worked example and what buyers read in each.
 h1: Gross Margin vs Net Margin
 definition: Gross margin is the share of revenue left after the direct cost of making or delivering the product, while net margin is the share left after every cost, including running costs, interest and taxes.
 cluster: analysis

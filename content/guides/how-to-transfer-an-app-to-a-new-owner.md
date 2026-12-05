@@ -1,7 +1,7 @@
 ---
 title: How Do You Transfer an App to a New Owner?
-meta_title: Transfer an App to a New Owner: iOS & Android Checklist
-meta_description: Move an app to a new owner on the App Store and Google Play: steps, what does not transfer and a checklist. Free app valuation calculator included.
+meta_title: Transfer App Ownership to a New Owner: iOS & Android
+meta_description: Transfer app ownership on the App Store and Google Play: steps, what does not transfer and a checklist. Free app valuation calculator included.
 h1: How Do You Transfer an App to a New Owner?
 section: Quick answers
 cluster: app

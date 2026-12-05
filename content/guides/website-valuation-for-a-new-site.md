@@ -1,7 +1,7 @@
 ---
 title: How Do You Value a Website Less Than a Year Old?
 meta_title: How to Value a New Website: Age Table + Example
-meta_description: Value a website under a year old: see the same site priced at three ages, the buyer records checklist and a worked example. Free tool, no sign-up.
+meta_description: Value a new website under a year old: see the same site priced at three ages, the buyer records checklist and a worked example. Free tool, no sign-up.
 h1: How Do You Value a Website Less Than a Year Old?
 section: Quick answers
 cluster: website

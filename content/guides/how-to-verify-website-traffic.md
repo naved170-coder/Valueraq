@@ -1,7 +1,7 @@
 ---
 title: How Do You Verify a Website's Traffic Before Buying?
 meta_title: How to Verify Website Traffic: 7-Check Table & Example
-meta_description: Is the traffic real? Use a 7-check table, compare search clicks, analytics and revenue, and see a worked example and the red flags of fake visits.
+meta_description: Verify website traffic before you buy: is it real? Use a 7-check table, compare search clicks, analytics and revenue, and see fake-visit red flags.
 h1: How Do You Verify a Website's Traffic Before Buying?
 section: Quick answers
 cluster: buying

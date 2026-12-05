@@ -1,7 +1,7 @@
 ---
 title: How to Increase the Value of a Website Before You Sell
 meta_title: Increase Website Value Before Selling: 12-Month Plan
-meta_description: A 12-month plan and a worked example showing what lifts a website's sale price: traffic mix, owner hours, growth and records. Free valuation tool.
+meta_description: Increase website value before selling with a 12-month plan and worked example: traffic mix, owner hours, growth and records. Free valuation tool.
 h1: How to Increase the Value of a Website Before You Sell
 section: Selling
 cluster: selling

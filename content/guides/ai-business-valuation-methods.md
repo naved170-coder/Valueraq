@@ -1,7 +1,7 @@
 ---
 title: AI Business Valuation Methods
-meta_title: AI Business Valuation: 5 Methods + Worked Example
-meta_description: Compare five ways to value an AI business, see one example valued three ways, and learn why big-company AI multiples do not fit small tools. Free tool, no sign-up.
+meta_title: AI Business Valuation Methods: 5 Compared + Worked Example
+meta_description: Five AI business valuation methods compared, with one example valued three ways and why big-company AI multiples do not fit small tools. Free tool.
 h1: AI Business Valuation Methods
 section: Valuation
 cluster: ai

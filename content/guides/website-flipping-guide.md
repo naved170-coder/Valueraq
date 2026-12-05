@@ -1,7 +1,7 @@
 ---
 title: Website Flipping: How It Works and What to Check
 meta_title: Website Flipping: Worked Flip, Risks & 90-Day Plan
-meta_description: Buy, improve and resell a website: see one flip in three outcomes with real arithmetic, a transfer checklist and a 90-day plan. Free calculator included.
+meta_description: Website flipping: buy, improve and resell a site. See one flip in three outcomes with real arithmetic, a transfer checklist and a 90-day plan. Free tool.
 h1: Website Flipping: How It Works and What to Check
 section: Buying
 cluster: website

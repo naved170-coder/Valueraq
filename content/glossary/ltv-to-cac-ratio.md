@@ -3,7 +3,7 @@ title: What Is the LTV to CAC Ratio?
 term: LTV to CAC Ratio
 aliases: LTV:CAC, LTV to CAC, LTV/CAC, lifetime value to customer acquisition cost
 meta_title: LTV to CAC Ratio: Formula, Table & How Buyers Read It
-meta_description: LTV to CAC compares what a customer is worth with the cost of winning them. See the formula, a worked example, payback table and the trap in tiny ad spend.
+meta_description: The LTV to CAC ratio compares what a customer is worth with the cost of winning them. See the formula, a worked example, payback table and ad-spend trap.
 h1: LTV to CAC Ratio
 definition: The LTV to CAC ratio divides the gross profit an average customer is expected to generate (LTV) by the cost of winning that customer (CAC), showing how much a business gets back for each dollar spent on acquisition.
 cluster: saas

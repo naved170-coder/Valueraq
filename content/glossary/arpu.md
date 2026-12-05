@@ -2,8 +2,8 @@
 title: What Is Average Revenue per User (ARPU)?
 term: Average Revenue per User (ARPU)
 aliases: ARPU, average revenue per user, revenue per user
-meta_title: ARPU: Formula, ARPU vs ARPPU & Worked Example
-meta_description: ARPU is revenue divided by users. See the formula, ARPU vs ARPPU, a worked example with churn and what buyers check when they ask for it.
+meta_title: ARPU (Average Revenue per User): Formula & Worked Example
+meta_description: ARPU, or average revenue per user, is revenue divided by users. See the formula, ARPU vs ARPPU, a worked example with churn and what buyers check.
 h1: Average Revenue per User (ARPU)
 definition: Average revenue per user (ARPU) is the revenue a business earns in a period divided by the number of users or customers in that period.
 cluster: saas

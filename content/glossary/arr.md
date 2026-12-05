@@ -2,8 +2,8 @@
 title: What Is ARR (Annual Recurring Revenue)?
 term: ARR
 aliases: annual recurring revenue
-meta_title: What Is ARR? Formula, What Counts & Worked Example
-meta_description: ARR is the yearly value of active subscriptions. See the formula, what counts and what does not, a worked example and how ARR becomes a price for a SaaS business.
+meta_title: Annual Recurring Revenue (ARR): Formula & Worked Example
+meta_description: Annual recurring revenue (ARR) is the yearly value of active subscriptions. See the formula, what counts, a worked example and how ARR becomes a SaaS price.
 h1: ARR (Annual Recurring Revenue)
 definition: Annual recurring revenue (ARR) is the yearly value of a business's active subscription contracts, usually calculated as monthly recurring revenue (MRR) multiplied by 12.
 cluster: saas

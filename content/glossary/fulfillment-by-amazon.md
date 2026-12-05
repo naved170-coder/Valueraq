@@ -2,7 +2,7 @@
 title: What Is Fulfillment by Amazon (FBA)?
 term: Fulfillment by Amazon (FBA)
 aliases: fulfillment by amazon, fba, amazon fba, fulfilled by amazon
-meta_title: What Is Amazon FBA? Meaning & Buyer Checklist
+meta_title: Fulfillment by Amazon (FBA): Meaning & Buyer Checklist
 meta_description: Fulfillment by Amazon (FBA) means Amazon stores, packs and ships a seller's orders. See a profit example and what a buyer of an FBA business checks.
 h1: Fulfillment by Amazon (FBA)
 definition: Fulfillment by Amazon (FBA) is an arrangement in which a seller sends products to Amazon's warehouses and Amazon stores them, ships customer orders and handles customer service on those orders, in return for fees.

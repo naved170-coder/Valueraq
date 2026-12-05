@@ -1,7 +1,7 @@
 ---
 title: SaaS Valuation Multiples: What They Are and How to Use Them
 meta_title: SaaS Valuation Multiples: ARR Table & Examples
-meta_description: See the ARR multiple range with a value table at four revenue levels, worked examples and the asking-versus-closing price gap. Free calculator.
+meta_description: SaaS valuation multiples explained: the ARR multiple range, a value table at four revenue levels, worked examples and the asking-versus-closing gap.
 h1: SaaS Valuation Multiples: What They Are and How to Use Them
 section: Valuation
 cluster: saas

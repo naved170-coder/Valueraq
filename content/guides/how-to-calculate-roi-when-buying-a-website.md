@@ -1,7 +1,7 @@
 ---
 title: How to Calculate ROI When Buying a Website
 meta_title: ROI of Buying a Website: Worked Example & Payback
-meta_description: Work out ROI and payback before you buy a website: worked example, profit-drop table and a comparison with other uses of money. Free calculator included.
+meta_description: ROI of buying a website: work out ROI and payback before you buy, with a worked example, profit-drop table and other uses of money. Free calculator included.
 h1: How to Calculate ROI When Buying a Website
 section: Buying
 cluster: buying

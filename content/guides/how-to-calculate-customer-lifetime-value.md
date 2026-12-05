@@ -1,7 +1,7 @@
 ---
 title: How to Calculate Customer Lifetime Value
-meta_title: Customer Lifetime Value Formula: 3 Business Types
-meta_description: Customer lifetime value is gross profit per customer over their time with you. See formulas for subscriptions, stores and content, with worked examples.
+meta_title: How to Calculate Customer Lifetime Value: 3 Business Types
+meta_description: How to calculate customer lifetime value: gross profit per customer over their time with you. Formulas for subscriptions, stores and content, with examples.
 h1: How to Calculate Customer Lifetime Value
 section: Analysis
 cluster: analysis

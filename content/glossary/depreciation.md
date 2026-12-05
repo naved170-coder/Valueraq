@@ -3,7 +3,7 @@ title: What Is Depreciation?
 term: Depreciation
 aliases: depreciation, depreciate, depreciation expense, straight-line depreciation
 meta_title: Depreciation Meaning: Formula & Worked Example
-meta_description: Depreciation spreads an asset's cost over the years it is used. See the straight-line formula, a worked example and why buyers add it back to earnings.
+meta_description: Depreciation meaning: spreading an asset's cost over the years it is used. See the straight-line formula, a worked example and why buyers add it back.
 h1: Depreciation
 definition: Depreciation is the accounting method that spreads the cost of a physical asset, such as a computer or a vehicle, over the years the business expects to use it, instead of counting the whole cost in the year it was bought.
 cluster: analysis

@@ -1,7 +1,7 @@
 ---
 title: What Percentage of Asking Price Do Online Businesses Sell For?
-meta_title: Sale Price vs Asking Price for Online Businesses
-meta_description: Online businesses often sell a little below asking. See the benchmark gap, how to judge an asking price and how far below to offer. Free calculator included.
+meta_title: What Percentage of Asking Price Do Businesses Sell For?
+meta_description: What percentage of asking price do businesses sell for? Online ones often sell a little below. See the benchmark gap and how far below to offer. Free tool.
 h1: What Percentage of Asking Price Do Online Businesses Sell For?
 section: Quick answers
 cluster: buying

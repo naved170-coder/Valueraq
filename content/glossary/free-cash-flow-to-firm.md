@@ -3,7 +3,7 @@ title: What Is Free Cash Flow to Firm (FCFF)?
 term: Free Cash Flow to Firm (FCFF)
 aliases: free cash flow to firm, FCFF, unlevered free cash flow, free cash flow to the firm
 meta_title: Free Cash Flow to Firm (FCFF): Formula & Example
-meta_description: FCFF is the cash a business makes for all its funders after costs and reinvestment. See the formula, a worked example and how it differs from net profit.
+meta_description: Free cash flow to firm (FCFF) is the cash a business makes for all its funders after costs and reinvestment. See the formula, an example and how it differs.
 h1: Free Cash Flow to Firm (FCFF)
 definition: Free cash flow to firm (FCFF) is the cash a business generates after paying its operating costs, taxes on operating profit and the investment needed to keep it running, before any payments to lenders or owners.
 cluster: analysis

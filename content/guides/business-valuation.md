@@ -1,7 +1,7 @@
 ---
 title: How Digital Businesses Are Valued
-meta_title: How to Value an Online Business: 6 Types, Steps, Example
-meta_description: Online businesses are valued as profit or ARR times a multiple. See starting ranges for six types and 5 steps to value yours. Free tools included.
+meta_title: Digital Business Valuation: 6 Types, 5 Steps, Example
+meta_description: Digital business valuation uses profit or ARR times a multiple. See starting ranges for six types and 5 steps to value yours. Free tools included.
 h1: How Are Digital Businesses Valued?
 section: Valuation
 cluster: analysis

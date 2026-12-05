@@ -3,7 +3,7 @@ title: What Is the EV to EBITDA Multiple?
 term: EV to EBITDA Multiple
 aliases: EV/EBITDA, enterprise value to EBITDA, EBITDA multiple
 meta_title: EV to EBITDA Multiple vs SDE: Formula & Example
-meta_description: EV/EBITDA divides enterprise value by EBITDA. See the formula, why small online businesses are priced on SDE, and how to convert between the two.
+meta_description: The EV to EBITDA multiple divides enterprise value by EBITDA. See the formula, why small online businesses are priced on SDE and how to convert between them.
 h1: EV to EBITDA Multiple
 definition: The EV to EBITDA multiple is a company's enterprise value divided by its EBITDA, and it shows how many years of EBITDA a buyer is paying for the whole business.
 cluster: analysis

@@ -3,7 +3,7 @@ title: What Is Open Rate?
 term: Open rate
 aliases: open rate, open rates, email open rate
 meta_title: Open Rate vs Click Rate: Why Buyers Check Both
-meta_description: Open rate is the share of delivered emails recorded as opened, and it runs high. See the formula, a click-rate example and what newsletter buyers check instead.
+meta_description: Open rate is the share of delivered emails recorded as opened, and it runs high. See the formula, a click-rate example and what buyers check instead.
 h1: Open Rate
 definition: Open rate is the percentage of delivered emails that are recorded as opened by their recipients.
 cluster: newsletter

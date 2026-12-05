@@ -2,8 +2,8 @@
 title: What Is Monthly Active Users (MAU)?
 term: Monthly Active Users (MAU)
 aliases: monthly active users, mau, active users
-meta_title: MAU Meaning: Formula, Stickiness Example & Buyer Checks
-meta_description: MAU counts distinct people active in a month. Get the formula, a stickiness example, revenue per active user and the three checks buyers run on it.
+meta_title: Monthly Active Users (MAU): Formula & Buyer Checks
+meta_description: Monthly active users (MAU) counts distinct people active in a month. Get the formula, a stickiness example, revenue per active user and three buyer checks.
 h1: Monthly Active Users (MAU)
 definition: Monthly active users (MAU) is the number of distinct people who use an app, website or software product at least once during a calendar month, under a definition of "active" that the business sets.
 cluster: app

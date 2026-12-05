@@ -1,7 +1,7 @@
 ---
 title: Discounted Cash Flow for a Small Online Business: Worked Example
-meta_title: DCF for a Small Online Business: Example + Rate Table
-meta_description: Value a small online business with DCF in 5 steps. See a worked example with the terminal value discounted and a rate-by-growth table. Free tool included.
+meta_title: Business Valuation: Discounted Cash Flow Calculator Example
+meta_description: Business valuation discounted cash flow calculator guide: value a small online business with DCF in 5 steps, with a worked example and rate table.
 h1: Discounted Cash Flow for a Small Online Business: Worked Example
 section: Valuation
 cluster: valuation

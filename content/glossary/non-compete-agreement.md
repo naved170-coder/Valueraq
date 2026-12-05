@@ -2,8 +2,8 @@
 title: What Is a Non-Compete Agreement?
 term: Non-Compete Agreement
 aliases: non-compete, non compete, noncompete, non-compete clause, covenant not to compete
-meta_title: Non-Compete in a Business Sale: 5 Terms to Read
-meta_description: A non-compete is a seller's promise not to run a competing business for a set time. See five terms to read and an example. Not legal advice.
+meta_title: Non-Compete Agreement in a Business Sale: 5 Terms
+meta_description: A non-compete agreement is a seller's promise not to run a competing business for a set time. See five terms to read and an example. Not legal advice.
 h1: Non-Compete Agreement
 definition: A non-compete agreement is a contract term in which a person, such as the seller of a business, promises not to start or work for a competing business for an agreed time and within an agreed area or market.
 cluster: selling

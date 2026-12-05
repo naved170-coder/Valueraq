@@ -1,7 +1,7 @@
 ---
 title: How to Buy a Shopify Store
-meta_title: How to Buy a Shopify Store: Checks & Price Ranges
-meta_description: A Shopify store often sells for yearly profit times 2.0 to 3.5, plus stock. Get a 10-point check table and worked example. Free calculator included.
+meta_title: Shopify Business for Sale: How to Buy One, Checks & Prices
+meta_description: Found a Shopify business for sale? A store often sells for yearly profit times 2.0 to 3.5, plus stock. Get a 10-point check table and example. Free tool.
 h1: How to Buy a Shopify Store
 section: Buying
 cluster: ecommerce

@@ -1,6 +1,6 @@
 ---
 title: How to Explain a Revenue Drop to a Buyer
-meta_title: Explain a Revenue Drop to a Buyer: Causes + Script
+meta_title: How to Explain a Revenue Drop to a Buyer: Causes + Script
 meta_description: How to explain a revenue drop to a buyer: what to show for each cause, a worked price example, an earn-out bridge and a short script. Free tool included.
 h1: How to Explain a Revenue Drop to a Buyer
 section: Guides

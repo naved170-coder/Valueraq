@@ -1,7 +1,7 @@
 ---
 title: How Do You Write a Good Business-for-Sale Listing?
 meta_title: Business-for-Sale Listing: Template and Example
-meta_description: A listing template for online businesses, a weak-versus-strong example, what to keep private and how to stay honest. List free, no commission.
+meta_description: Business for sale listing template for online sellers: a weak-versus-strong example, what to keep private and how to stay honest. List free, no commission.
 h1: How Do You Write a Good Business-for-Sale Listing?
 section: Quick answers
 cluster: selling

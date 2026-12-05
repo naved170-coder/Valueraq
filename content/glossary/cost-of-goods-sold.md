@@ -2,8 +2,8 @@
 title: What Is Cost of Goods Sold (COGS)?
 term: Cost of Goods Sold (COGS)
 aliases: cost of goods sold, COGS, cost of sales, cost of revenue
-meta_title: What Is COGS? Formula, Store vs SaaS Table & Example
-meta_description: COGS is the direct cost of what a business sold. See the formula, a store vs SaaS cost table and how buyers recompute margin from the bills.
+meta_title: Cost of Goods Sold (COGS): Formula, Store vs SaaS Table
+meta_description: Cost of goods sold (COGS) is the direct cost of what a business sold. See the formula, a store vs SaaS cost table and how buyers recompute margin.
 h1: Cost of Goods Sold (COGS)
 definition: Cost of goods sold, or COGS, is the direct cost of the products a business sold in a period, including what it paid for them or to make them, but not overheads such as advertising or salaries.
 cluster: ecommerce

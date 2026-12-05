@@ -1,7 +1,7 @@
 ---
 title: How to Value a Business Using EBITDA
-meta_title: How to Value a Business Using EBITDA: Worked Example
-meta_description: Value a business with EBITDA: adjusted EBITDA, multiple, debt and cash bridge, limits of the method, a checklist and a free multiple calculator.
+meta_title: How to Value a Business With EBITDA: Worked Example
+meta_description: How to value a business with EBITDA: adjusted EBITDA, multiple, debt and cash bridge, limits of the method, a checklist and a free multiple calculator.
 h1: How to Value a Business Using EBITDA
 section: Valuation
 cluster: analysis

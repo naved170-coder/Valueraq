@@ -1,7 +1,7 @@
 ---
 title: How to Document Your Business Before Selling
-meta_title: Document Your Business Before Selling: Process Template
-meta_description: Document your online business before selling: a process list, a one-page template, an accounts register and how hours change your multiple.
+meta_title: Document Business Processes Before Sale: Template & List
+meta_description: Document business processes before sale: a process list, a one-page template, an accounts register and how owner hours change your multiple.
 h1: How to Document Your Business Before Selling
 section: Guides
 cluster: selling

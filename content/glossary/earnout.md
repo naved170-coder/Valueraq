@@ -2,8 +2,8 @@
 title: What Is an Earnout?
 term: Earnout
 aliases: earnout, earn-out, earnouts
-meta_title: Earnout: Meaning, Worked Example & Risks
-meta_description: An earnout is part of a sale price paid later if targets are met. See a sliding-scale example for a small online business, the risks and 3 FAQs.
+meta_title: What Is an Earnout? Meaning, Worked Example & Risks
+meta_description: What is an earnout? Part of a sale price paid later if targets are met. See a sliding-scale example for a small online business, the risks and 3 FAQs.
 h1: Earnout
 definition: An earnout is a part of a business's sale price that the buyer pays after closing, and only if the business meets targets agreed in the sale contract, such as a revenue or profit figure.
 cluster: buying

@@ -1,7 +1,7 @@
 ---
 title: How Long Does It Take to Sell an Online Business?
-meta_title: How Long to Sell an Online Business? Stage-by-Stage Timeline
-meta_description: A sale has six stages. See a stage-by-stage timeline table, a 15 vs 25-week worked example and a speed-up checklist. List free, no commission.
+meta_title: How Long Does It Take to Sell an Online Business? Timeline
+meta_description: How long does it take to sell an online business? Six stages, a timeline table, a 15 vs 25-week example and a speed-up checklist. List free, no commission.
 h1: How Long Does It Take to Sell an Online Business?
 section: Selling
 cluster: selling

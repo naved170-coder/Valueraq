@@ -2,8 +2,8 @@
 title: What Is a Capitalization Rate?
 term: Capitalization Rate
 aliases: capitalization rate, cap rate, capitalisation rate, cap rate formula
-meta_title: Cap Rate for Online Businesses: Formula & Multiple Table
-meta_description: Cap rate is yearly earnings divided by price. See how it applies to an online business, a multiple-to-rate table and a worked example. No sign-up needed.
+meta_title: Capitalization Rate for Online Businesses: Formula, Table
+meta_description: Capitalization rate (cap rate) is yearly earnings divided by price. See how it applies to an online business, a multiple-to-rate table and a worked example.
 h1: Capitalization Rate
 definition: A capitalization rate (cap rate) is the yearly earnings of an asset divided by its price or value, shown as a percentage, and it is the same fact as a profit multiple turned upside down.
 cluster: analysis

@@ -1,7 +1,7 @@
 ---
 title: "How to Buy a Website: A First-Time Buyer's Guide"
 meta_title: How to Buy a Website: Budget Table & 10 Steps
-meta_description: Buying a website? See what a budget buys at the 3.2x default, a buy-or-build table and 10 steps to check traffic, revenue and escrow. Free tool included.
+meta_description: Want to buy a website? See what a budget buys at the 3.2x default, a buy-or-build table and 10 steps to check traffic, revenue and escrow. Free tool included.
 h1: "How to Buy a Website: A First-Time Buyer's Guide"
 section: Buying
 cluster: website

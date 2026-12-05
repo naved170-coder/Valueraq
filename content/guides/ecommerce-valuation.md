@@ -1,7 +1,7 @@
 ---
 title: How to Value an Ecommerce Business
-meta_title: How to Value an Ecommerce Business: Stock Worked Example
-meta_description: Value an online store as yearly profit times a multiple plus stock at cost. See factor tables and a worked stock example. Free calculator included.
+meta_title: Ecommerce Valuation: How to Value a Store, Stock Example
+meta_description: Ecommerce valuation: price an online store as yearly profit times a multiple plus stock at cost. Factor tables and a worked example. Free calculator included.
 h1: How to Value an Ecommerce Business
 section: Valuation
 cluster: ecommerce

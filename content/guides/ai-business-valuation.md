@@ -1,7 +1,7 @@
 ---
 title: How to Value an AI Business
 meta_title: How to Value an AI Business: Steps, Metrics, Example
-meta_description: Value an AI business in five steps: the metrics buyers check, a worked example and the mistakes to avoid. Includes a free AI valuation tool with no sign-up.
+meta_description: How to value an AI business in five steps: the metrics buyers check, a worked example and mistakes to avoid. Includes a free AI valuation tool, no sign-up.
 h1: How to Value an AI Business
 section: Valuation
 cluster: ai

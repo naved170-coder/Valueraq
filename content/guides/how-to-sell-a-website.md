@@ -1,7 +1,7 @@
 ---
 title: How to Sell a Website
 meta_title: How to Sell a Website: 8 Steps + Worked Example
-meta_description: Sell your website in 8 steps: a records checklist, a worked pricing example, a stage timeline and a comparison of selling routes. Free valuation tool.
+meta_description: How to sell a website in 8 steps: a records checklist, a worked pricing example, a stage timeline and a comparison of selling routes. Free valuation tool.
 h1: How to Sell a Website
 section: Selling
 cluster: website

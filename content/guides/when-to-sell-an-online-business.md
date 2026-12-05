@@ -1,7 +1,7 @@
 ---
 title: When Is the Right Time to Sell an Online Business?
-meta_title: When to Sell an Online Business: Signals Table
-meta_description: A signals table, a 12 to 24 month exit timeline and a growth-versus-decline example showing how timing moves your price. Free valuation.
+meta_title: When to Sell My Online Business: Signals Table & Timeline
+meta_description: When to sell my online business? A signals table, a 12 to 24 month exit timeline and a growth-versus-decline example of how timing moves price. Free tool.
 h1: When Is the Right Time to Sell an Online Business?
 section: Quick answers
 cluster: selling

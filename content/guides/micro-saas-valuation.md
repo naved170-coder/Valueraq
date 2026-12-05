@@ -1,7 +1,7 @@
 ---
 title: Micro-SaaS Valuation: Pricing a Small Software Business
 meta_title: Micro-SaaS Valuation: ARR vs Profit, Churn & Checklist
-meta_description: How micro-SaaS products are priced: ARR or profit multiple, churn, owner time, metric formulas and a checklist to raise your multiple. Free calculator.
+meta_description: Micro SaaS valuation: how products are priced by ARR or profit multiple, churn and owner time, with formulas and a checklist to raise yours. Free calculator.
 h1: Micro-SaaS Valuation: Pricing a Small Software Business
 section: Valuation
 cluster: saas

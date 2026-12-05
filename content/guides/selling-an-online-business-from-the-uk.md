@@ -1,7 +1,7 @@
 ---
 title: Selling an Online Business from the UK: A Practical Guide
-meta_title: Sell an Online Business from the UK: Checklist & Example
-meta_description: Selling from the UK to buyers abroad? Get an 8-step process, a UK adviser checklist and a $192,000 net-proceeds example. List free, no commission.
+meta_title: Sell an Online Business UK: Checklist & Net-Proceeds Example
+meta_description: Sell an online business, UK sellers: an 8-step process for buyers abroad, an adviser checklist and a $192,000 net-proceeds example. List free, no commission.
 h1: Selling an Online Business from the UK: A Practical Guide
 section: Selling
 cluster: selling

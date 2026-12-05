@@ -1,7 +1,7 @@
 ---
 title: How Much Does It Cost to Buy an Existing Website?
-meta_title: Cost to Buy an Existing Website: 3 Priced Examples
-meta_description: An existing website usually costs 2.5 to 4 times its yearly profit. See three priced examples and the extra costs to budget. Free calculator included.
+meta_title: How Much Does It Cost to Buy an Existing Website? Examples
+meta_description: How much does it cost to buy an existing website? Usually 2.5 to 4 times yearly profit. See three priced examples and extra costs. Free calculator included.
 h1: How Much Does It Cost to Buy an Existing Website?
 section: Quick answers
 cluster: buying

@@ -1,7 +1,7 @@
 ---
 title: Deal Structures for Small Online Business Sales
-meta_title: Business Deal Structures: Risk Table & $120K Example
-meta_description: Compare cash, seller financing, earn-outs and holdbacks by risk for buyer and seller, with one $120,000 price paid four ways and a clause checklist.
+meta_title: How to Structure a Business Sale: Risk Table, $120K Example
+meta_description: How to structure a business sale: compare cash, seller financing, earn-outs and holdbacks by risk, with one $120,000 price paid four ways.
 h1: Deal Structures for Small Online Business Sales
 section: Buying
 cluster: buying

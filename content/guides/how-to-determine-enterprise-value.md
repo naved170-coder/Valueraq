@@ -1,7 +1,7 @@
 ---
 title: How Do You Determine Enterprise Value?
 meta_title: How to Determine Enterprise Value (Worked Example)
-meta_description: Enterprise value is equity value plus debt minus cash. See a worked example, how it differs from asking price, and how it works for small online businesses.
+meta_description: How to determine enterprise value: equity value plus debt minus cash. See a worked example, how it differs from asking price and how it works online.
 h1: How Do You Determine Enterprise Value?
 section: Quick answers
 cluster: analysis

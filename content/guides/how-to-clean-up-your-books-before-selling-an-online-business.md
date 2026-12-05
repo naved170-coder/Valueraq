@@ -1,7 +1,7 @@
 ---
 title: How to Clean Up Your Books Before Selling an Online Business
 meta_title: Clean Up Books Before Selling a Business (Checklist)
-meta_description: Clean up your books before selling a business: reconcile payouts, split personal spending and recast your P&L. Worked example and 12-month template.
+meta_description: Clean up books before selling a business: reconcile payouts, split personal spending and recast your P&L. Worked example and 12-month template.
 h1: How to Clean Up Your Books Before Selling an Online Business
 section: Selling
 cluster: selling

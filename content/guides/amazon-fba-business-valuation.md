@@ -1,7 +1,7 @@
 ---
 title: How to Value an Amazon FBA Business
 meta_title: Amazon FBA Business Valuation: Example & 90-Day Plan
-meta_description: Value an Amazon FBA business: profit multiple, 12/6/3-month profit windows, stock example and account risks. Includes a 90-day plan. Free calculator included.
+meta_description: Amazon FBA business valuation: profit multiple, 12/6/3-month profit windows, a stock example and account risks, plus a 90-day plan. Free calculator included.
 h1: How to Value an Amazon FBA Business
 section: Valuation
 cluster: ecommerce

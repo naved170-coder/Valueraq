@@ -1,7 +1,7 @@
 ---
 title: Can You Sell a Website That Has No Revenue?
 meta_title: Sell a Website With No Revenue? Price Table & Steps
-meta_description: Yes, you can. See what buyers pay for, a price-by-asset table, two worked rebuild-cost examples and a pre-listing checklist. Free calculator included.
+meta_description: Sell a website with no revenue? Yes. See what buyers pay for, a price-by-asset table, two rebuild-cost examples and a checklist. Free calculator included.
 h1: Can You Sell a Website That Has No Revenue?
 section: Quick answers
 cluster: website

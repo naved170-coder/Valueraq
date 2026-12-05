@@ -2,8 +2,8 @@
 title: What Is Return on Investment (ROI)?
 term: Return on Investment
 aliases: return on investment, ROI, roi formula, rate of return
-meta_title: ROI Formula: Buying a Website, Worked Example
-meta_description: ROI compares the gain on an investment with its cost. See the formula, an ROI table by price multiple for a website, and how it differs from payback.
+meta_title: Return on Investment (ROI): Formula & Website Example
+meta_description: Return on investment (ROI) compares the gain on an investment with its cost. See the formula, an ROI table by price multiple for a website and payback.
 h1: Return on Investment (ROI)
 definition: Return on investment (ROI) is the gain from an investment divided by its cost, shown as a percentage, so that different purchases can be compared on one scale.
 cluster: analysis

@@ -2,8 +2,8 @@
 title: What Is Discounted Cash Flow (DCF)?
 term: Discounted Cash Flow (DCF)
 aliases: discounted cash flow, DCF, discounted cash flow analysis
-meta_title: DCF Meaning: Formula, Worked Example & Small-Site Limits
-meta_description: DCF adds up future cash in today's money. See the formula, a 3-year example and why buyers of small sites use multiples.
+meta_title: Discounted Cash Flow (DCF): Formula, Example & Limits
+meta_description: Discounted cash flow (DCF) adds up future cash in today's money. See the formula, a 3-year example and why buyers of small sites use multiples instead.
 h1: Discounted Cash Flow (DCF)
 definition: Discounted cash flow (DCF) is a way of valuing a business by estimating the cash it will produce in future years and converting each year's amount into what it is worth today.
 cluster: analysis

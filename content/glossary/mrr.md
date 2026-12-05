@@ -2,8 +2,8 @@
 title: What Is MRR (Monthly Recurring Revenue)?
 term: MRR
 aliases: monthly recurring revenue
-meta_title: MRR Formula: Annual Plans, Clean-Up Example & FAQs
-meta_description: MRR is the monthly value of active subscriptions. Get the formula, a clean-up example for annual plans and one-offs, and the movements buyers ask to see.
+meta_title: Monthly Recurring Revenue (MRR): Formula & Clean-Up
+meta_description: Monthly recurring revenue (MRR) is the monthly value of active subscriptions. Get the formula, a clean-up example for annual plans and what buyers ask to see.
 h1: MRR (Monthly Recurring Revenue)
 definition: Monthly recurring revenue (MRR) is the predictable subscription revenue a business expects to receive each month from its active customers.
 cluster: saas

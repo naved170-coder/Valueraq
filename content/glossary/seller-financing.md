@@ -2,8 +2,8 @@
 title: What Is Seller Financing?
 term: Seller financing
 aliases: seller financing, owner financing, seller note, vendor financing
-meta_title: Seller Financing: How It Works, Example & Risks for Buyers
-meta_description: Seller financing lets you pay part of the price over time. See a worked repayment table with interest, how sellers stay protected, and the risks.
+meta_title: What Is Seller Financing? How It Works, Example & Risks
+meta_description: What is seller financing? It lets a buyer pay part of the price over time. See a repayment table with interest, how sellers stay protected and the risks.
 h1: Seller Financing
 definition: Seller financing is an arrangement in which the seller of a business agrees to receive part of the purchase price in instalments after closing, in effect lending that part to the buyer.
 cluster: buying

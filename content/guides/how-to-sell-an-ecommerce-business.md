@@ -1,7 +1,7 @@
 ---
 title: How to Sell an Ecommerce Business
 meta_title: Sell an Ecommerce Business: 9 Steps + Net Proceeds
-meta_description: How to sell an ecommerce business: 9 steps, a worked price with stock math, what you keep after fees, supplier handover and a timeline table.
+meta_description: Sell an ecommerce business in 9 steps: a worked price with stock math, what you keep after fees, supplier handover and a timeline table.
 h1: How to Sell an Ecommerce Business
 section: Selling
 cluster: ecommerce

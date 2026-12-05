@@ -1,7 +1,7 @@
 ---
 title: How to Buy an Ecommerce Business
 meta_title: Buy an Ecommerce Business: Stock Count & 100-Day Plan
-meta_description: Buying an online store? Get a stock-count example, a supplier check table and a 100-day plan, plus profit and escrow steps. Free calculator included.
+meta_description: Buy an ecommerce business with confidence: a stock-count example, supplier check table and 100-day plan, plus profit and escrow steps. Free calculator.
 h1: How to Buy an Ecommerce Business
 section: Buying
 cluster: ecommerce

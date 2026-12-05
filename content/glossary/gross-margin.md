@@ -2,8 +2,8 @@
 title: What Is Gross Margin?
 term: Gross margin
 aliases: gross margins
-meta_title: Gross Margin: Formula, Example, SaaS vs Store
-meta_description: Gross margin is revenue minus direct costs, as a share of revenue. See the formula, a SaaS vs AI vs store example and how margin moves value.
+meta_title: Gross Margin Formula: Worked Example, SaaS vs Store
+meta_description: The gross margin formula is revenue minus direct costs, as a share of revenue. See a SaaS vs AI vs store example and how margin moves value.
 h1: Gross Margin
 definition: Gross margin is the share of revenue a business keeps after paying the direct costs of delivering its product or service, before overheads such as marketing and administration.
 cluster: saas

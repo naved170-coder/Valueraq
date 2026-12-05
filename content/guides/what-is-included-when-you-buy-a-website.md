@@ -1,7 +1,7 @@
 ---
 title: What Is Included When You Buy a Website?
 meta_title: What Is Included When Buying a Website? Checklist Table
-meta_description: Buying an existing website? See what is included by default and what you must negotiate: domain, content, accounts, email list and more, in one table.
+meta_description: What is included when buying a website? See what comes by default and what you must negotiate: domain, content, accounts, email list and more, in one table.
 h1: What Is Included When You Buy a Website?
 section: Quick answers
 cluster: buying

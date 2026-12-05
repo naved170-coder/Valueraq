@@ -1,7 +1,7 @@
 ---
 title: How to Value a Mobile App
-meta_title: How to Value a Mobile App: Methods Table & Example
-meta_description: Value a mobile app from profit, revenue model, platforms and store risks. Methods table, worked example and a sale-prep checklist. Free calculator included.
+meta_title: App Valuation: How to Value a Mobile App, Table & Example
+meta_description: App valuation from profit, revenue model, platforms and store risks. Methods table, worked example and a sale-prep checklist. Free calculator included.
 h1: How to Value a Mobile App
 section: Valuation
 cluster: app

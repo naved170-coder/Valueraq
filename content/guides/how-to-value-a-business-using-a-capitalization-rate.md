@@ -1,7 +1,7 @@
 ---
 title: How to Value a Business Using a Capitalization Rate
 meta_title: Capitalization Rate Business Valuation (Worked Example)
-meta_description: Value a business as yearly earnings ÷ a cap rate. See the rate-to-multiple table, a worked example and a 5-point price test. Free calculator included.
+meta_description: Capitalization rate business valuation: value a business as yearly earnings divided by a cap rate. Rate table, worked example, price test. Free calculator.
 h1: How to Value a Business Using a Capitalization Rate
 section: Valuation
 cluster: valuation

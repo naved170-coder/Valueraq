@@ -3,7 +3,7 @@ title: What Is Gross Merchandise Value (GMV)?
 term: Gross Merchandise Value
 aliases: GMV, gross merchandise value, gross merchandise volume, gmv meaning
 meta_title: What Is Gross Merchandise Value (GMV)? Formula & Example
-meta_description: GMV is the total value of goods sold through a marketplace before costs. See the formula, a worked example and why buyers value revenue, not GMV.
+meta_description: Gross merchandise value (GMV) is the total value of goods sold through a marketplace before costs. See the formula, an example and why buyers value revenue.
 h1: Gross Merchandise Value (GMV)
 definition: Gross merchandise value (GMV) is the total dollar value of all the goods sold through a store or marketplace in a period, measured before returns, fees, shipping costs and other deductions.
 cluster: analysis

@@ -1,7 +1,7 @@
 ---
 title: Asset Acquisition Checklist for Buying an Online Business
 meta_title: Asset Acquisition Checklist: Full Tick List + Example
-meta_description: Buying a business's assets? Use this asset acquisition checklist: a tick list by asset type, what stays with the seller and a worked example.
+meta_description: This asset acquisition checklist covers buying a business's assets: a tick list by asset type, what stays with the seller and a worked example.
 h1: Asset Acquisition Checklist for Buying an Online Business
 section: Buying
 cluster: buying

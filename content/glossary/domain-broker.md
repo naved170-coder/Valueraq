@@ -2,8 +2,8 @@
 title: What Is a Domain Broker?
 term: Domain Broker
 aliases: domain broker, domain name broker, premium domain broker, domain brokerage
-meta_title: Domain Broker: What They Do & Questions to Ask
-meta_description: A domain broker negotiates the purchase or sale of a domain name for a fee. See when one helps, an invented fee example and 6 questions to ask before hiring.
+meta_title: Premium Domain Broker: What They Do & Questions to Ask
+meta_description: A premium domain broker negotiates the purchase or sale of a domain name for a fee. See when one helps, an invented fee example and 6 questions to ask.
 h1: Domain Broker
 definition: A domain broker is a person or firm that negotiates the purchase or sale of a domain name on behalf of a buyer or seller, usually for a commission or fee.
 cluster: domains

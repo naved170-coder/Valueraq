@@ -1,7 +1,7 @@
 ---
 title: How Much Is My Startup Worth? Valuation for Revenue-Stage Startups
 meta_title: How Much Is My Startup Worth? 3 Worked Examples
-meta_description: A startup with revenue is priced on a multiple of ARR or yearly profit. See which method fits your stage and 3 worked examples. Free calculator included.
+meta_description: How much is my startup worth? A startup with revenue is priced on a multiple of ARR or yearly profit. See your method and 3 examples. Free calculator.
 h1: How Much Is My Startup Worth? Valuation for Revenue-Stage Startups
 section: Valuation
 cluster: valuation

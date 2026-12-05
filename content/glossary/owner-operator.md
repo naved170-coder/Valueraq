@@ -2,7 +2,7 @@
 title: What Is an Owner-Operator Online Business?
 term: Owner-Operator
 aliases: owner-operator, owner operator, owner-operated business, owner-run business, owner-operator business
-meta_title: Owner-Operator Online Business: Meaning & Value Impact
+meta_title: Owner-Operator Business: Online Meaning & Value Impact
 meta_description: An owner-operator business is one the owner runs day to day. For online businesses, see what it means, a worked example and how owner hours change the price.
 h1: Owner-Operator Online Business
 definition: An owner-operator business is a business that its owner runs personally day to day, doing or directing the core work, so that the owner's time and skills are part of how it earns money.

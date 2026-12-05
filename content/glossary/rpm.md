@@ -2,8 +2,8 @@
 title: What Is Revenue per Thousand Visits (RPM)?
 term: Revenue per Thousand Visits (RPM)
 aliases: rpm, revenue per thousand visits, revenue per mille, page rpm, session rpm
-meta_title: RPM: Revenue per 1,000 Visits, Formula & Example
-meta_description: RPM is the revenue a website earns per 1,000 visits. See session vs page RPM and how buyers use RPM times traffic to check an income claim.
+meta_title: Revenue per Thousand Visits (RPM): Formula & Example
+meta_description: Revenue per thousand visits (RPM) is what a website earns per 1,000 visits. See session vs page RPM and how buyers use RPM times traffic to check income.
 h1: Revenue per Thousand Visits (RPM)
 definition: RPM, short for revenue per mille, is the amount a website earns for every 1,000 visits, found by dividing total revenue by visits and multiplying by 1,000.
 cluster: website

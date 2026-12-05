@@ -1,7 +1,7 @@
 ---
 title: Acquiring a Business Checklist: From First Look to Day 100
 meta_title: Acquiring a Business Checklist: Phases, Red Flags, Roles
-meta_description: Acquiring a business? Use a phase-by-phase checklist, online-specific checks, a red-flag table and a who-does-what list. Free calculator included.
+meta_description: Use this acquiring a business checklist: phase-by-phase steps, online-specific checks, a red-flag table and a who-does-what list. Free calculator included.
 h1: Acquiring a Business Checklist: From First Look to Day 100
 section: Buying
 cluster: buying

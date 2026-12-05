@@ -1,7 +1,7 @@
 ---
 title: How to Sell a Mobile App
-meta_title: How to Sell an App: Value Table + Transfer Checklist
-meta_description: Sell your iOS or Android app: see a value example, a records table and Apple and Google transfer checklists. Free calculator included.
+meta_title: Sell an App Business: Value Table + Transfer Checklist
+meta_description: Sell an app business on iOS or Android: see a value example, a records table and Apple and Google transfer checklists. Free calculator included.
 h1: How to Sell a Mobile App
 section: Selling
 cluster: app

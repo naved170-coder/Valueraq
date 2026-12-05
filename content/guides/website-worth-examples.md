@@ -1,7 +1,7 @@
 ---
 title: Website Worth Examples: Seven Worked Valuations
 meta_title: Website Worth Examples: 7 Real Valuations + Value Table
-meta_description: See what a website is worth at $500 to $10,000 monthly profit, why online rules of thumb disagree, and seven worked examples. Check yours free in a minute.
+meta_description: Website worth examples at $500 to $10,000 monthly profit: see why online rules of thumb disagree and seven worked examples. Check yours free in a minute.
 h1: Website Worth Examples: Seven Worked Valuations
 section: Valuation
 cluster: website

@@ -1,7 +1,7 @@
 ---
 title: How Do You Verify a Website's Revenue Before Buying?
 meta_title: How to Verify Website Revenue: Source Table & Example
-meta_description: Verify a website's revenue at the source: a table by income type, a bank-matching method and a worked example. See the red flags before you pay.
+meta_description: Verify website revenue at the source: a table by income type, a bank-matching method and a worked example. See the red flags before you pay.
 h1: How Do You Verify a Website's Revenue Before Buying?
 section: Quick answers
 cluster: buying

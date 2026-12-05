@@ -3,7 +3,7 @@ title: What Is Escrow?
 term: Escrow
 aliases: escrow, escrow service, escrow account
 meta_title: What Is Escrow? Online Business Example & Scam Warning
-meta_description: Escrow is a neutral third party holding the buyer's payment until the sale terms are met. See a $80,000 website example, steps and a fake-escrow warning.
+meta_description: What is escrow? A neutral third party holds the buyer's payment until the sale terms are met. See an $80,000 website example, steps and a fake-escrow warning.
 h1: Escrow
 definition: Escrow is an arrangement in which a neutral third party holds the buyer's payment and releases it to the seller only once the conditions agreed by both sides have been met.
 cluster: buying

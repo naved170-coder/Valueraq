@@ -1,7 +1,7 @@
 ---
 title: How Can You Finance Buying an Online Business?
 meta_title: Finance Buying an Online Business: 4 Options Compared
-meta_description: Compare 4 ways to pay for an online business, see seller financing repayments on a $120,000 example and test whether the profit covers them.
+meta_description: Finance buying an online business: compare 4 ways to pay, see seller financing repayments on a $120,000 example and test whether profit covers them.
 h1: How Can You Finance Buying an Online Business?
 section: Quick answers
 cluster: buying

@@ -1,7 +1,7 @@
 ---
 title: How Many Months of Records Do Buyers Want to See?
-meta_title: Months of Records Buyers Want: 12 vs 24 (Table)
-meta_description: Buyers want 12 months of records at least, and 24 is better. See what to show per period, what a young business can do, a checklist. List free, no commission.
+meta_title: How Much History to Sell a Website? 12 vs 24 Months
+meta_description: How much history to sell a website? Buyers want 12 months of records at least, and 24 is better. See what to show per period. List free, no commission.
 h1: How Many Months of Records Do Buyers Want to See?
 section: Quick answers
 cluster: selling

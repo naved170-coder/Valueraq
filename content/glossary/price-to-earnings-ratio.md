@@ -2,8 +2,8 @@
 title: What Is Price-to-Earnings (P/E) Ratio?
 term: Price-to-Earnings (P/E) Ratio
 aliases: price to earnings ratio, P/E ratio, PE ratio, earnings multiple, P/E multiple
-meta_title: Price-to-Earnings (P/E) Ratio: Formula & Example
-meta_description: The P/E ratio is price divided by earnings. See the formula, a worked example for a small online business and how it links to valuation multiples.
+meta_title: Price to Earnings Ratio (P/E): Formula & Example
+meta_description: The price to earnings ratio (P/E) is price divided by earnings. See the formula, a worked example for a small online business and how it links to multiples.
 h1: Price-to-Earnings (P/E) Ratio
 definition: The price-to-earnings (P/E) ratio is the price paid for a business divided by its yearly earnings, showing how many years of earnings the price equals.
 cluster: analysis

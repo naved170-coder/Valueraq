@@ -1,7 +1,7 @@
 ---
 title: How to Buy a Blog: Price, Checks and First 90 Days
 meta_title: How to Buy a Blog: 12 Checks and a Priced Example
-meta_description: Buying a blog? Check traffic, income, Google risk and what transfers, with a priced example and a 90-day plan. Free calculator included.
+meta_description: How to buy a blog: check traffic, income, Google risk and what transfers, with a priced example and a 90-day plan. Free calculator included.
 h1: How to Buy a Blog: Price, Checks and First 90 Days
 section: Buying
 cluster: buying

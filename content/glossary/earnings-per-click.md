@@ -3,7 +3,7 @@ title: What Is Earnings per Click (EPC)?
 term: Earnings per Click (EPC)
 aliases: epc, earnings per click, earnings per 100 clicks
 meta_title: Earnings per Click (EPC): Formula, Example & Buyer Checks
-meta_description: EPC is the average an affiliate site earns per click. See the formula, a worked example and how buyers check EPC claims before they pay for a site.
+meta_description: Earnings per click (EPC) is the average an affiliate site earns per click. See the formula, a worked example and how buyers check EPC claims before paying.
 h1: Earnings per Click (EPC)
 definition: Earnings per click, or EPC, is the average amount a site earns each time a visitor clicks an affiliate or ad link, found by dividing total earnings by the number of clicks.
 cluster: website

@@ -1,7 +1,7 @@
 ---
 title: VALUERAQ vs Acquire.com
-meta_title: Acquire.com Alternative? VALUERAQ vs Acquire Compared
-meta_description: Selling a startup or SaaS? Compare Acquire.com and VALUERAQ side by side: seller fees, buyer plans, escrow and reach. VALUERAQ listings are free.
+meta_title: VALUERAQ vs Acquire: Acquire.com Alternative Compared
+meta_description: VALUERAQ vs Acquire.com for selling a startup or SaaS: compare seller fees, buyer plans, escrow and reach side by side. VALUERAQ listings are free.
 h1: VALUERAQ vs Acquire.com
 section: Comparisons
 cluster: selling

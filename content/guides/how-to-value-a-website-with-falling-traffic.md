@@ -1,7 +1,7 @@
 ---
 title: How Do You Value a Website Whose Traffic Is Falling?
-meta_title: Valuing a Website With Falling Traffic: Example & Checklist
-meta_description: Traffic falling? See how a decline cuts the multiple (−12% or −25%), a worked value, a checklist to diagnose the drop and how buyers price it. Free tool.
+meta_title: Value a Website With Declining Traffic: Example & Checklist
+meta_description: Value a website with declining traffic: a decline cuts the multiple (-12% or -25%). See a worked value, a diagnosis checklist and buyer pricing. Free tool.
 h1: How Do You Value a Website Whose Traffic Is Falling?
 section: Quick answers
 cluster: website

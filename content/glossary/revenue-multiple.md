@@ -2,8 +2,8 @@
 title: What Is a Revenue Multiple?
 term: Revenue multiple
 aliases: revenue multiples, ARR multiple, ARR multiples
-meta_title: Revenue Multiple: Formula, Table & Benchmark
-meta_description: A revenue multiple is price divided by yearly revenue. See the formula, a margin table, a sold-listing benchmark and when revenue multiples mislead.
+meta_title: Revenue Multiple Formula: Table, Example & Benchmark
+meta_description: The revenue multiple formula is price divided by yearly revenue. See a margin table, a sold-listing benchmark and when revenue multiples mislead.
 h1: Revenue Multiple
 definition: A revenue multiple is a business's price or value divided by its annual revenue, showing how many years of revenue a buyer is paying for.
 cluster: analysis

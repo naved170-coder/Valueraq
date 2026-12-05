@@ -3,7 +3,7 @@ title: What Is Churn?
 term: Churn
 aliases: churn rate, customer churn, revenue churn
 meta_title: Churn Rate Formula: Yearly Loss Table & Value Impact
-meta_description: Churn is the share of customers or revenue lost each month. Get the formula, a yearly loss table and a worked example of how churn moves a SaaS value.
+meta_description: Churn rate is the share of customers or revenue lost each month. Get the formula, a yearly loss table and a worked example of how churn moves a SaaS value.
 h1: Churn Rate
 definition: Churn is the share of customers, or of recurring revenue, that a subscription business loses over a period, usually measured monthly.
 cluster: saas

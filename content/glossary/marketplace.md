@@ -2,8 +2,8 @@
 title: What Is an Online Marketplace?
 term: Marketplace
 aliases: online marketplace, marketplaces
-meta_title: What Is a Marketplace? GMV vs Take Rate Example & FAQs
-meta_description: A marketplace connects buyers and sellers. See how GMV and take rate differ, a worked revenue example, what buyers check and 3 FAQs.
+meta_title: Online Marketplace: GMV vs Take Rate Example & FAQs
+meta_description: An online marketplace connects buyers and sellers. See how GMV and take rate differ, a worked revenue example, what buyers check and 3 FAQs.
 h1: Online Marketplace
 definition: An online marketplace is a platform that connects buyers and sellers and typically earns revenue from commissions, listing fees or subscriptions rather than by selling its own inventory.
 cluster: ecommerce

@@ -1,7 +1,7 @@
 ---
 title: How Do You Value an Email List?
-meta_title: Email List Valuation: Profit-First Example & Checklist
-meta_description: Value an email list by profit, not size: worked example, per-subscriber sense-check, why open rates mislead, consent rules and FAQ. Value it free in a minute.
+meta_title: How to Value an Email List: Profit-First Example, Checklist
+meta_description: How to value an email list by profit, not size: worked example, per-subscriber sense-check, why open rates mislead and consent rules. Value it free.
 h1: How Do You Value an Email List?
 section: Quick answers
 cluster: newsletter

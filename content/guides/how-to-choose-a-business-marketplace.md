@@ -1,7 +1,7 @@
 ---
 title: How to Choose a Marketplace to Buy or Sell an Online Business
 meta_title: How to Choose a Business Marketplace (6 Checks)
-meta_description: Not sure where to sell an online business? Compare marketplaces on fees, vetting, buyers and deal support, with a $100,000 example. Free calculator included.
+meta_description: How to choose a business marketplace? Compare marketplaces on fees, vetting, buyers and deal support, with a $100,000 example. Free calculator included.
 h1: How to Choose a Marketplace to Buy or Sell an Online Business
 section: Buying
 cluster: website

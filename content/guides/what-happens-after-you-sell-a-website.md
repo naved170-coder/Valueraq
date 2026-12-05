@@ -1,7 +1,7 @@
 ---
 title: What Happens After You Sell Your Website?
 meta_title: After Selling a Website: 6-Step Timeline and Checklist
-meta_description: What happens after you sell a website: escrow release, handover, support period and later payments, laid out as a timeline with a payout example.
+meta_description: After selling a website: escrow release, handover, support period and later payments, laid out as a timeline with a payout example.
 h1: What Happens After You Sell Your Website?
 section: Quick answers
 cluster: selling

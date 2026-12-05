@@ -1,7 +1,7 @@
 ---
 title: How to Value a Tech Company, Step by Step
-meta_title: Tech Company Valuation: SaaS, App & IT Firm (Examples)
-meta_description: Value a small tech company by type: ARR for SaaS, profit for apps and IT firms. Three worked examples and a red-flag table. Free calculator included.
+meta_title: Tech Company Valuation Calculator: SaaS, App & IT Firm
+meta_description: Use a tech company valuation calculator by type: ARR for SaaS, profit for apps and IT firms. Three worked examples and a red-flag table. Free calculator.
 h1: How to Value a Tech Company, Step by Step
 section: Valuation
 cluster: valuation

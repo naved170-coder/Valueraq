@@ -1,7 +1,7 @@
 ---
 title: How to Value a Newsletter
-meta_title: How to Value a Newsletter: Profit, Open Rate & Examples
-meta_description: How newsletters are valued: profit multiple, engagement versus list size, income model and sponsor mix, with a worked example and a free newsletter tool.
+meta_title: Newsletter Valuation: Profit, Open Rate & Worked Examples
+meta_description: Newsletter valuation uses a profit multiple, engagement versus list size, income model and sponsor mix. Worked example and a free newsletter tool included.
 h1: How to Value a Newsletter
 section: Valuation
 cluster: newsletter
