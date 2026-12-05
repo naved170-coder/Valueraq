@@ -11,7 +11,8 @@
   {% if error %}
     <form method="post" action="/tools/result/{{ t.key }}/">
       <p class="alert bad" role="alert">{{ error }}</p>
-      <div class="form-grid">{% for k, spec in field_specs %}{{ field(k, spec, (values.get(k)|float) if spec.kind != 'select' and values.get(k) not in (None, '') else (values.get(k) or None), fields.get(k)) }}{% endfor %}</div>
+      <div class="form-grid">{% for k, spec in field_specs %}{{ field(k, spec, (values.get(k)|float) if spec.kind != 'select' and values.get(k) not in (None, '') else (values.get(k) or None), fields.get(k)) }}{% endfor %}
+        <div class="field"><label for="f-monthly_costs">Average monthly costs <span class="muted">(optional, used only if profit is empty)</span></label><div class="input-affix"><span class="pre">$</span><input id="f-monthly_costs" name="monthly_costs" type="text" inputmode="decimal" value="{{ values.get('monthly_costs') or '' }}"></div></div></div>
       <div class="actions"><button class="btn" type="submit">Calculate value</button></div>
     </form>
   {% else %}

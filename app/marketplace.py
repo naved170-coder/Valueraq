@@ -57,7 +57,8 @@ def quality(l, others=None):
     cfg = current_app.config
     flags = []
     desc = l["description"] or ""
-    wc = len(words(desc))
+    from . import listing_info
+    wc = len(listing_info.typed_words(desc))   # template headings are not counted as the seller's words
     score = 100
 
     required = {"asking_price": "asking price", "monthly_revenue": "monthly revenue",

@@ -66,21 +66,34 @@ document.addEventListener("click", function (e) {
     x.setAttribute("aria-pressed", x === b ? "true" : "false");
   });
 });
-/* Live word count under a textarea: data-wordcount="<id of the hint>" data-wordgoal="120" */
+/* Live word count under a textarea: data-wordcount="<id of the hint>" data-wordgoal="120".
+   data-strip is a JSON list of template headings and hints that are not the writer's own words and are not counted. */
 (function () {
+  function typed(t) {
+    var v = t.value, strip = [];
+    try { strip = JSON.parse(t.getAttribute("data-strip") || "[]"); } catch (e) {}
+    strip.forEach(function (s) { if (s) v = v.split(s).join(" "); });
+    return (v.match(/[A-Za-z0-9']+/g) || []).length;
+  }
   function update(t) {
     var out = document.getElementById(t.getAttribute("data-wordcount"));
     if (!out) return;
-    var n = (t.value.match(/[A-Za-z0-9']+/g) || []).length;
+    var n = typed(t);
     var goal = parseInt(t.getAttribute("data-wordgoal"), 10) || 0;
-    out.textContent = n + " word" + (n === 1 ? "" : "s") + (goal ? (n >= goal ? " · long enough for search engines" : " · " + (goal - n) + " more to reach " + goal) : "");
+    var min = parseInt(t.getAttribute("data-wordmin"), 10) || 0;
+    var extra = "";
+    if (min && n < min) extra = " · " + (min - n) + " more needed to submit";
+    else if (goal) extra = n >= goal ? " · long enough for search engines" : " · " + (goal - n) + " more to reach " + goal;
+    out.textContent = n + " word" + (n === 1 ? "" : "s") + " of your own" + extra;
   }
   Array.prototype.forEach.call(document.querySelectorAll("textarea[data-wordcount]"), function (t) {
     update(t);
     t.addEventListener("input", function () { update(t); });
   });
 })();
-/* Seller form: live revenue, cost and profit totals; hide online-only fields for physical businesses. */
+/* Seller form: live revenue, cost and profit totals; hide online-only fields for physical businesses.
+   Costs: one total box; if any line of the breakdown is filled the total is the sum of the lines.
+   Profit = revenue - costs once costs are known; otherwise the seller can type it. */
 (function () {
   var f = document.querySelector("form[data-listing-form]");
   if (!f) return;
@@ -95,14 +108,50 @@ document.addEventListener("click", function (e) {
     });
     return any ? t : null;
   }
+  var total = f.querySelector("[data-costs-total]"), profit = f.querySelector("[data-profit]");
+  var hint = f.querySelector("[data-profit-hint]"), hintText = hint ? hint.textContent : "";
   function update() {
     Array.prototype.forEach.call(f.querySelectorAll("[data-online]"), function (el) { el.hidden = !online(); });
-    var r = sum("revenue"), c = sum("costs");
-    f.querySelector("[data-total=revenue]").textContent = r === null ? "—" : money(r);
-    f.querySelector("[data-total=costs]").textContent = c === null ? "—" : money(c);
-    f.querySelector("[data-total=profit]").textContent = (r === null || c === null) ? "—" : money(r - c);
+    var r = sum("revenue"), lines = sum("costs");
+    var rv = f.querySelector("[data-total=revenue]");
+    if (rv) rv.textContent = r === null ? "—" : money(r);
+    var c = null;
+    if (total) {
+      if (lines !== null) { total.value = String(Math.round(lines)); total.readOnly = true; } else { total.readOnly = false; }
+      c = n(total.value);
+    }
+    if (profit) {
+      if (r !== null && c !== null) {
+        profit.value = String(Math.round(r - c)); profit.readOnly = true;
+        if (hint) hint.textContent = "Worked out for you: " + money(r) + " revenue minus " + money(c) + " costs.";
+      } else {
+        profit.readOnly = false;
+        if (hint) hint.textContent = hintText;
+      }
+    }
   }
   f.addEventListener("input", update);
   f.addEventListener("change", update);
   update();
+})();
+/* Click tracking: any element with data-track="<button name>" (and optional data-tool) sends one result_click event.
+   A block with data-track-once="<event>" sends that event the first time someone types in it. */
+(function () {
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("[data-track]");
+    if (!a || !window.vqTrack) return;
+    var p = { button: a.getAttribute("data-track") };
+    var t = a.getAttribute("data-tool"); if (t) p.tool = t;
+    window.vqTrack("result_click", p);
+  }, true);
+  var seen = {};
+  document.addEventListener("focusin", function (e) {
+    var b = e.target.closest && e.target.closest("[data-track-once]");
+    if (!b || !window.vqTrack) return;
+    var name = b.getAttribute("data-track-once");
+    if (seen[name]) return;
+    seen[name] = 1;
+    var p = {}, t = b.getAttribute("data-tool"); if (t) p.tool = t;
+    window.vqTrack(name, p);
+  });
 })();

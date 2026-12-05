@@ -5,7 +5,7 @@ calculated from the figures the seller entered and the published methodology.
   * strength(l)       seller-facing "listing strength" score with tips
   * due_diligence(l)  buyer-facing automatic checks and a checklist
 """
-from . import catalog, valuation as V
+from . import catalog, listing_info, valuation as V
 
 _TRAFFIC_CATS = {"websites", "newsletters", "ecommerce"}
 
@@ -63,7 +63,7 @@ def strength(l, ownership_verified=False):
         else:
             tips.append(tip)
 
-    wc = len(words(l["description"] or ""))
+    wc = len(listing_info.typed_words(l["description"] or ""))
     part(15, bool(l["asking_price"]) and bool(l["monthly_revenue"]) and l["monthly_profit"] is not None
          and bool(l["age_years"]), "Fill in asking price, monthly revenue, monthly profit and business age.")
     part(10, wc >= 120, f"Lengthen the description to at least 120 words (it has {wc}).")

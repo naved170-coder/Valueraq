@@ -344,10 +344,10 @@ def _read_listing_form(draft=False):
         errors["title"] = "Use a descriptive title of at least 12 characters (no URLs)."
     elif M.URL_RE.search(data["title"]):
         errors["title"] = "Titles can't contain links."
-    if not draft and (not data["description"] or len(M.words(data["description"])) < 40):
-        errors["description"] = "Describe the business in at least 40 words. Listings need 120+ words to appear in search engines."
-    if not data["description"]:
-        data["description"] = ""
+    typed = listing_info.typed_words(data["description"])   # template headings and hints are not the seller's words
+    data["description"] = listing_info.clean_description(data["description"])
+    if not draft and len(typed) < 40:
+        errors["description"] = "Describe the business in at least 40 words of your own. Listings need 120+ words to appear in search engines."
     if data["website_url"] and not data["website_url"].startswith(("http://", "https://")):
         errors["website_url"] = "Start the URL with https://"
     for f in ("headline",):
@@ -362,8 +362,7 @@ def _read_listing_form(draft=False):
 
 def _completeness_errors(data):
     """Field-level messages for the gaps that stop a listing being sent for review."""
-    gaps = listing_info.missing(_Row(data))
-    return gaps
+    return listing_info.missing_core(_Row(data))
 
 
 class _Row(dict):
@@ -372,13 +371,55 @@ class _Row(dict):
         return self.get(k)
 
 
+def _tool_key():
+    """Which valuation tool the visitor came from, for the funnel. Only a known tool name is ever recorded."""
+    return analytics.tool_context()
+
+
+def _inline_signup(data):
+    """Create the account for a signed-out visitor who is sending a listing from a valuation result.
+    Same checks as /signup/: rate limit, valid email, password length, disposable emails, bot check, terms.
+    Returns (user, error)."""
+    if auth.rate_limited("signup", 5, 3600):
+        current_app.logger.warning("signup blocked: rate limit")
+        return None, "Too many attempts from this connection. Wait a few minutes and try again."
+    email = (request.form.get("email") or "").strip().lower()
+    pw = request.form.get("password") or ""
+    if "@" not in email or "." not in email.split("@")[-1]:
+        return None, "Enter a valid email address."
+    if len(pw) < 10:
+        return None, "Use a password of at least 10 characters."
+    if guard.disposable(email):
+        return None, "Please use your regular email address. Temporary inboxes can't be used for accounts."
+    if not guard.turnstile_ok():
+        return None, "Please complete the quick check that you're not a robot, then try again."
+    if not request.form.get("agree"):
+        return None, "Accept the terms and privacy policy to create an account."
+    if db.query("SELECT 1 FROM users WHERE email=?", (email,), one=True):
+        return None, "An account with this email already exists. Log in instead."
+    uid = auth.create_user(email, pw, None)
+    u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
+    tool = _tool_key()
+    auth.login_user(u)
+    g.user = u
+    analytics.server_event("signup", {"tool": tool, "via": "sell_form"} if tool else {"via": "sell_form"})
+    from .. import activity
+    activity.record("signup", user=u)
+    mailer.welcome(u, guard.verify_url(u) if guard.needs_verification(u) else None)
+    guard.check_signup_spike()
+    return u, None
+
+
 @bp.route("/sell/", methods=["GET", "POST"])
 def sell():
     meta = PageMeta(path="/sell/", title="Sell Your Digital Business",
                     description="List a website, SaaS, AI business, app, newsletter or ecommerce store for sale on VALUERAQ.",
                     robots="noindex, follow", template="form")
-    if not g.get("user"):
+    anon = not g.get("user")
+    if anon and request.values.get("from") != "valuation":
         return render_page("sell_intro.html", meta, nxt=request.full_path.rstrip("?"))
+    # A signed-out visitor who arrives from a valuation result gets the prefilled form straight away;
+    # the account is created inline when they send it.
     data, errors = {}, {}
     prefilled = False
     if request.method == "GET" and request.args.get("from") == "valuation":
@@ -388,17 +429,30 @@ def sell():
             abort(429)
         draft = request.form.get("intent") == "draft"
         data, errors = _read_listing_form(draft=draft)
-        verify_hold = not draft and guard.needs_verification(g.user)
-        if verify_hold:
-            draft = True   # keep their work: saved as a draft until the email is confirmed
-        gaps = [] if draft else _completeness_errors(data)
+        hold = not anon and not draft and guard.needs_verification(g.user)   # signed in, email not confirmed yet
+        gaps = [] if (draft or hold) else _completeness_errors(data)
         if gaps and not errors:
             errors["_gaps"] = gaps
-        recent = db.query("SELECT COUNT(*) n FROM listings WHERE seller_id=? AND created_at>?",
-                          (g.user["id"], db.now() - 86400), one=True)["n"]
-        if recent >= 5:
-            errors["title"] = "You've created five listings today. Contact us if you need to list more."
+        if not anon:
+            recent = db.query("SELECT COUNT(*) n FROM listings WHERE seller_id=? AND created_at>?",
+                              (g.user["id"], db.now() - 86400), one=True)["n"]
+            if recent >= 5:
+                errors["title"] = "You've created five listings today. Contact us if you need to list more."
+        status_code = 200
+        new_account = False
+        if not errors and anon:
+            u, acct_err = _inline_signup(data)
+            if acct_err:
+                errors["_account"] = acct_err
+                status_code = 429 if acct_err.startswith("Too many") else 200
+            else:
+                new_account = True
+                if not data.get("contact_email"):
+                    data["contact_email"] = u["email"]
         if not errors:
+            verify_hold = hold or (new_account and not draft and guard.needs_verification(g.user))
+            if verify_hold:
+                draft = True   # keep their work: saved as a draft until the email is confirmed
             t = db.now()
             cols = ["seller_id", "slug"] + ALL_FIELDS + ["status", "created_at", "updated_at"]
             lid = db.execute(
@@ -411,27 +465,39 @@ def sell():
             analytics.server_event("listing_created", {"listing": lid, "category": data["category"]})
             l = M.refresh(lid)
             gaps_left = listing_info.mark(lid)
+            core_left = listing_info.missing_core(l)
+            live_left = listing_info.missing_live(l)
             if not draft:
                 mailer.admin_new_listing(data["title"], data["category"], g.user["email"])
             first = db.query("SELECT COUNT(*) n FROM listings WHERE seller_id=?", (g.user["id"],), one=True)["n"] == 1
             if first:
                 mailer.seller_welcome(data.get("contact_email") or g.user["email"], data["title"],
-                                      current_app.config["SITE_URL"] + f"/account/listings/{lid}/edit/", gaps_left)
+                                      current_app.config["SITE_URL"] + f"/account/listings/{lid}/edit/", core_left)
             from .. import activity
             activity.record("listing_created", target=f"listing #{lid}", detail=data["title"])
             if verify_hold:
-                flash("Saved as a draft. Confirm your email address (we sent you a link), then submit it for review "
-                      "from your listings.", "ok")
+                if new_account:
+                    flash("Your account is ready and your listing is saved as a draft. Confirm your email to send it for "
+                          "review. We sent you a link, and it takes one click to submit after that.", "ok")
+                else:
+                    flash("Saved as a draft. Confirm your email address (we sent you a link), then submit it for review "
+                          "from your listings.", "ok")
             elif draft:
                 flash("Draft saved. Complete the missing details and submit it for review from your listings.", "ok")
             else:
                 flash("Listing submitted for review. We check every listing before it goes live, usually within two "
                       "business days.", "ok")
+                if live_left:
+                    flash("Add before it goes live: " + "; ".join(live_left) + ". Open your listing to add them.", "ok")
             if l["quality_flags"]:
                 flash("Fix the items flagged on your listing to help it pass review and appear in search engines.", "ok")
             return redirect(url_for("account.listings"))
+        return render_page("sell.html", meta, status=status_code, data=data, errors=errors, prefilled=prefilled,
+                           cats=catalog.CATEGORIES, models=catalog.BUSINESS_MODELS, editing=None, anon=anon,
+                           tool_key=_tool_key(), **form_context(data))
     return render_page("sell.html", meta, data=data, errors=errors, prefilled=prefilled, cats=catalog.CATEGORIES,
-                       models=catalog.BUSINESS_MODELS, editing=None, **form_context(data))
+                       models=catalog.BUSINESS_MODELS, editing=None, anon=anon, tool_key=_tool_key(),
+                       **form_context(data))
 
 
 def _prefill_from_valuation():
@@ -451,7 +517,7 @@ def _prefill_from_valuation():
         data[f] = round(num, 1) if f == "age_years" else int(num)
     rev, prof = data.get("monthly_revenue"), data.get("monthly_profit")
     if rev is not None and prof is not None and 0 <= prof <= rev:
-        data["expenses"] = json.dumps({"other": rev - prof})   # the form works profit out as revenue minus costs
+        data["expenses"] = json.dumps({"_total": rev - prof})   # shows in the "Total monthly costs" box; profit = revenue - costs
     return data
 
 
@@ -461,4 +527,7 @@ def form_context(data):
     if not segs and data.get("monthly_revenue") is not None:
         segs = [{"name": "All revenue", "amount": data["monthly_revenue"]}]
     return dict(presences=listing_info.PRESENCE, expense_lines=listing_info.EXPENSES, segs=segs,
-                exp=listing_info.expenses(row), max_segments=listing_info.MAX_SEGMENTS)
+                exp=listing_info.expenses(row), max_segments=listing_info.MAX_SEGMENTS,
+                costs_total=listing_info.expenses_total(row), has_breakdown=listing_info.has_breakdown(row),
+                live_gaps=listing_info.missing_live(row), desc_template=listing_info.desc_template_text(),
+                desc_strip=listing_info.desc_strip_strings(), desc_headings=listing_info.DESC_HEADINGS)

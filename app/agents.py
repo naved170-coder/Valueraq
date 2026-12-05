@@ -18,7 +18,7 @@ import re
 
 from flask import current_app
 
-from . import db, seoauto
+from . import analytics, db, seoauto
 
 AGENTS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "agents")
 RUNS_DIR = os.path.join(AGENTS_DIR, "runs")
@@ -152,7 +152,7 @@ def metrics(days=1):
     q = lambda sql, *a: db.query(sql, a, one=True)["n"]
     return dict(
         visitors=q("SELECT COUNT(DISTINCT session_id) n FROM events WHERE created_at>=?", since),
-        valuations=q("SELECT COUNT(*) n FROM events WHERE name='valuation_generated' AND created_at>=?", since),
+        valuations=q(f"SELECT COUNT(*) n FROM events WHERE {analytics.VALUATION_SQL} AND created_at>=?", since),
         signups=q("SELECT COUNT(*) n FROM users WHERE created_at>=?", since),
         listings_new=q("SELECT COUNT(*) n FROM listings WHERE is_test=0 AND created_at>=?", since),
         listings_live=q("SELECT COUNT(*) n FROM listings WHERE is_test=0 AND status='published'"),

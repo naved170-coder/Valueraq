@@ -50,14 +50,18 @@ def signup():
         else:
             uid = auth.create_user(email, pw, (request.form.get("name") or "").strip()[:80] or None)
             u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
+            tool = analytics.tool_context()
             auth.login_user(u)
             g.user = u
-            analytics.server_event("signup")
+            analytics.server_event("signup", {"tool": tool} if tool else None)
             activity.record("signup", user=u)
             mailer.welcome(u, guard.verify_url(u) if guard.needs_verification(u) else None)
             guard.check_signup_spike()
             return redirect(_safe_next())
-    return _r("account/signup.html", error=error, next=_safe_next(""))
+    if request.method == "GET":
+        tool = analytics.tool_context()
+        analytics.server_event("signup_started", {"tool": tool} if tool else None)
+    return _r("account/signup.html", error=error, next=_safe_next(""), tool_key=analytics.tool_context())
 
 
 @bp.route("/login/", methods=["GET", "POST"])
@@ -106,6 +110,11 @@ def verify_email(token):
     db.execute("UPDATE users SET email_verified_at=COALESCE(email_verified_at, ?) WHERE id=?", (db.now(), uid))
     u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
     activity.record("email_verified", user=u)
+    ready = db.query("SELECT id FROM listings WHERE seller_id=? AND status='draft' AND is_test=0", (uid,))
+    ready = [r for r in ready if not listing_info.missing_core(db.query("SELECT * FROM listings WHERE id=?", (r["id"],), one=True))]
+    if ready and g.get("user") and g.user["id"] == uid:
+        flash("Thanks, your email address is confirmed. Your listing is ready: select Submit for review below to send it.", "ok")
+        return redirect(url_for("account.listings"))
     flash("Thanks, your email address is confirmed.", "ok")
     return redirect(url_for("account.home") if g.get("user") else url_for("account.login"))
 
@@ -404,6 +413,8 @@ def listings():
         d["path"] = M.listing_path(r)
         d["flags"] = M.decode_flags(r["quality_flags"])
         d["inquiries"] = db.query("SELECT COUNT(*) n FROM inquiries WHERE listing_id=?", (r["id"],), one=True)["n"]
+        d["core_missing"] = listing_info.missing_core(r)
+        d["live_missing"] = listing_info.missing_live(r)
         if r["status"] not in ("removed", "suspended", "sold"):
             d["strength"] = insights.strength(r, ownership_verified=bool(r["ownership_verified_at"]))
             d["price_check"] = insights.price_check(r)
@@ -478,12 +489,16 @@ def listing_status(lid):
         flash("Listing withdrawn.", "ok")
     elif action == "submit" and l["status"] == "draft" and guard.needs_verification(g.user):
         flash("Confirm your email address first. We sent you a link; you can send it again from the banner above.", "bad")
-    elif action == "submit" and l["status"] == "draft" and listing_info.missing(l):
-        flash("Add the missing details first: " + "; ".join(listing_info.missing(l)) + ".", "bad")
+    elif action == "submit" and l["status"] == "draft" and listing_info.missing_core(l):
+        flash("Add the missing details first: " + "; ".join(listing_info.missing_core(l)) + ".", "bad")
         return redirect(url_for("account.listing_edit", lid=lid))
     elif action == "submit" and l["status"] == "draft":
         M.set_status(lid, "pending", by=f"user:{g.user['id']}")
         mailer.admin_new_listing(l["title"], l["category"], g.user["email"])
+        left = listing_info.missing_live(l)
+        flash("Listing submitted for review. We check every listing before it goes live, usually within two business days.", "ok")
+        if left:
+            flash("Add before it goes live: " + "; ".join(left) + ".", "ok")
     return redirect(url_for("account.listings"))
 
 

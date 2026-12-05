@@ -12,6 +12,8 @@
     <article class="panel" id="listing-{{ l.id }}">
       <div class="row"><h2 class="h3">{{ l.title }}</h2><span class="status {{ l.status }}">{{ l.status|capitalize }}</span>{% if l.is_featured %}<span class="tag good">Featured{% if l.featured_until %} until {{ l.featured_until|human_date }}{% endif %}</span>{% endif %}</div>
       <p class="meta-line"><span>{{ l.view_count }} views</span><span>{{ l.inquiries }} message{{ '' if l.inquiries == 1 else 's' }}</span><span><a href="/account/analytics/">Analytics</a></span>{% if l.strength %}<span>Listing strength <b>{{ l.strength.score }}/100</b> · {{ l.strength.label }}</span>{% endif %}<span>{{ 'Eligible for search engines' if l.indexable else 'Not shown in search engines yet' }}</span></p>
+      {% if l.status == 'draft' and l.core_missing %}<p class="alert bad">To send this draft for review, add: {{ l.core_missing|join('; ') }}. <a href="/account/listings/{{ l.id }}/edit/">Open the form</a></p>{% endif %}
+      {% if l.status in ('draft','pending') and l.live_missing %}<div class="alert"><b>Add before it goes live:</b> {{ l.live_missing|join('; ') }}. <a href="/account/listings/{{ l.id }}/edit/">Add them now</a></div>{% endif %}
       {% if l.moderation_note %}<p class="alert">Reviewer note: {{ l.moderation_note }}</p>{% endif %}
       {% if l.flags %}<ul>{% for sev, msg in l.flags %}<li><span class="sev {{ sev }}">{{ sev }}</span> {{ msg }}</li>{% endfor %}</ul>{% endif %}
       {% if l.strength %}
@@ -35,6 +37,7 @@
       <div class="row">
         {% if l.status in ('published','sold','pending','draft') %}<a class="btn small quiet" href="{{ l.path }}">View</a>{% endif %}
         {% if l.status not in ('removed','suspended','sold') %}<a class="btn small quiet" href="/account/listings/{{ l.id }}/edit/">Edit</a>{% endif %}
+        {% if l.status == 'draft' and not l.core_missing %}<form method="post" action="/account/listings/{{ l.id }}/status/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button class="btn small" name="action" value="submit">Submit for review</button></form>{% endif %}
         {% if l.status == 'published' %}
           <form method="post" action="/account/listings/{{ l.id }}/status/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button class="btn small quiet" name="action" value="sold">Mark sold</button></form>
           {% set fm = featured_plans.featured_monthly %}{% set fy = featured_plans.featured_yearly %}

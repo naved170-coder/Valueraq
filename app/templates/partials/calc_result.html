@@ -14,7 +14,7 @@
   <tbody>{% for a in r.adjustments %}<tr><td>{{ a.factor }}</td><td>{{ a.value }}</td><td class="r num">{{ a.effect|effect }}</td></tr>{% endfor %}</tbody></table></div>
   {% endif %}
   <p class="hint">Base range {{ r.base_multiple.low|mult }}–{{ r.base_multiple.high|mult }} ARR is a platform assumption. The <a href="/tools/saas-valuation/">SaaS Valuation Tool</a> adds gross margin, customer concentration and owner time.</p>
-  <p class="no-print"><a class="btn small" href="/account/reports/new/">Get the detailed report</a></p>
+  <p class="no-print"><a class="btn small" href="/account/reports/new/" data-track="detailed_report" data-tool="saas_quick">Get the detailed report</a></p>
 {% else %}
   <dl class="kv">
     <dt>Revenue multiple (price ÷ annual revenue)</dt><dd>{{ r.revenue_multiple|mult if r.revenue_multiple else '—' }}</dd>

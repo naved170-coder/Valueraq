@@ -27,6 +27,58 @@ EXP_KEYS = [k for k, *_ in EXPENSES]
 MAX_SEGMENTS = 5
 PHONE_OK = re.compile(r"^\+?[0-9][0-9 ()\-]{6,20}$")
 
+# ---------------------------------------------------------------- description template
+# (heading, one-line hint). An empty description starts with these. Headings and hints are never counted as the
+# seller's words (word minimum, live counter, search-engine length), and hints are dropped when the listing is saved.
+DESC_TEMPLATE = [
+    ("What it does:", "(One line: what you sell or offer, and to whom.)"),
+    ("How it earns:", "(Where the money comes from: subscriptions, ads, product sales, commissions.)"),
+    ("Customers:", "(Who buys, how many, and how they find you.)"),
+    ("How it runs day to day:", "(Who does what, how many hours a week, and which tools you use.)"),
+    ("What you get:", "(What is included in the sale: site, domain, accounts, stock, handover help.)"),
+    ("Growth ideas:", "(Two or three things a new owner could do next.)"),
+]
+DESC_HEADINGS = [h for h, _ in DESC_TEMPLATE]
+DESC_HINTS = [t for _, t in DESC_TEMPLATE]
+WORD_RE = re.compile(r"[a-zA-Z0-9']+")
+
+
+def desc_template_text():
+    return "\n".join(f"{h}\n{t}\n" for h, t in DESC_TEMPLATE)
+
+
+def desc_strip_strings():
+    """Every string the browser and the server remove before counting words."""
+    return DESC_HEADINGS + DESC_HINTS
+
+
+def _without_hints(text):
+    for h in DESC_HINTS:
+        text = text.replace(h, "")
+    return text
+
+
+def typed_words(text):
+    """The words the seller typed: template headings and hints do not count."""
+    text = _without_hints(text or "")
+    for h in DESC_HEADINGS:
+        text = text.replace(h, " ")
+    return WORD_RE.findall(text)
+
+
+def clean_description(text):
+    """Drop the hints and any heading nothing was written under. Headings with text stay."""
+    text = _without_hints((text or "").replace("\r\n", "\n"))
+    lines = [ln.rstrip() for ln in text.split("\n")]
+    out = []
+    for i, ln in enumerate(lines):
+        if ln.strip() in DESC_HEADINGS:
+            nxt = next((x for x in lines[i + 1:] if x.strip()), "")
+            if not nxt or nxt.strip() in DESC_HEADINGS:
+                continue
+        out.append(ln)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+
 
 def _num(v):
     v = (v or "").strip().replace(",", "").replace("$", "")
@@ -69,6 +121,18 @@ def read_form(form, errors):
             continue
         if v is not None:
             exp[k] = int(round(v))
+    total_costs = None
+    if exp:
+        total_costs = sum(exp.values())          # the breakdown wins: the total is worked out from it
+    else:
+        try:
+            v = _num(form.get("costs_total"))
+        except ValueError:
+            errors["costs_total"] = "Enter a number (0 if none)."
+            v = None
+        if v is not None:
+            total_costs = int(round(v))
+            exp = {"_total": total_costs}
     out["expenses"] = json.dumps(exp) if exp else None
     for k, cast in (("roas", float), ("owner_hours", int)):
         try:
@@ -82,8 +146,8 @@ def read_form(form, errors):
     # Totals: revenue is the sum of the segments, profit is revenue minus the cost breakdown.
     if segs:
         out["monthly_revenue"] = sum(x["amount"] for x in segs)
-    if segs and exp:
-        out["monthly_profit"] = out["monthly_revenue"] - sum(exp.values())
+    if segs and total_costs is not None:
+        out["monthly_profit"] = out["monthly_revenue"] - total_costs
     return out
 
 
@@ -101,6 +165,19 @@ def expenses(l):
         return {}
 
 
+def expenses_total(l):
+    """Total monthly costs: the sum of the breakdown lines when there are any, else the single total box."""
+    e = expenses(l)
+    lines = [v for k, v in e.items() if k in EXP_KEYS]
+    if lines:
+        return sum(lines)
+    return e.get("_total")
+
+
+def has_breakdown(l):
+    return any(k in EXP_KEYS for k in expenses(l))
+
+
 def is_online(l):
     return (l["presence"] or "online") in ("online", "both")
 
@@ -108,35 +185,46 @@ def is_online(l):
 def expense_rows(l):
     """[(label, amount)] for the listing page and emails, in form order, only the lines that apply."""
     e = expenses(l)
-    return [(label, e[k]) for k, label, _h, shown in EXPENSES if k in e and (shown == "all" or is_online(l))]
+    rows = [(label, e[k]) for k, label, _h, shown in EXPENSES if k in e and (shown == "all" or is_online(l))]
+    if not rows and e.get("_total") is not None:
+        rows = [("Total monthly costs", e["_total"])]
+    return rows
 
 
-def missing(l):
-    """Plain-language list of what still has to be filled in before the listing can be reviewed."""
+def missing_core(l):
+    """What a seller must have before a listing can be SENT FOR REVIEW. The category, title and description are
+    checked by the form itself. Everything else can wait: see missing_live()."""
+    out = []
+    if l["monthly_revenue"] is None and not segments(l):
+        out.append("monthly revenue by source")
+    if l["monthly_profit"] is None and not (segments(l) and expenses_total(l) is not None):
+        out.append("monthly profit (or your total monthly costs)")
+    if l["asking_price"] in (None, ""):
+        out.append("asking price")
+    if l["age_years"] in (None, ""):
+        out.append("business age")
+    return out
+
+
+def missing_live(l):
+    """The 'Add before it goes live' items. Optional when submitting, needed before a listing is published."""
     out = []
     if not l["presence"]:
         out.append("whether the business is online, physical or both")
     if not l["contact_phone"]:
         out.append("a phone number (private, for our reviewers only)")
-    if l["monthly_revenue"] is None and not segments(l):
-        out.append("monthly revenue by source")
-    e = expenses(l)
-    need = [k for k, _l, _h, shown in EXPENSES if shown == "all" or is_online(l)]
-    if not e or any(k not in e for k in need):
-        out.append("the monthly cost breakdown (enter 0 for costs you don't have)")
-    if l["monthly_profit"] is None and not (segments(l) and e):
-        out.append("monthly profit")
-    if l["asking_price"] in (None, ""):
-        out.append("asking price")
-    if l["age_years"] in (None, ""):
-        out.append("business age")
     if is_online(l) and l["monthly_traffic"] in (None, ""):
         out.append("monthly website or app visits")
-    if is_online(l) and e.get("marketing") and l["roas"] is None:
+    if is_online(l) and expenses(l).get("marketing") and l["roas"] is None:
         out.append("return on ad spend (ROAS), because you spend on ads")
     if l["owner_hours"] is None:
         out.append("hours a week you work on the business")
     return out
+
+
+def missing(l):
+    """Everything still open, review items first. Used for reminders and the publish check."""
+    return missing_core(l) + missing_live(l)
 
 
 def mark(listing_id):
@@ -192,7 +280,8 @@ def send_reminders(now=None):
         to = l["contact_email"] or l["seller_email"]
         mailer.listing_missing_info(to, l["title"], gaps, l["info_reminders"] + 1,
                                     current_app.config["SITE_URL"] + f"/account/listings/{l['id']}/edit/",
-                                    is_live=l["status"] == "published")
+                                    is_live=l["status"] == "published",
+                                    before_live=l["status"] == "pending" and not missing_core(l))
         current_app.logger.info("listing reminder %s sent for listing %s", l["info_reminders"] + 1, l["id"])
         sent += 1
     return sent

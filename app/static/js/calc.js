@@ -34,6 +34,30 @@
       rows.addEventListener("input", total);
       total();
     }
+    /* "Don't know your profit?": costs box fills in profit = revenue - costs. Typing profit yourself stops the auto-fill. */
+    var costs = form.querySelector("[name=monthly_costs]"), profit = form.querySelector("[name=monthly_profit]");
+    if (costs && profit) {
+      var note = form.querySelector("[data-costs-note]"), noteText = note ? note.textContent : "", manual = false;
+      var num = function (v) { var x = parseFloat(String(v || "").replace(/[,$\s]/g, "")); return isNaN(x) ? null : x; };
+      var money = function (x) { return (x < 0 ? "−$" : "$") + Math.abs(Math.round(x)).toLocaleString("en-US"); };
+      var revenue = function () {
+        var el = form.querySelector("[name=monthly_revenue]") || form.querySelector("[name=mrr]");
+        if (el) return num(el.value);
+        if (!rows) return null;
+        var sum = 0, any = false;
+        Array.prototype.forEach.call(rows.querySelectorAll("input[name=src_amount]"), function (i) { var v = num(i.value); if (v !== null && v > 0) { sum += v; any = true; } });
+        return any ? sum : null;
+      };
+      var calc = function () {
+        var c = num(costs.value), r = revenue();
+        if (c === null || r === null || manual) { if (c === null && note) note.textContent = noteText; return; }
+        profit.value = String(Math.round(r - c));
+        if (note) note.textContent = "Profit worked out for you: " + money(r) + " revenue minus " + money(c) + " costs = " + money(r - c) + ".";
+      };
+      costs.addEventListener("input", function () { manual = false; calc(); });
+      profit.addEventListener("input", function () { manual = true; });
+      form.addEventListener("input", function (e) { if (e.target !== costs && e.target !== profit && costs.value) calc(); });
+    }
     form.addEventListener("reset", function () {
       clearErrors(form);
       if (rows) { while (rows.children.length > startRows) rows.lastElementChild.remove(); setTimeout(total, 0); }
@@ -82,6 +106,7 @@
       var input = form.querySelector("[name='" + k + "']") || form.querySelector("[data-fields~='" + k + "']");
       if (!input) return;
       var field = input.closest(".field"); field.classList.add("error");
+      var dt = field.closest("details"); if (dt) dt.open = true;   // an error inside a fold-out must be visible
       var p = document.createElement("p"); p.className = "err js"; p.textContent = fields[k]; field.appendChild(p);
     });
   }
