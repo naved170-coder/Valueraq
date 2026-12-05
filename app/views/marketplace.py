@@ -411,8 +411,8 @@ def _tool_key():
     return analytics.tool_context()
 
 
-def _inline_signup(data):
-    """Create the account for a signed-out visitor who is sending a listing from a valuation result.
+def _inline_signup(data, min_password=8):
+    """Create the account for a signed-out visitor who is sending a listing.
     Same checks as /signup/: rate limit, valid email, password length, disposable emails, bot check, terms.
     Returns (user, error)."""
     if auth.rate_limited("signup", 5, 3600):
@@ -422,8 +422,8 @@ def _inline_signup(data):
     pw = request.form.get("password") or ""
     if "@" not in email or "." not in email.split("@")[-1]:
         return None, "Enter a valid email address."
-    if len(pw) < 10:
-        return None, "Use a password of at least 10 characters."
+    if len(pw) < min_password:
+        return None, f"Use a password of at least {min_password} characters."
     if guard.disposable(email):
         return None, "Please use your regular email address. Temporary inboxes can't be used for accounts."
     if not guard.turnstile_ok():
@@ -499,6 +499,7 @@ def sell():
             l = M.refresh(lid)
             gaps_left = listing_info.mark(lid)
             core_left = listing_info.missing_core(l)
+            auto_submit = M.hold_until_confirmed(lid, verify_hold)
             live_left = listing_info.missing_live(l)
             if not draft:
                 mailer.admin_new_listing(data["title"], data["category"], g.user["email"])
@@ -508,13 +509,13 @@ def sell():
                                       current_app.config["SITE_URL"] + f"/account/listings/{lid}/edit/", core_left)
             from .. import activity
             activity.record("listing_created", target=f"listing #{lid}", detail=data["title"])
-            if verify_hold:
-                if new_account:
-                    flash("Your account is ready and your listing is saved as a draft. Confirm your email to send it for "
-                          "review. We sent you a link, and it takes one click to submit after that.", "ok")
-                else:
-                    flash("Saved as a draft. Confirm your email address (we sent you a link), then submit it for review "
-                          "from your listings.", "ok")
+            if auto_submit:
+                lead = "Your account is ready and your listing is saved." if new_account else "Your listing is saved."
+                flash(f"{lead} One step left: confirm your email with the link we sent you. Your listing then goes to "
+                      "our reviewers automatically.", "ok")
+            elif verify_hold:
+                flash("Saved as a draft. Confirm your email address (we sent you a link), add the missing details, "
+                      "then submit it for review from your listings.", "ok")
             elif draft:
                 flash("Draft saved. Complete the missing details and submit it for review from your listings.", "ok")
             elif live_left:

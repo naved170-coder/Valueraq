@@ -41,7 +41,7 @@ def brokers():
         if mine and mine["status"] in ("pending", "approved"):
             errors["_status"] = "You have already applied."
         if not errors and not user:
-            user, account_error = _inline_signup({})
+            user, account_error = _inline_signup({}, min_password=10)
             if account_error:
                 errors["_account"] = account_error
                 status_code = 429 if account_error.startswith("Too many") else 200

@@ -705,6 +705,8 @@ MIGRATIONS = [
     ("listings", "info_reminded_at", "INTEGER"),
     # Accounts must confirm their email before listing or messaging; accounts that existed before count as confirmed.
     ("users", "email_verified_at", "INTEGER"),
+    # Set when the seller pressed Submit but the listing is only waiting for them to confirm their email.
+    ("listings", "submit_on_verify", "INTEGER"),
     # Pro first look (Dec 2026): when the saved-search alerts for buyers without Pro were sent.
     ("listings", "public_alert_at", "INTEGER"),
     # Weekly seller email (Dec 2026): 1 once the seller unsubscribes with the link in the email.

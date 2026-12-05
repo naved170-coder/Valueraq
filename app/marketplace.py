@@ -168,6 +168,8 @@ def set_status(listing_id, status, by="admin", note=None, replacement_id=None):
         return None
     path = listing_path(l)
     fields = {"status": status, "updated_at": db.now()}
+    if status != "draft":
+        fields["submit_on_verify"] = None
     if note is not None:
         fields["moderation_note"] = note
     if status == "published" and not l["published_at"]:
@@ -193,6 +195,50 @@ def set_status(listing_id, status, by="admin", note=None, replacement_id=None):
         from . import invalidate_redirect_cache
         invalidate_redirect_cache()
     return refresh(listing_id)
+
+
+# ---------------------------------------------------------------- submit once the email is confirmed
+def ready_to_submit(l):
+    """The checks the sell form applies on Submit: the core figures and 40 words of the seller's own."""
+    from . import listing_info
+    return not listing_info.missing_core(l) and len(listing_info.typed_words(l["description"])) >= 40
+
+
+def hold_until_confirmed(listing_id, wanted):
+    """Mark (or unmark) a draft to be submitted when its seller confirms their email. `wanted` is True only when
+    the seller pressed Submit; a draft that fails the submit checks is never marked. Returns True when marked."""
+    l = db.query("SELECT * FROM listings WHERE id=?", (listing_id,), one=True)
+    held = bool(wanted and l and l["status"] == "draft" and ready_to_submit(l))
+    db.execute("UPDATE listings SET submit_on_verify=? WHERE id=?", (db.now() if held else None, listing_id))
+    return held
+
+
+def submit_held(user_id=None):
+    """Send for review every listing that was waiting only for email confirmation. Each one is claimed with a single
+    UPDATE, so it is submitted and emailed to the admins once. Returns the listings submitted."""
+    from . import activity, mailer
+    flag = 1 if current_app.config.get("REQUIRE_EMAIL_VERIFICATION", True) else 0
+    where, args = "", [flag]
+    if user_id is not None:
+        where, args = " AND l.seller_id=?", [flag, user_id]
+    sent = []
+    for r in db.query("SELECT l.id FROM listings l JOIN users u ON u.id=l.seller_id WHERE l.submit_on_verify IS NOT NULL "
+                      "AND l.status='draft' AND l.is_test=0 AND (u.email_verified_at IS NOT NULL OR ?=0)" + where, args):
+        conn = db.get_db()
+        cur = conn.execute("UPDATE listings SET submit_on_verify=NULL WHERE id=? AND submit_on_verify IS NOT NULL "
+                           "AND status='draft'", (r["id"],))
+        conn.commit()
+        if cur.rowcount != 1:
+            continue
+        l = db.query("SELECT * FROM listings WHERE id=?", (r["id"],), one=True)
+        if not ready_to_submit(l):
+            continue
+        u = db.query("SELECT * FROM users WHERE id=?", (l["seller_id"],), one=True)
+        l = set_status(l["id"], "pending", by=f"user:{u['id']}")
+        mailer.admin_new_listing(l["title"], l["category"], u["email"])
+        activity.record("listing_submit", user=u, target=f"listing #{l['id']}", detail="email confirmed")
+        sent.append(l)
+    return sent
 
 
 def change_slug(listing_id, new_title, by="seller"):

@@ -149,6 +149,8 @@ def google_callback():
             db.execute("UPDATE users SET email_verified_at=?, password_hash=?, session_version=COALESCE(session_version,0)+1 "
                        "WHERE id=?", (db.now(), generate_password_hash(secrets.token_urlsafe(32)), u["id"]))
             u = db.query("SELECT * FROM users WHERE id=?", (u["id"],), one=True)
+            if M.submit_held(u["id"]):
+                flash("Your listing has been sent to our reviewers.", "ok")
         if auth.twofa_active(u):
             return _start_two_step(u, nxt or "/account/")
         auth.login_user(u)
@@ -186,6 +188,19 @@ def verify_email(token):
     released = release_held_inquiries(uid)
     sent = (" Your message to the seller has been sent." if released == 1
             else f" Your {released} messages to sellers have been sent." if released else "")
+    submitted = M.submit_held(uid)
+    mine = bool(g.get("user")) and g.user["id"] == uid
+    if submitted:
+        what = (f" Your listing “{submitted[0]['title']}” has been sent to our reviewers." if len(submitted) == 1
+                else f" Your {len(submitted)} listings have been sent to our reviewers.")
+        flash("Thanks, your email address is confirmed." + sent + what, "ok")
+        if mine and not _safe_next(""):
+            return redirect(url_for("account.listing_in_review", lid=submitted[0]["id"]) if len(submitted) == 1
+                            else url_for("account.listings"))
+        if mine:
+            return redirect(_safe_next(""))
+        nxt = _safe_next("")
+        return redirect(url_for("account.login", next=nxt or "/account/listings/"))
     ready = db.query("SELECT id FROM listings WHERE seller_id=? AND status='draft' AND is_test=0", (uid,))
     ready = [r for r in ready if not listing_info.missing_core(db.query("SELECT * FROM listings WHERE id=?", (r["id"],), one=True))]
     if ready and g.get("user") and g.user["id"] == uid:
@@ -287,6 +302,8 @@ def reset_password(token):
             activity.record("password_reset_completed", user=u)
             session.clear()
             flash("Your password has been changed. Log in with your new password.", "ok")
+            if M.submit_held(u["id"]):
+                flash("Your email address is confirmed and your listing has been sent to our reviewers.", "ok")
             return redirect(url_for("account.login"))
     return _r("account/reset.html", invalid=False, errors=errors), (422 if errors else 200)
 
@@ -527,9 +544,9 @@ def listing_edit(lid):
     data = dict(l)
     if request.method == "POST":
         draft = request.form.get("intent") == "draft"
-        if not draft and l["status"] in ("draft", "rejected") and guard.needs_verification(g.user):
-            draft = True
-            flash("Confirm your email address first (we sent you a link). Your changes are saved as a draft.", "bad")
+        held = not draft and l["status"] in ("draft", "rejected") and guard.needs_verification(g.user)
+        if held:
+            draft = True   # pressed Submit, but the email isn't confirmed yet
         data, errors = _read_listing_form(draft=draft)
         if data.get("monthly_profit") is None and not data.get("expenses") and l["monthly_profit"] is not None:
             data["monthly_profit"] = l["monthly_profit"]   # older listing without a cost breakdown yet
@@ -555,9 +572,17 @@ def listing_edit(lid):
                 db.execute("UPDATE listings SET ownership_verified_at=NULL, ownership_method=NULL, ownership_host=NULL "
                            "WHERE id=?", (lid,))
             M.refresh(lid)
+            auto_submit = M.hold_until_confirmed(lid, held)   # a plain "Save as draft" clears the mark
             if new_status == "pending" and l["status"] == "draft":
                 return redirect(url_for("account.listing_in_review", lid=lid))
-            flash("Changes saved. Edited listings are re-checked before they go live again.", "ok")
+            if auto_submit:
+                flash("Changes saved. Confirm your email with the link we sent you and your listing goes to our "
+                      "reviewers automatically.", "ok")
+            elif held:
+                flash("Saved as a draft. Confirm your email address (we sent you a link), add the missing details, "
+                      "then submit it for review.", "bad")
+            else:
+                flash("Changes saved. Edited listings are re-checked before they go live again.", "ok")
             return redirect(url_for("account.listings"))
     return _r("sell_form_page.html", data=data, errors=errors, cats=catalog.CATEGORIES,
               models=catalog.BUSINESS_MODELS, editing=l, **form_context(data))
@@ -581,7 +606,11 @@ def listing_status(lid):
         M.set_status(lid, "removed", by=f"user:{g.user['id']}", note="withdrawn by seller")
         flash("Listing withdrawn.", "ok")
     elif action == "submit" and l["status"] == "draft" and guard.needs_verification(g.user):
-        flash("Confirm your email address first. We sent you a link; you can send it again from the banner above.", "bad")
+        if M.hold_until_confirmed(lid, True):
+            flash("Confirm your email address and your listing goes to our reviewers automatically. We sent you a link; "
+                  "you can send it again from the banner above.", "ok")
+        else:
+            flash("Confirm your email address first. We sent you a link; you can send it again from the banner above.", "bad")
     elif action == "submit" and l["status"] == "draft" and listing_info.missing_core(l):
         flash("Add the missing details first: " + "; ".join(listing_info.missing_core(l)) + ".", "bad")
         return redirect(url_for("account.listing_edit", lid=lid))

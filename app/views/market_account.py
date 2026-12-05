@@ -888,5 +888,6 @@ def send_weekly_digests(now_ts=None, limit=WEEKLY_BATCH):
 def run_buyer_jobs():
     """Everything the 10-minute hook does for buyers and sellers. Safe to call often and from several workers."""
     release_held_inquiries()
+    M.submit_held()   # email confirmed some other way
     send_inquiry_reminders()
     send_weekly_digests()

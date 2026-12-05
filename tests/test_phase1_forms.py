@@ -206,30 +206,94 @@ class ListingFromValuation(Base):
             ev = db.query("SELECT props FROM events WHERE name='signup'", one=True)
             self.assertEqual(json.loads(ev["props"])["tool"], "saas")
 
-    def test_unconfirmed_email_saves_a_draft_then_one_click_submits(self):
-        self.app.config["REQUIRE_EMAIL_VERIFICATION"] = True
-        r = self.client.post(self.URL, data=self.payload())
-        self.assertEqual(r.status_code, 302)
+    def row(self):
         with self.app.app_context():
-            l = db.query("SELECT * FROM listings", one=True)
-            self.assertEqual(l["status"], "draft")
-        page = self.client.get("/account/listings/").get_data(as_text=True)
-        self.assertIn("Confirm your email to send it for review", page)
+            return dict(db.query("SELECT * FROM listings", one=True))
+
+    def verify_link(self):
         out = self.app.extensions.get("outbox", [])
-        link = re.search(r"(/verify-email/[^/\s]+/)", [m for m in out if "confirm" in m["subject"]][-1]["text"]).group(1)
-        r = self.client.get(link)
-        self.assertEqual(r.status_code, 302)
-        self.assertIn("/account/listings/", r.headers["Location"])
+        return re.search(r"(/verify-email/[^/\s]+/)", [m for m in out if "confirm" in m["subject"]][-1]["text"]).group(1)
+
+    def review_mails(self):
+        return [m for m in self.app.extensions.get("outbox", []) if m["subject"].startswith("New listing to review")]
+
+    def held(self, **kw):
+        self.app.config["REQUIRE_EMAIL_VERIFICATION"] = True
+        r = self.client.post(self.URL, data=self.payload(**kw))
+        self.assertEqual(r.status_code, 302, r.get_data(as_text=True)[:300])
+
+    def test_unconfirmed_submit_goes_to_review_on_confirmation(self):
+        self.held()
+        self.assertEqual(self.row()["status"], "draft")
+        self.assertEqual(self.review_mails(), [])
         page = self.client.get("/account/listings/").get_data(as_text=True)
-        self.assertIn("Submit for review", page)
-        self.client.post(f"/account/listings/{l['id']}/status/", data=dict(csrf=self.csrf(), action="submit"))
-        with self.app.app_context():
-            self.assertEqual(db.query("SELECT status FROM listings", one=True)["status"], "pending")
+        self.assertIn("goes to our reviewers automatically", page)
+        link = self.verify_link()
+        r = self.client.get(link)
+        self.assertIn(f"/account/listings/{self.row()['id']}/in-review/", r.headers["Location"])
+        self.assertIn("has been sent to our reviewers", self.client.get(r.headers["Location"]).get_data(as_text=True))
+        self.assertEqual(self.row()["status"], "pending")
+        self.assertIsNone(self.row()["submit_on_verify"])
+        self.assertEqual(len(self.review_mails()), 1)
+        self.client.get(link)   # clicking twice does not submit or email again
+        self.assertEqual(len(self.review_mails()), 1)
+
+    def test_confirmation_while_signed_out_also_submits(self):
+        self.held()
+        link = self.verify_link()
+        self.logout()
+        r = self.client.get(link)
+        self.assertIn("/login/", r.headers["Location"])
+        self.assertEqual(self.row()["status"], "pending")
+
+    def test_deliberate_draft_stays_a_draft(self):
+        self.held(intent="draft")
+        self.assertIsNone(self.row()["submit_on_verify"])
+        self.client.get(self.verify_link())
+        self.assertEqual(self.row()["status"], "draft")
+        self.assertEqual(self.review_mails(), [])
+
+    def test_saving_as_draft_afterwards_cancels_the_auto_submit(self):
+        self.held()
+        lid = self.row()["id"]
+        self.client.post(f"/account/listings/{lid}/edit/", data=dict(CORE, csrf=self.csrf(), intent="draft", costs_total="11000"))
+        self.client.get(self.verify_link())
+        self.assertEqual(self.row()["status"], "draft")
+
+    def test_pressing_submit_later_while_unconfirmed_marks_the_draft(self):
+        self.held(intent="draft")
+        lid = self.row()["id"]
+        self.client.post(f"/account/listings/{lid}/status/", data=dict(csrf=self.csrf(), action="submit"))
+        self.client.get(self.verify_link())
+        self.assertEqual(self.row()["status"], "pending")
+
+    def test_incomplete_listing_is_never_auto_submitted(self):
+        self.held(intent="draft")
+        lid = self.row()["id"]
+        self.client.post(f"/account/listings/{lid}/edit/",
+                         data=dict(CORE, csrf=self.csrf(), intent="submit", costs_total="11000", description="Too short."))
+        self.assertIsNone(self.row()["submit_on_verify"])
+        self.client.get(self.verify_link())
+        self.assertEqual(self.row()["status"], "draft")
+
+    def test_sweep_submits_when_confirmed_another_way(self):
+        from app import marketplace as MK
+        self.held()
+        with self.app.test_request_context():
+            self.assertEqual(MK.submit_held(), [])
+            db.execute("UPDATE users SET email_verified_at=?", (db.now(),))
+            self.assertEqual(len(MK.submit_held()), 1)
+            self.assertEqual(MK.submit_held(), [])
+        self.assertEqual(self.row()["status"], "pending")
+
+    def test_eight_character_password_is_enough(self):
+        r = self.client.post(self.URL, data=self.payload(password="eightchr"))
+        self.assertEqual(r.status_code, 302)
 
     def test_weak_password_creates_nothing(self):
-        r = self.client.post(self.URL, data=self.payload(password="short"))
+        r = self.client.post(self.URL, data=self.payload(password="seven77"))
         self.assertEqual(r.status_code, 200)
-        self.assertIn("at least 10 characters", r.get_data(as_text=True))
+        self.assertIn("at least 8 characters", r.get_data(as_text=True))
         with self.app.app_context():
             self.assertEqual(db.query("SELECT COUNT(*) n FROM users", one=True)["n"], 0)
             self.assertEqual(db.query("SELECT COUNT(*) n FROM listings", one=True)["n"], 0)
