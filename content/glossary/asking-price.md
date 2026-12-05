@@ -2,8 +2,8 @@
 title: What Is Asking Price?
 term: Asking Price
 aliases: asking price, listing price, list price
-meta_title: What Is an Asking Price? Definition & Price Check
-meta_description: The asking price is what a seller lists a business for before negotiation. See a one-line price check, a table of examples and FAQs.
+meta_title: Asking Price: Meaning, Examples & Is It Fair?
+meta_description: Asking price meaning: the price a seller lists a business or website for before offers. See examples, a quick fairness check and what buyers negotiate.
 h1: Asking Price
 definition: The asking price is the amount a seller lists a business for before any negotiation, which may be above, at or below what the business finally sells for.
 cluster: selling

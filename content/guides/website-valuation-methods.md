@@ -1,7 +1,7 @@
 ---
 title: Website Valuation Methods
-meta_title: Website Valuation Methods: 6 Compared by Buyer
-meta_description: Website valuation methods compared: six ways to value a website, which buyers use which, why domain-only tools mislead, and an example. Free calculator.
+meta_title: Website Valuation Methods: 6 Ways Compared + Free Calculator
+meta_description: Website valuation methods compared: the 6 ways buyers value a site, which one fits yours, and a worked example. Then check your own number free, no sign-up.
 h1: Website Valuation Methods
 section: Valuation
 cluster: website

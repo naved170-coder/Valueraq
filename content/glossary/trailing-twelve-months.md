@@ -2,8 +2,8 @@
 title: What Is Trailing Twelve Months (TTM)?
 term: Trailing Twelve Months (TTM)
 aliases: trailing twelve months, TTM, last twelve months, trailing 12 months
-meta_title: Trailing Twelve Months (TTM): Formula & Example
-meta_description: Trailing twelve months (TTM) is a business's last 12 months of results. See the formula, a monthly example and how buyers and sellers use it to price a sale.
+meta_title: What Does TTM Mean? Trailing Twelve Months Explained
+meta_description: TTM means trailing twelve months: a business's last 12 months of results. See the formula, a monthly example and why buyers price a sale on TTM figures.
 h1: Trailing Twelve Months (TTM)
 definition: Trailing twelve months (TTM) is the total of a business's revenue or profit over the most recent 12 months, whatever month that period ends in.
 cluster: analysis

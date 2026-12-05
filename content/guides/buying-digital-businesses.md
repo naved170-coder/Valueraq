@@ -1,8 +1,8 @@
 ---
 title: How to Buy an Online Business
 keywords: how to buy an online business, buying an online business, how to buy a small online business
-meta_title: How to Buy an Online Business: 7 Steps & Checklists
-meta_description: How to buy an online business in 7 steps, with a stage timeline table, an offer checklist and where to find businesses. Free calculator included.
+meta_title: How to Buy an Online Business: 7 Steps & Free Checklists
+meta_description: How to buy an online business in 7 steps: where to find one, what to check, how to make an offer and close safely. Free checklists and valuation calculator.
 h1: How to Buy an Online Business
 section: Buying
 cluster: buying

@@ -94,6 +94,12 @@ Rehan runs each time and calls in the others only when there is work for them.
 
 ## 7. TODO list (open items)
 
+**CTR (Naveed, 2026-12-05): CTR is low mainly because most pages sit at positions 50 to 90.** Snippets for the 9
+pages already near page 1 were rewritten to match their real queries (2026-12-05). Ranker and Rehan: read the daily
+`ctr-pages` log; (1) push pages ranked 8 to 30 onto page 1 (internal links from strong pages, fuller answers to the
+exact query); (2) after 14 days compare their CTR and rewrite again if still under 3%; (3) don't chase generic finance
+terms (net profit, WACC) where big sites own page 1; aim glossary pages at "for a website / online business" versions.
+
 **Rehan's top priority (Naveed, 2026-12-05): make the listing form better than every competitor's.**
 Benchmark the full listing flow of Flippa, Acquire.com, Empire Flippers and Microns (fields, steps, time to submit,
 help text, trust, mobile) against ours and ship improvements until ours is clearly easier and more complete for

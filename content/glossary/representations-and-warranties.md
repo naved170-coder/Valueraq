@@ -2,8 +2,8 @@
 title: What Is Representations and Warranties?
 term: Representations and Warranties
 aliases: representations and warranties, reps and warranties, warranties
-meta_title: Representations & Warranties: Meaning, Examples
-meta_description: Representations and warranties are the seller’s written statements about a business. See typical ones for a website or SaaS sale, with an example.
+meta_title: Representations and Warranties: Meaning + Examples
+meta_description: Representations and warranties are a seller's written promises about a business. See common ones in website and SaaS sales and what happens if one is false.
 h1: Representations and Warranties
 definition: Representations and warranties are the statements of fact a seller makes in the purchase agreement about the business, such as who owns it, what it earns and what it owes, which the buyer relies on when agreeing the price.
 cluster: buying
