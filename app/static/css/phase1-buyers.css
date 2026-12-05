@@ -1,0 +1,14 @@
+/* Phase 1, buyers: contact box, sign-up links, demand line, email capture, held messages. */
+.ask-chips { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.ask-chips .hint { flex-basis: 100%; margin: 0; }
+.ask-chips .chip { font: inherit; font-size: .85rem; padding: .35rem .7rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--ink); cursor: pointer; min-height: 36px; }
+.ask-chips .chip:hover, .ask-chips .chip:focus-visible { border-color: var(--accent); color: var(--accent); }
+.signup-cta { display: grid; gap: .35rem; justify-items: start; margin: .5rem 0; }
+.signup-cta.row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.signup-cta .small { font-size: .85rem; color: var(--muted); }
+.demand { margin: 0; color: var(--accent); }
+.email-capture { display: grid; gap: .5rem; margin-top: .6rem; padding-top: .8rem; border-top: 1px solid var(--rule); width: 100%; }
+.email-capture .row { align-items: flex-end; gap: .6rem; }
+.email-capture .field { margin: 0; }
+.buyer-details { list-style: none; margin: 0 0 .5rem; padding: .5rem .75rem; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r); font-size: .9rem; }
+.buyer-details li { margin: .1rem 0; }

@@ -485,6 +485,36 @@ CREATE TABLE IF NOT EXISTS stripe_events (
     type TEXT,
     received_at INTEGER NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS weekly_digest (       -- one row per user per week: claimed before sending, so no one is emailed twice
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    week TEXT NOT NULL,                      -- the Monday (Pakistan time) as YYYY-MM-DD
+    claimed_at INTEGER NOT NULL,
+    sent INTEGER NOT NULL DEFAULT 0,         -- 1 when an email went out, 0 when there was nothing to report
+    PRIMARY KEY (user_id, week)
+);
+
+CREATE TABLE IF NOT EXISTS held_inquiries (      -- a buyer's message kept until they confirm their email, then sent on as a real inquiry
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    listing_id INTEGER NOT NULL REFERENCES listings(id),
+    buyer_id INTEGER NOT NULL REFERENCES users(id),
+    message TEXT NOT NULL,
+    budget TEXT,
+    bought_before TEXT,
+    created_at INTEGER NOT NULL,
+    released_at INTEGER,                     -- set once, by one UPDATE, when it is sent to the seller
+    UNIQUE (listing_id, buyer_id)
+);
+
+CREATE TABLE IF NOT EXISTS listing_price_drops ( -- asking-price cuts on public listings, for the weekly buyer email
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    listing_id INTEGER NOT NULL REFERENCES listings(id),
+    old_price INTEGER NOT NULL,
+    new_price INTEGER NOT NULL,
+    changed_at INTEGER NOT NULL,
+    UNIQUE (listing_id, old_price, new_price)
+);
+CREATE INDEX IF NOT EXISTS idx_price_drops_time ON listing_price_drops(changed_at);
 """
 
 
@@ -586,6 +616,12 @@ MIGRATIONS = [
     ("users", "email_verified_at", "INTEGER"),
     # Pro first look (Dec 2026): when the saved-search alerts for buyers without Pro were sent.
     ("listings", "public_alert_at", "INTEGER"),
+    # Buyer messages (Dec 2026): optional buyer details and seller reminders (held messages have their own table).
+    ("inquiries", "budget", "TEXT"),
+    ("inquiries", "bought_before", "TEXT"),                 # yes | no | NULL
+    ("inquiries", "remind24_at", "INTEGER"),                # seller reminder at 24 hours, claimed once
+    ("inquiries", "remind72_at", "INTEGER"),                # seller reminder at 72 hours, claimed once
+    ("users", "weekly_opt_out", "INTEGER NOT NULL DEFAULT 0"),
 ]
 BACKFILL = {("users", "email_verified_at"): "UPDATE users SET email_verified_at=created_at",
             ("listings", "public_alert_at"): "UPDATE listings SET public_alert_at=published_at WHERE published_at IS NOT NULL"}

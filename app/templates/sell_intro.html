@@ -6,6 +6,7 @@
     <p class="eyebrow">Sell</p>
     <h1>Sell your digital business</h1>
     <p class="lede">List a website, SaaS, AI business, app, newsletter or ecommerce store. Listing is free, and every listing is checked by our team before it goes live.</p>
+    {% if demand %}<p class="demand"><b>{{ demand }}.</b> <a class="btn small" href="/signup/?next={{ (nxt or '/sell/')|urlencode }}">List yours free</a></p>{% endif %}
     <div class="row"><a class="btn" href="/signup/?next={{ (nxt or '/sell/')|urlencode }}">Create a free account to list</a><a class="btn ghost" href="/login/?next={{ (nxt or '/sell/')|urlencode }}">Log in</a></div>
     {{ trust_strip() }}
   </header>

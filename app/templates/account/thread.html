@@ -10,6 +10,7 @@
     {% for m in msgs %}
     <li class="msg{% if m.mine %} mine{% endif %}">
       <p class="meta-line"><span><b>{{ m.who }}</b></span><span>{{ m.created_at|datetime_utc }} UTC</span></p>
+      {% if loop.first and details %}<ul class="buyer-details">{% for k, v in details %}<li>{{ k }}: <b>{{ v }}</b></li>{% endfor %}</ul>{% endif %}
       {% if m.body %}<p class="msg-body">{{ m.body }}</p>{% endif %}
       {% for f in m.files %}<p class="msg-file"><a href="/account/inquiries/{{ t.id }}/files/{{ f.id }}/" download>{{ f.name }}</a> <span class="muted">· {% if f.bytes < 1048576 %}{{ [1, (f.bytes / 1024)|round|int]|max }} KB{% else %}{{ (f.bytes / 1048576)|round(1) }} MB{% endif %}</span></p>{% endfor %}
     </li>

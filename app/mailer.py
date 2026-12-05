@@ -51,7 +51,7 @@ def _wrap(body_html, can_reply=False):
         f'<a href="{site}" style="color:#0d6a54">{site.replace("https://", "")}</a>. '        + ('' if can_reply else 'Please don\'t reply to this address.') + '</p></div>')
 
 
-def send(to, subject, text, html=None, reply_to=None):
+def send(to, subject, text, html=None, reply_to=None, headers=None):
     """Queue one email. `to` is an address or a list. Returns True if queued."""
     app = current_app._get_current_object()
     recipients = [a.strip() for a in ([to] if isinstance(to, str) else to) if a and "@" in a]
@@ -62,6 +62,8 @@ def send(to, subject, text, html=None, reply_to=None):
                              can_reply=bool(reply_to))}
     if reply_to:
         payload["reply_to"] = reply_to
+    if headers:
+        payload["headers"] = headers
     if app.config.get("TESTING"):
         app.extensions.setdefault("outbox", []).append(payload)
         return True
@@ -134,15 +136,23 @@ def password_reset(user, token):
     return send(user["email"], f"Reset your {c['BRAND']} password", text, html)
 
 
-def inquiry_to_seller(seller_email, listing_title, buyer_email, message):
+def inquiry_to_seller(seller_email, listing_title, buyer_email, message, budget=None, bought_before=None):
     c = current_app.config
     url = c["SITE_URL"] + "/account/inquiries/"
+    extra = []
+    if budget:
+        extra.append(("Budget range", budget))
+    if bought_before in ("yes", "no"):
+        extra.append(("Has bought an online business before", "Yes" if bought_before == "yes" else "No"))
+    extra_text = "".join(f"{k}: {v}\n" for k, v in extra)
     text = (f"A buyer has sent you a message about your listing \"{listing_title}\".\n\n"
-            f"From: {buyer_email}\n\n{message}\n\n"
+            f"From: {buyer_email}\n{extra_text}\n{message}\n\n"
             f"You can reply to this email to answer the buyer directly, or see all inquiries here: {url}")
     html = (f"<p>A buyer has sent you a message about your listing <b>{_html.escape(listing_title)}</b>.</p>"
             f"<p style=\"color:#5b6b66;margin-bottom:4px\">From {_html.escape(buyer_email)}</p>"
-            f"<blockquote style=\"margin:0;padding:12px 16px;background:#f2f5f3;border-left:3px solid #0d6a54;"
+            + "".join(f"<p style=\"color:#5b6b66;margin:0 0 4px\">{_html.escape(k)}: <b>{_html.escape(v)}</b></p>"
+                      for k, v in extra)
+            + f"<blockquote style=\"margin:8px 0 0;padding:12px 16px;background:#f2f5f3;border-left:3px solid #0d6a54;"
             f"white-space:pre-wrap\">{_html.escape(message)}</blockquote>"
             "<p>Reply to this email to answer the buyer directly.</p>" + _btn(url, "See all inquiries"))
     return send(seller_email, f"New inquiry about \"{listing_title[:60]}\"", text, html, reply_to=buyer_email)
@@ -401,3 +411,93 @@ def agents_daily_report(r, pending_n=0):
             + (f"<p><b>{pending_n} proposal(s) wait for your Approve or Reject.</b></p>" if pending_n else "")
             + _btn(url, "Open Agents dashboard"))
     return send(_admins(), f"VALUERAQ daily report from Rehan, {r['date']}", text, html)
+
+
+# ---------------------------------------------------------------- buyer messages and weekly buyer email (Phase 1, buyers)
+def buyer_message_sent(to, listing_title, similar, save_url):
+    """After a buyer's message goes to the seller: confirm it, show up to 3 similar open listings."""
+    c = current_app.config
+    site = c["SITE_URL"]
+    from .filters import money
+    rows = [(l["title"], site + f"/marketplace/{l['category']}/{l['slug']}-{l['id']}/",
+             money(l["asking_price"], l["currency"]) if l["asking_price"] else "Price on request") for l in similar[:3]]
+    text = (f"Your message was sent to the seller of \"{listing_title}\".\n\n"
+            "Sellers usually reply by email. You will also see the reply in your account: "
+            f"{site}/account/inquiries/\n")
+    html = (f"<p>Your message was sent to the seller of <b>{_html.escape(listing_title)}</b>.</p>"
+            f"<p>Sellers usually reply by email. You will also see the reply in your "
+            f"<a href=\"{site}/account/inquiries/\" style=\"color:#0d6a54\">account</a>.</p>")
+    if rows:
+        text += "\nSimilar businesses for sale:\n" + "\n".join(f"- {t} ({p}): {u}" for t, u, p in rows) + "\n"
+        html += ("<p><b>Similar businesses for sale</b></p><ul>"
+                 + "".join(f"<li><a href=\"{_html.escape(u)}\" style=\"color:#0d6a54\">{_html.escape(t)}</a> "
+                           f"({_html.escape(p)})</li>" for t, u, p in rows) + "</ul>")
+    text += f"\nGet an email when a new one is listed: {save_url}"
+    html += "<p>Want an email when a new one is listed?</p>" + _btn(save_url, "Save this search")
+    return send(to, f"Your message was sent to the seller of {listing_title[:50]}", text, html)
+
+
+def inquiry_reminder(to, listing_title, hours, inquiry_id):
+    """Seller reminder: a buyer message has had no reply for 24 or 72 hours."""
+    c = current_app.config
+    url = f"{c['SITE_URL']}/account/inquiries/{inquiry_id}/"
+    text = (f"A buyer wrote to you about \"{listing_title}\" {hours} hours ago and has not had a reply yet.\n\n"
+            "Buyers move on quickly. A short answer today keeps them interested.\n\n"
+            f"Reply here: {url}")
+    html = (f"<p>A buyer wrote to you about <b>{_html.escape(listing_title)}</b> {hours} hours ago and has not had a "
+            "reply yet.</p><p>Buyers move on quickly. A short answer today keeps them interested.</p>"
+            + _btn(url, "Reply to the buyer"))
+    return send(to, f"A buyer is waiting for your reply: {listing_title[:50]}", text, html)
+
+
+def weekly_buyer_digest(user, new_listings, new_total, drops, sold, unsub_url):
+    """Monday email. Only called when there is something real to report."""
+    c = current_app.config
+    site = c["SITE_URL"]
+    from .filters import money
+    lines, html = [], ""
+
+    def link(l):
+        return site + f"/marketplace/{l['category']}/{l['slug']}-{l['id']}/"
+    if new_listings:
+        more = new_total - len(new_listings)
+        lines.append("New listings that match your saved searches:")
+        html += "<p><b>New listings that match your saved searches</b></p><ul>"
+        for l in new_listings:
+            price = money(l["asking_price"], l["currency"]) if l["asking_price"] else "Price on request"
+            lines.append(f"- {l['title']} ({price}): {link(l)}")
+            html += (f"<li><a href=\"{_html.escape(link(l))}\" style=\"color:#0d6a54\">{_html.escape(l['title'])}</a> "
+                     f"({_html.escape(price)})</li>")
+        if more > 0:
+            lines.append(f"...and {more} more: {site}/account/watchlist/")
+            html += f"<li><a href=\"{site}/account/watchlist/\" style=\"color:#0d6a54\">and {more} more</a></li>"
+        html += "</ul>"
+        lines.append("")
+    if drops:
+        lines.append("Price drops on your watchlist:")
+        html += "<p><b>Price drops on your watchlist</b></p><ul>"
+        for d in drops:
+            old, new = money(d["old_price"], d["currency"]), money(d["new_price"], d["currency"])
+            lines.append(f"- {d['title']}: was {old}, now {new}: {link(d)}")
+            html += (f"<li><a href=\"{_html.escape(link(d))}\" style=\"color:#0d6a54\">{_html.escape(d['title'])}</a>: "
+                     f"was {_html.escape(old)}, now <b>{_html.escape(new)}</b></li>")
+        html += "</ul>"
+        lines.append("")
+    if sold:
+        lines.append("Sold on your watchlist:")
+        html += "<p><b>Sold on your watchlist</b></p><ul>"
+        for l in sold:
+            lines.append(f"- {l['title']}")
+            html += f"<li>{_html.escape(l['title'])}</li>"
+        html += "</ul>"
+        lines.append("")
+    tools = site + "/tools/"
+    lines.append(f"Check what a business is worth before you make an offer (free): {tools}")
+    html += _btn(tools, "Value a business free")
+    text = ("Your week on " + c["BRAND"] + "\n\n" + "\n".join(lines)
+            + f"\n\nStop these weekly emails: {unsub_url}")
+    html = ("<p>Here is what changed in the last 7 days.</p>" + html
+            + f'<p style="font-size:13px;color:#5b6b66"><a href="{_html.escape(unsub_url)}" style="color:#5b6b66">'
+              "Stop these weekly emails</a> (one click, no login).</p>")
+    return send(user["email"], "Your week on " + c["BRAND"] + ": new listings and price changes", text, html,
+                headers={"List-Unsubscribe": f"<{unsub_url}>", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"})

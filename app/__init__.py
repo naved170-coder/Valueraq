@@ -45,6 +45,24 @@ def _release_first_look_now_and_then(app):
         app.logger.error("first look release error: %s", e)
 
 
+_buyer_jobs_check = {"at": 0.0}
+
+
+def _buyer_jobs_now_and_then(app):
+    """At most every 10 minutes per worker: send held buyer messages whose email is now confirmed, remind sellers
+    about unanswered messages (24 and 72 hours) and send the Monday buyer email. Each step claims its work in
+    the database, so several workers never send twice."""
+    t = time.time()
+    if app.config.get("TESTING") or t - _buyer_jobs_check["at"] < 600:
+        return
+    _buyer_jobs_check["at"] = t
+    try:
+        from .views.market_account import run_buyer_jobs
+        run_buyer_jobs()
+    except Exception as e:  # never let an email job break a page view
+        app.logger.error("buyer jobs error: %s", e)
+
+
 def _file_redirects():
     """Permanent redirects kept in the repository, so a merged page's old address keeps working."""
     import json
@@ -126,6 +144,7 @@ def create_app(config_object=Config, **overrides):
         auth.load_user()
         auth.check_csrf()
         _release_first_look_now_and_then(app)
+        _buyer_jobs_now_and_then(app)
         return None
 
     @app.after_request

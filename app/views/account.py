@@ -106,7 +106,11 @@ def verify_email(token):
     db.execute("UPDATE users SET email_verified_at=COALESCE(email_verified_at, ?) WHERE id=?", (db.now(), uid))
     u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
     activity.record("email_verified", user=u)
-    flash("Thanks, your email address is confirmed.", "ok")
+    from .market_account import release_held_inquiries
+    released = release_held_inquiries(uid)
+    flash("Thanks, your email address is confirmed." + (
+        " Your message to the seller has been sent." if released == 1
+        else f" Your {released} messages to sellers have been sent." if released else ""), "ok")
     return redirect(url_for("account.home") if g.get("user") else url_for("account.login"))
 
 

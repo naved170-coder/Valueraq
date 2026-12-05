@@ -178,6 +178,8 @@ def check_csrf():
         return  # verified by signature instead
     if request.path in ("/api/events/", "/api/vitals/"):
         return  # anonymous beacons, no state change for the user
+    if request.path.startswith("/unsubscribe/weekly/"):
+        return  # the signed link in the email is the proof; mail apps send the one-click unsubscribe as a bare POST
     if request.path.startswith(("/tools/result/", "/calculators/result/")):
         return  # stateless calculations; keeps tool pages cacheable (no per-user token in HTML)
     sent = request.form.get("csrf") or request.headers.get("X-CSRF-Token")

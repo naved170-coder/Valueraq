@@ -11,7 +11,10 @@
   <div class="empty">
     <h2 class="h3">The marketplace is open for its first listings</h2>
     <p>We only show real businesses submitted by their owners and reviewed by our team, so there are no placeholder listings here.</p>
-    <div class="row"><a class="btn" href="/sell/">List your business free</a><a class="btn quiet" href="#categories">Get an email when one is listed</a></div>
+    {% if demand %}<p class="demand"><b>{{ demand }}.</b></p>{% endif %}
+    <div class="row"><a class="btn" href="/sell/">List your business free</a></div>
+    {% set capture_cat = None %}{% set capture_back = '/businesses-for-sale/' %}{% set capture_choose = true %}
+    {% include "partials/email_capture.html" %}
   </div>
   {% endif %}
   {% if first_look %}
