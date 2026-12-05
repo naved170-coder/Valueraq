@@ -76,7 +76,7 @@
 {% if not ex and not (report is defined and report) %}
 {% if list_url is defined and list_url %}
 <div class="sell-cta no-print">
-  <div><b>Thinking of selling?</b> List this business free. Your figures are already filled in, and {{ BRAND }} charges {% if cfg.SALE_FEE_SELLER_PCT %}only {{ cfg.SALE_FEE_SELLER_PCT }}% when it sells{% else %}no commission when it sells{% endif %}.</div>
+  <div><b>Thinking of selling?</b> List this business free. Your figures are already filled in, and {{ BRAND }} charges {% if cfg.SALE_FEE_SELLER_PCT %}only {{ cfg.SALE_FEE_SELLER_PCT }}% when it sells{% else %}no commission when it sells{% endif %}. <a href="/sell/concierge/">Rather not fill it in? We'll write your listing for you.</a></div>
   <a class="btn" href="{{ list_url }}" data-track="list_business" data-tool="{{ tool_key }}">List this business free</a>
 </div>
 {% endif %}

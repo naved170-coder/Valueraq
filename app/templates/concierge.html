@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap narrow-wide">
+  <header class="page-head">
+    <p class="eyebrow">Sell</p>
+    <h1>We'll write your listing for you</h1>
+    <p class="lede">Send us your website address and your price. We write the listing and send you a draft to check. It is free.</p>
+  </header>
+  {% if done %}
+  <section class="concierge-done" role="status" aria-labelledby="cd-h">
+    <h2 id="cd-h" class="h3">Thanks. We have your request.</h2>
+    <ol class="after-list">
+      <li><b>Within two business days</b> we send you a draft listing to check.</li>
+      <li><b>You review it.</b> Check every figure and change anything you like.</li>
+      <li><b>Nothing goes live until you confirm.</b> When you submit it, our team reviews it, as with every listing.</li>
+    </ol>
+    <p>We will write to <b>{{ email }}</b>.{% if created %} We made you a free account with this address and emailed you a link to confirm it. Look in your spam folder too.{% endif %}</p>
+    <p class="row"><a class="btn" href="/tools/">Value your business while you wait</a><a class="btn ghost" href="/">Back to home</a></p>
+  </section>
+  {% else %}
+  <form method="post" class="stack concierge-form" novalidate>
+    <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+    <input type="hidden" name="t0" value="{{ form_t0 }}">
+    <div class="hp" aria-hidden="true"><label for="cz_hp">Leave empty</label><input id="cz_hp" name="vq_hp" tabindex="-1" autocomplete="off"></div>
+    {% if errors %}<p class="alert bad" role="alert">{{ errors._check or 'Please fix the highlighted fields.' }}</p>{% endif %}
+    <div class="field{% if errors.website_url %} error{% endif %}"><label for="cz-url">Website address</label><input id="cz-url" name="website_url" value="{{ form.get('website_url', '') }}" required placeholder="example.com" autocomplete="url" inputmode="url"><p class="hint">Private. Only our team sees it. It is never shown to buyers.</p>{% if errors.website_url %}<p class="err">{{ errors.website_url }}</p>{% endif %}</div>
+    <div class="field{% if errors.asking_price %} error{% endif %}"><label for="cz-price">Asking price ($)</label><input id="cz-price" name="asking_price" value="{{ form.get('asking_price', '') }}" required inputmode="decimal" placeholder="for example 50000">{% if errors.asking_price %}<p class="err">{{ errors.asking_price }}</p>{% endif %}</div>
+    {% if not user %}<div class="field{% if errors.email %} error{% endif %}"><label for="cz-email">Your email</label><input id="cz-email" name="email" type="email" value="{{ form.get('email', '') }}" required autocomplete="email"><p class="hint">We send the draft here. We make you a free account with this address and email you a link to confirm it.</p>{% if errors.email %}<p class="err">{{ errors.email }}</p>{% endif %}</div>
+    {% else %}<p class="hint">We send the draft to <b>{{ user.email }}</b>, the email on your account.</p>{% endif %}
+    <div class="form-grid">
+      <div class="field{% if errors.monthly_revenue %} error{% endif %}"><label for="cz-rev">Monthly revenue ($) <span class="muted">optional</span></label><input id="cz-rev" name="monthly_revenue" value="{{ form.get('monthly_revenue', '') }}" inputmode="decimal">{% if errors.monthly_revenue %}<p class="err">{{ errors.monthly_revenue }}</p>{% endif %}</div>
+      <div class="field{% if errors.monthly_profit %} error{% endif %}"><label for="cz-prof">Monthly profit ($) <span class="muted">optional</span></label><input id="cz-prof" name="monthly_profit" value="{{ form.get('monthly_profit', '') }}" inputmode="decimal">{% if errors.monthly_profit %}<p class="err">{{ errors.monthly_profit }}</p>{% endif %}</div>
+    </div>
+    <div class="field"><label for="cz-note">Anything we should know? <span class="muted">optional</span></label><textarea id="cz-note" name="note" rows="4" maxlength="1000">{{ form.get('note', '') }}</textarea></div>
+    {% if not user %}{% include "partials/turnstile.html" %}{% endif %}
+    <div class="field{% if errors.agree %} error{% endif %}"><label class="checkbox"><input type="checkbox" name="agree" value="1" required {% if form.get('agree') %}checked{% endif %}> I own this business. I accept the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>{% if errors.agree %}<p class="err">{{ errors.agree }}</p>{% endif %}</div>
+    <div class="row"><button class="btn" type="submit">Ask us to write my listing</button><a href="/sell/">I'll write it myself</a></div>
+    <p class="hint">What happens next: within two business days we send you a draft listing to check. Nothing goes live until you confirm.</p>
+  </form>
+  {% endif %}
+</div>
+{% endblock %}

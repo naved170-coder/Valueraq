@@ -290,6 +290,23 @@ CREATE TABLE IF NOT EXISTS valuation_leads (
 );
 CREATE INDEX IF NOT EXISTS idx_valuation_leads_email ON valuation_leads(email);
 
+-- Phase 1 import: "We'll write your listing for you". status: new -> drafted -> sent -> done
+CREATE TABLE IF NOT EXISTS concierge_requests (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    email TEXT NOT NULL,
+    website_url TEXT NOT NULL,
+    asking_price INTEGER,
+    monthly_revenue INTEGER,
+    monthly_profit INTEGER,
+    note TEXT,
+    status TEXT NOT NULL DEFAULT 'new',
+    listing_id INTEGER,
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_concierge_status ON concierge_requests(status, created_at);
+
 -- Phase 1 founders: launch-offer reminder emails, one row per user per reminder (claimed before sending)
 CREATE TABLE IF NOT EXISTS offer_reminders (
     user_id INTEGER NOT NULL REFERENCES users(id),

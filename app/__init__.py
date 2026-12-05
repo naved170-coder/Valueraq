@@ -140,8 +140,9 @@ def create_app(config_object=Config, **overrides):
     from . import filters
     filters.register(app)
 
-    from .views import public, marketplace, account, api, admin, seo_files, market_account, founders
-    for bp in (public.bp, marketplace.bp, account.bp, api.bp, admin.bp, seo_files.bp, market_account.bp, founders.bp):
+    from .views import public, marketplace, account, api, admin, seo_files, market_account, founders, concierge
+    for bp in (public.bp, marketplace.bp, account.bp, api.bp, admin.bp, seo_files.bp, market_account.bp, founders.bp,
+               concierge.bp):
         app.register_blueprint(bp)
 
     preferred = urlsplit(app.config["SITE_URL"])
