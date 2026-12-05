@@ -42,6 +42,7 @@
 <link rel="stylesheet" href="{{ static('css/phase1-sources.css') }}">
 <link rel="stylesheet" href="{{ static('css/phase1-founders.css') }}">
 <link rel="stylesheet" href="{{ static('css/phase1-identity.css') }}">
+<link rel="stylesheet" href="{{ static('css/phase1-brokers.css') }}">
 {% if jsonld is defined %}<script type="application/ld+json">{{ jsonld|tojson }}</script>{% endif %}
 {% block head %}{% endblock %}
 </head>
@@ -115,7 +116,8 @@
       <div>
         <h2>Businesses for sale</h2>
         <ul>{% for c in nav_cats %}<li><a href="{{ c.path }}">{{ c.name }}</a></li>{% endfor %}
-          <li><a href="/sell/">List your business</a></li></ul>
+          <li><a href="/sell/">List your business</a></li>
+          <li><a href="/brokers/">For brokers and agencies</a></li></ul>
       </div>
       <div>
         <h2>Learn</h2>

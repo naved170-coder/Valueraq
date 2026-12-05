@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Check your upload | {{ BRAND }}{% endblock %}
+{% block main %}
+<div class="wrap">
+  {% include "account/_nav.html" %}
+  <h1>Check your upload</h1>
+  <p class="lede">{{ up.filename or 'Your file' }}: {{ results|length }} row{{ '' if results|length == 1 else 's' }}. <b>{{ good }}</b> ready, <b>{{ bad }}</b> with errors.</p>
+  {% if up.status == 'confirmed' %}
+    <p class="alert good">This upload is done. {{ up.created_count }} listing{{ '' if up.created_count == 1 else 's' }} created. <a href="/account/listings/">See your listings</a></p>
+  {% elif up.status != 'preview' %}
+    <p class="alert">This upload was cancelled.</p>
+  {% else %}
+    {% if held %}<p class="alert bad">Confirm your email address before you create listings. We sent you a link.</p>{% endif %}
+    <div class="row">
+      {% if good %}<form method="post" action="/account/listings/bulk/{{ up.id }}/confirm/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button class="btn" type="submit">Create {{ good }} listing{{ '' if good == 1 else 's' }}</button></form>{% endif %}
+      <form method="post" action="/account/listings/bulk/{{ up.id }}/cancel/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button class="btn quiet" type="submit">Cancel</button></form>
+      {% if bad %}<a class="btn ghost small" href="/account/listings/bulk/{{ up.id }}/errors.csv">Download the rows to fix</a>{% endif %}
+    </div>
+    <p class="hint">{% if bad %}Rows with errors are left out. Fix them in your sheet and upload them again as a new file. {% endif %}Created listings go to our team for review. They are not live yet.</p>
+  {% endif %}
+  <div class="table-wrap mt"><table class="facts-table bulk-table">
+    <thead><tr><th scope="col">Row</th><th scope="col">Title</th><th scope="col">Category</th><th scope="col">Asking</th><th scope="col">Profit / mo</th><th scope="col">Result</th></tr></thead>
+    <tbody>
+    {% for r in results %}
+      <tr class="{{ 'row-ok' if r.ok else 'row-bad' }}">
+        <td data-l="Row">{{ r.n }}</td>
+        <td data-l="Title">{{ r.data.get('title') or '-' }}</td>
+        <td data-l="Category">{{ cats[r.data.get('category')].name|replace(' for Sale','') if r.data.get('category') in cats else '-' }}</td>
+        <td data-l="Asking" class="num">{{ r.data.asking_price|money if r.data.get('asking_price') is not none else '-' }}</td>
+        <td data-l="Profit / mo" class="num">{{ r.data.monthly_profit|money if r.data.get('monthly_profit') is not none else '-' }}</td>
+        <td data-l="Result">{% if r.ok %}<span class="tag good">Ready</span>{% else %}<ul class="row-errors">{% for e in r.errors %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endblock %}

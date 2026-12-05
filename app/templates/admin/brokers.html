@@ -1,0 +1,25 @@
+{% extends "admin/_layout.html" %}
+{% block admin %}
+<h1>Brokers</h1>
+<div class="row mt">
+  <a class="btn small {{ '' if not status else 'quiet' }}" href="/admin/brokers/">All</a>
+  {% for s in ['pending','approved','rejected'] %}<a class="btn small {{ '' if s == status else 'quiet' }}" href="?status={{ s }}">{{ s|capitalize }} · {{ counts.get(s, 0) }}</a>{% endfor %}
+</div>
+<div class="stack mt">
+{% for b in rows %}
+<article class="panel">
+  <div class="row"><h2 class="h3">{{ b.firm_name }}</h2><span class="status {{ b.status }}">{{ b.status }}</span></div>
+  <p class="meta-line"><span>Applied {{ b.created_at|human_date }}</span><span>Contact {{ b.contact_name }}</span><span>{{ b.contact_email }}</span>{% if b.account_email != b.contact_email %}<span>Account {{ b.account_email }}</span>{% endif %}<span>Says {{ b.business_count }} for sale</span><span>{{ b.listing_count }} listing{{ '' if b.listing_count == 1 else 's' }} here, {{ b.live_count }} live</span><span>{{ b.upload_count }} upload{{ '' if b.upload_count == 1 else 's' }}</span></p>
+  <p>Website: {{ b.website }}</p>
+  {% if b.note %}<p>Note: {{ b.note }}</p>{% endif %}
+  {% if b.decision_note %}<p class="muted">Our note: {{ b.decision_note }}</p>{% endif %}
+  <form method="post" action="/admin/brokers/{{ b.id }}/" class="row">
+    <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+    <input name="note" placeholder="Note to the broker (optional)" aria-label="Note">
+    {% if b.status != 'approved' %}<button class="btn small" name="action" value="approve">Approve</button>{% endif %}
+    {% if b.status != 'rejected' %}<button class="btn small quiet" name="action" value="reject">Reject</button>{% endif %}
+  </form>
+</article>
+{% else %}<p class="empty">No broker applications{{ ' with status “' ~ status ~ '”' if status }}.</p>{% endfor %}
+</div>
+{% endblock %}
