@@ -2,7 +2,7 @@
 {% macro numval(v) %}{{ '' if v is none else (v|int if v == v|int else v) }}{% endmacro %}
 {% macro later() %}<span class="tag later">Add before it goes live</span>{% endmacro %}
 {% set is_anon = anon is defined and anon %}
-<form method="post"{% if not editing %} action="/sell/"{% endif %} class="stack" data-listing-form{% if is_anon %} data-anon{% endif %}>
+<form method="post"{% if not editing %} action="/sell/"{% endif %} class="stack" data-listing-form{% if is_anon %} data-anon{% endif %}{% if not editing %} data-draft{% if request.method == 'GET' %} data-restore{% endif %}{% endif %}>
   <input type="hidden" name="csrf" value="{{ csrf_token() }}">
   <input type="hidden" name="t0" value="{{ form_t0 }}">
   {% if is_anon and tool_key %}<input type="hidden" name="tool" value="{{ tool_key }}">{% endif %}
@@ -28,6 +28,7 @@
     <p class="hint"><a href="/sell/concierge/">Rather not? We'll write your listing for you.</a></p>
   </details>
   {% endif %}
+  {% if not editing %}<p class="hint" data-draft-note role="status" hidden><span data-draft-text></span> <button type="button" class="linkish" data-draft-clear>Clear the saved copy</button></p>{% endif %}
   <p class="hint">Takes about five minutes. To send it for review you only need <b>seven things</b>: category, title, description, asking price, monthly revenue, monthly profit and age. Everything marked <span class="tag later">Add before it goes live</span> can wait until after you submit. Fields marked <b>private</b> are seen only by the {{ BRAND }} review team, never by buyers.</p>
 
   <fieldset class="group"><legend>1. The business</legend>

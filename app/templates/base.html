@@ -179,5 +179,6 @@
 {% endif %}
 <script src="{{ static('js/v.js') }}" defer></script>
 {% block scripts %}{% endblock %}
+{% if session.pop('listing_saved', none) %}<script src="{{ static('js/listing-draft.js') }}" data-saved defer></script>{% endif %}
 </body>
 </html>

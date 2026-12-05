@@ -8,6 +8,7 @@ from flask import Blueprint, abort, current_app, flash, g, jsonify, redirect, re
 from .. import brokers, guard, listing_import, listing_info, analytics, auth, catalog, content, db, insights, linkgraph, mailer, marketplace as M, schema, valuation as V
 from ..seo import PageMeta, abs_url, iso
 from . import render_page
+from flask import session
 
 bp = Blueprint("marketplace", __name__)
 
@@ -522,6 +523,7 @@ def sell():
                 f"INSERT INTO listings({', '.join(cols)}) VALUES ({','.join('?' * len(cols))})",
                 (g.user["id"], M.slugify(data["title"]), *[data.get(f) for f in ALL_FIELDS],
                  "draft" if draft else "pending", t, t))
+            session["listing_saved"] = True   # the next page removes the copy of the form kept in the browser
             if not g.user["is_seller"]:
                 db.execute("UPDATE users SET is_seller=1 WHERE id=?", (g.user["id"],))
                 analytics.server_event("seller_registration")

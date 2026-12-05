@@ -36,6 +36,8 @@ We use a session cookie to keep you logged in and protect forms. Our own analyti
 
 We also use **Google Analytics** to understand how the site is used: which pages are visited, roughly where visitors are, and what kind of device they use. Until you choose **Accept** on the cookie notice, Google Analytics runs without cookies and receives only anonymous, aggregated measurements. If you accept, it sets cookies (their names start with `_ga`) that let it recognise a returning browser for up to two years. We never allow it to use data for advertising. You can change your choice at any time with the **Cookie settings** link at the bottom of any page. Google Analytics isn't loaded on account or admin pages. Every cookie is listed in our [cookie policy](/cookie-policy/).
 
+While you fill in a new listing, your browser keeps a copy of what you have typed (in its local storage) so you don't lose it: that copy never includes your password, email address, phone number, website address or pasted listing text, it isn't sent to us as a copy, and it is removed after the listing is saved or when you choose **Clear the saved copy** on the form.
+
 ## Who processes data for us
 
 - **Hosting provider:** stores the website and its database.
