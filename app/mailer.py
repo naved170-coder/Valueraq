@@ -676,3 +676,61 @@ def admin_featured_refused(listing_id, title, category_name):
             f"{_html.escape(category_name)} are taken, so the listing was <b>not</b> made Featured. "
             "Refund the payment or move the listing.</p>")
     return send(_admins(), f"Featured slot full: listing #{listing_id}", text, html)
+
+
+# ---------------------------------------------------------------- Phase 1 nurture: follow-ups to valuation leads
+def lead_followup(to, step, tool_name, r, list_url, unsub_url, fees, reopen_url=None):
+    """Day 3 or day 10 follow-up to a valuation lead. `fees` comes from nurture.fee_example()."""
+    from .filters import money
+    c = current_app.config
+    v = r["value"]
+    rng = f"{money(v['low'])} to {money(v['high'])}"
+    btn = "List it free (your figures are filled in)"
+    lever = (r.get("levers") or [None])[0]
+    stop = "Not selling? Reply 'not now' or unsubscribe"
+    e = _html.escape
+    if step == 3:
+        subject = f"Your {tool_name} valuation: what buyers would ask"
+        checks = ["Whether your revenue and profit are real. Buyers ask for proof, like bank or payment records.",
+                  "How much of the work depends on you, and how fast someone else could take over.",
+                  "Where your customers or traffic come from, and what happens if one source stops."]
+        text = [f"Your {tool_name} valuation: {rng}.", ""]
+        html = [f"<p>Your {e(tool_name)} valuation: <b>{e(rng)}</b>.</p>"]
+        if lever:
+            line = f"Your biggest lever: {lever['text']} (+{money(lever['gain'])})."
+            text += [line, ""]
+            html.append(f"<p>Your biggest lever: {e(lever['text'])} <b>(+{e(money(lever['gain']))})</b>.</p>")
+        text += ["Three things buyers check:"] + [f"- {x}" for x in checks]
+        html.append("<p><b>Three things buyers check</b></p><ul>" + "".join(f"<li>{e(x)}</li>" for x in checks) + "</ul>")
+        nofee = ("There is no commission when it sells. Listing is free." if not c["SALE_FEE_SELLER_PCT"]
+                 else "Listing is free.")
+        text += ["", f"{btn}: {list_url}", "", nofee]
+        html.append(_btn(list_url, btn))
+        html.append(f"<p>{nofee}</p>")
+        if any(rule.rule == "/sell/concierge/" for rule in current_app.url_map.iter_rules()):   # only if the page exists
+            cu = c["SITE_URL"] + "/sell/concierge/"
+            text += ["", f"Want help writing the listing? See the concierge option: {cu}"]
+            html.append(f'<p>Want help writing the listing? <a href="{e(cu)}">See the concierge option</a>.</p>')
+    else:
+        subject = "Thinking of selling?"
+        sale = money(fees["sale"])
+        fee = (f"On a {sale} sale, a seller keeps {money(fees['ours'])} on {c['BRAND']}, "
+               f"{money(fees['flippa'])} on a {fees['flippa_pct']}% marketplace and {money(fees['ef'])} on a "
+               f"{fees['ef_pct']}% marketplace. Those are fees the other sites publish.")
+        text = [f"Thinking of selling? Your {tool_name} valuation was {rng}.", "", fee, "",
+                f"{btn}: {list_url}", "", f"{stop}: {unsub_url}"]
+        html = [f"<p>Thinking of selling? Your {e(tool_name)} valuation was <b>{e(rng)}</b>.</p>", f"<p>{e(fee)}</p>",
+                _btn(list_url, btn)]
+    if step == 3:
+        text += ["", f"Stop these emails (one click): {unsub_url}"]
+    if reopen_url:
+        text += ["", f"Open your valuation again: {reopen_url}"]
+        html.append(f'<p style="font-size:13px"><a href="{e(reopen_url)}">Open your valuation again</a></p>')
+    if step == 3:
+        html.append(f'<p style="font-size:13px;color:#5b6b66"><a href="{e(unsub_url)}" style="color:#5b6b66">Unsubscribe</a> '
+                    "any time (one click, no login).</p>")
+    else:
+        html.append(f'<p style="font-size:13px;color:#5b6b66">Not selling? Reply \'not now\' or '
+                    f'<a href="{e(unsub_url)}" style="color:#5b6b66">unsubscribe</a> (one click, no login).</p>')
+    return send(to, subject, "\n".join(text), "".join(html),
+                headers={"List-Unsubscribe": f"<{unsub_url}>", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"})

@@ -23,6 +23,12 @@ class Config:
     SALE_FEE_SELLER_PCT = 0
     SALE_FEE_BUYER_PCT = 0
     SALE_FEE_MIN_USD = 0
+    # What other marketplaces take, as published on their own sites (checked 4 December 2026). Used by the fee
+    # comparison on the site and in the follow-up emails, so the numbers are never written twice.
+    FEE_COMPARE_FLIPPA_PCT = 10
+    FEE_COMPARE_FLIPPA_LISTING_USD = 29
+    FEE_COMPARE_EF_PCT = 15
+    FEE_COMPARE_EF_MIN_USD = 10000
     # Show the "valuations run" count on the home page only once it is large enough to help.
     TRUST_MIN_VALUATIONS = 250
     # Pro "first look": new listings are visible only to Pro (and trial) buyers for this many hours,

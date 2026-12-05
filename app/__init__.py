@@ -97,6 +97,24 @@ def _offer_reminders_now_and_then(app):
         app.logger.error("offer reminders error: %s", e)
 
 
+_lead_followup_check = {"at": 0.0}
+
+
+def _lead_followups_now_and_then(app):
+    """At most every 10 minutes per worker: send the day 3 and day 10 follow-up emails to valuation leads who
+    haven't listed yet (US Eastern daytime only, at most 200 a run). Each lead and step is claimed in the
+    database, so nobody gets one twice."""
+    t = time.time()
+    if app.config.get("TESTING") or t - _lead_followup_check["at"] < 600:
+        return
+    _lead_followup_check["at"] = t
+    try:
+        from . import nurture
+        nurture.run()
+    except Exception as e:  # never let an email job break a page view
+        app.logger.error("lead follow-ups error: %s", e)
+
+
 def _file_redirects():
     """Permanent redirects kept in the repository, so a merged page's old address keeps working."""
     import json
@@ -181,6 +199,7 @@ def create_app(config_object=Config, **overrides):
         _send_seller_digests_now_and_then(app)
         _buyer_jobs_now_and_then(app)
         _offer_reminders_now_and_then(app)
+        _lead_followups_now_and_then(app)
         return None
 
     @app.after_request
