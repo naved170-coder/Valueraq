@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap">
+  <header class="page-head">
+    <p class="eyebrow">For brokers and agencies</p>
+    <h1>List your clients' businesses free</h1>
+    <p class="lede">Add every online business you have for sale. Listing is free, {{ BRAND }} takes no commission, and you can upload many listings at once from a spreadsheet.</p>
+  </header>
+
+  <ul class="broker-points">
+    <li><h2 class="h3">Free listing</h2><p>No listing fee for any number of listings.</p></li>
+    <li><h2 class="h3">No commission</h2><p>{{ BRAND }} takes nothing when a business sells. Your deal and your fee stay between you and your client.</p></li>
+    <li><h2 class="h3">Your firm on every listing</h2><p>Each listing says "Listed by" and your firm's name, with a link to your page of live listings.</p></li>
+    <li><h2 class="h3">Buyer messages come to you</h2><p>Buyers write through the site, and the messages go to your account. No phone numbers or emails are shown on a listing.</p></li>
+    <li><h2 class="h3">Every listing is reviewed</h2><p>Our team checks each listing before it goes live, the same as for every seller.</p></li>
+    <li><h2 class="h3">Bulk upload</h2><p>Up to {{ max_rows }} listings per CSV file. We check every row and show you what to fix before anything is created.</p></li>
+  </ul>
+
+  <section class="section" id="apply" aria-labelledby="apply-h">
+    <h2 id="apply-h">Apply for a broker account</h2>
+    {% if mine and mine.status == 'approved' %}
+      <p class="alert good"><b>{{ mine.firm_name }} is approved.</b> <a href="/account/listings/bulk/">Upload your listings</a> or <a href="/brokers/{{ mine.slug }}/">see your public page</a>.</p>
+    {% elif mine and mine.status == 'pending' %}
+      <p class="alert"><b>Your application for {{ mine.firm_name }} is being reviewed.</b> We will email you. It usually takes one working day.</p>
+    {% else %}
+      {% if mine and mine.status == 'rejected' %}<p class="alert bad">Your last application was not approved{% if mine.decision_note %}: {{ mine.decision_note }}{% endif %}. You can apply again below.</p>{% endif %}
+      {% if errors %}<p class="alert bad" role="alert">{{ errors._account or errors._status or 'Please fix the items marked below.' }}</p>{% endif %}
+      <form method="post" action="/brokers/" class="stack broker-form">
+        <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+        <input type="hidden" name="t0" value="{{ form_t0 }}">
+        <div class="hp" aria-hidden="true"><label for="vq_hp">Leave empty</label><input id="vq_hp" name="vq_hp" tabindex="-1" autocomplete="off"></div>
+        <div class="field"><label for="b-firm">Firm name</label><input id="b-firm" name="firm_name" required maxlength="120" value="{{ values.firm_name or '' }}">{% if errors.firm_name %}<p class="error">{{ errors.firm_name }}</p>{% endif %}</div>
+        <div class="field"><label for="b-web">Website</label><input id="b-web" name="website" required inputmode="url" placeholder="https://yourfirm.com" value="{{ values.website or '' }}">{% if errors.website %}<p class="error">{{ errors.website }}</p>{% endif %}</div>
+        <div class="field"><label for="b-name">Contact name</label><input id="b-name" name="contact_name" required maxlength="120" autocomplete="name" value="{{ values.contact_name or '' }}">{% if errors.contact_name %}<p class="error">{{ errors.contact_name }}</p>{% endif %}</div>
+        <div class="field"><label for="b-email">Email</label><input id="b-email" name="email" type="email" required autocomplete="email" value="{{ values.email or '' }}">{% if errors.email %}<p class="error">{{ errors.email }}</p>{% endif %}{% if not anon %}<p class="hint">We write to this address about your application. Your login stays the same.</p>{% endif %}</div>
+        <div class="field"><label for="b-count">How many businesses do you have for sale?</label><input id="b-count" name="business_count" type="number" min="0" inputmode="numeric" required value="{{ values.business_count if values.business_count is not none else '' }}">{% if errors.business_count %}<p class="error">{{ errors.business_count }}</p>{% endif %}</div>
+        <div class="field"><label for="b-note">Anything else we should know? (optional)</label><textarea id="b-note" name="note" maxlength="1000">{{ values.note or '' }}</textarea></div>
+        {% if anon %}
+        <div class="field"><label for="b-pw">Choose a password</label><input id="b-pw" name="password" type="password" required minlength="10" autocomplete="new-password"><p class="hint">This creates your free {{ BRAND }} account. At least 10 characters. Already have one? <a href="/login/?next=/brokers/">Log in first</a>.</p></div>
+        <label class="checkbox"><input type="checkbox" name="agree" value="1" required> I agree to the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>
+        {% include "partials/turnstile.html" %}
+        {% endif %}
+        <button class="btn" type="submit">Apply free</button>
+      </form>
+    {% endif %}
+  </section>
+
+  <p class="mt">Selling your own business instead? <a href="/sell/">List it free</a>.</p>
+</div>
+{% endblock %}

@@ -1,0 +1,14 @@
+/* Phase 1 brokers: the /brokers/ page, broker line on listings, bulk upload preview, admin badge. */
+.broker-points { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.broker-points li { padding: 1rem 1.25rem; border: 1px solid var(--rule); border-radius: var(--r); background: var(--surface); }
+.broker-points h2 { margin: 0 0 .25rem; }
+.broker-points p { margin: 0; }
+.broker-form { max-width: 34rem; }
+.broker-form .error { color: #b3261e; margin: .25rem 0 0; font-size: .9rem; }
+.listed-by { margin: .25rem 0 .75rem; font-weight: 600; }
+.broker-link { padding: .75rem 1rem; border-left: 3px solid var(--accent); background: var(--surface); }
+.bulk-table .row-bad { background: color-mix(in srgb, #b3261e 7%, var(--bg)); }
+.bulk-table .row-errors { margin: 0; padding-left: 1.1rem; font-size: .92rem; }
+.bulk-table td { vertical-align: top; }
+.broker-badge { background: var(--accent); color: #fff; }
+.upload-bar .row { align-items: center; gap: .75rem; }

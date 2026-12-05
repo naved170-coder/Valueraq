@@ -294,8 +294,13 @@ def listings():
         rows = db.query("SELECT l.*, u.email seller_email FROM listings l JOIN users u ON u.id=l.seller_id "
                         "WHERE l.verification_requested_at IS NOT NULL ORDER BY l.verification_requested_at LIMIT 200")
     else:
-        rows = db.query("SELECT l.*, u.email seller_email FROM listings l JOIN users u ON u.id=l.seller_id WHERE status=? "
-                        "ORDER BY updated_at " + ("ASC" if status == "pending" else "DESC") + " LIMIT 200", (status,))
+        upload = request.args.get("upload", type=int)
+        rows = db.query("SELECT l.*, u.email seller_email, b.firm_name broker_firm, b.slug broker_slug "
+                        "FROM listings l JOIN users u ON u.id=l.seller_id "
+                        "LEFT JOIN brokers b ON b.user_id=l.seller_id AND b.status='approved' WHERE l.status=? "
+                        + ("AND l.upload_id=? " if upload else "")
+                        + "ORDER BY updated_at " + ("ASC" if status == "pending" else "DESC") + " LIMIT 200",
+                        (status, upload) if upload else (status,))
     out = []
     now = db.now()
     for r in rows:
@@ -310,7 +315,15 @@ def listings():
     counts = {r["status"]: r["n"] for r in db.query("SELECT status, COUNT(*) n FROM listings GROUP BY status")}
     waiting = db.query("SELECT COUNT(*) n FROM listings WHERE verification_requested_at IS NOT NULL", one=True)["n"]
     from .market_account import VERIFY_TYPES
-    return render_template("admin/listings.html", rows=out, status=None if requested else status, counts=counts,
+    upload_info = None
+    if not requested and request.args.get("upload", type=int):
+        uid = request.args.get("upload", type=int)
+        up = db.query("SELECT * FROM broker_uploads WHERE id=?", (uid,), one=True)
+        if up:
+            n_wait = db.query("SELECT COUNT(*) n FROM listings WHERE upload_id=? AND status='pending' AND is_test=0",
+                              (uid,), one=True)["n"]
+            upload_info = dict(id=uid, waiting=n_wait, created=up["created_count"])
+    return render_template("admin/listings.html", upload_info=upload_info, rows=out, status=None if requested else status, counts=counts,
                            statuses=M.STATUSES, section="listings", requested=requested, waiting=waiting,
                            verify_types=VERIFY_TYPES)
 

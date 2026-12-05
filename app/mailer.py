@@ -676,3 +676,81 @@ def admin_featured_refused(listing_id, title, category_name):
             f"{_html.escape(category_name)} are taken, so the listing was <b>not</b> made Featured. "
             "Refund the payment or move the listing.</p>")
     return send(_admins(), f"Featured slot full: listing #{listing_id}", text, html)
+
+
+# ---------------------------------------------------------------- Phase 1 brokers
+def admin_broker_application(b, account_email):
+    c = current_app.config
+    url = c["SITE_URL"] + "/admin/brokers/?status=pending"
+    lines = [("Firm", b["firm_name"]), ("Website", b["website"] or "-"), ("Contact", b["contact_name"] or "-"),
+             ("Email", b["contact_email"] or account_email), ("Account", account_email),
+             ("Businesses for sale", str(b["business_count"] if b["business_count"] is not None else "-")),
+             ("Note", b["note"] or "-")]
+    text = "A broker or agency applied to list clients' businesses.\n\n" + "\n".join(f"{k}: {v}" for k, v in lines) \
+        + f"\n\nApprove or reject: {url}"
+    html = ("<p>A broker or agency applied to list clients' businesses.</p>"
+            + "".join(f'<p style="margin:0 0 4px;color:#5b6b66">{_html.escape(k)}: <b>{_html.escape(v)}</b></p>'
+                      for k, v in lines)
+            + _btn(url, "Review the application"))
+    return send(_admins(), f"Broker application: {b['firm_name'][:60]}", text, html)
+
+
+def broker_decision(to, b, note=None):
+    c = current_app.config
+    site = c["SITE_URL"]
+    if b["status"] == "approved":
+        bulk, page = site + "/account/listings/bulk/", f"{site}/brokers/{b['slug']}/"
+        text = (f"Good news: {b['firm_name']} is approved as a broker on {c['BRAND']}.\n\n"
+                f"Listing is free and we take no commission. Every listing shows \"Listed by {b['firm_name']}\", "
+                f"buyer messages go to your account, and our team reviews each listing before it goes live.\n\n"
+                f"Upload many listings at once from a CSV file: {bulk}\n\nYour public page: {page}"
+                + (f"\n\nNote from us: {note}" if note else ""))
+        html = (f"<p>Good news: <b>{_html.escape(b['firm_name'])}</b> is approved as a broker on {c['BRAND']}.</p>"
+                f"<p>Listing is free and we take no commission. Every listing shows "
+                f"\"Listed by {_html.escape(b['firm_name'])}\", buyer messages go to your account, and our team reviews "
+                "each listing before it goes live.</p>"
+                + (f"<p><b>Note from us:</b> {_html.escape(note)}</p>" if note else "")
+                + _btn(bulk, "Upload your listings")
+                + f'<p>Your public page: <a href="{_html.escape(page)}" style="color:#0d6a54">{_html.escape(page)}</a></p>')
+        return send(to, f"You're approved as a broker on {c['BRAND']}", text, html)
+    text = (f"Thank you for applying to list clients' businesses on {c['BRAND']}. We are not able to approve "
+            f"{b['firm_name']} right now."
+            + (f"\n\nNote from us: {note}" if note else "")
+            + f"\n\nYou can still list your own business free: {site}/sell/\nIf something changed, you can apply again: "
+              f"{site}/brokers/")
+    html = (f"<p>Thank you for applying to list clients' businesses on {c['BRAND']}. We are not able to approve "
+            f"<b>{_html.escape(b['firm_name'])}</b> right now.</p>"
+            + (f"<p><b>Note from us:</b> {_html.escape(note)}</p>" if note else "")
+            + "<p>You can still list your own business free. If something changed, you can apply again.</p>"
+            + _btn(site + "/brokers/", "Apply again"))
+    return send(to, f"About your {c['BRAND']} broker application", text, html)
+
+
+def admin_broker_upload(b, upload_id, created, skipped):
+    """One email for a whole bulk upload."""
+    c = current_app.config
+    url = f"{c['SITE_URL']}/admin/listings/?status=pending&upload={upload_id}"
+    text = (f"{b['firm_name']} uploaded {created} listing{'' if created == 1 else 's'} for review"
+            + (f" ({skipped} row{'' if skipped == 1 else 's'} with errors left out)" if skipped else "")
+            + f".\n\nReview them together, or approve all that pass the checks: {url}")
+    html = (f"<p><b>{_html.escape(b['firm_name'])}</b> uploaded <b>{created}</b> listing{'' if created == 1 else 's'} "
+            "for review"
+            + (f" ({skipped} row{'' if skipped == 1 else 's'} with errors left out)" if skipped else "")
+            + ".</p><p>Review them together, or approve all that pass the checks.</p>"
+            + _btn(url, "Open the upload"))
+    return send(_admins(), f"Broker upload: {created} listing{'' if created == 1 else 's'} from {b['firm_name'][:50]}",
+                text, html)
+
+
+def broker_upload_live(to, approved, left):
+    c = current_app.config
+    url = c["SITE_URL"] + "/account/listings/"
+    text = (f"{approved} of your uploaded listing{'' if approved == 1 else 's'} {'is' if approved == 1 else 'are'} "
+            f"now live on {c['BRAND']}."
+            + (f" {left} still need{'s' if left == 1 else ''} a closer look: open them to see what is missing." if left else "")
+            + f"\n\nYour listings: {url}")
+    html = (f"<p><b>{approved}</b> of your uploaded listing{'' if approved == 1 else 's'} "
+            f"{'is' if approved == 1 else 'are'} now live on {c['BRAND']}.</p>"
+            + (f"<p>{left} still need{'s' if left == 1 else ''} a closer look. Open them to see what is missing.</p>" if left else "")
+            + _btn(url, "See your listings"))
+    return send(to, f"{approved} listing{'' if approved == 1 else 's'} live on {c['BRAND']}", text, html)

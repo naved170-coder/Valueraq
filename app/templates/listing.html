@@ -11,6 +11,7 @@
     <div class="row"><span class="tag">{{ c.name|replace(' for Sale','') }}</span>{% if l.business_model %}<span class="tag">{{ l.business_model }}</span>{% endif %}{% if l.verification != 'unverified' %}<a class="vbadge" href="/verification/" title="What this badge means">{{ verify_labels[l.verification] }}</a>{% else %}<span class="tag">Unverified</span>{% endif %}{% if l.ownership_verified_at %}<a class="vbadge" href="/verification/#website-ownership" title="What this badge means">Website ownership confirmed</a>{% endif %}</div>
     <h1>{{ l.title }}</h1>
     {% if l.headline %}<p class="lede">{{ l.headline }}</p>{% endif %}
+    {% if broker %}<p class="listed-by">Listed by <a href="/brokers/{{ broker.slug }}/">{{ broker.firm_name }}</a></p>{% endif %}
     <p class="meta-line"><span>Listing #{{ l.id }}</span>{% if l.published_at %}<span>Listed <time datetime="{{ l.published_at|human_date }}">{{ l.published_at|human_date }}</time></span>{% endif %}<span>Updated <time>{{ l.updated_at|human_date }}</time></span></p>
   </header>
   <div class="split">

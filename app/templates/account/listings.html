@@ -4,7 +4,7 @@
 {% block main %}
 <div class="wrap">
   {% include "account/_nav.html" %}
-  <div class="row"><h1>My listings</h1><a class="btn small" href="/sell/">New listing</a></div>
+  <div class="row"><h1>My listings</h1><a class="btn small" href="/sell/">New listing</a>{% if user.is_broker %}<a class="btn small quiet" href="/account/listings/bulk/">Bulk upload</a>{% endif %}</div>
   {% if featured_ok %}<p class="alert good">Thanks. Your listing is being featured; this page updates once the payment provider confirms it.</p>{% endif %}
   {% if not listings %}<p class="empty">You haven't listed a business yet. <a href="/sell/">Create your first listing</a>.</p>{% endif %}
   <div class="stack mt">

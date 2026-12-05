@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import listing_card %}
+{% block main %}
+<div class="wrap">
+  <header class="page-head">
+    <p class="eyebrow">Broker</p>
+    <h1>{{ b.firm_name }}</h1>
+    <p class="lede">Online businesses for sale listed by {{ b.firm_name }}. Every listing is reviewed by {{ BRAND }} before it goes live. To ask about a business, message through its listing page.</p>
+  </header>
+  <section class="section" aria-label="Listings">
+    {% if listings %}
+      <p class="meta-line"><span>{{ listings|length }} live listing{{ '' if listings|length == 1 else 's' }}</span></p>
+      <div class="listing-grid">{% for l in listings %}{{ listing_card(l) }}{% endfor %}</div>
+    {% else %}
+      <div class="empty"><p>{{ b.firm_name }} has no live listings right now.</p><a href="/marketplace/">Browse all businesses for sale</a></div>
+    {% endif %}
+  </section>
+  <p class="mt"><a href="/brokers/">Are you a broker or agency? List your clients' businesses free.</a></p>
+</div>
+{% endblock %}

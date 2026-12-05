@@ -5,7 +5,7 @@ import math
 
 from flask import Blueprint, abort, current_app, flash, g, redirect, render_template, request, url_for
 
-from .. import guard, listing_info, analytics, auth, catalog, content, db, insights, linkgraph, mailer, marketplace as M, schema
+from .. import brokers, guard, listing_info, analytics, auth, catalog, content, db, insights, linkgraph, mailer, marketplace as M, schema
 from ..seo import PageMeta, abs_url, iso
 from . import render_page
 
@@ -250,7 +250,7 @@ def listing(cat, slug_id):
     deal = M.deal_check(l, c["tool"]) if l["status"] == "published" else None
     resp = current_app.make_response(render_page(
         "listing.html", meta, l=l, c=c, facts=facts, desc=desc_public, tool=tool, related=rel,
-        similar=similar, budgets=_budgets(), is_owner=is_owner, deal=deal, has_pro=has_pro, in_first_look=M.in_first_look(l), mult=M.implied_multiples(l), saved=_is_saved(u, l["id"]),
+        similar=similar, budgets=_budgets(), is_owner=is_owner, broker=brokers.for_listing(l), deal=deal, has_pro=has_pro, in_first_look=M.in_first_look(l), mult=M.implied_multiples(l), saved=_is_saved(u, l["id"]),
         breakdown={"segments": listing_info.segments(l), "costs": listing_info.expense_rows(l)},
         dd=insights.due_diligence(l, bool(l["ownership_verified_at"])) if l["status"] == "published" else None))
     resp.headers["Cache-Control"] = "no-cache"  # every view reaches the app: accurate view counts, instant updates
@@ -353,10 +353,13 @@ EXTRA_FIELDS = ["presence", "contact_email", "contact_phone", "revenue_segments"
 ALL_FIELDS = LISTING_FIELDS + EXTRA_FIELDS
 
 
-def _read_listing_form(draft=False):
+def _read_listing_form(draft=False, form=None):
+    """Read and check the sell form. `form` is any mapping with .get(); it defaults to the posted form.
+    The broker bulk upload passes each CSV row here, so a row follows exactly the same rules."""
+    form = request.form if form is None else form
     data, errors = {}, {}
     for f in LISTING_FIELDS:
-        v = (request.form.get(f) or "").strip()
+        v = (form.get(f) or "").strip()
         if f in NUMERIC or f == "age_years":
             if v:
                 try:
@@ -385,7 +388,7 @@ def _read_listing_form(draft=False):
     for f in ("headline",):
         if data[f] and len(data[f]) > 160:
             errors[f] = "Keep this under 160 characters."
-    extra = listing_info.read_form(request.form, errors)
+    extra = listing_info.read_form(form, errors)
     data.update(extra)
     if not data.get("contact_email") and g.get("user"):
         data["contact_email"] = g.user["email"]

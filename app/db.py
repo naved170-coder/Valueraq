@@ -551,6 +551,34 @@ CREATE TABLE IF NOT EXISTS listing_price_drops ( -- asking-price cuts on public 
     UNIQUE (listing_id, old_price, new_price)
 );
 CREATE INDEX IF NOT EXISTS idx_price_drops_time ON listing_price_drops(changed_at);
+
+CREATE TABLE IF NOT EXISTS brokers (             -- broker and agency accounts: one row per user who applied
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL UNIQUE REFERENCES users(id),
+    firm_name TEXT NOT NULL,
+    slug TEXT NOT NULL UNIQUE,                    -- public page: /brokers/<slug>/
+    website TEXT,
+    contact_name TEXT,
+    contact_email TEXT,                           -- private: admins only
+    business_count INTEGER,                       -- how many businesses they say they have for sale
+    note TEXT,
+    status TEXT NOT NULL DEFAULT 'pending',       -- pending | approved | rejected
+    decision_note TEXT,
+    created_at INTEGER NOT NULL,
+    decided_at INTEGER
+);
+
+CREATE TABLE IF NOT EXISTS broker_uploads (      -- one CSV upload: kept as a preview until the broker confirms it
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    filename TEXT,
+    rows_json TEXT NOT NULL,                      -- the rows as uploaded (list of dicts)
+    total_rows INTEGER NOT NULL,
+    status TEXT NOT NULL DEFAULT 'preview',       -- preview | confirmed
+    created_count INTEGER NOT NULL DEFAULT 0,
+    created_at INTEGER NOT NULL,
+    confirmed_at INTEGER
+);
 """
 
 
@@ -662,6 +690,10 @@ MIGRATIONS = [
     ("users", "weekly_opt_out", "INTEGER NOT NULL DEFAULT 0"),
     # Founders (Dec 2026): 1 once the person stops the launch-offer reminder emails.
     ("users", "offer_optout", "INTEGER NOT NULL DEFAULT 0"),
+    # Brokers (Dec 2026): 1 once the person has applied as a broker or agency (the brokers table holds the decision);
+    # listings made by one bulk upload share an upload id.
+    ("users", "is_broker", "INTEGER NOT NULL DEFAULT 0"),
+    ("listings", "upload_id", "INTEGER"),
 ]
 BACKFILL = {("users", "email_verified_at"): "UPDATE users SET email_verified_at=created_at",
             ("listings", "public_alert_at"): "UPDATE listings SET public_alert_at=published_at WHERE published_at IS NOT NULL"}
