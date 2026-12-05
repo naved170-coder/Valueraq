@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import related as related_block %}
+{% block main %}
+<div class="wrap">
+  <header class="page-head">
+    <p class="eyebrow">{{ cfg.REVIEWER_CREDENTIAL }} · {{ BRAND }} reviewer</p>
+    <h1>{{ cfg.REVIEWER_NAME }}</h1>
+    <p class="answer">{{ cfg.REVIEWER_NAME }} is a {{ cfg.REVIEWER_CREDENTIAL }} (member of the Institute of Chartered Accountants since 1997) with 29 years in finance.</p>
+  </header>
+  <article class="prose">
+    <h2>Background</h2>
+    <p>{{ cfg.REVIEWER_NAME }} has served as CFO and as Director Finance of a stock-exchange-listed manufacturing group of more than 8,500 employees. There he led a lender-backed financial restructuring and rehabilitation. He also ran his own audit and tax practice for ten years.</p>
+    <p>At {{ BRAND }} he reviews the valuation methodology and the guides for accuracy.</p>
+    <h2>What he reviews</h2>
+    <ul>
+      <li><strong>Methodology.</strong> How each tool turns your figures into a value, and the rules that adjust it. See the <a href="/methodology/">valuation methodology</a>.</li>
+      <li><strong>Multiples.</strong> The base multiple ranges for each type of business, and the reasons for each adjustment.</li>
+      <li><strong>Worked examples.</strong> The sample figures and results on the tool pages and in the guides, to check the arithmetic and the wording.</li>
+      <li><strong>Guides.</strong> Each <a href="/guides/">guide</a> shows who reviewed it and the date of the last review.</li>
+    </ul>
+    <h2>How he reviews</h2>
+    <p>He reads the page, checks the figures and definitions against the published methodology, and asks for changes where something is unclear or wrong. When the methodology changes, the pages that depend on it are reviewed again.</p>
+    <h2>What a review is not</h2>
+    <p>Reviews cover general information only. They are not personal financial, tax or legal advice, and they do not value your business. Our tools give estimates. For a decision about your own situation, talk to an adviser who knows your facts. See also our <a href="/editorial-policy/">editorial policy</a> and <a href="/disclaimer/">disclaimer</a>.</p>
+    <p class="hint">The {{ BRAND }} Editorial Team writes the guides. {{ cfg.REVIEWER_NAME }} reviews them.</p>
+  </article>
+</div>
+{{ related_block(related) }}
+{% endblock %}

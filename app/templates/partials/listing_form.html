@@ -85,6 +85,7 @@
 
   {% if is_anon %}
   <fieldset class="group signup-block" data-track-once="signup_started"{% if tool_key %} data-tool="{{ tool_key }}"{% endif %}><legend>5. Create your free account</legend>
+    {% set gnext = request.full_path.rstrip('?') %}{% include "partials/google_button.html" %}
     <p class="hint">We save the listing to your new account. We email you a link to confirm your address. Your listing goes to our reviewers once it is confirmed.</p>
     <div class="form-grid">
       <div class="field"><label for="s-email">Email</label><input id="s-email" name="email" type="email" required autocomplete="email" value="{{ request.form.get('email', '') }}"></div>

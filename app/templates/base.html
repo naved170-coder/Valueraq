@@ -41,6 +41,7 @@
 <link rel="stylesheet" href="{{ static('css/phase1-seo.css') }}">
 <link rel="stylesheet" href="{{ static('css/phase1-sources.css') }}">
 <link rel="stylesheet" href="{{ static('css/phase1-founders.css') }}">
+<link rel="stylesheet" href="{{ static('css/phase1-identity.css') }}">
 {% if jsonld is defined %}<script type="application/ld+json">{{ jsonld|tojson }}</script>{% endif %}
 {% block head %}{% endblock %}
 </head>
@@ -130,6 +131,7 @@
         <h2>Company</h2>
         <ul>
           <li><a href="/about/">About</a></li>
+          <li><a href="{{ cfg.REVIEWER_PATH }}">{{ cfg.REVIEWER_LINK_TEXT }}</a></li>
           <li><a href="/how-it-works/">How it works</a></li>
           <li><a href="/fees/">Fees</a></li>
           <li><a href="/contact/">Contact</a></li>

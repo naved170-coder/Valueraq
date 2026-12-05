@@ -1,0 +1,15 @@
+/* Phase 1 identity: "Continue with Google" button and the named reviewer. */
+.google-signin { margin: 0 0 1rem; }
+.google-btn { display: flex; align-items: center; justify-content: center; gap: .6rem; width: 100%; min-height: 44px; padding: .6rem 1rem;
+  background: #fff; color: #3c4043; border: 1px solid #dadce0; border-radius: var(--r, 8px); font-weight: 500; font-size: 1rem;
+  text-decoration: none; box-sizing: border-box; }
+.google-btn:hover, .google-btn:focus-visible { background: #f8f9fa; border-color: #c6c9cc; text-decoration: none; }
+.google-btn .google-g { flex: none; }
+.google-terms { margin: .5rem 0 0; text-align: center; }
+.google-or { display: flex; align-items: center; gap: .75rem; margin: 1rem 0 0; color: var(--muted); font-size: .875rem; }
+.google-or::before, .google-or::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.signup-block .google-signin { margin-top: .5rem; }
+
+.reviewer-line { margin: .25rem 0 0; color: var(--muted); font-size: .9rem; }
+.reviewer-line a { font-weight: 600; }
+.reviewer-card { display: flex; gap: .5rem 1rem; flex-wrap: wrap; align-items: baseline; }

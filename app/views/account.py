@@ -4,7 +4,7 @@ import secrets
 
 from flask import Blueprint, abort, current_app, flash, g, redirect, render_template, request, session, url_for
 
-from .. import activity, guard, listing_info, analytics, auth, billing, catalog, db, insights, mailer, marketplace as M, ownership, valuation as V
+from .. import activity, googleauth, guard, listing_info, analytics, auth, billing, catalog, db, insights, mailer, marketplace as M, ownership, valuation as V
 from ..views.marketplace import ALL_FIELDS, LISTING_FIELDS, _completeness_errors, _read_listing_form, form_context
 
 bp = Blueprint("account", __name__)
@@ -64,6 +64,20 @@ def signup():
     return _r("account/signup.html", error=error, next=_safe_next(""), tool_key=analytics.tool_context())
 
 
+def _start_two_step(u, nxt):
+    """Admins with two-step login get an emailed code; the sign-in finishes on the code page."""
+    code = auth.issue_code(u, "login")
+    if code:
+        mailer.login_code(u["email"], code)
+    keep = session.get("last_valuation")
+    session.clear()
+    if keep:
+        session["last_valuation"] = keep
+    session["pending_uid"], session["pending_at"], session["pending_next"] = u["id"], db.now(), nxt
+    activity.record("login_code_sent", user=u)
+    return redirect(url_for("account.login_code"))
+
+
 @bp.route("/login/", methods=["GET", "POST"])
 def login():
     error = None
@@ -82,16 +96,7 @@ def login():
         if not u and email_key:
             auth.add_hit("loginfail", email_key)
         if u and auth.twofa_active(u):
-            code = auth.issue_code(u, "login")
-            if code:
-                mailer.login_code(u["email"], code)
-            keep = session.get("last_valuation")
-            session.clear()
-            if keep:
-                session["last_valuation"] = keep
-            session["pending_uid"], session["pending_at"], session["pending_next"] = u["id"], db.now(), _safe_next()
-            activity.record("login_code_sent", user=u)
-            return redirect(url_for("account.login_code"))
+            return _start_two_step(u, _safe_next())
         if u:
             auth.login_user(u)
             activity.record("login", user=u)
@@ -99,6 +104,73 @@ def login():
         activity.record("login_failed", email=(request.form.get("email") or "").strip().lower())
         error = "That email and password don't match an account."
     return _r("account/login.html", error=error, next=_safe_next(""))
+
+
+# ---------------------------------------------------------------- Continue with Google
+def _google_fail(msg="We couldn't sign you in with Google. Please try again, or use your email and password."):
+    flash(msg, "error")
+    return redirect(url_for("account.login"))
+
+
+@bp.get("/auth/google/start")
+def google_start():
+    if not googleauth.enabled():
+        abort(404)
+    state, nonce = secrets.token_urlsafe(24), secrets.token_urlsafe(24)
+    session["g_state"], session["g_nonce"], session["g_next"] = state, nonce, _safe_next("")
+    return redirect(googleauth.authorize_url(state, nonce))
+
+
+@bp.get("/auth/google/callback")
+def google_callback():
+    if not googleauth.enabled():
+        abort(404)
+    state, nonce, nxt = session.pop("g_state", None), session.pop("g_nonce", None), session.pop("g_next", "") or ""
+    sent = request.args.get("state") or ""
+    if not state or not secrets.compare_digest(state, sent):
+        return _google_fail("That Google sign-in link expired. Please try again.")
+    if request.args.get("error") or not request.args.get("code"):
+        return _google_fail("Google sign-in was cancelled.")
+    if auth.rate_limited("google", 20, 900):
+        return _google_fail("Too many attempts from this connection. Wait a few minutes and try again.")
+    try:
+        prof = googleauth.fetch_profile(request.args["code"], nonce)
+    except googleauth.GoogleError as e:
+        current_app.logger.warning("google sign-in failed: %s", e)
+        return _google_fail("Google did not confirm your email address, so we couldn't sign you in.")
+    nxt = nxt if nxt.startswith("/") and not nxt.startswith("//") and "\\" not in nxt else ""
+    email = prof["email"]
+    u = db.query("SELECT * FROM users WHERE email=?", (email,), one=True)
+    if u:
+        if not u["email_verified_at"]:
+            # Google proves the email is theirs. Retire any password set before it was confirmed, so a
+            # stranger who pre-registered this address cannot get in.
+            from werkzeug.security import generate_password_hash
+            db.execute("UPDATE users SET email_verified_at=?, password_hash=?, session_version=COALESCE(session_version,0)+1 "
+                       "WHERE id=?", (db.now(), generate_password_hash(secrets.token_urlsafe(32)), u["id"]))
+            u = db.query("SELECT * FROM users WHERE id=?", (u["id"],), one=True)
+        if auth.twofa_active(u):
+            return _start_two_step(u, nxt or "/account/")
+        auth.login_user(u)
+        g.user = u
+        activity.record("login", user=u, detail="google")
+        return redirect(nxt or "/account/")
+    if guard.disposable(email):
+        return _google_fail("Please use your regular email address. Temporary inboxes can't be used for accounts.")
+    uid = auth.create_user(email, secrets.token_urlsafe(32), prof["name"])
+    db.execute("UPDATE users SET email_verified_at=? WHERE id=?", (db.now(), uid))
+    u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
+    auth.login_user(u)
+    g.user = u
+    props = {"source": "google"}
+    tool = analytics.tool_context()
+    if tool:
+        props["tool"] = tool
+    analytics.server_event("signup", props)
+    activity.record("signup", user=u, detail="google")
+    mailer.welcome(u, None)
+    guard.check_signup_spike()
+    return redirect(nxt or "/account/")
 
 
 @bp.route("/verify-email/<token>/")

@@ -2,7 +2,7 @@
 import json
 import re
 
-from flask import (Blueprint, abort, flash, g, jsonify, redirect, render_template, request,
+from flask import (Blueprint, abort, current_app, flash, g, jsonify, redirect, render_template, request,
                    session)
 
 from .. import analytics, auth, catalog, content, db, linkgraph, marketplace as M, schema, valuation as V
@@ -66,7 +66,7 @@ def tool(slug):
                     h1=doc.h1 if doc and doc.h1 else t["name"], breadcrumbs=[("Valuation tools", "/tools/"), (t["name"], t["path"])],
                     updated=doc.updated if doc else None, template="tool")
     meta.schema.append(schema.web_application(t["path"], t["name"], t["description"]))
-    meta.schema.append(schema.web_page(t["path"], t["name"], t["description"], updated=meta.updated))
+    meta.schema.append(schema.web_page(t["path"], t["name"], t["description"], updated=meta.updated, reviewer=True))
     cat = catalog.CAT_BY_TOOL[key]
     rel = linkgraph.related_for(t["path"], explicit=[t["guide"], t["calculator"], cat["path"]] +
                                 [f"/glossary/{s}/" for s in t["glossary"]] + (doc.related or [] if doc else []),
@@ -257,7 +257,7 @@ def guide(slug):
                     h1=doc.h1 or doc.title, og_type="article", published=doc.published, updated=doc.updated,
                     breadcrumbs=[("Guides", "/guides/"), (doc.title, path)], template="guide")
     meta.schema.append(schema.article(path, doc.h1 or doc.title, doc.meta_description, doc.author,
-                                      doc.published, doc.updated, doc.section, image=doc.image))
+                                      doc.published, doc.updated, doc.section, image=doc.image, reviewer=True))
     if doc.image:
         meta.og_image = doc.image
     if preview:
@@ -348,7 +348,9 @@ def _static_page(slug, template="page.html", **extra):
                     h1=doc.h1 or doc.title, updated=doc.updated, breadcrumbs=[(doc.title, path)],
                     template="contact" if slug == "contact" else "page")
     ptype = PAGE_TYPES.get(slug, "WebPage")
-    if ptype == "FAQPage":
+    if slug == "methodology":
+        meta.schema.append(schema.web_page(path, doc.title, doc.meta_description, ptype, updated=doc.updated, reviewer=True))
+    elif ptype == "FAQPage":
         meta.schema.append(schema.web_page(path, doc.title, doc.meta_description, updated=doc.updated))
         meta.schema.append(schema.faq_page(path, doc.faqs()))
     else:
@@ -361,6 +363,23 @@ def _static_page(slug, template="page.html", **extra):
 for _slug in ("about", "data-sources", "editorial-policy", "verification", "marketplace-rules", "privacy", "terms",
               "refund-policy", "cookie-policy", "disclaimer", "buyer-safety", "how-it-works", "fees", "report-a-listing"):
     bp.add_url_rule(f"/{_slug}/", f"page_{_slug.replace('-', '_')}", (lambda s=_slug: _static_page(s)))
+
+
+@bp.get("/about/<slug>/")
+def reviewer_profile(slug):
+    cfg = current_app.config
+    if "/about/" + slug + "/" != cfg["REVIEWER_PATH"]:
+        abort(404)
+    path = cfg["REVIEWER_PATH"]
+    name, cred = cfg["REVIEWER_NAME"], cfg["REVIEWER_CREDENTIAL"]
+    meta = PageMeta(path=path, title=f"{name}, {cred}", meta_title=f"{name}, {cred} | Reviewer",
+                    description=f"{name} is a {cred} with 29 years in finance. He reviews the VALUERAQ "
+                                "valuation methodology and guides for accuracy.",
+                    h1=name, breadcrumbs=[("About", "/about/"), (name, path)], template="page")
+    meta.schema.append(schema.web_page(path, meta.title, meta.description, "ProfilePage"))
+    meta.schema.append(dict(schema.reviewer_node(), **{"@id": schema.abs_url(path) + "#person",
+                                                       "description": "Reviews the VALUERAQ valuation methodology and guides for accuracy."}))
+    return render_page("reviewer.html", meta, related=linkgraph.related_for(path, explicit=["/methodology/", "/guides/", "/tools/", "/editorial-policy/"]))
 
 
 @bp.get("/faq/")
