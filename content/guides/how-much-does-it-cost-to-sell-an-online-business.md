@@ -1,6 +1,6 @@
 ---
 title: How Much Does It Cost to Sell an Online Business?
-meta_title: Cost to Sell Online Business: Fee Table & $120K Example
+meta_title: "Cost to Sell an Online Business: Fee Table & $120K Example"
 meta_description: The cost to sell an online business is more than a commission. See every cost in one table and what a $120,000 sale leaves you. List free, no commission.
 h1: How Much Does It Cost to Sell an Online Business?
 section: Quick answers

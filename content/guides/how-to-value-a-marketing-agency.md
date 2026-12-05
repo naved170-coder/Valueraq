@@ -1,6 +1,6 @@
 ---
 title: How to Value a Marketing Agency
-meta_title: Marketing Agency Valuation Calculator: 6 Drivers + Example
+meta_title: "Marketing Agency Valuation: Calculator Method, 6 Drivers"
 meta_description: Use a marketing agency valuation calculator to value an owner-run agency from SDE, then see how six drivers move the price. Worked example included.
 h1: How to Value a Marketing Agency
 section: Valuation

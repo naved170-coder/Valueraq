@@ -1,6 +1,6 @@
 ---
 title: Digital Business Due Diligence Checklist
-meta_title: Digital Due Diligence Checklist & Red Flags (Online)
+meta_title: "Digital Due Diligence Checklist for Online Businesses"
 meta_description: Use this digital due diligence checklist to verify revenue, traffic, accounts and handover before you buy. Pass/Concern/Fail tests per type, no sign-up.
 h1: Digital Business Due Diligence Checklist
 section: Buying
