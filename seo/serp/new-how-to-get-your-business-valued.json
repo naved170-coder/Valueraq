@@ -1,0 +1,35 @@
+{
+ "page": "how-to-get-your-business-valued",
+ "query": "how to get a business valued",
+ "results": [
+  "bizbuysell.com how to value a business",
+  "wolterskluwer.com best business valuation formula for your business",
+  "uschamber.com how to calculate business valuation",
+  "gusto.com how to determine the value of your small business",
+  "fitsmallbusiness.com business valuation calculator"
+ ],
+ "studied": [
+  {
+   "url": "bizbuysell.com/learning-center/guide/value-business/",
+   "words": 1700,
+   "has": [
+    "market-based, asset-based and income-based methods",
+    "comparable multiples vs rule-of-thumb ranges",
+    "appraisal options: professional appraiser, business broker, accountant with ABV credential",
+    "self-valuation suggested for deals under 'a couple hundred thousand dollars'",
+    "three years of financial records recommended"
+   ],
+   "figures": "2025 BizBuySell sales: all businesses average about 2.61 times earnings and 0.69 times revenue; manufacturing 3.07 times earnings; Food & Restaurants 2.33 times earnings and 0.41 times revenue; transportation 1.82 times earnings. Commercial cap rates 'typically run 5-10%'. No fees or costs stated for any appraisal option. No article date; footer 2026."
+  }
+ ],
+ "gaps": [
+  "Four-option table: online calculator, broker opinion, accountant valuation (including what the ABV credential means), and certified business appraiser; for each: what the report contains, what it is used for, who it suits and when it is worth paying for",
+  "Costs only from each provider's own published fee page or a note 'ask for a quote', with the date checked; no invented price ranges",
+  "A worked example that values the same illustrative business through two methods and shows why the gap matters, using clearly labelled sample numbers",
+  "What a formal report must state: earnings definition (SDE or EBITDA and each add-back), standard of value (fair market value vs. price), valuation date and comparables used; a red-flag list for opinions that give a number with no method",
+  "Link to /guides/how-accurate-is-a-business-valuation-calculator/ for calculator limits and do not repeat its content"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

@@ -1,0 +1,45 @@
+{
+ "page": "how-to-buy-an-ai-domain",
+ "query": "buy an ai domain",
+ "results": [
+  "namehero.com how to buy an AI domain and why you should",
+  "ionos.com buy a .ai domain",
+  "cloudflare.com buy .ai domains with no added fees",
+  "techradar.com how to buy AI domains and are they worth it",
+  "godaddy.com about .ai domains"
+ ],
+ "studied": [
+  {
+   "url": "namehero.com/blog/how-to-buy-an-ai-domain-and-why-you-should/",
+   "words": 1100,
+   "has": [
+    "what a .ai domain is",
+    "credibility, branding, relevance and availability arguments",
+    "three-step buying process: search, register, manage"
+   ],
+   "figures": "No domain prices or renewal fees. Published 12 Mar 2024. Says .ai names are 'not that popular yet' with no source. Footer claims are the host's own marketing."
+  },
+  {
+   "url": "godaddy.com/en-uk/help/about-ai-domains-32220",
+   "words": 350,
+   "has": [
+    "registration length 2-10 years",
+    "name rules: 1-63 characters, letters, numbers and hyphens, no hyphen in 3rd or 4th position",
+    "renewal: auto-renewal attempted 1 day after expiry, domain parked after first failed attempt",
+    "redemption fees may apply 12 days after expiry",
+    "no eligibility rule beyond 'anyone'"
+   ],
+   "figures": "No price or fee amounts stated. Copyright '1999 - 2026'. No article date. This is a registrar's page, not the registry's own rules page, which was not opened in this run."
+  }
+ ],
+ "gaps": [
+  "Eligibility and name rules from the registry's own rules page (not only registrar summaries): who may register, length limits, character rules, and what happens at expiry, with the date checked",
+  "Renewal and redemption costs from current registrar price pages, shown as a dated table; the studied pages give no amounts",
+  "How to appraise an AI-related name: length, brandability, trademark conflicts and recent sold prices from a named sales source; state plainly that 'AI' in a name does not make a domain worth more",
+  "Step-by-step secondhand purchase: asking-price check, escrow, auth-code transfer, registrar lock period, and what to check on the WHOIS record and the trademark register before paying",
+  "Link to /guides/how-to-buy-a-domain-name/ and /guides/domain-appraisal-explained/ instead of repeating them"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

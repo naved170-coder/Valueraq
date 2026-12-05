@@ -1,0 +1,46 @@
+{
+ "page": "one-word-domains-for-sale",
+ "query": "one word domains for sale",
+ "results": [
+  "jamesnames.com one word sales guide",
+  "namecheap.com how one-word domains became branding goldmines",
+  "domaindetails.com one word vs two word domains",
+  "ebay.com domain names for sale category",
+  "producthunt.com one word domains reviews"
+ ],
+ "studied": [
+  {
+   "url": "jamesnames.com/guide/one-word-sales/",
+   "words": 200,
+   "has": [
+    "list of 30 publicly disclosed one-word .COM sales in 2021",
+    "data credited to NameBio",
+    "suggests a buyer broker",
+    "sale links to buyer articles"
+   ],
+   "figures": "Sales from $50,000 (Multitude.com) to $3,300,000 (Hippo.com). Page marked 'Updated January 2022'; title says 2021, meta description says 2020. One year only, not current."
+  },
+  {
+   "url": "namecheap.com/blog/how-one-word-domains-became-branding-goldmines",
+   "words": 550,
+   "has": [
+    "one-word brand names as a lasting strategy",
+    "alternatives: prefix, other extensions, made-up words",
+    "investor advice on owning one-word domains",
+    "ends with a domain search pitch"
+   ],
+   "figures": "Carrot.com sold for 'nearly $600,000' 'last year'; Joyride.com $300,000; Voice.com 'record-smashing $30 million'. No sale years and no page date. A registrar's promotional page."
+  }
+ ],
+ "gaps": [
+  "A plain table of what makes a one-word domain expensive: length, how common the word is, .com versus other extensions, brandability, and type-in traffic. Each driver gets one sentence and an example, with no prices unless from a dated, sourced page.",
+  "Worked example with invented, labelled figures: the first offer, the counter, the agreed price, and the yearly renewal. Say that a bare domain has no profit, so VALUERAQ's profit-based default ranges do not apply to it; point to /tools/website-valuation/ only for sites with traffic or income.",
+  "Total cost of buying, not only the price: escrow fee, transfer or broker fee, and renewal, shown as one sum. Tell the reader the sum before the offer.",
+  "Step-by-step approach to the owner: find the registrant, check for a privacy-protected WHOIS record, make a short offer, use a broker or escrow service, and move the domain only after payment clears.",
+  "Honest risks: scam buyers and sellers, wire-fraud requests, trademark conflicts with an existing brand, and a name that looks good but is used by a famous company. Trademark and domain-dispute rules are country rules: hold for review.",
+  "Dated facts only: each named sale needs its year and a source. Do not repeat 'last year' or the figures from the two pages above, which have no reliable dates."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

@@ -1,0 +1,35 @@
+{
+ "page": "automated-businesses-for-sale",
+ "query": "automated business for sale",
+ "results": [
+  "empireflippers.com how I automated my business to make it more attractive to buyers",
+  "ecombrokers.co.uk why automation makes businesses attractive to buyers",
+  "bsale.com.au the rise of hands-off businesses",
+  "rox.com what is an automated business"
+ ],
+ "studied": [
+  {
+   "url": "empireflippers.com/automate-business",
+   "words": 1100,
+   "has": [
+    "five steps to an acquisition-ready business",
+    "evergreen content and products",
+    "outsourcing to a part-time assistant",
+    "written standard operating procedures",
+    "repeatable email launch sequence"
+   ],
+   "figures": "Self-reported: the author ran the business in 'about 5 hours per week'. Almost 500 evergreen articles; virtual assistant 20 hours per week; a 10-page SOP document; buyers don't want '40-60 hours per week'. Sale price not stated. Published 8 Apr 2021, updated 24 Jan 2025. Promotional, with links to the seller's own consulting."
+  }
+ ],
+ "gaps": [
+  "Define 'automated' in tiers by owner hours per week, and give a test a buyer can run: what breaks during a two-week holiday, and which tasks (support, fulfilment, ads, supplier orders) still need the owner",
+  "Owner-hours audit: 90 days of time logs, support and order volume, and a list of tasks that only the owner can do, with a worked example using clearly illustrative hours",
+  "Pricing effect of owner dependence: show how a buyer's required hours change what they can pay, using VALUERAQ's default ranges and labelling every figure as an assumption; no market multiple without a dated source",
+  "Honest risks: 'passive' claims that do not survive diligence, dependence on ad platforms and marketplace algorithms, key-person risk, and reliance on AI or third-party tools",
+  "Due diligence specific to automation: SOP quality, contractor and VA agreements, subscriptions and accounts that must transfer",
+  "Link to /guides/turnkey-online-business/ and /guides/digital-business-due-diligence/ without repeating them"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

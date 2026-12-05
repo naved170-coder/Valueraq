@@ -1,0 +1,34 @@
+{
+ "page": "where-to-buy-and-sell-websites",
+ "query": "site to buy",
+ "results": [
+  "practicalecommerce.com marketplaces to buy and sell websites",
+  "upwork.com where to buy and sell established websites",
+  "crazyegg.com how to buy websites",
+  "nichepursuits.com marketplaces to find an online business for sale",
+  "ahrefs.com buying a website guide"
+ ],
+ "studied": [
+  {
+   "url": "practicalecommerce.com/marketplaces-to-buy-and-sell-websites",
+   "words": 800,
+   "has": [
+    "marketplace-by-marketplace list with listing type",
+    "listing minimums on some sites",
+    "buyer-reach claims for a few sites only",
+    "short recommended list"
+   ],
+   "figures": "Latona's: at least $20,000 annual profit and one year of positive trading. FE International cites 80,000 pre-qualified technology investors and over 1,500 transactions. BizBroker24 sells sites valued $150,000 to $20 million. Empire Flippers: sellers need at least $2,000 monthly profit; listing price typically 20 to 60 times average net profit; over 2,250 sold. Sedo: over 24 million domains for sale. Acquire.com: sellers pay nothing to list and 4% only if sold. Most marketplaces show no fee. Published 29 Jan 2024, modified 4 May 2024."
+  }
+ ],
+ "gaps": [
+  "Country table for United States, United Kingdom, Canada and Australia comparing listing type (open marketplace, broker, auction, classifieds), who pays the fee and stated buyer reach; each cell sourced from the platform's own page and dated on the day it was checked",
+  "Mark 'fee not published' wherever a platform does not state its fee, instead of filling the gap; most competitor pages leave fees blank",
+  "A listing-fit check: minimum profit, revenue and operating history requirements (for example stated monthly-profit floors) so a reader can see in a minute which sites will take their business",
+  "Explain the three routes (marketplace self-listing, broker-run sale, direct outreach) and when each suits a price band, with links to /guides/how-to-buy-a-website/ and /guides/how-to-choose-a-business-marketplace/ rather than repeating them",
+  "Country-specific rules (listing or transfer taxes, payment rules) must come from each government's or platform's own page, with the date; the studied page has no country detail, so that part is still to research"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

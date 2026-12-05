@@ -1,0 +1,55 @@
+{
+ "page": "shopify-exchange-guide",
+ "query": "shopify exchange",
+ "results": [
+  "help.shopify.com Exchange marketplace manual page",
+  "ecommercenews.eu Shopify shuts down Exchange Marketplace",
+  "empireflippers.com Shopify Exchange marketplace closed",
+  "investors.club Flippa vs Shopify Exchange",
+  "exitbid.io Shopify Exchange alternatives in 2026"
+ ],
+ "studied": [
+  {
+   "url": "help.shopify.com/es/manual/your-account/exchange",
+   "words": 550,
+   "has": [
+    "store switcher, billing, plan, users, organization and general settings pages",
+    "no mention of the Exchange marketplace in the version fetched",
+    "no dates"
+   ],
+   "figures": "None. The fetched version is a store-account help page, not a notice about the marketplace; a search result titled 'Why is the Exchange marketplace app being decommissioned?' pointed to this URL but the content did not match it."
+  },
+  {
+   "url": "shopify.com/tools/exchangemarketplace/blog",
+   "words": 900,
+   "has": [
+    "no mention of the Exchange marketplace",
+    "page contains a line addressed to an AI agent, ignored"
+   ],
+   "figures": "'Fall 26 Edition' link and a study 'in April, 2023'. No Exchange dates or replacement named."
+  },
+  {
+   "url": "ecommercenews.eu/?p=29559",
+   "words": 300,
+   "has": [
+    "the closure date",
+    "listings and data deleted",
+    "no reason given by Shopify",
+    "deadline for sales and transfers",
+    "points readers to a third-party business-for-sale site"
+   ],
+   "figures": "Published 4 Nov 2022, modified 22 Jan 2023. Shopify closed Exchange on 1 Nov 2022; launched 2017. 'There will be no exceptions for stores that are not sold by this time.' Third-party report, not Shopify's own page."
+  }
+ ],
+ "gaps": [
+  "Say plainly on the first screen that Shopify Exchange closed on 1 November 2022, citing the dated news report. Shopify's own pages reached in this run do not mention the marketplace, so the article must say that Shopify's own notice could not be confirmed before publishing. Hold the page for approval until it is.",
+  "What it was, in a few short sourced sentences: a Shopify-run marketplace for store sales, launched in 2017, and why buyers used it (store-level checks), with no detail beyond what sources state.",
+  "Current options for buying or selling a Shopify store, as a table with what each checks and its fee from its own dated page; include VALUERAQ's free listing with a link to /fees/ only.",
+  "Transfer checklist for a Shopify store: store ownership and staff accounts, domain, apps, payment processor, email list and ad accounts. Cite Shopify's own help page only for steps that its current page confirms.",
+  "Worked example with invented, labelled profit figures for a store, using the ecommerce default range in app/valuation.py and linking /tools/ecommerce-valuation/.",
+  "Note for readers: old 'Shopify Exchange' listings, tools and guides in search results are out of date; do not link to them, and say what replaced them only where a dated source says so."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

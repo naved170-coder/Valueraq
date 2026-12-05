@@ -1,0 +1,38 @@
+{
+ "page": "ecommerce-businesses-for-sale-uk",
+ "query": "ecommerce business for sale uk",
+ "results": [
+  "uk.businessesforsale.com UK ecommerce retail and distribution business for sale",
+  "uk.businessesforsale.com UK e-commerce businesses for sale search",
+  "smergers.com ecommerce websites for sale in UK",
+  "bizquest.com e-commerce and e-tailers businesses for sale in United Kingdom",
+  "flippa.com UK e-commerce brand listing"
+ ],
+ "studied": [
+  {
+   "url": "uk.businessesforsale.com/uk/search/e-commerce-businesses-for-sale",
+   "words": 4500,
+   "has": [
+    "441 UK e-commerce listings",
+    "listing cards with asking price, turnover and profit",
+    "filters and related searches",
+    "no explanation of valuation",
+    "Shopify and Amazon named in some listings",
+    "no tax, VAT or due-diligence checklist",
+    "one page studied; second UK source not studied this run"
+   ],
+   "figures": "Listing examples: Thriving Fashion asking GBP 114,900, turnover GBP 576,437, net profit GBP 132,910 (launched Oct 2024); Highly Profitable European Haircare asking GBP 147,000, net profit GBP 140,000 (launched Sep 2025). No snapshot date on the page. Asking prices, not sales; a competitor's listings, not used as market data."
+  }
+ ],
+ "gaps": [
+  "Show the price in US dollars with one worked example: asking price, trailing net profit, the resulting multiple, then the VALUERAQ ecommerce default range from app/valuation.py. Say plainly that the default range is VALUERAQ's, not market data.",
+  "A checklist of what a UK buyer checks that listing sites skip: payout reports by platform (Shopify, Amazon UK statements), whether the Amazon or eBay account can transfer, supplier terms, and whether the stock is owned or on consignment.",
+  "Compare an asking price with the proof: a worked example where the listing shows turnover but not net profit, and what to request before any offer (12 months of bank and platform statements).",
+  "Platform differences that change the number: Amazon UK and Amazon US sales in one business, and currency conversion from pounds to dollars. Any VAT or tax rule is a country rule: keep it out or hold the page for review.",
+  "Buying steps and timeline in plain order: NDA, proof check, offer, escrow, account handover, first 30 days; no UK legal claims.",
+  "Honest note on small listings with 'on request' financials and very low prices: why a price without verified profit tells a buyer very little."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

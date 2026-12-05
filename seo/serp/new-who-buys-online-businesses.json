@@ -1,0 +1,43 @@
+{
+ "page": "who-buys-online-businesses",
+ "query": "acquirer company",
+ "results": [
+  "empireflippers.com six types of people that buy online businesses",
+  "bizbuysell.com identifying buyer types",
+  "flippa.com what buyers are looking for in an online business",
+  "websiteclosers.com three main categories of website buyers",
+  "neverenough.com who buys businesses like mine"
+ ],
+ "studied": [
+  {
+   "url": "empireflippers.com/types-people-buy-ecommerce-businesses",
+   "words": 1700,
+   "has": [
+    "six buyer personas with what each one wants",
+    "owner-operator vs passive investor split",
+    "example of a first-time buyer's target size and profit"
+   ],
+   "figures": "Body says Empire Flippers has done 'over $607.8 million' in deals, while the author bio and footer say '$600M+' (conflict). Example: an $80k business yields 'right around $3k per month' in net profit. Published 26 Mar 2018, updated 29 Feb 2020. No current pricing or buyer shares."
+  },
+  {
+   "url": "bizbuysell.com/learning-center/article/identifying-buyer-types/",
+   "words": 1100,
+   "has": [
+    "individual, strategic, private equity, industry, competitor, internal, partner, key-employee, family and ESOP buyers",
+    "what each buyer type is evaluated on",
+    "confidentiality advice when the buyer is a competitor"
+   ],
+   "figures": "No market statistics, multiples or deal figures in the body. Promo block shows 'Price: $19.95' beside 'Now available FREE!'. Footer '© 2026 CoStar Group'; no article date."
+  }
+ ],
+ "gaps": [
+  "One section per buyer type (first-time owner-operator, hands-on specialist, flipper, strategic buyer, portfolio owner, passive investor) with what each pays for, what they test in diligence and what a seller should prepare",
+  "A seller-side action table: for each buyer type, where they are usually found (marketplaces, brokers, industry groups, direct outreach) and the one document they will ask for first; state that no published data on buyer-type shares was found, rather than implying one",
+  "A buyer-side section: which competitors a buyer really faces for the same listing, and how a buyer's own goals (owner hours, growth plan, budget) change the price they can pay, with one worked example that uses VALUERAQ's default multiples, labelled as assumptions",
+  "Overseas buyer section for the diaspora and cross-border audience: payment and currency questions, KYC and escrow checks, and time-zone effects on handover, with each claim sourced and dated",
+  "Do not reuse the competitor's deal-volume figures (they conflict and the page was last updated in 2020); any number in the article needs a dated source of its own"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

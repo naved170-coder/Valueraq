@@ -1,0 +1,39 @@
+{
+ "page": "flippa-website-buying-checklist",
+ "query": "flippa websites for sale",
+ "results": [
+  "flippa.com buy websites listings",
+  "flippa.com blog beyond financial numbers: areas to assess before buying a website",
+  "flippa.com blog buying domains for SEO",
+  "flippa.com buy price reduced listings",
+  "wikipedia.org Flippa"
+ ],
+ "studied": [
+  {
+   "url": "flippa.com/blog/beyond-financial-numbers-areas-to-assess-before-buying-a-website/",
+   "words": 1500,
+   "has": [
+    "traffic patterns over 12-month periods",
+    "technical aspects",
+    "traffic sources and demographics",
+    "domain age and history",
+    "SEO problems and link quality",
+    "website design",
+    "red flags: sudden spikes, spammy links, cloaking, hacked history, duplicate content",
+    "says to use a reputable platform for due diligence (no detail on escrow)"
+   ],
+   "figures": "No dated statistics. '1,000 backlinks' and 'ten years' are examples. No publication date. Cites E-A-T, which Google has since expanded to E-E-A-T. Escrow not described."
+  }
+ ],
+ "gaps": [
+  "Revenue proof, step by step: ask for 12 months of payout reports from the actual platform (for example Shopify, Google AdSense or Amazon), match them to bank deposits, and compare with the listing. The competing page only says the 'financials are in order'; give the exact checks.",
+  "Traffic check worked example with invented, labelled figures: a month-by-month table with one spike, the share of visits from the top source, and what to ask the seller for (analytics access, not screenshots).",
+  "Red-flag checklist with the action for each flag: a traffic spike, one traffic source, a seller who asks to pay outside escrow, copied content, and recent domain changes.",
+  "Escrow and transfer steps: what happens to the domain, hosting, email and accounts, and a 30-day handover. Quote Flippa's own escrow and verification wording with its page date; do not describe escrow in general terms.",
+  "Keep it marketplace-neutral: a checklist that works on any listing, with Flippa as the worked case and only Flippa's own pages as sources. Link /tools/website-valuation/ and the due diligence guide.",
+  "FAQ answering whether a 'verified' badge means the revenue is checked; answer only from what Flippa's own page says it verifies."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

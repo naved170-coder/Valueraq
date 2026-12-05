@@ -1,0 +1,49 @@
+{
+ "page": "how-to-sell-a-website-on-flippa",
+ "query": "sell website on flippa",
+ "results": [
+  "flippa.com sell websites page",
+  "flippa.com sell pricing page",
+  "sitepoint.com why Flippa is the best place to sell your website",
+  "flippa.com sell website page",
+  "flippa.com blog sell your online business with Flippa"
+ ],
+ "studied": [
+  {
+   "url": "flippa.com/sell/pricing",
+   "words": 210,
+   "has": [
+    "listing fee for self-service sales up to $100K",
+    "success fee on self-service sales",
+    "broker packages with an upfront fee and success fee",
+    "fees payable whether or not the business sells",
+    "close-time figure from Flippa's H1 2026 Insights Report",
+    "steps: records, valuation, buyers, due diligence, transfer"
+   ],
+   "figures": "Self-service listing from US$29 for a 60-day listing. Success fee 10% of final transaction value. Broker packages 'start at $899 plus a 10% success fee'. Median close 84 days for businesses valued at $1M+ (H1 2026 Insights Report); 'as little as 48 hours' for some sales. The page gives no effective date for the fees and points to flippa.com/pricing."
+  },
+  {
+   "url": "sitepoint.com/why-flippa-is-the-best-place-to-sell-your-website",
+   "words": 3300,
+   "has": [
+    "platform comparison with brokers and a second marketplace",
+    "fee comparison",
+    "fraud discussion",
+    "FAQ",
+    "promotional; founders shared with Flippa"
+   ],
+   "figures": "Older fees, undated page: listing $49; commission 10% below $50,000, 7.5% from $50,001 to $100,000, 5% above $100,000, 15% broker-managed. Competitor listing $297 first. Case studies from 2019 and 2020. Conflicts with Flippa's current page, so do not repeat these figures."
+  }
+ ],
+ "gaps": [
+  "Use only Flippa's own pages for Flippa facts. State the fees with a 'checked on' date and a link to flippa.com/pricing. The competing page quotes older figures ($49 listing, tiered commission) that do not match Flippa's current page; do not repeat them.",
+  "Worked seller's cost with invented, labelled figures: an asking price, the 10% self-service success fee on the final price, the listing fee paid whether or not the business sells, and the seller's own costs. Show the total sum.",
+  "Step-by-step timeline with the source of each step: records (12 months of statements and traffic access), valuation, listing, buyer questions, due diligence, transfer. Give Flippa's own figures with their dates and say the range is wide.",
+  "What buyers ask first and what stalls a listing: revenue proof, traffic source, age, ownership, and transfer method. A checklist the seller can run before listing.",
+  "Neutral comparison with VALUERAQ's free listing (no commission; see /fees/ and /sell/) and other marketplaces, using only their own dated pages. The page names a competitor, so it must be held for review.",
+  "Risks: fake buyers, payment moved off-platform, and unverified proof of revenue. Check Flippa's current escrow and verification wording on its own page before stating it."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

@@ -1,0 +1,35 @@
+{
+ "page": "best-websites-to-sell-a-domain-name",
+ "query": "domain selling websites",
+ "results": [
+  "namesilo.com best online marketplaces for buying and selling domains in 2026",
+  "domaindetails.com where to sell domain names",
+  "crazyegg.com best domain brokers",
+  "authorityhacker.com best place to sell domains",
+  "bacloud.com top 11 domain marketplaces in 2026"
+ ],
+ "studied": [
+  {
+   "url": "namesilo.com/blog/en/domain-marketplace/the-best-online-marketplaces-for-buying--selling-domains-in-2026",
+   "words": 1200,
+   "has": [
+    "marketplace comparison table: commission, buyer reach, payout time",
+    "fraud-risk ratings",
+    "verified transfer explanation",
+    "FAQ"
+   ],
+   "figures": "Afternic 20-30% commission, payout 5-7 days. Sedo about 15%, 5-10 days. DAN 15-25% (body), 3-7 days (table), yet the same page says DAN's standalone service 'is no longer a current marketplace option'. Flippa 'varies', 7-14 days. NameSilo Marketplace 7.5%, 1-7 days. Published 12 Feb 2026, updated 13 Nov 2026. The publisher sells on its own marketplace and does not disclose that conflict. No sourced traffic or sales data."
+  }
+ ],
+ "gaps": [
+  "Marketplace table with fee, who pays it, stated buyer reach, payout time and deal type, each figure taken from that marketplace's own pricing page and dated on the day; never from a third-party summary; mark 'not published' where a fee is not stated",
+  "Choose the route by asset type and price: self-serve marketplace, auction, broker-run sale and direct outreach to an end user, each with its trade-off",
+  "Net-proceeds worked example: fee base (sale price or other charges), payment hold and transfer costs, shown on a clearly hypothetical sale amount",
+  "Disclose conflicts: name when a source runs its own marketplace, and make VALUERAQ's recommendation transparent",
+  "Transfer safety checks: escrow, registrar auth-code and lock period (from the registrar's own page), and the buyer-verification steps before release",
+  "Link to /glossary/domain-broker/ and /guides/domain-appraisal-explained/ as the brief asks. Competitor content: held for approval per the calendar"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

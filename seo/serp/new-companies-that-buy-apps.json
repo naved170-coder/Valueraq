@@ -1,0 +1,50 @@
+{
+ "page": "companies-that-buy-apps",
+ "query": "companies that buy apps",
+ "results": [
+  "adapty.io how to buy a mobile app",
+  "flippa.com apps industry acquisitions blog",
+  "flippa.com apps for sale listings",
+  "bizbuysell.com software and app companies for sale",
+  "appsruntheworld.com software purchases database"
+ ],
+ "studied": [
+  {
+   "url": "adapty.io/blog/how-to-buy-a-mobile-app/",
+   "words": 5000,
+   "has": [
+    "buyer and seller motivations",
+    "due diligence list: code review, store compliance, IP transfer, financials",
+    "valuation methods with worked subscriber example",
+    "category revenue multiples",
+    "red flags",
+    "app and developer account transfer",
+    "list of marketplaces and brokers",
+    "post-acquisition checklist",
+    "FAQ"
+   ],
+   "figures": "Market 'projected to exceed $630 billion in 2026' (no source). Example: 1,000 subscribers at $10/month, 15% commission and 50% costs gives $4,250 net monthly, 12x-36x = $51,000-$153,000. Category multiples 2.0x (gaming, lifestyle) to 7.0x (SaaS); health and fitness 3.5x-5.5x. Day 1 retention about 24%, Day 30 about 5.8%. Marketplace fees 'up to 10%'. First published Feb 2022, updated Apr 2026; many figures unsourced. Vendor page (sells analytics tools)."
+  },
+  {
+   "url": "flippa.com/blog/acquisitions/apps-industry-acquisitions/",
+   "words": 1500,
+   "has": [
+    "28 named app-company acquisitions",
+    "deal amount and date for each",
+    "buyer types: game studios, ad-tech, IT services, healthcare"
+   ],
+   "figures": "Examples as listed: 500px to Visual China Group $17,000,000 (26 Feb 2018); Neura to Otonomo $50,000,000 (5 Oct 2021). Latest deal Oct 2022. Page dated 16 Jan 2023, updated 8 Aug 2024. Buyer descriptions are template text, not the buyers; no sources for amounts. Not for use as market data."
+  }
+ ],
+ "gaps": [
+  "Separate three buyer types in plain words: an individual who runs one app, an app portfolio company, and a strategic buyer (game studio, ad-tech or IT firm). For each, say what they pay for and what they check first.",
+  "Do not name any company as a buyer unless it is on its own current, dated acquisition page; the brief marks named companies for approval. Describe the buyer types with what each one checks instead.",
+  "Account transfer is the step most sellers get wrong: list what moves with an app (store listing, reviews, developer account, bundle ID, push and API keys, subscription billing) and what does not, using Apple's and Google's own developer help pages with dates.",
+  "Worked example with invented, labelled figures: 2,000 subscribers at $8 a month, less store commission and hosting, gives a net monthly figure; apply the app range in app/valuation.py and show the arithmetic step by step.",
+  "A short first-message template for approaching an app owner: what to say, what to ask for first (store console payout reports, not a summary), and when to sign an NDA.",
+  "Honest risks: platform rule changes, a single store account ban, dependence on paid ads, and users who leave after a sale; keep tax and data-law points out of this page or hold it."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

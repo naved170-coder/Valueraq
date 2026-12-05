@@ -1,0 +1,46 @@
+{
+ "page": "domain-flipping",
+ "query": "domain flipping websites",
+ "results": [
+  "godaddy.com garage what is domain flipping",
+  "hostinger.com domain flipping tutorial",
+  "namesilo.com domain flipping guide",
+  "networksolutions.com how to buy and sell domain names and make a profit",
+  "fitsmallbusiness.com what is domain flipping"
+ ],
+ "studied": [
+  {
+   "url": "godaddy.com/garage/what-is-domain-flipping/",
+   "words": 1900,
+   "has": [
+    "definition of domain flipping",
+    "why flip a domain",
+    "five steps: search, evaluate, register, find a buyer, sell",
+    "drop catching expired domains",
+    "where to sell",
+    "budget and timing",
+    "domain types to target",
+    "trademark and cybersquatting not covered"
+   ],
+   "figures": "Cars.com sold for $872 million (no sale date); grace period 30 to 90 days, stated as fixed (no date); flipping can start with $10; a $1,000 sale as an example. No publication date. Promotes the registrar's own services."
+  },
+  {
+   "url": "hostinger.com/tutorials/domain-flipping/ (search result version)",
+   "words": 0,
+   "has": [
+    "fetch refused: the link was not on the session allowlist, so this page was not studied; a search for its regional version is needed before citing it"
+   ],
+   "figures": "Not studied."
+  }
+ ],
+ "gaps": [
+  "Worked example with invented, labelled figures: purchase price, yearly renewal, marketplace commission (cite the marketplace's own fee page), months held, sale price, and the profit after every cost. Show the arithmetic.",
+  "An honest 'does it pay' table over one, three and five years showing renewal costs on domains that never sell, which the competing guides leave out.",
+  "Risks the guides skip: trademark and cybersquatting complaints (cite WIPO's own dispute pages if used), name-escrow and transfer lock periods, and the grace and redemption periods that differ by extension (check the registry's own page).",
+  "Dated facts only: do not repeat the $872 million Cars.com figure or the undated grace period. Any famous sale needs its year and a source.",
+  "Checklist for judging a domain before buying: length, history, backlinks, any existing traffic, and whether the name is already a registered brand. Link to /guides/website-flipping-guide/ for sites with content, which is a different business."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

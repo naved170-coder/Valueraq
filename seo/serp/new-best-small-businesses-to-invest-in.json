@@ -1,0 +1,35 @@
+{
+ "page": "best-small-businesses-to-invest-in",
+ "query": "best business to invest",
+ "results": [
+  "feinternational.com online business opportunities: 5 questions for determining the right opportunity",
+  "empireflippers.com what size online business should you buy",
+  "nichepursuits.com 29 best businesses to buy if you're looking to grow via acquisitions",
+  "quietlight.com acquisition and investment articles",
+  "smash.vc top 10 small business niches poised for acquisition in 2026"
+ ],
+ "studied": [
+  {
+   "url": "feinternational.com/blog/internet-business-opportunities-whats-right-for-you/",
+   "words": 2300,
+   "has": [
+    "five-question framework",
+    "investment criteria for buying an established business (partial: earnings and risk)",
+    "business models: ecommerce, advertising, affiliate, lead generation, software, SaaS, subscription",
+    "owner-hours and transfer criteria only briefly touched"
+   ],
+   "figures": "Affiliate and lead generation 'margins of 80%+'; software 'High margin (60%+)'; SaaS and subscription 'Strong margins (50%+)'. None sourced. Published 12 Aug 2020; its sources date from 2013 to 2015."
+  }
+ ],
+ "gaps": [
+  "Criteria sheet with four scored items: earnings (profit trend over 12 to 36 months), risk (concentration on one traffic source, platform or supplier), owner hours, and transfer (what moves to a buyer)",
+  "Worked comparison of three illustrative listings in the same price band, scored on the sheet, with the numbers from VALUERAQ's default ranges shown as assumptions",
+  "Returns: state that past profit is not a return forecast; show cash-on-cash arithmetic only with stated costs (financing, tax, the buyer's own time, reserves)",
+  "Replace the studied margin claims (80%+, 60%+, 50%+) with figures from a dated source, or drop them",
+  "Risk section with a reader checklist: platform and ad-cost dependence, supplier concentration, regulatory exposure, and the cost of a bad year",
+  "Link to /guides/what-to-look-for-in-an-online-business-to-buy/ without repeating it"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

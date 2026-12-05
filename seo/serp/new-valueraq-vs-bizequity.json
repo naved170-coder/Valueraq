@@ -1,0 +1,36 @@
+{
+ "page": "valueraq-vs-bizequity",
+ "query": "bizequity alternative",
+ "results": [
+  "cbinsights.com BizEquity alternatives and competitors",
+  "g2.com BizEquity reviews",
+  "softwaresuggest.com what is BizEquity",
+  "rfp.wiki BizEquity vs Equidam comparison",
+  "equidam.com Equidam vs BizEquity"
+ ],
+ "studied": [
+  {
+   "url": "softwaresuggest.com/bizequity",
+   "words": 1000,
+   "has": [
+    "feature list: automated valuation, benchmarking, financial analysis, DCF, comparables, scenarios",
+    "target users: owners and financial professionals",
+    "no prices shown; pricing on request",
+    "profile unclaimed, zero reviews",
+    "a third-party profile, not BizEquity's own site"
+   ],
+   "figures": "No prices or report fees. 'Starting Price' label with no amount. Top-5 feature list does not match the valuation product, so unreliable. BizEquity's own website and pricing page were not reachable in this run; search results listed only mirrors and comparison sites."
+  }
+ ],
+ "gaps": [
+  "Hold for review: BizEquity facts (features, prices, who it is for) must come from its own published pages, dated. None were reachable in this run, so the article must not state BizEquity prices or claims until they are checked.",
+  "Fair structure: a table comparing what each tool is for, with each cell sourced: VALUERAQ (free, online businesses, six free valuation tools, every step shown) against BizEquity (business valuation software, per its own pages once checked).",
+  "Honest strengths of each: a formal report with a named methodology may suit an owner who needs one for a lender or advisor; a free, step-by-step online tool suits a first estimate. Do not invent strengths for either.",
+  "VALUERAQ's limits, stated plainly: a free estimate is not a certified appraisal, and a buyer or lender may need more. Say what to add to the estimate.",
+  "Worked example with invented, labelled figures: the same online business run through VALUERAQ's free tool and the default range in app/valuation.py, with the arithmetic shown. No BizEquity number.",
+  "A short checklist for choosing any valuation tool (price, business types covered, method shown, output format, who it is for), which BizEquity and VALUERAQ can both be scored on."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

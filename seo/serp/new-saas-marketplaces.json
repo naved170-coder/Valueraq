@@ -1,0 +1,34 @@
+{
+ "page": "saas-marketplaces",
+ "query": "saas marketplace",
+ "results": [
+  "flippa.com why buy a SaaS business on Flippa",
+  "indiehackers.com 9 SaaS marketplaces for exit or evaluation",
+  "producthunt.com 40+ places to buy and sell SaaS business",
+  "empireflippers.com sell your SaaS",
+  "saas.group when selling your SaaS company should you go with or without a broker"
+ ],
+ "studied": [
+  {
+   "url": "indiehackers.com/post/9-saas-marketplaces-for-exit-or-evaluation-1bc7f7fadd",
+   "words": 500,
+   "has": [
+    "nine marketplaces with one-line descriptions",
+    "deal focus: micro SaaS, side projects, software businesses",
+    "reader comments on broken or stale sites"
+   ],
+   "figures": "IndieMaker 'over 16k members'. MotionInvest '15-20% success fee'. Acquire.com 'always-free listings'. Acquirebase 'a free listing option or premium yearly/lifetime plans'. Post dated 4 Apr 2023. A commenter reported one site offline and another not updated in two years; the author says a link was fixed. Most listings show no fee."
+  }
+ ],
+ "gaps": [
+  "Comparison table: marketplace, fee (from its own pricing page, dated), deal type (listing, broker-run, acquisition platform), buyer type (individual, private equity, strategic) and stated minimum requirements such as monthly revenue floors",
+  "Match a SaaS to a marketplace by ARR or MRR band, so a reader sees which platforms will take their business before they apply",
+  "SaaS diligence list a listing must support: MRR/ARR history, churn and cohorts, code and IP assignment, third-party API and hosting terms, customer-data handling",
+  "Broker vs marketplace trade-offs for SaaS: fee, time to close and who controls the process, with a dated source for each claim",
+  "Check every site's live status and last update on the day, since a studied source reported offline sites",
+  "Link to /guides/how-to-buy-a-saas-business/ and /guides/how-to-sell-a-saas-business/ without repeating them. Competitor content: held for approval per the calendar"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

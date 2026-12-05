@@ -1,0 +1,36 @@
+{
+ "page": "sell-your-business-online-for-free",
+ "query": "sell your business online for free",
+ "results": [
+  "bsale.com.au can I sell my business online for free",
+  "investors.club sell your business for free: 10 platforms with no fees",
+  "avada.io how to sell online for free",
+  "geekflare.com buy and sell online business",
+  "business.org how to sell your website"
+ ],
+ "studied": [
+  {
+   "url": "investors.club/?p=43787",
+   "words": 900,
+   "has": [
+    "ten platforms each with a 'best for' note",
+    "marketplaces, forums and Facebook groups",
+    "free listing claims",
+    "comments asking about the catch, answered only with a link",
+    "publisher calls itself biased"
+   ],
+   "figures": "No fee amounts quoted, only 'free' or 'no commissions'. 'Updated April 29, 2026'. Group sizes '21k+' and '~11k'. Size limits 'under $25k' (BuyMicroStartups) and 'under $100k' (Little Exits). Footer says copyright 2024. Claims that most sellers finish in under 30 minutes are unsourced."
+  }
+ ],
+ "gaps": [
+  "A cost table of 'free' routes: the listing fee is zero, but the later costs (broker or escrow fee, a lawyer for the sale agreement, an accountant for the financials, payment fees, and time spent answering buyers) are where the money goes. Use one worked example with invented, labelled figures.",
+  "Where the cost hides: buyer due-diligence requests, domain and account transfers, and sale-related tax (country rules, so hold for review).",
+  "Route-by-route comparison with honest limits: free groups and forums (size limits, low trust), free listings on our site (cite /fees/ only for what we charge), and paid marketplaces where a success fee applies (cite each platform's own fee page with its date).",
+  "Timeline from a dated source: Flippa's own page says its H1 2026 report put the median close at 84 days for businesses valued at $1M+, and that some sales have closed in as little as 48 hours. Say the range is wide and that smaller sales can be faster.",
+  "Safety checklist for strangers: verify identity, ask for proof of revenue from the platform, never move payment off the platform, and use escrow.",
+  "A real FAQ answering 'is it really free?' with the true answer: listing can be free, closing a sale usually is not."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

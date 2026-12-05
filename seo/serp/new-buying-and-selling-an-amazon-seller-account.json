@@ -1,0 +1,45 @@
+{
+ "page": "buying-and-selling-an-amazon-seller-account",
+ "query": "amazon business seller account",
+ "results": [
+  "sellerapp.com transfer amazon seller account",
+  "flippa.com transferring an Amazon FBA account",
+  "sellercentral seller forum threads on account transfer (community posts, not Amazon's help pages)",
+  "practicalecommerce.com how to sell an Amazon marketplace business"
+ ],
+ "studied": [
+  {
+   "url": "sellerapp.com/blog/transfer-amazon-seller-account/",
+   "words": 6500,
+   "has": [
+    "what transfers and what does not in an entity sale",
+    "entity sale vs asset sale",
+    "step-by-step entity sale process",
+    "risks list and advanced strategies",
+    "broker and escrow options"
+   ],
+   "figures": "All figures unsourced (article estimates 6,000 to 7,000 words): FBA businesses sell at 2.5x-4.5x annual profit (average 3.3x); Brand Registry adds 0.5x-1.0x; broker commissions 10-15%; legal fees $5K-$20K; evaluation periods 14-30 days for $100K-$500K deals. Article dated Aug 2023. It says Amazon's stance is that seller accounts 'generally are not transferable' with no link to Amazon's policy. It also suggests VPN and timing tactics, which it calls 'risky territory'."
+  },
+  {
+   "url": "flippa.com/blog/transferring-an-amazon-fba-account/",
+   "words": 680,
+   "has": [
+    "three-step control transfer: primary email, new owner's tax interview, bank and card update",
+    "states Amazon's terms 'technically do not allow' FBA transfers",
+    "advises contacting Amazon before any transfer"
+   ],
+   "figures": "No valuation figures. Published 8 Mar 2019, last updated 27 Dec 2023. Menu paths may be out of date; no guidance on listings, inventory or Brand Registry."
+  }
+ ],
+ "gaps": [
+  "Amazon's own help pages are the first source: none surfaced in this search (only community forum threads), so quote the current Seller Agreement or account-ownership help page with the date checked before writing any rule; competitor claims that conflict with each other must not be published",
+  "What moves and what stays in an entity sale and an asset sale, as a two-column table: listings, reviews, Brand Registry, FBA inventory, ad data, credentials, tax IDs, bank details; each row tied to the Amazon source",
+  "Buyer checklist: account health and suspension history, who owns the trademark and Brand Registry, inventory and fee history, supplier agreements, tax interview, and the trade-off of an asset sale that rebuilds listings",
+  "Price factors: account health and suspension risk as a price discount, not competitor multiples (2.5x-4.5x is unsourced); point readers to /guides/amazon-fba-business-valuation/ and to the VALUERAQ tool for the number",
+  "Exclude location-matching and VPN tactics; explain plainly that account-policy violations can lead to suspension and that a suspended account destroys the value being sold",
+  "Link to /guides/how-to-buy-an-amazon-fba-business/ without repeating it; state the timeline as observed, not promised"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

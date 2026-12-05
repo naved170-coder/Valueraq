@@ -1,0 +1,38 @@
+{
+ "page": "online-service-businesses-for-sale",
+ "query": "online service business for sale",
+ "results": [
+  "flippa.com online service websites for sale",
+  "flippa.com services category listings",
+  "empireflippers.com service businesses for sale",
+  "flippa.com services internet listing",
+  "flippa.com services health and beauty listing"
+ ],
+ "studied": [
+  {
+   "url": "empireflippers.com/marketplace/service-businesses-for-sale/",
+   "words": 1800,
+   "has": [
+    "types of service businesses",
+    "what the broker vets before listing",
+    "owner dependence and transferability",
+    "how to compare listings",
+    "how to buy through the broker",
+    "FAQ",
+    "no fee table and no contract-assignment detail"
+   ],
+   "figures": "Valuation based on the last 12 months of net profit, 'typically 1.7x to 5x or more'. Listing eligibility: 12 months of earnings and at least $24,000 a year net profit. Sample listing #96497: price $6,475,007, net profit $1,798,613, 3.6x. Page modified 2026-11-16; sales totals undated. A broker's own page, so treat as its claim."
+  }
+ ],
+ "gaps": [
+  "Owner-dependence test as a scored checklist: owner hours a week, who sells the work, written SOPs, and whether staff could deliver for a month without the owner. Then a worked example of two agencies with the same profit and different owner hours, with invented labelled figures and the price effect.",
+  "Client concentration arithmetic: a table of the top client's share, the top five clients' share, and the profit left if the largest client leaves (invented, labelled). Show the formula so readers can run it.",
+  "What to read in client contracts before buying: whether the contract can be assigned, termination-for-convenience terms, and retainer history. Ask for 24 months of invoices, not a summary.",
+  "Staff and handover plan: key-person list, a 30, 60 and 90-day handover, and an earn-out or seller-financing option (link to the glossary terms). Keep non-compete and employment law out, or hold for review.",
+  "Honest risks: a practice that only the seller can run is hard to value; say that the buyer pays for transferable income, and that a sale can stall if one client is the owner's personal friend.",
+  "A real FAQ with three questions (for example, is a service business easier to buy than a store, and what should be in the contracts list). Link to /guides/how-to-value-a-marketing-agency/ rather than repeating it."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

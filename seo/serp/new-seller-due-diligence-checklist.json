@@ -1,0 +1,46 @@
+{
+ "page": "seller-due-diligence-checklist",
+ "query": "due diligence checklist for selling a business",
+ "results": [
+  "bizbuysell.com due diligence checklist: what to verify before buying a business",
+  "smallbiztrends.com selling a business checklist",
+  "score.org legal due diligence checklist for a business sale",
+  "dlapiper.com seller due diligence",
+  "nolo.com selling your business: a guide to the due diligence process"
+ ],
+ "studied": [
+  {
+   "url": "bizbuysell.com/learning-center/article/sell-due-diligence-checklist-what-to-verify-before-buying-a-business",
+   "words": 1000,
+   "has": [
+    "financial records list (P&L, cash flow, balance sheet, ledger, receivables and payables)",
+    "debts and lease list",
+    "add-backs the seller must explain",
+    "document list by category (incorporation, contracts, licences, IP)"
+   ],
+   "figures": "Audited financial statements 'for the last three years'; tax returns 'for at least the past three years'; customer purchase history 'for the last 2-3 years'. No article date; footer '© 2026 CoStar Group'. Sidebar promo '$19.95' marked 'Now available FREE!'."
+  },
+  {
+   "url": "smallbiztrends.com/selling-a-business-checklist/",
+   "words": 2400,
+   "has": [
+    "pre-sale preparation: valuation, data room, prequalifying buyers",
+    "advisors: accountant, attorney, broker, valuation expert",
+    "deal documents: NDA, indication of interest, letter of intent, purchase agreement",
+    "notifying the state, IRS and revenue department"
+   ],
+   "figures": "Broker commission 'about 10%' when the sale is under $1 million; no figures for larger sales. Tax documents 'usually federal and state for 3 years'. Published 5 Nov 2024; footer '2003 - 2026'. Heavy sponsored-guide and affiliate links."
+  }
+ ],
+ "gaps": [
+  "Seller prep timeline (30, 60 and 90 days before a buyer asks), with an owner named for each item",
+  "Financial pack: three years of P&L, bank and processor statements reconciled to the P&L, and an add-back schedule with support; a worked reconciliation example with clearly illustrative numbers",
+  "Access and accounts inventory: registrar, hosting, ad accounts, email, payment processor, marketplace seller account, with the transfer method for each and the 'bus factor' check",
+  "Contracts and IP list: supplier, customer, employee and licence agreements, and who owns the brand and code; explain how a missing document lowers price or delays closing",
+  "Early disclosure of known issues (refund spikes, chargebacks, policy strikes, disputes) with the cost of hiding them found in diligence",
+  "Link to /guides/digital-business-due-diligence/ (buyer's view) and /guides/data-room-checklist/ (folders) without repeating them"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

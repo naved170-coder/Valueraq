@@ -1,0 +1,48 @@
+{
+ "page": "kdp-business-for-sale",
+ "query": "kdp business for sale",
+ "results": [
+  "flippa.com buy Amazon KDP businesses",
+  "flippa.com blog how to buy an Amazon KDP business",
+  "flippa.com KDP outdoor niche listing",
+  "kdp.amazon.com help topic on merging accounts",
+  "empireflippers.com business retail listing"
+ ],
+ "studied": [
+  {
+   "url": "flippa.com/blog/how-to-buy-an-amazon-kdp-business/",
+   "words": 2500,
+   "has": [
+    "what KDP is and how royalties work",
+    "KDP Select",
+    "what to consider: niche, demographics, content, audiobooks, copyrights, time",
+    "four steps to buy",
+    "says the whole account transfers by merge in escrow",
+    "author is a Flippa buyer ambassador who sells KDP businesses"
+   ],
+   "figures": "Published 21 Jan 2022, updated 23 Oct 2024. Profit multiple about 2.0 'fair'; 1.7-1.8 'might indicate a bargain'. Ebook royalty 35%-75%; paperback 60% minus printing. KDP Select: 90-day exclusivity, up to 5 free-promotion days, 70% royalties in Japan, India, Brazil, Mexico. Example: $31,321.49 annual profit, 47% margin (undated). 'About 80%' of the ebook market (undated)."
+  },
+  {
+   "url": "kdp.amazon.com/help?topicId=G200634350",
+   "words": 1300,
+   "has": [
+    "merging KDP accounts: conditions",
+    "what does not transfer",
+    "deceased or incapacitated author process",
+    "no formal way to add a manager"
+   ],
+   "figures": "No dates except an unrelated banner. Merge moves published books; requires at least one 'Live' book and complete tax and bank details. Not transferred: tax profile, sales reports, payment information, active Ads, A+ Content. Amazon's own page."
+  }
+ ],
+ "gaps": [
+  "What transfers: Amazon's own help page says a merge moves the published books but not sales reports, payment information, the tax profile, active Ads or A+ Content. The Flippa page says the whole account transfers. Our article must follow Amazon's page and say what the buyer must still arrange.",
+  "Royalty history worked example with invented, labelled figures: 12 monthly royalty reports, the 12-month average, a seasonal month, the share of income from the top title, and what a buyer should ask for.",
+  "Title dependence: a checklist for one bestseller versus a spread catalogue, with the arithmetic for the share from the top title and what happens if it stops selling.",
+  "Rights checklist: who owns the copyright, ghostwriter or translator contracts, audiobook rights, and KDP's current content rules on AI-generated and translated work (cite the KDP page and its date). Tax on royalties is a country rule: hold for review.",
+  "Valuation: use VALUERAQ's default range from app/valuation.py or /tools/website-valuation/ with a clear note that royalty income is not a website, and show the arithmetic. Do not repeat the 'fair multiple' of a competitor.",
+  "Honest risks: ad spend that changes margins, freelance writers who leave, and platform rule changes. Keep each claim tied to a dated source."
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}

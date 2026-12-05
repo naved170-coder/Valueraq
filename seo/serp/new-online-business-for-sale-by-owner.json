@@ -1,0 +1,34 @@
+{
+ "page": "online-business-for-sale-by-owner",
+ "query": "online business for sale by owner",
+ "results": [
+  "feinternational.com contracts and escrow: what you need to know",
+  "escrow.com domains: buy and sell domains and websites securely",
+  "bizbuysell.com avoid scams",
+  "feinternational.com the process of buying an online business"
+ ],
+ "studied": [
+  {
+   "url": "feinternational.com/blog/contracts-and-escrow-what-you-need-to-know",
+   "words": 850,
+   "has": [
+    "asset purchase agreement overview (consideration, non-compete, assets, transition assistance)",
+    "escrow flow: deposit, transfer, inspection period, release",
+    "dispute arbitration mention",
+    "advice to get legal counsel"
+   ],
+   "figures": "Escrow.com 'usually charges a fee of ~1% of transaction value on deals over $25,000', usually split between buyer and seller; 'several hundred successful transactions'. Byline March 3, 2014, footer '© 2026'. Fee not checked against Escrow.com's current pricing. Focused on brokered deals, with little on direct sales."
+  }
+ ],
+ "gaps": [
+  "Protection list for an owner-direct deal: escrow with the provider's current published fee schedule (dated), a written asset purchase agreement, proof of revenue through the payment processor and platform, transfer of each account, and a holdback",
+  "Scam checks: verify the seller's identity and ownership directly with the platform; a screenshot of a dashboard is not proof; a red-flag list for pressure to skip escrow",
+  "Side-by-side table of what a broker would have done (due diligence, letter of intent, agreement terms, transition) against what the owner must now arrange",
+  "What the agreement should cover: non-compete, transition period, earn-out or holdback, and reps and warranties, with the point that the reader should take legal advice (general information only)",
+  "The studied 1% escrow fee is from a 2014 byline; check and date it, or describe fees only as 'ask the provider'",
+  "Link to /guides/how-to-sell-your-online-business-without-a-broker/ without repeating it"
+ ],
+ "collected": "2026-12-05",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+}
