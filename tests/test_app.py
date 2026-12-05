@@ -1587,7 +1587,7 @@ class ConversionAudit(Base):
         self.assertIn("3.0×", page)
 
 
-class ProFeatures(Base):
+class ProFeaturesBasics(Base):
     """Pro (Dec 2026): 72-hour first look, instant alerts for Pro, deal check; cannibalisation ignores merged pages."""
 
     def setUp(self):
@@ -1670,6 +1670,14 @@ class ProFeatures(Base):
             self.assertEqual(rankings.cannibalisation(qp), [])
             qp["how much is my website worth\t/guides/website-worth-examples/"] = dict(clicks=0, impressions=20, position=30.0)
             self.assertEqual(len(rankings.cannibalisation(qp)), 1)
+
+    def test_cannibalisation_merges_full_addresses(self):
+        from app import rankings
+        site = "https://www.valueraq.com"
+        qp = {"website worth calculator\t" + site + "/tools/website-valuation/": dict(clicks=0, impressions=30, position=40.0),
+              "website worth calculator\t" + site + "/calculators/website-worth-calculator/": dict(clicks=0, impressions=25, position=50.0)}
+        with self.app.app_context():
+            self.assertEqual(rankings.cannibalisation(qp), [])
 
 
 class LaunchOffer(Base):

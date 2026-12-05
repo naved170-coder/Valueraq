@@ -16,6 +16,7 @@ import datetime
 import hashlib
 import io
 import json
+from urllib.parse import urlparse
 import os
 import re
 
@@ -324,7 +325,8 @@ def cannibalisation(qp):
     by_q = {}
     for k, v in qp.items():
         q, p = k.split("\t", 1)
-        p = targets.get(p, p)
+        path = urlparse(p).path or p   # Search Console gives full addresses; redirects are stored as paths
+        p = targets.get(path, path)
         rows = by_q.setdefault(q, {})
         if p in rows:   # the old address and the page it moved to count as one page
             a = rows[p]

@@ -94,6 +94,15 @@ Rehan runs each time and calls in the others only when there is work for them.
 
 ## 7. TODO list (open items)
 
+**Keywords (Naveed asked for a keyword check, 2026-12-05).** Ranker: (1) new pages must target a keyword from
+`seo/keywords.json` (Google Keyword Planner) or a query we already get in Search Console (`kw-positions` log), with
+buying, selling or valuing intent. No more general finance terms (net profit, WACC, cash flow, goodwill, book value):
+we sit at 55 to 90 for them with zero clicks. (2) Put effort where we can win: SaaS valuation calculator (many small
+sites rank, we get 256 impressions at 77), the website-worth family (Google ranks articles here, so build the guide
+side and link the tool) and apps (we are 7.8 for "app valuation"). (3) "For sale" keywords are owned by Flippa,
+BizBuySell, Acquire and Quiet Light; our category pages climb only with real listings, so listings come first.
+(4) Days 91 and 92 were retargeted from "acquirer company" and "site to buy" (wrong intent) to "who buys online businesses" and "where to buy and sell websites".
+
 **CTR (Naveed, 2026-12-05): CTR is low mainly because most pages sit at positions 50 to 90.** Snippets for the 9
 pages already near page 1 were rewritten to match their real queries (2026-12-05). Ranker and Rehan: read the daily
 `ctr-pages` log; (1) push pages ranked 8 to 30 onto page 1 (internal links from strong pages, fuller answers to the
