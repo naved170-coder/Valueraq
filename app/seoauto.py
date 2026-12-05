@@ -694,6 +694,7 @@ def start_scheduler(app):
                     send_research_low_once()
                     from . import agents
                     agents.log_metrics_once()
+                    agents.log_funnel_once()
                     agents.send_report_once()
                     agents.log_ctr_pages_once()
                     agents.log_kw_positions_once()

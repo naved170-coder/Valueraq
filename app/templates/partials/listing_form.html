@@ -31,7 +31,7 @@
   {% if not editing %}<p class="hint" data-draft-note role="status" hidden><span data-draft-text></span> <button type="button" class="linkish" data-draft-clear>Clear the saved copy</button></p>{% endif %}
   <p class="hint">Takes about five minutes. To send it for review you only need <b>seven things</b>: category, title, description, asking price, monthly revenue, monthly profit and age. Everything marked <span class="tag later">Add before it goes live</span> can wait until after you submit. Fields marked <b>private</b> are seen only by the {{ BRAND }} review team, never by buyers.</p>
 
-  <fieldset class="group"><legend>1. The business</legend>
+  <fieldset class="group"{% if not editing %} data-track-once="sell_form_started"{% endif %}><legend>1. The business</legend>
   <div class="field{% if errors.category %} error{% endif %}"><label for="l-cat">Category</label>
     <select id="l-cat" name="category" required><option value="">Choose…</option>{% for c in cats %}<option value="{{ c.slug }}" {% if data.get('category') == c.slug %}selected{% endif %}>{{ c.name|replace(' for Sale','') }}</option>{% endfor %}</select>{{ ferr('category') }}</div>
   <div class="field{% if errors.title %} error{% endif %}"><label for="l-title">Listing title</label><input id="l-title" name="title" value="{{ data.get('title') or '' }}" maxlength="90" required><p class="hint">Describe the business, not the domain. For example: "Profitable B2B scheduling SaaS for dental clinics".</p>{{ ferr('title') }}</div>
@@ -42,7 +42,7 @@
   </div>
   </fieldset>
 
-  <fieldset class="group"><legend>2. Revenue and profit</legend>
+  <fieldset class="group"{% if not editing %} data-track-once="sell_form_started"{% endif %}><legend>2. Revenue and profit</legend>
   <p class="hint">Use monthly averages for the last 12 months. List each source of income separately. For example: "Shopify store sales", "Amazon sales", "Display ads", "Affiliate commissions", "Subscriptions", "In-store sales".</p>
   {% for i in range(max_segments) %}{% set s = segs[i] if i < segs|length else {} %}
   <div class="form-grid seg-row">

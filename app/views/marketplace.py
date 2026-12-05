@@ -557,6 +557,8 @@ def sell():
             if not draft:
                 return redirect(url_for("account.listing_in_review", lid=lid))
             return redirect(url_for("account.listings"))
+        # Field names only, never what was typed: shows which part of the form stops sellers.
+        analytics.server_event("sell_form_error", {"fields": sorted(errors)[:20], "anon": anon})
         return render_page("sell.html", meta, status=status_code, data=data, errors=errors, prefilled=prefilled,
                            cats=catalog.CATEGORIES, models=catalog.BUSINESS_MODELS, editing=None, anon=anon,
                            tool_key=_tool_key(), demand=demand, **form_context(data))

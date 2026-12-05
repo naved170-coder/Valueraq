@@ -186,6 +186,48 @@ def card_states(r):
     return cards
 
 
+_PUBLIC_PATH = re.compile(r"^/(?:(?:tools|calculators|guides|glossary|businesses-for-sale|sell|pricing|brokers|about|"
+                          r"methodology|blog|signup|login)(?:/[a-z0-9-]{1,80}){0,2}/?)?$")
+FUNNEL_EVENTS = ("tool_started", "tool_completed", "valuation_generated", "result_click", "signup_started", "signup",
+                 "sell_form_started", "sell_form_error", "listing_created", "listing_viewed", "listing_inquiry")
+
+
+def funnel_snapshot(days=7, limit=12):
+    """Totals only (no people, no ids): where visits start and where they stop. Only ordinary public page paths are
+    listed; anything else (token links, typed junk) is counted as "other"."""
+    since = db.now() - days * 86400
+    q = lambda sql, *a: db.query(sql, a)
+    clean = lambda p: p if p and _PUBLIC_PATH.match(p) else "other"
+    landing, channels = {}, {}
+    for r in q("SELECT landing_path p, COALESCE(channel,'?') c, COUNT(DISTINCT session_id) n FROM events "
+               "WHERE name='page_view' AND created_at>=? GROUP BY p, c", since):
+        c = r["c"] if re.match(r"^[a-z?]{1,12}$", r["c"]) else "other"
+        landing[clean(r["p"])] = landing.get(clean(r["p"]), 0) + r["n"]
+        channels[c] = channels.get(c, 0) + r["n"]
+    pages = q("SELECT COUNT(*) n, SUM(CASE WHEN k=1 THEN 1 ELSE 0 END) one FROM (SELECT session_id, COUNT(*) k FROM "
+              "events WHERE name='page_view' AND created_at>=? AND session_id IS NOT NULL GROUP BY session_id)", since)[0]
+    events = {r["name"]: r["n"] for r in q(
+        "SELECT name, COUNT(DISTINCT COALESCE(session_id, id)) n FROM events WHERE created_at>=? AND name IN "
+        f"({','.join('?' * len(FUNNEL_EVENTS))}) GROUP BY name", since, *FUNNEL_EVENTS)}
+    sell_views = q("SELECT COUNT(DISTINCT session_id) n FROM events WHERE name='page_view' AND path='/sell/' "
+                   "AND created_at>=?", since)[0]["n"]
+    return dict(days=days, sessions=pages["n"], one_page_sessions=pages["one"] or 0, channels=channels,
+                landing=sorted(([p, n] for p, n in landing.items()), key=lambda x: -x[1])[:limit],
+                sell_page_sessions=sell_views, events=events)
+
+
+def log_funnel_once():
+    """Once a day: log the funnel totals for Rehan's run."""
+    key = "agents-funnel:" + seoauto.local_now().date().isoformat()
+    conn = db.get_db()
+    cur = conn.execute("INSERT OR IGNORE INTO seo_alerts(day, sent_at) VALUES (?,?)", (key, db.now()))
+    conn.commit()
+    if not cur.rowcount:
+        return False
+    current_app.logger.info("agents-funnel %s", json.dumps(funnel_snapshot()))
+    return True
+
+
 def log_metrics_once():
     """Once a day, log the figures so Rehan's run can read them from Render's logs."""
     key = "agents-metrics:" + seoauto.local_now().date().isoformat()
