@@ -84,6 +84,10 @@ def register(app):
     app.jinja_env.filters['fromjson'] = _json.loads
     app.jinja_env.filters.update(money=money, num=num, pct=pct, effect=effect, human_date=human_date, mult=mult, datetime_utc=datetime_utc, long_day=long_day)
 
+    from . import outside as _outside
+    app.jinja_env.globals['outside_panel'] = _outside.panel
+    app.jinja_env.globals['outside_panels'] = _outside.all_panels
+
     def _unread():
         from .views.market_account import unread_count
         return unread_count(g.get("user"))

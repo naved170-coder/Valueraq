@@ -16,6 +16,16 @@
       <thead><tr><th>Business type</th><th>Base metric</th><th class="r">Low</th><th class="r">Midpoint</th><th class="r">High</th></tr></thead>
       <tbody>{% for r in base_rows %}<tr><td><a href="{{ r.tool }}">{{ r.type }}</a></td><td>{{ r.basis }}</td><td class="r num">{{ r.low|mult }}</td><td class="r num">{{ r.mid|mult }}</td><td class="r num">{{ r.high|mult }}</td></tr>{% endfor %}</tbody>
     </table></div>
+    {% set ops = outside_panels() %}
+    {% if ops %}
+    <h2 id="published-figures">How our ranges compare with published figures</h2>
+    <p>Our own method stays the main result. These are multiples that named outside sources have published for small online businesses. Each row links to the page we read (checked {{ ops[0].checked }}).</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Business type</th><th>Our base range</th><th>Source</th><th>Published figure</th><th>What it measures</th><th>Date</th></tr></thead>
+      <tbody>{% for op in ops %}{% for r in op.rows %}<tr><td>{% if loop.first %}{{ op.label }}{% endif %}</td><td class="num">{% if loop.first %}{{ op.base.low|mult }} to {{ op.base.high|mult }}{% endif %}</td><td><a href="{{ r.url }}" rel="nofollow noopener" target="_blank">{{ r.source }}</a></td><td>{{ r.figure }}</td><td>{{ r.measures }}</td><td>{{ r.date }}</td></tr>{% endfor %}{% endfor %}</tbody>
+    </table></div>
+    <p class="hint">Published figures differ in what they measure (profit, SDE or revenue) and in business size; we show them so you can compare, not as a guarantee. We show nothing for a business type when we have no usable published figure.</p>
+    {% endif %}
     <h2 id="adjustments">Adjustment rules</h2>
     <p>Each rule changes the multiple by the percentage shown. Rules that don't apply to a business type, or whose input is left blank, are skipped. Effects multiply together, and the combined factor is limited to between ×{{ '%.1f'|format(floor) }} and ×{{ '%.1f'|format(ceil) }}.</p>
     {% for rule in rules %}
