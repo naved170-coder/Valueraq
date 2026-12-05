@@ -8,6 +8,7 @@ h1: LTV (Customer Lifetime Value)
 definition: Customer lifetime value (LTV) is an estimate of the total gross profit a business earns from an average customer over the whole time they remain a customer.
 cluster: saas
 related: /glossary/cac/, /glossary/churn/, /glossary/gross-margin/
+keywords: customer lifetime value, ltv, ltv formula, what is ltv
 updated: 2026-11-28
 ---
 

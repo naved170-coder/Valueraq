@@ -8,6 +8,7 @@ h1: EBITDA
 definition: EBITDA (earnings before interest, taxes, depreciation and amortization) is a measure of a business's operating profit that excludes financing costs, taxes and non-cash charges for the wear or write-down of assets.
 cluster: analysis
 related: /glossary/sde/, /glossary/profit-multiple/, /guides/business-valuation/
+keywords: ebitda, what is ebitda, ebitda formula, ebitda meaning
 updated: 2026-11-21
 ---
 

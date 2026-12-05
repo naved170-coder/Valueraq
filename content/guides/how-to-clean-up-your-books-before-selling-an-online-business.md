@@ -15,9 +15,9 @@ publish_at: 2026-11-27T01:00Z
 image: /static/img/articles/how-to-clean-up-your-books-before-selling-an-online-business.png
 image_alt: Featured image for the guide How to Clean Up Your Books Before Selling an Online Business
 score: 8.7
-related: /guides/how-to-calculate-sde/, /guides/how-to-read-a-profit-and-loss-statement/, /guides/how-to-document-your-business-before-selling/, /guides/what-documents-do-buyers-ask-for/, /guides/financial-due-diligence-checklist/, /glossary/add-backs/
-cta: /tools/
-cta_text: Once your numbers are clean, value your business to see what they support.
+related: /guides/how-to-calculate-sde/, /guides/how-to-read-a-profit-and-loss-statement/, /guides/how-to-document-your-business-before-selling/, /guides/data-room-checklist/, /guides/financial-due-diligence-checklist/, /glossary/add-backs/
+cta: /tools/website-valuation/
+cta_text: Once the books are clean, see what your business could sell for with the free tool.
 ---
 
 ## Key takeaway
@@ -205,7 +205,7 @@ You do not need to do everything at once. A plan across the year before you list
 | 6 months before | Close each month within a few weeks. Tag expenses as ongoing, personal or one-time. Start your add-back table with receipts. |
 | 3 months before | Build the clean 12-month profit and loss statement. Fix gaps in the bridge from sales to bank. Review it with an accountant. |
 | 1 month before | Freeze the numbers. Collect bank statements, payout reports and tax returns in one folder. Prepare a short note explaining any unusual month. |
-| Listing day | Share only what the buyer is entitled to see, after an NDA. See [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) and the [data room checklist](/guides/data-room-checklist/). |
+| Listing day | Share only what the buyer is entitled to see, after an NDA. See [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) and the [data room checklist](/guides/data-room-checklist/). |
 
 If you cannot start 12 months out, start now. A few clean months beat none, and you can tell buyers when the cleanup began.
 

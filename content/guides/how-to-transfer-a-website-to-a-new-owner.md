@@ -16,8 +16,8 @@ image: /static/img/articles/how-to-transfer-a-website-to-a-new-owner.png
 image_alt: How Do You Transfer a Website to a New Owner? (VALUERAQ quick answer)
 score: 8.6
 related: /guides/how-to-sell-a-website/, /guides/selling-digital-businesses/, /guides/digital-business-due-diligence/, /glossary/escrow/, /glossary/asset-sale/, /buyer-safety/
-cta: /guides/how-to-sell-a-website/
-cta_text: Our step-by-step guide to selling a website covers records, pricing, the listing and the full handover.
+cta: /tools/website-valuation/
+cta_text: Selling the site? Check its value free before you agree a price.
 ---
 
 ## The short answer

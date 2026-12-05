@@ -129,7 +129,7 @@ Use this checklist before you trust any estimate, including ours.
 4. List your risks honestly: churn, one big customer, one acquisition channel, founder hours.
 5. Calculate a range, not a point, and expect real offers to differ from it.
 
-You can do steps 3 to 5 in a few minutes with the free [SaaS valuation tool](/tools/saas-valuation/) or the [SaaS valuation calculator](/calculators/saas-valuation-calculator/). Both show every step and label each figure as user-provided, platform assumption or calculated.
+You can do steps 3 to 5 in a few minutes with the free [SaaS valuation tool](/tools/saas-valuation/) or the [ARR multiple calculator](/calculators/saas-valuation-calculator/). Both show every step and label each figure as user-provided, platform assumption or calculated.
 
 ## What a buyer will actually test
 

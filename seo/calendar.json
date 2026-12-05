@@ -493,20 +493,6 @@
      "words": "300-600",
      "hold": false,
      "images": "1 featured image"
-    },
-    {
-     "kind": "guides",
-     "type": "Question answered",
-     "slug": "what-documents-do-buyers-ask-for",
-     "title": "What Documents Do Buyers Ask For When You Sell an Online Business?",
-     "primary_keyword": "documents for due diligence",
-     "cluster": "selling",
-     "section": "Quick answers",
-     "words": "300-600",
-     "tool_link": "/guides/digital-business-due-diligence/",
-     "hold": false,
-     "hold_reason": null,
-     "images": "1 featured image"
     }
    ]
   },
@@ -1438,20 +1424,6 @@
      "cluster": "buying",
      "words": "300-600",
      "hold": false,
-     "images": "1 featured image"
-    },
-    {
-     "kind": "guides",
-     "type": "Question answered",
-     "slug": "what-is-a-fair-price-for-a-small-saas",
-     "title": "What Is a Fair Price for a Small SaaS Business?",
-     "primary_keyword": "saas business valuation",
-     "cluster": "saas",
-     "section": "Quick answers",
-     "words": "300-600",
-     "tool_link": "/tools/saas-valuation/",
-     "hold": false,
-     "hold_reason": null,
      "images": "1 featured image"
     }
    ]
@@ -3296,28 +3268,6 @@
    ]
   },
   {
-   "day": 81,
-   "pages": [
-    {
-     "kind": "guides",
-     "type": "Question answered",
-     "slug": "how-long-does-due-diligence-take",
-     "title": "How Long Does Due Diligence Take When Buying a Website?",
-     "primary_keyword": "how long does due diligence take",
-     "secondary_keywords": [
-      "due diligence period",
-      "due diligence timeline for buying a website"
-     ],
-     "cluster": "buying",
-     "words": "300-600",
-     "hold": false,
-     "priority": "valuable keyword (2026-11-28 research)",
-     "section": "Quick answers",
-     "tool_link": "/guides/financial-due-diligence-checklist/"
-    }
-   ]
-  },
-  {
    "day": 82,
    "pages": [
     {
@@ -3540,6 +3490,483 @@
      "hold": false,
      "hold_reason": null,
      "priority": "valuable keyword (2026-12-04 keyword list, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 91,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "who-buys-online-businesses",
+     "title": "Who Buys Online Businesses? A Guide to Acquirers",
+     "primary_keyword": "acquirer company",
+     "secondary_keywords": [
+      "acquiring business"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/guides/how-to-sell-a-website/",
+     "brief": "Who acquires small online businesses (individual buyers, holding companies, strategic acquirers, marketplaces and brokers' clients), what each type pays attention to, and how a seller can reach each. Sellers see who is likely to buy; buyers see who they compete with.",
+     "hold": true,
+     "hold_reason": "Names acquirers, companies and marketplaces",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 92,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "where-to-buy-and-sell-websites",
+     "title": "Where to Buy and Sell Websites: Top Sites Compared",
+     "primary_keyword": "site to buy",
+     "secondary_keywords": [
+      "buy sites",
+      "sites to sell",
+      "for sale sites",
+      "websites buying"
+     ],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/businesses-for-sale/websites/",
+     "brief": "Country-by-country directory of where websites are listed (United States, United Kingdom, Canada, Australia), compared by listing type, who pays and buyer reach. Link to /guides/how-to-buy-a-website/ and /guides/how-to-choose-a-business-marketplace/ without repeating them.",
+     "hold": true,
+     "hold_reason": "Names other listing sites and their fees",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 93,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-get-your-business-valued",
+     "title": "How to Get Your Business Valued (Options and Costs)",
+     "primary_keyword": "how to get a business valued",
+     "secondary_keywords": [
+      "how to get business valuation",
+      "online business appraisal",
+      "company valuation online"
+     ],
+     "cluster": "analysis",
+     "section": "Valuation",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Options for getting a formal number instead of a DIY estimate: calculator, broker opinion, accountant, professional appraiser. What each gives, what it usually costs (ask-for-a-quote only, no invented prices), when each is worth it. Distinct from /guides/how-accurate-is-a-business-valuation-calculator/; link to it.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 94,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-buy-an-ai-domain",
+     "title": "How to Buy an AI Domain Name",
+     "primary_keyword": "buy an ai domain",
+     "secondary_keywords": [
+      "ai domains for sale"
+     ],
+     "cluster": "domains",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "How to find, price and buy an AI-related domain name (for example .ai): registry rules to check, renewal price, appraisal, escrow, transfer. Link to /guides/how-to-buy-a-domain-name/ and /guides/domain-appraisal-explained/ without repeating them.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 95,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "buying-and-selling-an-amazon-seller-account",
+     "title": "Buying and Selling an Amazon Seller Account",
+     "primary_keyword": "amazon business seller account",
+     "secondary_keywords": [
+      "business seller account amazon",
+      "sell on amazon business",
+      "sell your amazon fba business"
+     ],
+     "cluster": "ecommerce",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/ecommerce-valuation/",
+     "brief": "How an Amazon seller account or FBA business changes hands, what can and cannot transfer, and what both sides check. Link to /guides/how-to-buy-an-amazon-fba-business/ and /guides/amazon-fba-business-valuation/ without repeating them. Only transfer rules from Amazon's own help pages, opened on the day.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 96,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "best-websites-to-sell-a-domain-name",
+     "title": "Best Websites to Sell a Domain Name",
+     "primary_keyword": "domain selling websites",
+     "secondary_keywords": [
+      "domain sales broker"
+     ],
+     "cluster": "domains",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Compare marketplaces and brokers for selling a domain by fees, buyer reach and speed, using only facts from each site's own public pages, opened on the day. Link to /glossary/domain-broker/ and /guides/domain-appraisal-explained/. Competitor content: held for approval.",
+     "hold": true,
+     "hold_reason": "Names competitors and their fees",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 97,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "saas-marketplaces",
+     "title": "SaaS Marketplaces to Buy and Sell Software Businesses",
+     "primary_keyword": "saas marketplace",
+     "secondary_keywords": [
+      "buy saas software",
+      "platform to sell software",
+      "buy saas website"
+     ],
+     "cluster": "saas",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/saas-valuation/",
+     "brief": "Marketplaces and brokers where SaaS businesses are listed, compared by fees, deal types and buyer type, using only facts from each site's own public pages. Builds on /guides/how-to-buy-a-saas-business/ and /guides/how-to-sell-a-saas-business/ without repeating them. Competitor content: held for approval.",
+     "hold": true,
+     "hold_reason": "Names competitors and their fees",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 98,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "automated-businesses-for-sale",
+     "title": "Automated Businesses for Sale: A Buyer's Guide",
+     "primary_keyword": "automated business for sale",
+     "secondary_keywords": [
+      "automated businesses for sale",
+      "digital business for sale",
+      "internet business for sale"
+     ],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "What \"automated\" means in a listing, how to check owner hours and what really runs without the owner, and how to price it. Link to /guides/turnkey-online-business/ and /guides/digital-business-due-diligence/ without repeating them.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 99,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "best-small-businesses-to-invest-in",
+     "title": "Best Small Businesses to Buy as an Investment",
+     "primary_keyword": "best business to invest",
+     "secondary_keywords": [
+      "small business to invest in",
+      "good business to invest in",
+      "investment business opportunities"
+     ],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Acquisition criteria for comparing small businesses to buy as an investment (earnings, risk, owner hours, transfer), with a worked comparison using VALUERAQ's default ranges. No promises of returns. Link to /guides/what-to-look-for-in-an-online-business-to-buy/.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 100,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-price-a-business-for-sale",
+     "title": "How to Price a Business for Sale",
+     "primary_keyword": "how to determine a business selling price",
+     "secondary_keywords": [
+      "how to determine the sale price of a business",
+      "how to determine a business sale price",
+      "how to determine business selling price"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "How a seller sets a realistic asking price before going to market: value range, multiple check, pricing room, what buyers will test. Link to /guides/what-percentage-of-asking-price-do-online-businesses-sell-for/ and /glossary/asking-price/ without repeating them.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 101,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "online-business-for-sale-by-owner",
+     "title": "Online Businesses for Sale by Owner: Pros and Risks",
+     "primary_keyword": "online business for sale by owner",
+     "secondary_keywords": [],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/sell/",
+     "brief": "Buyer protection in owner-direct deals: checks, escrow, written agreement, what a broker would have done for you. Link to /guides/how-to-sell-your-online-business-without-a-broker/ without repeating it.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 102,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "seller-due-diligence-checklist",
+     "title": "Seller Due Diligence Checklist: Be Ready to Sell",
+     "primary_keyword": "due diligence checklist for selling a business",
+     "secondary_keywords": [
+      "due diligence checklist",
+      "due diligence requirements checklist",
+      "due diligence process checklist"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/guides/data-room-checklist/",
+     "brief": "The seller's preparation list only: records, accounts, add-backs, documents and answers ready before a buyer asks. Do not repeat /guides/digital-business-due-diligence/ (the buyer's view) or /guides/data-room-checklist/ (folders); link to both.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 103,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "companies-that-buy-apps",
+     "title": "Companies That Buy Apps and Web Apps",
+     "primary_keyword": "companies that buy apps",
+     "secondary_keywords": [
+      "buy apps and websites",
+      "buy profitable apps",
+      "web apps for sale",
+      "sell web apps"
+     ],
+     "cluster": "app",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/app-valuation/",
+     "brief": "Who buys apps and web apps (individual buyers, app portfolio companies, strategic buyers), what they check and how to approach them. Builds on /guides/how-to-sell-an-app/ and /guides/how-to-transfer-an-app-to-a-new-owner/. Names companies: held for approval.",
+     "hold": true,
+     "hold_reason": "Names companies and their acquisition terms",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 104,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "ecommerce-businesses-for-sale-uk",
+     "title": "Ecommerce Businesses for Sale in the UK",
+     "primary_keyword": "ecommerce business for sale uk",
+     "secondary_keywords": [
+      "buy ecommerce business uk",
+      "shopify stores for sale uk",
+      "amazon business for sale uk",
+      "small online business for sale uk"
+     ],
+     "cluster": "ecommerce",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/ecommerce-valuation/",
+     "brief": "What UK buyers of ecommerce, Shopify and Amazon businesses should check, with a worked price example in US dollars using VALUERAQ's default ranges. No UK tax or legal rules. Pairs with /guides/selling-an-online-business-from-the-uk/.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 105,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "one-word-domains-for-sale",
+     "title": "One-Word Domains for Sale: How to Buy Short Names",
+     "primary_keyword": "one word domains for sale",
+     "secondary_keywords": [
+      "single word domains for sale",
+      "short domains for sale",
+      "buy one word domains",
+      "1 word domains for sale",
+      "top domains for sale"
+     ],
+     "cluster": "domains",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "How to buy short, brandable one-word domains: what makes them expensive, how to value one, how to approach the owner, escrow and renewal cost. Link to /glossary/premium-domain/ and /guides/domain-appraisal-explained/ without repeating them.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 106,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "domain-flipping",
+     "title": "Domain Flipping: Buying and Selling Domains for Profit",
+     "primary_keyword": "domain flipping websites",
+     "secondary_keywords": [
+      "domain flipping sites"
+     ],
+     "cluster": "domains",
+     "section": "Guides",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "How buying and reselling domains works, a worked example of costs and profit with invented figures, the risks and whether it pays. Distinct from /guides/website-flipping-guide/; link to it.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 107,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "online-service-businesses-for-sale",
+     "title": "Online Service Businesses for Sale: Buyer's Guide",
+     "primary_keyword": "online service business for sale",
+     "secondary_keywords": [],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Buying an agency-style or done-for-you service business: owner dependence, client concentration, contracts, staff, and a worked price example. Do not repeat /guides/how-to-value-a-marketing-agency/; link to it.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 108,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "kdp-business-for-sale",
+     "title": "KDP Publishing Businesses for Sale: What to Check",
+     "primary_keyword": "kdp business for sale",
+     "secondary_keywords": [],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "What to check when buying a self-publishing business on Amazon KDP: royalty history, how the account and titles transfer, rights, rank risk, and how to value royalty-based income. Only Amazon's own help pages for platform rules.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 109,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "sell-your-business-online-for-free",
+     "title": "Sell Your Business Online for Free: What to Expect",
+     "primary_keyword": "sell your business online for free",
+     "secondary_keywords": [
+      "sell business online for free"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/sell/",
+     "brief": "What \"free\" selling options really cost later (escrow, legal, time, tax), compared route by route. State VALUERAQ's own terms only by linking to /fees/. Overlaps /guides/ways-to-sell-a-digital-business/; link to it and focus on the costs that come later.",
+     "hold": false,
+     "hold_reason": null,
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
    ]

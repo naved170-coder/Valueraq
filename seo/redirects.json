@@ -2,6 +2,9 @@
  "note": "Pages merged into a stronger page. The old address sends visitors and Google to the new one (301).",
  "redirects": {
   "/glossary/website-flipping/": "/guides/website-flipping-guide/",
-  "/calculators/website-worth-calculator/": "/tools/website-valuation/"
+  "/calculators/website-worth-calculator/": "/tools/website-valuation/",
+  "/guides/how-long-does-due-diligence-take/": "/guides/digital-business-due-diligence/",
+  "/guides/what-documents-do-buyers-ask-for/": "/guides/data-room-checklist/",
+  "/guides/what-is-a-fair-price-for-a-small-saas/": "/guides/saas-valuation-multiples/"
  }
 }

@@ -10,13 +10,12 @@ page_type: reference
 answer: Sell if the price you would receive is worth more to you than the profit you would earn by keeping the business, after counting your hours and the risks you carry. Keep it if the business pays you well, is stable, and you still want to run it.
 keywords: should i sell my online business, sell or keep a business, sell my website or keep it, selling an online business decision
 published: 2026-10-30
-updated: 2026-11-26
-publish_at: 2026-10-30T13:00Z
+updated: 2026-12-05
 image: /static/img/articles/should-i-sell-my-online-business.png
 image_alt: Featured image for the quick answer on whether to sell your online business or keep it
 score: 8.5
 related: /guides/when-to-sell-an-online-business/, /guides/how-to-sell-a-website/, /guides/website-valuation/, /guides/increase-website-value-before-selling/, /guides/what-happens-after-you-sell-a-website/
-cta: /tools/
+cta: /tools/website-valuation/
 cta_text: Run a free valuation to see what your business might sell for before you decide.
 ---
 
@@ -61,6 +60,34 @@ Keeping only wins if profit grows. The sale price is paid now, with no traffic r
 - **What you would do next.** A sale is easier to commit to when you have a plan for the money and the time.
 - **Tax and legal effects.** These depend on your country and your deal. Ask an accountant and an attorney before you decide.
 
+## A second example: fix it first, then sell
+
+Sometimes the answer is neither "sell now" nor "keep it forever". It is "fix the weak points, then sell". Take a website with $3,500 of monthly profit, or $42,000 a year, that is 4 years old with flat revenue.
+
+| Situation | Adjustments | Midpoint value |
+|---|---|---|
+| Today: 30 owner hours a week, 85% of traffic from one channel | Owner time −5%, channel −12%, age +5% | $118,000 |
+| After a year of fixes: 8 owner hours, 55% from the largest channel | Owner time +5%, channel 0%, age +5% | $148,000 |
+
+The midpoint rises by $30,000 ($148,000 − $118,000), using {{BRAND}}'s default website range and adjustment rules (assumptions, not market data). Whether that is worth a year of work depends on how realistic the fixes are, what the site earns while you work on it, and the risk that traffic drops in the meantime. If you cannot make the fixes, selling now at the lower figure may be the better choice. The free [Website Valuation Tool](/tools/website-valuation/) lets you test each change.
+
+## A decision checklist
+
+Answer each honestly. Several "yes" answers on the first three lines point toward selling. Several on the last three point toward keeping.
+
+1. Do you want to stop running this business in the next year?
+2. Would the sale price change something important for you, such as debt, a new project or time?
+3. Do you see a risk to traffic or revenue that you cannot control?
+4. Does the business pay you well for the hours you work?
+5. Is profit steady or growing?
+6. Do you still enjoy the work?
+
+## What to do next
+
+- **Leaning to sell:** get a value range, gather twelve months of records and read [how to sell a website](/guides/how-to-sell-a-website/).
+- **Leaning to keep:** write down what would change your mind, such as a profit drop of a set size, and check again in six months.
+- **Not sure:** value it now and again in six months. A rising range supports waiting, and a falling range supports acting.
+
 ## Frequently asked questions
 
 ### Can I test the market before I decide?
@@ -70,3 +97,11 @@ Yes. A free valuation shows a likely range, and listing does not oblige you to a
 ### Can I make it worth more first?
 
 Often. Cleaner records, fewer owner hours and a more varied traffic mix tend to raise what buyers will pay. See [increase website value before selling](/guides/increase-website-value-before-selling/).
+
+### Can I keep working in the business after a sale?
+
+Often for a short handover period, which is called a [transition period](/glossary/transition-period/). Some buyers also ask you to stay out of the same market, using a [non-compete agreement](/glossary/non-compete-agreement/). Ask an attorney before you agree.
+
+### Does valuing the business commit me to sell?
+
+No. A valuation only shows a range. You can value as often as you like and decide later.

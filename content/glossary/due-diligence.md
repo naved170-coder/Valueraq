@@ -7,6 +7,7 @@ h1: Due Diligence
 definition: Due diligence is the investigation a buyer carries out before completing a purchase, to confirm that a business's figures, assets, legal position and risks are what the seller has described.
 cluster: buying
 related: /guides/digital-business-due-diligence/, /guides/buying-digital-businesses/, /verification/
+keywords: due diligence, what is due diligence, due diligence meaning
 updated: 2026-11-19
 ---
 

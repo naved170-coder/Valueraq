@@ -69,7 +69,7 @@ A seller can only sell what they own and are allowed to transfer. Match each lin
 | Inventory | Stock count, supplier invoices | Count the seller cannot back up |
 | Supplier contracts | Signed copies and whether they can be assigned | Contract that ends when ownership changes |
 
-Our guide on [digital business due diligence](/guides/digital-business-due-diligence/) goes through the checks one area at a time, and [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) lists the paperwork.
+Our guide on [digital business due diligence](/guides/digital-business-due-diligence/) goes through the checks one area at a time, and [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) lists the paperwork.
 
 Checkpoint: every line on the schedule has either proof attached or a note saying what is missing.
 

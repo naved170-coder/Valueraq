@@ -15,7 +15,7 @@ publish_at: 2026-10-16T07:00Z
 image: /static/img/articles/how-to-sell-a-shopify-store.png
 image_alt: Featured image for the guide on how to sell a Shopify store
 score: 8.6
-related: /guides/shopify-store-valuation/, /guides/ecommerce-valuation/, /guides/how-to-sell-a-website/, /guides/digital-business-due-diligence/, /guides/what-documents-do-buyers-ask-for/, /guides/how-escrow-works-for-website-sales/
+related: /guides/shopify-store-valuation/, /guides/ecommerce-valuation/, /guides/how-to-sell-a-website/, /guides/digital-business-due-diligence/, /guides/data-room-checklist/, /guides/how-escrow-works-for-website-sales/
 cta: /tools/ecommerce-valuation/
 cta_text: Enter your store's profit, fulfillment and stock into the free Ecommerce Valuation Tool to get a range you can explain to buyers.
 ---
@@ -48,7 +48,7 @@ Buyers want to confirm that the profit is real. The U.S. Small Business Administ
 | Supplier agreements and prices | Whether the supply is secure and transferable |
 | Advertising account history | What the store spends to win each order |
 
-The longer list is in [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
+The longer list is in [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 
 ## Pre-sale checklist: records to have ready
 

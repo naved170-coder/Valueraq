@@ -10,14 +10,13 @@ page_type: reference
 answer: Without profit, an earnings multiple gives no answer, so the value comes from what the business owns and what a buyer could do with it. Start from its assets minus its debts, use a revenue multiple only if the revenue recurs, and check both against what it would cost a buyer to build the same thing from scratch.
 keywords: how to value a business with no profit, value a business with no profit, valuing a loss making business, business valuation no profit
 published: 2026-10-09
-updated: 2026-11-23
-publish_at: 2026-10-08T19:00Z
+updated: 2026-12-05
 image: /static/img/articles/how-to-value-a-business-with-no-profit.png
 image_alt: Featured image for the quick answer How Do You Value a Business That Makes No Profit
 score: 8.8
 related: /guides/business-valuation-formula/, /guides/business-valuation/, /glossary/revenue-multiple/, /glossary/enterprise-value/, /tools/
-cta: /tools/
-cta_text: If the business turns a small profit, the tools will give you a range.
+cta: /tools/website-valuation/
+cta_text: If the business turns even a small profit, the free tool gives you a value range.
 ---
 
 ## Why the usual method fails
@@ -61,6 +60,27 @@ For an online business, check these first: how revenue and traffic have trended,
 - Which costs are for growth and which are needed just to stand still?
 - How long until it breaks even, and on what assumptions?
 
+## Worked example: recurring revenue with a small loss
+
+Revenue that repeats can still be valued when profit is negative. A SaaS product has $8,000 in monthly recurring revenue (MRR), grows 40% a year, loses 3% of customers a month and has an 80% gross margin. It loses $1,000 a month after costs.
+
+- **Annual recurring revenue (ARR):** $8,000 × 12 = $96,000.
+- **Adjustments:** strong growth adds 15%. Churn of 3% and a gross margin of 80% are baseline, so they change nothing. The combined factor is 1.15.
+- **Adjusted ARR multiple:** the default 2.0x to 5.0x range becomes 2.3x to 5.75x.
+- **Value range:** about $221,000 to $552,000, with a midpoint near $386,000.
+
+The free [SaaS Valuation Tool](/tools/saas-valuation/) shows the same steps. Because the business loses money, it warns that buyers often weight profit heavily, so expect offers toward the low end of the range. These multiples are {{BRAND}}'s default assumptions, not market data. A profit-based tool would return no estimate here, which is why the choice of method matters.
+
+## Before you list a business with no profit
+
+1. **Separate growth spending from running costs.** Show a buyer which costs would stop under a new owner.
+2. **Show the trend.** Twelve months of revenue and costs, month by month, tell a clearer story than a single loss figure.
+3. **State the break-even.** Give the monthly revenue at which profit turns positive, and the evidence behind it.
+4. **List what transfers.** Domain, code, audience, rankings and accounts all count as assets, so document each one.
+5. **Be ready to explain the loss.** A buyer will ask whether it is a choice or a problem.
+
+You can also price the audience and assets on their own. [Can you sell a website with no revenue?](/guides/can-you-sell-a-website-with-no-revenue/) covers the case where there is no income at all.
+
 ## Frequently asked questions
 
 ### Can a loss-making business sell for a high price?
@@ -70,6 +90,14 @@ Yes, when a buyer values the audience, technology or market position more than t
 ### Should I wait until it is profitable before selling?
 
 Usually yes, if you can get there. A business with even a small, steady profit can be valued on earnings, which most buyers find easier to judge.
+
+### Do buyers pay for revenue when there is no profit?
+
+Sometimes. If revenue repeats and costs can be cut, a buyer may pay a multiple of revenue, but usually less than a profitable business of the same size would fetch. The price reflects the buyer's own plan, not a formula.
+
+### What is the simplest first step?
+
+Work out the profit after fixes: the profit once costs a new owner would not carry are removed. If that figure is positive, you can use an earnings multiple as a ceiling and test it against the other methods.
 
 ## Sources
 

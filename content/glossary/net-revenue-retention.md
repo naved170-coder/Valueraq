@@ -8,6 +8,7 @@ h1: NRR (Net Revenue Retention)
 definition: Net revenue retention (NRR) is the percentage of recurring revenue from a group of existing customers that remains after a period, counting upgrades as well as downgrades and cancellations, and excluding new customers.
 cluster: saas
 related: /glossary/churn/, /glossary/mrr/, /glossary/arr/, /glossary/ltv/, /guides/saas-valuation/, /tools/saas-valuation/
+keywords: nrr, net revenue retention formula, what is nrr, nrr formula
 updated: 2026-11-29
 ---
 

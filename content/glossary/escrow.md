@@ -8,6 +8,7 @@ h1: Escrow
 definition: Escrow is an arrangement in which a neutral third party holds the buyer's payment and releases it to the seller only once the conditions agreed by both sides have been met.
 cluster: buying
 related: /glossary/asset-sale/, /glossary/due-diligence/, /glossary/letter-of-intent/, /guides/buying-digital-businesses/, /verification/
+keywords: what is escrow, escrow meaning, how escrow works for online business
 updated: 2026-11-22
 ---
 

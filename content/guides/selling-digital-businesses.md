@@ -11,8 +11,8 @@ answer: To sell a digital business, start by valuing it from 12 months of verifi
 published: 2026-09-30
 updated: 2026-11-26
 related: /sell/, /tools/, /guides/business-valuation/, /guides/digital-business-due-diligence/
-cta: /tools/
-cta_text: Value your business before you list it, and see which factors are lowering its multiple.
+cta: /tools/website-valuation/
+cta_text: Value your site free before you decide how to sell it.
 ---
 
 ## Key takeaway

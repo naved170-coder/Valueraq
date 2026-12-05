@@ -15,7 +15,7 @@ publish_at: 2026-11-28T19:00Z
 image: /static/img/articles/business-valuation-checklist.png
 image_alt: Featured image for the guide Business Valuation Checklist for Online Businesses (Documents + Data)
 score: 8.6
-related: /tools/website-valuation/, /guides/what-documents-do-buyers-ask-for/, /guides/how-many-months-of-data-do-buyers-want/, /guides/how-to-calculate-sde/, /guides/data-room-checklist/, /guides/how-to-prove-your-revenue-to-a-buyer/
+related: /tools/website-valuation/, /guides/data-room-checklist/, /guides/how-many-months-of-data-do-buyers-want/, /guides/how-to-calculate-sde/, /guides/how-to-prove-your-revenue-to-a-buyer/
 cta: /tools/website-valuation/
 cta_text: Once your numbers are ready, the free Website Valuation Tool turns them into a value range in about a minute.
 ---

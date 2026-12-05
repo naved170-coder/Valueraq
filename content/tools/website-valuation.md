@@ -2,6 +2,7 @@
 title: Website Valuation Tool
 h1: Website Worth Calculator and Valuation Tool
 answer: The Website Valuation Tool (our website worth calculator) estimates what a content, affiliate, advertising or lead-generation website is worth by multiplying its annual net profit by a multiple, then adjusting that multiple for the site's age, growth, traffic concentration, monetization and the owner's workload. You enter the figures; the tool shows every step.
+keywords: website worth calculator, website valuation calculator, website valuation checker, website value estimator
 updated: 2026-11-05
 related: /guides/website-valuation/, /guides/revenue-vs-profit-multiples/, /guides/selling-digital-businesses/
 ---
@@ -50,6 +51,8 @@ The form above opens with a hypothetical site: four years old, $6,000 monthly re
 - Estimated value: **[[ex:low]] to [[ex:high]]**, midpoint [[ex:mid]]
 
 [[ex:adjustments]]
+
+Want to see where your number sits? Browse [websites for sale](/businesses-for-sale/websites/) to compare how other sellers price a content, affiliate or ad-funded site. If you already have a figure in mind, you can [list it free](/sell/). Listing is free and {{BRAND}} takes no commission on the sale.
 
 ## What affects a website's value
 

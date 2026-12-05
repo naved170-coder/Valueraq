@@ -8,6 +8,7 @@ h1: SaaS (Software as a Service)
 definition: Software as a service (SaaS) is software delivered over the internet and paid for by subscription, rather than installed and bought once.
 cluster: saas
 related: /glossary/arr/, /glossary/mrr/, /glossary/churn/, /tools/saas-valuation/, /businesses-for-sale/saas/
+keywords: saas, what is saas, software as a service, saas meaning
 updated: 2026-12-01
 ---
 

@@ -10,8 +10,7 @@ page_type: reference
 answer: An existing website is priced on what it earns, not on what it cost to build. VALUERAQ's default range for a website is 2.5 to 4.0 times yearly net profit, so a site that earns $30,000 a year would start around $75,000 to $120,000, plus a budget for transfer and legal costs.
 keywords: how much does it cost to buy an existing website, cost of buying a website, price of an existing website
 published: 2026-11-29
-updated: 2026-11-29
-publish_at: 2026-11-29T01:00Z
+updated: 2026-12-05
 image: /static/img/articles/how-much-does-it-cost-to-buy-an-existing-website.png
 image_alt: How Much Does It Cost to Buy an Existing Website? (VALUERAQ quick answer)
 score: 8.6
@@ -58,6 +57,36 @@ Budget for these before agreeing a price. Ask for a quote on each rather than as
 
 {{BRAND}}'s tools adjust the range for these factors. The steps are on the [methodology page](/methodology/).
 
+## A full budget: price plus extra costs
+
+The price is only part of what leaves your account. This example adds typical cost lines to the middle row above. The extra amounts are invented to show the arithmetic, so get your own quotes before you plan.
+
+| Line | Example amount |
+|---|---|
+| Price at the 3.2x midpoint ($30,000 × 3.2) | $96,000 |
+| Escrow fee | $1,000 |
+| Legal review | $2,000 |
+| Moving the site and one-off developer time | $1,500 |
+| Working capital: three months of running costs at $2,000 a month | $6,000 |
+| **Total cash needed** | **$106,500** |
+
+The extras add $10,500, about 11% on top of the price ($10,500 ÷ $96,000). Dividing the total by the yearly profit gives a rough payback time: $106,500 ÷ $30,000 = 3.55 years. If you will run the site yourself, that profit is also your pay, so a buyer who needs a separate salary should work out the return on a lower figure. [How to calculate ROI when buying a website](/guides/how-to-calculate-roi-when-buying-a-website/) shows the steps.
+
+## Check the multiple behind the asking price
+
+Divide the asking price by yearly profit. A $30,000 site listed at $150,000 is asking 5.0x, above the 2.5x to 4.0x default range, so you would need strong reasons to pay it, such as fast growth or very low owner hours. A listing at $90,000 is 3.0x and sits inside the range. Enter the figures in the [business multiple calculator](/calculators/business-multiple-calculator/) or the free [Website Valuation Tool](/tools/website-valuation/) to see where a price falls.
+
+## What the price should cover
+
+Before you pay, list what comes with the site: the domain, the content, the email list, social accounts, logins, supplier contracts and any handover help from the seller. Anything not written down is not included. [What is included when you buy a website](/guides/what-is-included-when-you-buy-a-website/) has the full list.
+
+## Ways to keep the cost down
+
+- Ask for a handover period in the contract, so the seller helps you for a fixed time after the sale.
+- Pay in stages with escrow, so the full price is released only after the transfer is checked.
+- Compare two or three listings against the same range before you make an offer.
+- Do not skip due diligence to save money. A problem found after payment costs far more than a review before it.
+
 ## Frequently asked questions
 
 ### Is the asking price the price I pay?
@@ -71,3 +100,11 @@ Very small or new sites may be listed cheaply, but with little or no profit ther
 ### Where do I start?
 
 Read [how to buy a website](/guides/how-to-buy-a-website/) for the full process, then use the free tool to compare a listing's asking price with a value range.
+
+### Should I budget for working capital?
+
+Yes. Most sites have monthly costs for writers, tools or ads, and income can dip right after a handover. Keeping a few months of costs in reserve avoids a forced sale of your new site.
+
+### Do monthly running costs count as part of the price?
+
+No. They come out of the profit, which is why profit, not revenue, sets the price. Check that the profit figure already subtracts them.

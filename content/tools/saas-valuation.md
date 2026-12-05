@@ -2,6 +2,7 @@
 title: SaaS Valuation Tool
 h1: SaaS Valuation Tool
 answer: The SaaS Valuation Tool estimates a software-as-a-service business's value as a multiple of its annual recurring revenue (ARR), adjusted for growth, churn, gross margin, customer concentration, age and owner involvement. It also shows the multiple of profit that the result implies, so you can compare it with how profit-focused buyers think.
+keywords: saas valuation calculator, saas arr valuation, valuing a saas business, saas valuation model
 updated: 2026-11-05
 related: /guides/saas-valuation/, /glossary/arr/, /glossary/mrr/, /glossary/churn/, /guides/website-vs-saas-valuation/
 ---
@@ -45,6 +46,8 @@ The form opens with a hypothetical SaaS business: $20,000 MRR, $9,000 monthly pr
 - Implied multiple of annual profit at the midpoint: [[ex:implied]]
 
 [[ex:adjustments]]
+
+Want to see where your number sits? Browse [SaaS businesses for sale](/businesses-for-sale/saas/) to compare how other sellers price a SaaS business. If you already have a figure in mind, you can [list it free](/sell/). Listing is free and {{BRAND}} takes no commission on the sale.
 
 ## What affects a SaaS business's value
 

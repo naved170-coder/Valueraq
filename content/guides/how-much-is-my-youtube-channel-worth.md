@@ -16,8 +16,8 @@ image: /static/img/articles/how-much-is-my-youtube-channel-worth.png
 image_alt: How much is my YouTube channel worth: profit multiples and transfer risks (VALUERAQ guide)
 score: 8.8
 related: /guides/newsletter-valuation/, /guides/business-valuation/, /guides/digital-business-due-diligence/, /guides/how-to-prove-your-revenue-to-a-buyer/, /glossary/key-person-risk/, /glossary/platform-risk/
-cta: /tools/
-cta_text: Compare the method with VALUERAQ's free valuation tools. None is built for YouTube channels, so use them as a cross-check on your own arithmetic.
+cta: /tools/website-valuation/
+cta_text: Enter your channel's monthly profit in the free tool to see a value range.
 ---
 
 ## Key takeaway

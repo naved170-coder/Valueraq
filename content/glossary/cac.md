@@ -8,6 +8,7 @@ h1: CAC (Customer Acquisition Cost)
 definition: Customer acquisition cost (CAC) is the average amount a business spends on sales and marketing to win one new paying customer.
 cluster: analysis
 related: /glossary/ltv/, /glossary/conversion-rate/, /glossary/churn/
+keywords: customer acquisition cost, cac, cac formula, what is cac
 updated: 2026-11-23
 ---
 

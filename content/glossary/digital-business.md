@@ -8,6 +8,7 @@ h1: Digital Business
 definition: A digital business is a business that creates and delivers most of its value, and earns most of its revenue, through the internet, such as a website, SaaS product, AI tool, app, newsletter or online store.
 cluster: analysis
 related: /guides/business-valuation/, /tools/, /businesses-for-sale/
+keywords: digital business, what is a digital business, digital business meaning
 updated: 2026-11-17
 ---
 

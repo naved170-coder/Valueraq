@@ -8,6 +8,7 @@ h1: Customer Concentration
 definition: Customer concentration is the degree to which a business's revenue depends on a small number of customers, sponsors, partners or programmes.
 cluster: analysis
 related: /tools/saas-valuation/, /tools/newsletter-valuation/, /glossary/churn/, /guides/digital-business-due-diligence/, /glossary/platform-risk/
+keywords: customer concentration, customer concentration risk, what is customer concentration
 updated: 2026-11-16
 ---
 

@@ -8,6 +8,7 @@ h1: Profit Multiple
 definition: A profit multiple is a business's price or value divided by its annual profit, usually seller's discretionary earnings (SDE) or EBITDA, showing how many years of current profit a buyer is paying for.
 cluster: analysis
 related: /glossary/sde/, /glossary/revenue-multiple/, /tools/website-valuation/, /calculators/business-multiple-calculator/, /guides/how-to-calculate-sde/
+keywords: profit multiple, what is a profit multiple, profit multiple formula
 updated: 2026-11-25
 ---
 

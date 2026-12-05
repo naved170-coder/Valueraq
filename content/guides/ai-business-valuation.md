@@ -8,6 +8,7 @@ cluster: ai
 order: 3
 answer: Small AI businesses with subscription revenue are usually valued like SaaS, on a multiple of ARR or annual profit. Buyers then look harder at three AI-specific risks: dependence on third-party model providers, gross margins squeezed by inference costs, and churn once early curiosity fades. Strong evidence on all three supports a higher multiple.
 published: 2026-09-30
+keywords: how to value an ai business, ai company valuation, ai startup valuation
 updated: 2026-11-06
 methodology_version: 1.0
 related: /tools/ai-business-valuation/, /businesses-for-sale/ai-businesses/, /guides/saas-valuation/, /glossary/gross-margin/, /glossary/churn/
@@ -114,7 +115,7 @@ Include all model and API usage, GPU or hosting costs, and any data costs in cos
 
 ### What documents should I prepare to sell an AI business?
 
-Billing records for twelve months, a monthly cost breakdown by model provider, cohort retention, the terms of each provider you use, and a note of who owns the training data and prompts. See [the documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
+Billing records for twelve months, a monthly cost breakdown by model provider, cohort retention, the terms of each provider you use, and a note of who owns the training data and prompts. See [the documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 
 ### How much does the owner's time matter?
 

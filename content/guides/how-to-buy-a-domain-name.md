@@ -10,8 +10,7 @@ page_type: reference
 answer: To buy a domain name, check whether it is unregistered, and if it is, register it with a registrar. If someone owns it, buy it through a registrar's marketplace, an aftermarket listing, an auction or a broker, agree the price in writing, pay through escrow and move the name into your own account.
 keywords: how to buy a domain name, domain marketplace, buy a domain from an owner, domain escrow, aftermarket domain
 published: 2026-11-10
-updated: 2026-11-10
-publish_at: 2026-11-10T07:00Z
+updated: 2026-12-05
 image: /static/img/articles/how-to-buy-a-domain-name.png
 image_alt: How Do You Buy a Domain Name? (VALUERAQ quick answer)
 score: 8.5
@@ -54,6 +53,37 @@ A [premium domain](/glossary/premium-domain/) is one the registry or a seller pr
 - The name does not infringe a known brand.
 - You can afford the yearly renewal fee.
 
+## Worked example: setting your limit on a domain with a live site
+
+A domain that has a working site on it can be valued by what the site earns. Say a site on the name makes $9,000 a year in profit. {{BRAND}}'s default range for a website is 2.5 to 4.0 times yearly profit (a platform assumption, not market data).
+
+| Yearly profit | Low (2.5x) | Midpoint (3.2x) | High (4.0x) |
+|---|---|---|---|
+| $9,000 | $22,500 | $28,800 | $36,000 |
+
+If the seller asks $60,000 for the name and the site, the multiple is $60,000 ÷ $9,000 = 6.7x, well above the range. You can counter near the midpoint, or ask what else the price includes. The free [Website Valuation Tool](/tools/website-valuation/) adjusts the range for age, growth and owner hours.
+
+A name with no site earns nothing, so no profit multiple applies. Its price rests on what the name could be used for. See [domain appraisal explained](/guides/domain-appraisal-explained/) for how that is judged.
+
+## What happens at transfer
+
+Registrars use different words and steps, so read the registrar's help page before you set a date with the seller. In general:
+
+1. The seller unlocks the name and asks the registrar for a transfer or authorization code.
+2. You give that code to your own registrar, or the two accounts move the name between them inside one registrar.
+3. The seller approves the move and you accept it.
+4. You check that the name now shows your account as the owner, and point it at your hosting.
+
+Escrow releases the money only after step 4 is done.
+
+## Common mistakes
+
+- Paying before the name is in your account.
+- Forgetting the renewal price. A name bought cheaply can renew at a higher fee.
+- Skipping a trademark check on a name that looks like a known brand.
+- Buying a name with a spam history, which can hold back a new site.
+- Leaving the old email addresses and settings on the name without checking who still has access.
+
 ## Frequently asked questions
 
 ### How much does a domain name cost?
@@ -67,6 +97,18 @@ It is safe when you use escrow and a written agreement. Never send money directl
 ### Can I haggle?
 
 Yes. Make an offer based on your own valuation and be ready to walk away.
+
+### What is an authorization code?
+
+It is a code the current owner gets from their registrar. The buyer's registrar asks for it to accept the name. Some registrars call it a transfer code. Ask your registrar how it works.
+
+### How long does a transfer take?
+
+It depends on the registrar and the type of name. Some apply a waiting period after a change of owner, so ask for the registrar's own timing before you agree a date.
+
+### Should I value the name before I offer?
+
+Yes. Set a limit first, from an appraisal or from the earnings of any live site, and keep to it. See [how to value a domain name](/guides/domain-appraisal-explained/).
 
 ## Sources
 

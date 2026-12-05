@@ -8,6 +8,7 @@ cluster: ecommerce
 order: 7
 answer: Most small ecommerce businesses are valued as a multiple of annual net profit, with sellable inventory added on top at cost. The multiple moves with the revenue trend, the store's age, how it fulfills orders, how much depends on one sales channel and how many hours the owner works. Revenue matters less than profit, because product, shipping and advertising costs take most of each sale.
 published: 2026-10-02
+keywords: ecommerce valuation, how to value an ecommerce business, ecommerce store valuation
 updated: 2026-11-26
 methodology_version: 1.0
 related: /tools/ecommerce-valuation/, /businesses-for-sale/ecommerce/, /glossary/average-order-value/, /glossary/gross-margin/, /glossary/conversion-rate/, /guides/business-valuation/

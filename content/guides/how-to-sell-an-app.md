@@ -96,7 +96,7 @@ Buyers of apps want to confirm that the profit is real and will continue. Have t
 
 The SBA's guidance for buyers says to carry out a "thorough, objective investigation" of a business and to review financial statements, tax returns, contracts and cash flow. Expect an app buyer to do the same, and give them what they need. Clear records also make it easier to defend your asking price.
 
-For how buyers verify what you send, see the [due diligence checklist](/guides/digital-business-due-diligence/) and the guide on [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
+For how buyers verify what you send, see the [due diligence checklist](/guides/digital-business-due-diligence/) and the guide on [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 
 ### Records buyers want, and what each proves
 

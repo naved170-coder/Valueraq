@@ -18,8 +18,8 @@ score: 8.6
 hold: yes
 hold_reason: Country-specific guide (UK). It lists UK legal and tax topics to ask an adviser about, with no rates or rules stated. Please read it before approving.
 related: /guides/how-to-sell-a-website/, /guides/ways-to-sell-a-digital-business/, /guides/how-escrow-works-for-website-sales/, /guides/data-room-checklist/, /guides/how-to-document-your-business-before-selling/, /guides/how-much-does-it-cost-to-sell-an-online-business/
-cta: /sell/
-cta_text: When your figures are ready, you can list your business for free and talk to buyers directly.
+cta: /tools/website-valuation/
+cta_text: Value your business free in US dollars, then compare it with what you hope to receive.
 ---
 
 ## Key takeaway

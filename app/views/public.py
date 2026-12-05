@@ -262,10 +262,21 @@ def guide(slug):
         meta.og_image = doc.image
     if preview:
         meta.robots, meta.sitemap, meta.noindex_reason = "noindex, nofollow", False, "not yet published"
-    rel = linkgraph.related_for(path, explicit=doc.related, cluster=doc.cluster)
-    body = linkgraph.autolink_glossary(doc.html)
+    rel = linkgraph.related_for(path, explicit=doc.related, cluster=doc.cluster, cta=doc.cta)
+    body = _with_value_box(linkgraph.autolink_glossary(doc.html), doc)
     cta = _cta_for(doc)
     return render_page("guide.html", meta, doc=doc, body=body, related=rel, cta=cta, preview=preview)
+
+
+def _with_value_box(body, doc):
+    """Put a small "Value your site free" box after the first section of a guide (before its second H2), so the
+    free tool is offered high on the page and not only at the end. Pages with a single H2 get none."""
+    heads = [m.start() for m in re.finditer(r"<h2[ >]", body)]
+    if len(heads) < 2:
+        return body
+    tool = linkgraph.tool_for(doc.related, doc.cta, doc.cluster)
+    box = render_template("partials/value_box.html", tool=tool, noun=linkgraph.TOOL_NOUN[tool["key"]])
+    return body[:heads[1]] + box + body[heads[1]:]
 
 
 def _preview_or_404(doc):

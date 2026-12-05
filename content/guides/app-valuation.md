@@ -8,6 +8,7 @@ cluster: app
 order: 6
 answer: Most small mobile apps are valued as a multiple of annual net profit. The multiple is higher for subscription revenue, availability on both major app stores, steady growth and a low owner workload, and lower for ad-funded or paid-download apps, heavy reliance on one acquisition channel, a short history and declining revenue. Download counts alone do not set the price.
 published: 2026-10-02
+keywords: app valuation, mobile app valuation, how to value a mobile app, how to value an app
 updated: 2026-11-07
 methodology_version: 1.0
 related: /tools/app-valuation/, /businesses-for-sale/apps/, /glossary/sde/, /glossary/churn/, /glossary/cac/, /guides/business-valuation/

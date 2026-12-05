@@ -209,7 +209,7 @@ Our [SaaS metrics buyers check](/guides/saas-metrics-buyers-check/) guide goes t
 
 ## Where a calculator helps and where it does not
 
-A calculator is the fastest way to test the arithmetic above. {{BRAND}}'s [SaaS valuation calculator](/calculators/saas-valuation-calculator/) takes MRR, growth, churn, gross margin and the other inputs in the table and returns a low, midpoint and high value, and the [SaaS valuation tool](/tools/saas-valuation/) shows each adjustment. It is built for subscription software and AI businesses. For a services firm, use the SDE arithmetic in example 3 and treat any figure as a starting point.
+A calculator is the fastest way to test the arithmetic above. {{BRAND}}'s [ARR multiple calculator](/calculators/saas-valuation-calculator/) takes MRR, growth, churn, gross margin and the other inputs in the table and returns a low, midpoint and high value, and the [SaaS valuation tool](/tools/saas-valuation/) shows each adjustment. It is built for subscription software and AI businesses. For a services firm, use the SDE arithmetic in example 3 and treat any figure as a starting point.
 
 No calculator knows your contracts, your code or your team. Use it to get a defensible range, then ask a professional to check it before you sign anything.
 

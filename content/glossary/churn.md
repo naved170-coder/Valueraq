@@ -8,6 +8,7 @@ h1: Churn Rate
 definition: Churn is the share of customers, or of recurring revenue, that a subscription business loses over a period, usually measured monthly.
 cluster: saas
 related: /glossary/mrr/, /glossary/ltv/, /tools/saas-valuation/, /guides/saas-valuation/, /glossary/revenue-churn/, /guides/saas-metrics-buyers-check/
+keywords: churn rate, churn, churn rate formula, what is churn
 updated: 2026-11-12
 ---
 

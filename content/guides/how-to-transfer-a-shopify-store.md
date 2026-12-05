@@ -10,8 +10,7 @@ page_type: reference
 answer: To transfer a Shopify store in a sale, agree what is included, take a full backup, hand over the store account and the domain, rebuild the accounts that cannot move, such as payments and ads, and release the escrow payment only when the checklist is done. Follow Shopify's own help pages for the current steps.
 keywords: transfer shopify store ownership, how to transfer a shopify store, sell shopify store handover, shopify store handover checklist
 published: 2026-11-10
-updated: 2026-11-10
-publish_at: 2026-11-10T13:00Z
+updated: 2026-12-05
 image: /static/img/articles/how-to-transfer-a-shopify-store.png
 image_alt: How Do You Transfer a Shopify Store? (VALUERAQ quick answer)
 score: 8.5
@@ -57,6 +56,38 @@ A store transfer has two parts: moving the store account and the domain, and reb
 
 More general guidance is in [how to transfer a website to a new owner](/guides/how-to-transfer-a-website-to-a-new-owner/) and [what happens after you sell a website](/guides/what-happens-after-you-sell-a-website/).
 
+## What to agree in writing first
+
+Most transfer problems come from a gap in the agreement. Before you start, write down:
+
+- Which assets are included, such as the store, the domain, the theme, the email list, social accounts and supplier contacts.
+- The handover period and the number of hours of help the seller will give.
+- Who pays for apps, the domain and any one-off work during the handover.
+- Whether the seller will stay out of the same market, using a [non-compete agreement](/glossary/non-compete-agreement/) if both sides want one.
+- When escrow is released and what counts as finished.
+
+## Worked example: inventory and the escrow release
+
+A store earns $30,000 a year in profit. At {{BRAND}}'s default 2.7x midpoint for an ecommerce business (a platform assumption, not market data), the earnings-based price is $30,000 × 2.7 = **$81,000**. The seller also holds $35,000 of stock at cost.
+
+| Item | Amount |
+|---|---|
+| Earnings-based price | $81,000 |
+| Inventory at cost, counted at closing | $35,000 |
+| **Total** | **$116,000** |
+
+Inventory is normally paid for separately, at cost, after a stock count. Now suppose the buyer and seller agree to hold back 10% of the earnings-based price for 30 days, until payouts and orders are confirmed. That is $8,100, so $72,900 plus the inventory is released at closing and $8,100 after the check. The holdback is an option, not a rule, and the figures are invented to show the arithmetic. See [holdback](/glossary/holdback/).
+
+## Mistakes to avoid
+
+- Closing before the buyer has placed a test order and seen a payout.
+- Forgetting that payment accounts are tied to the seller's identity and must be opened again.
+- Leaving staff or contractor accounts with access after the handover.
+- Skipping the backup, so nothing can be restored if a step fails.
+- Not telling customers when the return address or sender name changes.
+
+You can check what a store might sell for before you agree anything. The free [Ecommerce Valuation Tool](/tools/ecommerce-valuation/) shows a range and adds stock at cost.
+
 ## Frequently asked questions
 
 ### Can I just copy a store instead of transferring it?
@@ -74,6 +105,18 @@ Agree it in writing. Many apps bill monthly, so settle who pays for the month in
 ### What if something does not transfer?
 
 Hold back the release of escrow until it is resolved, or agree in writing what the seller will do.
+
+### How long does a store transfer take?
+
+It depends on how many accounts and apps are involved and how fast each side responds. Plan the order of steps first, then agree a date that leaves time to rebuild payments and test an order.
+
+### Who owns the customer list after the sale?
+
+It depends on what the agreement says and on privacy rules where your customers live. Ask a lawyer before you pass a list on, and write down what is included.
+
+### Should I value the store before I list it?
+
+Yes. Knowing a range helps you set a price you can defend. Use the [ecommerce valuation tool](/tools/ecommerce-valuation/) with your own figures.
 
 ## Sources
 

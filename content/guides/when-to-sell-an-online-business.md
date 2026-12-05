@@ -15,7 +15,7 @@ publish_at: 2026-10-19T13:00Z
 image: /static/img/articles/when-to-sell-an-online-business.png
 image_alt: Featured image for the quick answer When Is the Right Time to Sell an Online Business
 score: 8.6
-related: /guides/how-to-sell-a-website/, /guides/ways-to-sell-a-digital-business/, /guides/selling-digital-businesses/, /guides/website-valuation/, /guides/what-documents-do-buyers-ask-for/, /guides/how-to-sell-a-saas-business/
+related: /guides/how-to-sell-a-website/, /guides/ways-to-sell-a-digital-business/, /guides/selling-digital-businesses/, /guides/website-valuation/, /guides/data-room-checklist/, /guides/how-to-sell-a-saas-business/
 cta: /sell/
 cta_text: When you are ready, you can list your business and message interested buyers from your account.
 ---
@@ -27,7 +27,7 @@ Sell when the numbers are working in your favor and you do not have to. In pract
 ## Signs the timing is good
 
 1. **The trend is up or steady.** See the table below and the [methodology](/methodology/).
-2. **Your records are ready.** Buyers ask for monthly figures, platform statements and bank deposits that agree. See [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
+2. **Your records are ready.** Buyers ask for monthly figures, platform statements and bank deposits that agree. See [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 3. **The business does not depend on you.** Fewer owner hours make the handover easier.
 4. **No single channel or customer carries it.** Fixing that first often raises the price more than waiting does.
 5. **You have time.** Start 12 to 24 months ahead: clean records, then a valuation, then the listing.

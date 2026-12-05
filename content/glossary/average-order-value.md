@@ -8,6 +8,7 @@ h1: AOV (Average Order Value)
 definition: Average order value (AOV) is the average amount of revenue a business receives per order, calculated by dividing revenue by the number of orders in the same period.
 cluster: ecommerce
 related: /glossary/conversion-rate/, /glossary/cac/, /glossary/gross-margin/, /guides/ecommerce-valuation/, /tools/ecommerce-valuation/
+keywords: average order value, aov, aov formula, what is aov
 updated: 2026-11-08
 ---
 

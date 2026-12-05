@@ -16,8 +16,8 @@ image: /static/img/articles/what-is-a-good-profit-margin-for-an-online-business.
 image_alt: What Is a Good Profit Margin for an Online Business? (VALUERAQ guide)
 score: 8.6
 related: /guides/how-to-read-a-profit-and-loss-statement/, /guides/how-to-calculate-sde/, /guides/revenue-vs-profit-multiples/, /guides/what-multiple-do-websites-sell-for/, /guides/ecommerce-valuation/, /guides/saas-metrics-buyers-check/
-cta: /calculators/
-cta_text: To see how profit and margin feed a value range, try one of the free calculators with your own 12-month averages.
+cta: /calculators/business-multiple-calculator/
+cta_text: Turn an asking price and your profit into a multiple with the free calculator.
 ---
 
 ## Key takeaway

@@ -2,6 +2,7 @@
 title: App Valuation Tool
 h1: App Valuation Tool
 answer: The App Valuation Tool estimates what an iOS or Android app is worth as a multiple of its annual net profit, adjusted for age, growth, revenue model, platforms, acquisition-channel concentration and owner workload. It suits profitable consumer and utility apps earning from subscriptions, in-app purchases, ads or paid downloads.
+keywords: app valuation calculator, free app valuation, how much is my app worth, app value calculator
 updated: 2026-11-05
 related: /guides/business-valuation/, /glossary/sde/, /glossary/churn/, /glossary/profit-multiple/
 ---
@@ -44,6 +45,8 @@ The hypothetical app in the form earns $9,000 a month and keeps $5,500 as profit
 - Estimated value: **[[ex:low]] to [[ex:high]]**, midpoint [[ex:mid]]
 
 [[ex:adjustments]]
+
+Want to see where your number sits? Browse [apps for sale](/businesses-for-sale/apps/) to compare how other sellers price an app. If you already have a figure in mind, you can [list it free](/sell/). Listing is free and {{BRAND}} takes no commission on the sale.
 
 ## What affects an app's value
 

@@ -16,8 +16,8 @@ image: /static/img/articles/how-to-determine-enterprise-value.png
 image_alt: How Do You Determine Enterprise Value? (VALUERAQ quick answer)
 score: 8.5
 related: /glossary/enterprise-value/, /glossary/ebitda/, /glossary/asset-sale/, /glossary/profit-multiple/, /guides/business-valuation-formula/
-cta: /tools/
-cta_text: To value your own business, try one of the free valuation tools. They take about a minute and need no sign-up.
+cta: /tools/website-valuation/
+cta_text: For a small online business, a free profit-based estimate is the quicker starting point.
 ---
 
 ## Short answer

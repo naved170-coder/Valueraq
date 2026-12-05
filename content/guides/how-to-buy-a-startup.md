@@ -142,7 +142,7 @@ If the product includes a mobile app, the store accounts need their own transfer
 | Final agreement and escrow | 1 to 2 weeks | Draft the purchase agreement, fund escrow |
 | Transfer and handover | 2 to 4 weeks | Move accounts, code and domain, train the buyer |
 
-These are planning ranges, not guarantees. Deals move faster when the seller has clean records and slower when the code or accounts are scattered. Our guide on [how long due diligence takes](/guides/how-long-does-due-diligence-take/) goes into the middle stage.
+These are planning ranges, not guarantees. Deals move faster when the seller has clean records and slower when the code or accounts are scattered. Our guide on [how long due diligence takes](/guides/digital-business-due-diligence/#how-long-due-diligence-takes) goes into the middle stage.
 
 ## Common mistakes first-time buyers make
 
