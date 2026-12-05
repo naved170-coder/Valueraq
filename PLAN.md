@@ -107,6 +107,7 @@ submits (analytics), time to submit, listings per week. Report each change in th
 Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is already done or no longer wanted.
 
 - 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
+- 2026-12-05 — Naveed: send 15-20 invitations a day to brokers and public sellers (kit: agents/outreach.md).
 - 2026-12-05 — Naveed: add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in Render (steps in agents/GOOGLE_SIGNIN_SETUP.md).
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
 - 2026-12-05 — Naveed's decisions (build): 29 email capture on valuation results; 30 founding members (accounts created
@@ -196,3 +197,9 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   tools and methodology, profile page /about/naveed-anjum/ (32); published outside multiples (Flippa, FE International,
   Quiet Light, Acquire.com) beside our ranges for 5 of 6 types, none for AI (33); Featured limited to 3 slots per
   category with waiting list (34). 367 tests pass.
+- 2026-12-05 — Listings drive (Naveed agreed): broker/agency accounts with /brokers/ page, Admin → Brokers approval,
+  "Listed by <firm>" badge and broker page, CSV bulk upload (200 rows) with preview and "Approve all from this upload";
+  "Already listed elsewhere? Paste your listing" importer (no scraping); concierge listing /sell/concierge/ with Admin →
+  Concierge (one click creates a draft for the seller); day-3 and day-10 "List it free" emails to valuation leads
+  (US daytime, stop when they list or unsubscribe). Rehan's top priority: listing form better than competitors.
+  458 tests pass.

@@ -132,7 +132,7 @@ class Nurture(Base):
         self.assertIn("List it free (your figures are filled in)", m["text"])
         self.assertIn("Three things buyers check", m["text"])
         self.assertIn("no commission when it sells", m["text"])
-        self.assertNotIn("concierge", m["text"].lower())            # no such page yet
+        self.assertIn("/sell/concierge/", m["text"])                 # concierge page exists since the listings drive
         link = re.search(r"https?://\S+/sell/\?\S+", m["text"]).group(0)
         for part in ("from=valuation", "tool=website", "utm_source=lead", "utm_campaign=day3", "monthly_revenue="):
             self.assertIn(part, link)

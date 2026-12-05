@@ -5,7 +5,7 @@ import math
 
 from flask import Blueprint, abort, current_app, flash, g, redirect, render_template, request, url_for
 
-from .. import brokers, guard, listing_info, analytics, auth, catalog, content, db, insights, linkgraph, mailer, marketplace as M, schema
+from .. import brokers, guard, listing_import, listing_info, analytics, auth, catalog, content, db, insights, linkgraph, mailer, marketplace as M, schema
 from ..seo import PageMeta, abs_url, iso
 from . import render_page
 
@@ -532,6 +532,39 @@ def sell():
     return render_page("sell.html", meta, data=data, errors=errors, prefilled=prefilled, cats=catalog.CATEGORIES,
                        models=catalog.BUSINESS_MODELS, editing=None, anon=anon, tool_key=_tool_key(),
                        **form_context(data))
+
+
+@bp.route("/sell/import/", methods=["GET", "POST"])
+def sell_import():
+    """'Already listed elsewhere? Paste your listing.' Reads the pasted text (no web fetching), fills the blank
+    fields of the form and never overwrites what the seller already typed. Works for signed-out visitors too."""
+    if request.method == "GET":
+        return redirect("/sell/")
+    if auth.honeypot_tripped() or auth.rate_limited("listing-import", 30, 3600):
+        abort(429)
+    meta = PageMeta(path="/sell/", title="Sell Your Digital Business",
+                    description="List a website, SaaS, AI business, app, newsletter or ecommerce store for sale on VALUERAQ.",
+                    robots="noindex, follow", template="form")
+    anon = not g.get("user")
+    text = (request.form.get("paste") or "")[:listing_import.MAX_TEXT]
+    typed, _ignored = _read_listing_form(draft=True)          # whatever the seller has typed so far
+    found = listing_import.parse(text)
+    data, filled = listing_import.merge(typed, found, blank_description=lambda d: not listing_info.typed_words(d))
+    if {"monthly_revenue", "monthly_profit"} <= set(filled) and not data.get("expenses"):
+        rev, prof = data["monthly_revenue"], data["monthly_profit"]
+        if 0 <= prof <= rev:
+            data["expenses"] = json.dumps({"_total": rev - prof})
+    n = len(filled)
+    if n:
+        note = f"We filled in {n} field{'' if n == 1 else 's'} from your text. Check every figure."
+    elif text.strip():
+        note = ("We couldn't find any new details in that text. Fill in the form by hand, "
+                "or paste more of your listing.")
+    else:
+        note = "Paste the text of your listing first, then press the button."
+    return render_page("sell.html", meta, data=data, errors={}, prefilled=False, cats=catalog.CATEGORIES,
+                       models=catalog.BUSINESS_MODELS, editing=None, anon=anon, tool_key=_tool_key(),
+                       import_note=note, import_filled=filled, **form_context(data))
 
 
 def _prefill_from_valuation():

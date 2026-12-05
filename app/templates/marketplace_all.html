@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "partials/macros.html" import listing_card %}
+{% from "partials/import_boxes.html" import concierge_link with context %}
 {% block main %}
 <div class="wrap">
   <header class="page-head">
@@ -11,7 +12,7 @@
     <div class="listing-grid">{% for l in listings %}{{ listing_card(l) }}{% endfor %}</div>
     {% include "partials/pager.html" %}
   {% else %}
-    <div class="empty"><h2 class="h3">No live listings yet</h2><p>The marketplace only shows real businesses submitted by their owners and reviewed by our team.</p><a class="btn" href="/sell/">List your business</a></div>
+    <div class="empty"><h2 class="h3">No live listings yet</h2><p>The marketplace only shows real businesses submitted by their owners and reviewed by our team.</p><a class="btn" href="/sell/">List your business</a><p>{{ concierge_link("Short of time?") }}</p></div>
   {% endif %}
 </div>
 {% endblock %}

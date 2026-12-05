@@ -1,0 +1,34 @@
+{% extends "admin/_layout.html" %}
+{% block admin %}
+<p><a href="/admin/concierge/">All requests</a></p>
+<h1>Concierge request #{{ r.id }}</h1>
+<article class="panel">
+  <p class="meta-line"><span class="status {{ r.status }}">{{ labels[r.status] }}</span><span>{{ r.created_at|human_date }}</span><span>Seller {{ r.user_email }}</span>{% if not r.email_verified_at %}<span class="tag warn">Email not confirmed</span>{% endif %}</p>
+  <dl class="facts">
+    <dt>Website (private)</dt><dd>{{ r.website_url }}</dd>
+    <dt>Asking price</dt><dd>{{ r.asking_price|money }}</dd>
+    <dt>Monthly revenue</dt><dd>{{ r.monthly_revenue|money if r.monthly_revenue is not none else 'not given' }}</dd>
+    <dt>Monthly profit</dt><dd>{{ r.monthly_profit|money if r.monthly_profit is not none else 'not given' }}</dd>
+    <dt>Note</dt><dd>{{ r.note or 'none' }}</dd>
+  </dl>
+</article>
+{% if r.listing_id %}
+<p class="alert good mt">Draft listing #{{ r.listing_id }}{% if listing %} “{{ listing.title }}” ({{ listing.status }}){% endif %} was created and the seller was emailed the link to review it.</p>
+{% else %}
+<form method="post" action="/admin/concierge/{{ r.id }}/draft/" class="stack mt">
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <h2 class="h3">Create draft for seller</h2>
+  <p class="hint">The draft is owned by the seller, with the figures above filled in. Nothing goes live until the seller submits it and we approve it. Leave the title and description empty to let the seller write them.</p>
+  <div class="field"><label for="cd-cat">Category{% if not guess %} (no clear guess: please check){% else %} (guessed from the website and note){% endif %}</label><select id="cd-cat" name="category">{% for c in cats %}<option value="{{ c.slug }}" {% if (guess or 'websites') == c.slug %}selected{% endif %}>{{ c.name|replace(' for Sale','') }}</option>{% endfor %}</select></div>
+  <div class="field"><label for="cd-title">Title (optional)</label><input id="cd-title" name="title" maxlength="90"></div>
+  <div class="field"><label for="cd-desc">Description (optional)</label><textarea id="cd-desc" name="description" rows="8"></textarea></div>
+  <div class="row"><button class="btn" type="submit">Create draft for seller</button></div>
+</form>
+{% endif %}
+<form method="post" action="/admin/concierge/{{ r.id }}/status/" class="row mt">
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <label for="cs-status">Status</label>
+  <select id="cs-status" name="status">{% for s in statuses %}<option value="{{ s }}" {% if r.status == s %}selected{% endif %}>{{ labels[s] }}</option>{% endfor %}</select>
+  <button class="btn small quiet">Update status</button>
+</form>
+{% endblock %}

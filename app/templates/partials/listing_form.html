@@ -2,7 +2,7 @@
 {% macro numval(v) %}{{ '' if v is none else (v|int if v == v|int else v) }}{% endmacro %}
 {% macro later() %}<span class="tag later">Add before it goes live</span>{% endmacro %}
 {% set is_anon = anon is defined and anon %}
-<form method="post" class="stack" data-listing-form{% if is_anon %} data-anon{% endif %}>
+<form method="post"{% if not editing %} action="/sell/"{% endif %} class="stack" data-listing-form{% if is_anon %} data-anon{% endif %}>
   <input type="hidden" name="csrf" value="{{ csrf_token() }}">
   <input type="hidden" name="t0" value="{{ form_t0 }}">
   {% if is_anon %}<input type="hidden" name="from" value="valuation">{% if tool_key %}<input type="hidden" name="tool" value="{{ tool_key }}">{% endif %}{% endif %}
@@ -16,6 +16,17 @@
   {% if editing and live_gaps %}
   <div class="alert" role="status"><p><b>Add before it goes live:</b></p>
     <ul>{% for gap in live_gaps %}<li>{{ gap }}</li>{% endfor %}</ul></div>
+  {% endif %}
+  <button type="submit" name="intent" value="submit" class="sr-default" tabindex="-1" aria-hidden="true">Submit</button>
+  {% if not editing %}
+  <details class="paste-box"{% if import_note is defined %} open{% endif %}>
+    <summary>Already listed elsewhere? Paste your listing</summary>
+    <p>Paste the text of your listing from another marketplace or your own website. We fill in the empty boxes below with what we can find. We never change what you have already typed, and we never open web links.</p>
+    <div class="field"><label for="l-paste">Your listing text</label><textarea id="l-paste" name="paste" rows="8" maxlength="20000"></textarea></div>
+    <p class="hint">Only paste a listing you own.</p>
+    <button class="btn ghost" type="submit" formaction="/sell/import/" formnovalidate>Fill in the form from this text</button>
+    <p class="hint"><a href="/sell/concierge/">Rather not? We'll write your listing for you.</a></p>
+  </details>
   {% endif %}
   <p class="hint">Takes about five minutes. To send it for review you only need <b>seven things</b>: category, title, description, asking price, monthly revenue, monthly profit and age. Everything marked <span class="tag later">Add before it goes live</span> can wait until after you submit. Fields marked <b>private</b> are seen only by the {{ BRAND }} review team, never by buyers.</p>
 

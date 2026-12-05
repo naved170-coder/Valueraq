@@ -6,6 +6,7 @@
   <h1>List your business</h1>
   <p class="lede">Listing is free. Our team reviews every listing before it goes live and may ask for evidence of the figures.</p>
   {% if not prefilled %}<p class="muted">Already listed on another marketplace? You can list here too, free, and keep your other listing.</p>{% endif %}
+  {% if import_note is defined %}<p class="alert import-note" role="status">{{ import_note }}</p>{% endif %}
   {% if prefilled %}<p class="alert">We've filled in the figures from your valuation, with the asking price set to its midpoint. Check them, then add a title and description.{% if anon %} You create your free account at the bottom of this page, so there is nothing to sign up for first.{% endif %}</p>{% endif %}
   {{ after_listing(collapsed=True) }}
 </div>

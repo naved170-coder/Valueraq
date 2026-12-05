@@ -812,3 +812,44 @@ def broker_upload_live(to, approved, left):
             + (f"<p>{left} still need{'s' if left == 1 else ''} a closer look. Open them to see what is missing.</p>" if left else "")
             + _btn(url, "See your listings"))
     return send(to, f"{approved} listing{'' if approved == 1 else 's'} live on {c['BRAND']}", text, html)
+
+
+# ================================================================ Phase 1 import: concierge listing
+def admin_concierge_request(req_id, website_url, asking_price, email, revenue=None, profit=None, note=None):
+    """Tell the admins a seller asked us to write their listing."""
+    from .filters import money
+    url = current_app.config["SITE_URL"] + f"/admin/concierge/{req_id}/"
+    rows = [("Website", website_url), ("Asking price", money(asking_price) if asking_price else "not given"),
+            ("Email", email)]
+    if revenue:
+        rows.append(("Monthly revenue", money(revenue)))
+    if profit:
+        rows.append(("Monthly profit", money(profit)))
+    if note:
+        rows.append(("Note", note))
+    text = ("A seller asked us to write their listing.\n\n" + "\n".join(f"{k}: {v}" for k, v in rows)
+            + f"\n\nOpen the request and create the draft: {url}\n\nWe promised a draft within two business days.")
+    html = ("<p>A seller asked us to write their listing.</p><ul>"
+            + "".join(f"<li><b>{_html.escape(k)}:</b> {_html.escape(str(v))}</li>" for k, v in rows) + "</ul>"
+            + _btn(url, "Open the request") + "<p>We promised a draft within two business days.</p>")
+    return send(_admins(), f"Concierge request #{req_id}: {website_url}", text, html)
+
+
+def concierge_draft_ready(user, title, edit_url, verify_url=None):
+    """The seller's draft listing is ready to check. Nothing goes live until they submit it."""
+    c = current_app.config
+    forgot = c["SITE_URL"] + "/forgot-password/"
+    confirm_t = f"First, confirm your email address (one click):\n{verify_url}\n\n" if verify_url else ""
+    text = (f"Your draft listing is ready to check.\n\nTitle: {title}\n\n{confirm_t}"
+            f"Open it here, check every figure, change anything you like, then press Submit for review:\n{edit_url}\n\n"
+            "Nothing goes live until you submit it, and our team reviews it before it is published.\n\n"
+            f"If you have not chosen a password yet, use \"Forgot password\" with this email address: {forgot}")
+    html = ("<p><b>Your draft listing is ready to check.</b></p>"
+            f"<p>Title: {_html.escape(title)}</p>"
+            + (("<p>First, confirm your email address.</p>" + _btn(verify_url, "Confirm my email")) if verify_url else "")
+            + _btn(edit_url, "Review and edit my listing")
+            + "<p>Check every figure, change anything you like, then press <b>Submit for review</b>. "
+              "Nothing goes live until you submit it, and our team reviews it before it is published.</p>"
+            + f'<p style="font-size:14px">No password yet? Use <a href="{_html.escape(forgot)}">Forgot password</a> '
+              "with this email address.</p>")
+    return send(user["email"], "Your draft listing is ready to check", text, html)

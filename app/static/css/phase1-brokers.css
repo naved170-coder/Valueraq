@@ -12,3 +12,4 @@
 .bulk-table td { vertical-align: top; }
 .broker-badge { background: var(--accent); color: #fff; }
 .upload-bar .row { align-items: center; gap: .75rem; }
+@media (min-width: 900px) { .broker-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
