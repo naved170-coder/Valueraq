@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-05",
+ "status": "done",
+ "phase": "Phase 1: Website improvement",
+ "summary": "7 changes pushed live to make listing easier: the sell form now opens without an account, submitted listings go to review by themselves after email confirmation, and the form has a price check and saves what you type. We still have 0 live listings, so please start the daily invitations (request below).",
+ "figures": {
+  "visitors_24h": 15,
+  "valuations_24h": 0,
+  "signups_7d": 2,
+  "listings_live": 0,
+  "paid": 0
+ },
+ "agents": {
+  "Rehan": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Read the figures and planned with Sage",
+    "Reviewed and shipped Webster's 4 changes",
+    "Fixed an email-confirmation gap, added funnel counts and a tool box on glossary pages",
+    "Wrote this report"
+   ]
+  },
+  "Webster": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Opened the sell form to visitors without an account",
+    "Made submitted listings go to review after email confirmation",
+    "Added a rough price check and draft saving to the sell form"
+   ]
+  },
+  "Sage": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Challenged the plan: remove the account wall first, drop preview and progress bar for now"
+   ]
+  },
+  "Scout": {
+   "status": "done",
+   "model": "Haiku",
+   "did": [
+    "Collected how Flippa, Acquire.com, Empire Flippers and Microns take new listings"
+   ]
+  },
+  "Pixel": {
+   "status": "idle",
+   "did": []
+  },
+  "Ranker": {
+   "status": "done",
+   "did": [
+    "Read: SEO run wrote 1 article (Australia, waiting for approval) and improved 4 pages"
+   ]
+  }
+ },
+ "log": [
+  {
+   "t": "21:40",
+   "agent": "Rehan",
+   "text": "No pause and no earlier run today. Figures (last 7 days, to 4 Dec): 613 visitors, 5 valuations, 2 sign-ups, 0 live listings. Google: 4 clicks from 4,792 views."
+  },
+  {
+   "t": "21:45",
+   "agent": "Rehan",
+   "text": "Asked Sage to challenge the plan: price check, preview and progress bar, funnel counts, tool box on glossary pages.",
+   "talk": true
+  },
+  {
+   "t": "21:46",
+   "agent": "Sage",
+   "text": "The sell page asked for an account before showing the form: remove that first. Fix the email-confirmation promise. Drop preview and progress bar tonight. Invitations are the quickest way to first listings.",
+   "talk": true,
+   "model": "Sonnet"
+  },
+  {
+   "t": "21:46",
+   "agent": "Scout",
+   "text": "Fetched pages: Flippa gives a price guide in its form; Acquire.com suggests a price and shows a preview; Microns asks for revenue and traffic screenshots.",
+   "model": "Haiku"
+  },
+  {
+   "t": "21:48",
+   "agent": "Rehan",
+   "text": "Adopted Sage's changes. Briefed Webster to build four listing fixes.",
+   "talk": true
+  },
+  {
+   "t": "22:22",
+   "agent": "Webster",
+   "text": "Four commits ready, tests and audit pass, checked at phone width. Found: changing a password in Settings marked an unconfirmed email as confirmed.",
+   "talk": true,
+   "model": "Sonnet"
+  },
+  {
+   "t": "22:32",
+   "agent": "Rehan",
+   "text": "Fixed that gap, added funnel counts and the glossary box. 492 tests pass, audit 0 critical and 0 warnings. Pushed to the live site."
+  }
+ ],
+ "usage": {
+  "haiku": 1,
+  "sonnet": 2,
+  "opus": 0
+ },
+ "opus_reason": "",
+ "decisions": [
+  {
+   "title": "Sell page shows the listing form straight away, no account needed first",
+   "why": "0 live listings. Visitors without an account saw only an introduction asking them to sign up before any form.",
+   "agent": "Webster",
+   "commit": "386396c",
+   "undo": "git revert 386396c"
+  },
+  {
+   "title": "Submitted listings go to review automatically after email confirmation (password minimum now 8)",
+   "why": "The form said this would happen, but the listing stayed a draft. Normal sign-up already asks for 8 characters.",
+   "agent": "Webster",
+   "commit": "4cca7e4",
+   "undo": "git revert 4cca7e4"
+  },
+  {
+   "title": "Rough price check inside the listing form (privacy page updated)",
+   "why": "Naveed's priority is a better listing form. Flippa and Acquire.com give price guidance while listing (pages read 5 Dec).",
+   "agent": "Webster",
+   "commit": "0f3aaa9",
+   "undo": "git revert 0f3aaa9"
+  },
+  {
+   "title": "The listing form keeps what was typed in the visitor's browser (privacy page updated)",
+   "why": "A seller who leaves halfway no longer starts again. Passwords, email, phone and website are never kept.",
+   "agent": "Webster",
+   "commit": "6e12b62",
+   "undo": "git revert 6e12b62"
+  },
+  {
+   "title": "Changing a password in Settings no longer counts as confirming the email",
+   "why": "It let an unconfirmed address pass the confirmation check.",
+   "agent": "Rehan",
+   "commit": "8c9b231",
+   "undo": "git revert 8c9b231"
+  },
+  {
+   "title": "Daily funnel counts, and counts of sell forms started and failed",
+   "why": "613 visitors but 5 valuations, and we can't yet see where people stop. Totals only, no typed text.",
+   "agent": "Rehan",
+   "commit": "7f2151c",
+   "undo": "git revert 7f2151c"
+  },
+  {
+   "title": "Free valuation box on glossary pages",
+   "why": "Glossary pages are shown in Google but had no such box; guides already do.",
+   "agent": "Rehan",
+   "commit": "fcb97d8",
+   "undo": "git revert fcb97d8"
+  }
+ ],
+ "proposals": [
+  {
+   "id": "2026-12-05-1",
+   "agent": "Rehan",
+   "kind": "other",
+   "title": "Start sending the 15-20 listing invitations a day (kit in agents/outreach.md), brokers first",
+   "why": "0 live listings and only 4 Google clicks in 7 days. One broker can bring many listings, and agents may not message anyone outside the site."
+  }
+ ],
+ "done_proposals": [],
+ "next": [
+  "Read the new funnel counts: who the 613 visitors are and where they stop",
+  "Check sell forms started against listings submitted",
+  "If sellers reach the form: live listing preview and proof screenshot uploads",
+  "Ranker items waiting for Naveed: Canada and Australia articles need Approve or Reject; saved research runs out around 11 December"
+ ]
+}

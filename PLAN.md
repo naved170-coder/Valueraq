@@ -222,3 +222,7 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   pages (guides, glossary, tools, categories; 252 rewritten, only meta lines changed); ecommerce category now "Ecommerce
   Businesses for Sale". URL audit of 284 addresses: all lowercase, hyphenated, short, max 2 levels, redirects for
   missing slash and capitals; no URL changes recommended (ranking history is tied to the address).
+- 2026-12-05 — Rehan's run: sell form open without an account; submitted listings go to review after email
+  confirmation; inline password minimum 8; rough price check and browser-saved draft in the form; password change no
+  longer confirms email; daily `agents-funnel` log (sessions, channels, landing pages, sell-form starts and errors);
+  tool box on glossary pages. Listing-form priority stays open (preview, progress, proof uploads).
