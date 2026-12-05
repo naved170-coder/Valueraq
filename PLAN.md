@@ -94,6 +94,16 @@ Rehan runs each time and calls in the others only when there is work for them.
 
 ## 7. TODO list (open items)
 
+**Rehan's top priority (Naveed, 2026-12-05): make the listing form better than every competitor's.**
+Benchmark the full listing flow of Flippa, Acquire.com, Empire Flippers and Microns (fields, steps, time to submit,
+help text, trust, mobile) against ours and ship improvements until ours is clearly easier and more complete for
+sellers and more useful for buyers. Already done (build on it, don't redo): 7-field submit, total-costs box with
+optional breakdown, description template, prefill from valuation results, inline sign-up, "paste your existing
+listing" importer, concierge listing, broker bulk upload. Ideas to test: progress steps with save-as-you-go, live
+preview of the listing card, instant price check against our valuation engine while typing, screenshot/proof
+uploads for revenue and traffic, smart hints per category, mobile-first layout. Measure: sell-form starts vs
+submits (analytics), time to submit, listings per week. Report each change in the daily report.
+
 Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is already done or no longer wanted.
 
 - 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
