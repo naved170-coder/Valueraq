@@ -82,6 +82,16 @@
             <input type="hidden" name="t0" value="{{ form_t0 }}">
             <div class="hp" aria-hidden="true"><input name="vq_hp" tabindex="-1" autocomplete="off"></div>
             <div class="field"><label for="i-msg">Message to the seller</label><textarea id="i-msg" name="message" required placeholder="Introduce yourself and say what you'd like to review."></textarea></div>
+            <div class="ask-chips" role="group" aria-label="Tap to add a question">
+              <p class="hint">Tap to add a question:</p>
+              <button type="button" class="chip" data-ask="Can you share 12 months of revenue records?">Revenue records</button>
+              <button type="button" class="chip" data-ask="What traffic sources drive sales?">Traffic sources</button>
+              <button type="button" class="chip" data-ask="Why are you selling?">Why selling</button>
+              <button type="button" class="chip" data-ask="What is included in the sale?">What is included</button>
+            </div>
+            <div class="field"><label for="i-budget">Budget range (optional)</label><select id="i-budget" name="budget"><option value="">Prefer not to say</option>{% for b in budgets %}<option>{{ b }}</option>{% endfor %}</select></div>
+            <div class="field"><label for="i-bought">Have you bought an online business before? (optional)</label><select id="i-bought" name="bought_before"><option value="">Prefer not to say</option><option value="yes">Yes</option><option value="no">No</option></select></div>
+            {% if needs_verify %}<p class="hint">Confirm your email and we'll send your message to the seller. We keep what you type.</p>{% endif %}
             <button class="btn" type="submit">Contact the seller</button>
           </form>
           <form method="post" action="{{ meta.path }}save/" class="mt">
@@ -90,9 +100,15 @@
           </form>
           {% if not saved %}<p class="hint">We'll email you if the price drops or it sells.</p>{% endif %}
           {% elif not user %}
-          <a class="btn" href="/login/?next={{ meta.path }}">Log in to contact the seller</a>
+          <div class="signup-cta">
+            <a class="btn" href="/signup/?next={{ meta.path|urlencode }}">Create a free account to contact the seller</a>
+            <a class="small" href="/login/?next={{ meta.path|urlencode }}">Already have an account? Log in</a>
+          </div>
           <p class="hint">Seller contact details are never shown publicly.</p>
-          <a class="btn quiet" href="/login/?next={{ meta.path }}">Save to watchlist</a>
+          <div class="signup-cta">
+            <a class="btn quiet" href="/signup/?next={{ meta.path|urlencode }}" title="Save to watchlist: we email you if the price drops or it sells">Create a free account to save to your watchlist</a>
+            <a class="small" href="/login/?next={{ meta.path|urlencode }}">Already have an account? Log in</a>
+          </div>
           {% else %}
           <a class="btn quiet" href="/account/listings/">Manage this listing</a>
           {% endif %}
@@ -107,3 +123,4 @@
 </div>
 {{ related_block(related) }}
 {% endblock %}
+{% block scripts %}<script src="{{ static('js/phase1-buyers.js') }}" defer></script>{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Weekly email | {{ BRAND }}{% endblock %}
+{% block main %}
+<div class="wrap page-head narrow">
+  {% if state == 'off' %}
+  <h1>You're unsubscribed</h1>
+  <p class="lede">We won't send you the Monday email any more. Instant alerts for your saved searches and watchlist are not affected.</p>
+  <form method="post" action="/unsubscribe/weekly/{{ token }}/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="resume" value="1"><button class="btn quiet" type="submit">Changed your mind? Turn it back on</button></form>
+  {% elif state == 'on' %}
+  <h1>The Monday email is back on</h1>
+  <p class="lede">You'll get it on Mondays, and only when something changed.</p>
+  {% else %}
+  <h1>This link doesn't work</h1>
+  <p class="lede">It may be incomplete. Log in and manage your emails from your account.</p>
+  {% endif %}
+  <p><a href="/businesses-for-sale/">Browse businesses for sale</a></p>
+</div>
+{% endblock %}

@@ -5,6 +5,12 @@
   {% include "account/_nav.html" %}
   <h1>Messages</h1>
   <p class="lede">Conversations between buyers and sellers about listings. Contact details are never shown publicly.</p>
+  {% if held %}
+  <section class="stack mt" aria-label="Messages waiting to be sent">
+    <h2 class="h3">Waiting to be sent</h2>
+    {% for h in held %}<div class="panel"><b>{{ h.title }}</b><p class="muted">Confirm your email and we'll send it. We emailed you a confirmation link. Your message is saved.</p></div>{% endfor %}
+  </section>
+  {% endif %}
   {% if threads %}
   <div class="stack mt">
   {% for t in threads %}
@@ -15,8 +21,7 @@
     </a>
   {% endfor %}
   </div>
-  {% else %}
-  <p class="empty">No messages yet. To contact a seller, open a listing and use the message box. <a href="/businesses-for-sale/">Browse businesses for sale</a>.</p>
+  {% elif not held %}<p class="empty">No messages yet. To contact a seller, open a listing and use the message box. <a href="/businesses-for-sale/">Browse businesses for sale</a>.</p>
   {% endif %}
 </div>
 {% endblock %}

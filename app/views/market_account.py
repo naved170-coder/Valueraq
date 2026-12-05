@@ -86,6 +86,8 @@ def notify_watchers(listing_id, old_status=None):
             mailer.watch_alert(w["email"], l["title"], "sold", M.listing_path(l))
             sent += 1
         elif l["status"] == "published" and l["asking_price"] and w["last_price"] and l["asking_price"] < w["last_price"]:
+            db.execute("INSERT OR IGNORE INTO listing_price_drops(listing_id, old_price, new_price, changed_at) "
+                       "VALUES (?,?,?,?)", (listing_id, w["last_price"], l["asking_price"], db.now()))
             mailer.watch_alert(w["email"], l["title"], "price", M.listing_path(l), w["last_price"], l["asking_price"],
                                l["currency"])
             sent += 1
@@ -278,7 +280,9 @@ def inquiries():
         d["last_at"] = r["last_reply_at"] or r["created_at"]
         d["snippet"] = (r["last_body"] or r["message"])[:140]
         threads.append(d)
-    return render_template("account/inquiries.html", threads=threads)
+    held = db.query("SELECT h.id, h.created_at, l.title FROM held_inquiries h JOIN listings l ON l.id=h.listing_id "
+                    "WHERE h.buyer_id=? AND h.released_at IS NULL ORDER BY h.created_at DESC", (uid,))
+    return render_template("account/inquiries.html", threads=threads, held=held)
 
 
 # File types allowed in a thread, with the bytes each must start with (None = plain text, checked separately).
@@ -406,7 +410,7 @@ def thread(iid):
         m["mine"] = m["sender_id"] == uid
         m["who"] = "You" if m["mine"] else ("Buyer" if m["sender_id"] == t["buyer_id"] else "Seller")
     other = (t["buyer_name"] or t["buyer_email"]) if i_am_seller else "the seller"
-    return render_template("account/thread.html", t=t, msgs=msgs, i_am_seller=i_am_seller, other=other,
+    return render_template("account/thread.html", t=t, msgs=msgs, details=inquiry_details(t), i_am_seller=i_am_seller, other=other,
                            can_attach=attachments_enabled(), max_mb=current_app.config["ATTACH_MAX_BYTES"] // (1024 * 1024),
                            listing_path=f"/marketplace/{t['category']}/{t['slug']}-{t['lid']}/")
 
@@ -575,3 +579,309 @@ def digest_unsubscribe(token):
     db.execute("UPDATE users SET digest_optout=1 WHERE id=?", (u["id"],))
     return _digest_page("You're unsubscribed", "We won't send the weekly listing report any more. "
                         "You'll still get emails about messages from buyers.", resume=True, token=token)
+
+
+# ================================================================ Phase 1: buyers
+# Buyer demand, email capture, held messages, seller reminders and the weekly buyer email.
+BUDGETS = ("Under $10k", "$10k–$50k", "$50k–$250k", "$250k+")
+DEMAND_MIN = 3          # never show a buyer count below this
+HELD_LIMIT = 5          # held messages one buyer can have waiting
+WEEKLY_SEND_HOUR = 9    # Monday, Pakistan time
+WEEKLY_MAX_LISTINGS = 5
+WEEKLY_BATCH = 40       # users handled per run, so one page view never does too much
+
+
+def inquiry_details(t):
+    """Optional buyer details stored with an inquiry, as (label, value) pairs for display."""
+    out = []
+    if t["budget"]:
+        out.append(("Budget range", t["budget"]))
+    if t["bought_before"] in ("yes", "no"):
+        out.append(("Has bought an online business before", "Yes" if t["bought_before"] == "yes" else "No"))
+    return out
+
+
+# ---------------------------------------------------------------- buyer demand (real counts of saved searches)
+def search_covers_category(s, cat):
+    """Does a saved search ask for this category? A search with no category matches all of them.
+    (Same rule as search_matches, applied to a whole category instead of one listing.)"""
+    return not s["category"] or (cat is None) or s["category"] == cat
+
+
+def buyer_demand(cat=None):
+    """How many different people have a saved search that covers this category (cat=None: any saved search)."""
+    users = set()
+    for s in db.query("SELECT user_id, category FROM saved_searches"):
+        if search_covers_category(s, cat):
+            users.add(s["user_id"])
+    return len(users)
+
+
+def demand_text(cat=None):
+    """The 'N buyers have asked...' line, or None while the real count is below DEMAND_MIN."""
+    n = buyer_demand(cat)
+    if n < DEMAND_MIN:
+        return None
+    what = catalog.CATS_BY_SLUG[cat]["singular"] if cat else "business"
+    return f"{n} buyers have asked to be emailed when a {what} is listed"
+
+
+# ---------------------------------------------------------------- saving a search without the category page
+def add_saved_search(user_id, cat):
+    """Save an 'all businesses' (cat None) or one-category search. Returns 'saved', 'exists' or 'full'."""
+    if db.query("SELECT 1 FROM saved_searches WHERE user_id=? AND IFNULL(category,'')=? AND price_max IS NULL "
+                "AND profit_min IS NULL AND age_min IS NULL AND model IS NULL AND verified=0",
+                (user_id, cat or ""), one=True):
+        return "exists"
+    if db.query("SELECT COUNT(*) n FROM saved_searches WHERE user_id=?", (user_id,), one=True)["n"] >= SEARCH_LIMIT:
+        return "full"
+    db.execute("INSERT INTO saved_searches(user_id, category, verified, created_at) VALUES (?,?,0,?)",
+               (user_id, cat, db.now()))
+    return "saved"
+
+
+@bp.post("/marketplace/alerts/")
+def email_me_listings():
+    """Public one-field form: 'Email me new listings'. Signed-in people save the search straight away;
+    others get an account (unverified, random password) and the normal confirmation email."""
+    nxt = request.form.get("next") or ""
+    back = nxt if nxt.startswith("/") and not nxt.startswith("//") else "/businesses-for-sale/"
+    if auth.honeypot_tripped() or auth.rate_limited("alert-signup", 8, 3600):
+        abort(429)
+    cat = request.form.get("category") or None
+    if cat and cat not in catalog.CATS_BY_SLUG:
+        abort(400)
+    if g.get("user"):
+        res = add_saved_search(g.user["id"], cat)
+        label = search_label(dict(category=cat, model=None, price_max=None, profit_min=None, age_min=None, verified=0))
+        if res == "full":
+            flash(f"You can keep {SEARCH_LIMIT} saved searches. Delete one in your watchlist to add another.", "error")
+        else:
+            if res == "saved":
+                analytics.server_event("search_saved", {"category": cat})
+            flash(f"Done. We'll email you when a new listing matches: {label}.", "ok")
+        return redirect(back)
+    email = (request.form.get("email") or "").strip().lower()[:200]
+    if "@" not in email or "." not in email.split("@")[-1] or " " in email:
+        flash("Enter a valid email address.", "error")
+    elif guard.disposable(email):
+        flash("Please use your regular email address. Temporary inboxes can't be used.", "error")
+    elif not guard.turnstile_ok():
+        flash("Please complete the quick check that you're not a robot, then try again.", "error")
+    elif auth.rate_limited("alert-email", 3, 3600, key=email):
+        abort(429)
+    else:
+        u = db.query("SELECT * FROM users WHERE email=?", (email,), one=True)
+        created = False
+        if not u:
+            uid = auth.create_user(email, secrets.token_urlsafe(24))
+            u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
+            created = True
+            analytics.server_event("signup")
+            activity.record("signup", user=u, detail="email me new listings")
+            guard.check_signup_spike()
+        add_saved_search(u["id"], cat)
+        analytics.server_event("search_saved", {"category": cat})
+        if created:
+            mailer.welcome(u, guard.verify_url(u) if guard.needs_verification(u) else None)
+        # The same answer for new and existing emails, so the form can't be used to find who has an account.
+        flash("You're on the list. We'll email you when a new listing matches. "
+              "If you're new here, check your inbox to confirm your email address (look in spam too). "
+              "To log in later, use \"Forgot password\" to choose a password.", "ok")
+    return redirect(back)
+
+
+# ---------------------------------------------------------------- held messages
+def send_inquiry_to_seller(i):
+    """Email the seller (with the buyer's optional details) and the buyer's 'message sent' confirmation."""
+    l = db.query("SELECT * FROM listings WHERE id=?", (i["listing_id"],), one=True)
+    buyer = db.query("SELECT * FROM users WHERE id=?", (i["buyer_id"],), one=True)
+    seller = db.query("SELECT email FROM users WHERE id=?", (l["seller_id"],), one=True) if l else None
+    if not (l and buyer):
+        return
+    similar = db.query("SELECT * FROM listings WHERE category=? AND status='published' AND is_test=0 AND id!=?"
+                       + M.public_filter("published_at", viewer_has_pro=auth.is_premium(buyer))
+                       + " ORDER BY published_at DESC LIMIT 3", (l["category"], l["id"]))
+    cat = catalog.CATS_BY_SLUG.get(l["category"])
+    save_url = current_app.config["SITE_URL"] + (cat["path"] if cat else "/businesses-for-sale/") + "#save-search"
+    mailer.buyer_message_sent(buyer["email"], l["title"], similar, save_url)
+    if seller:
+        mailer.inquiry_to_seller(seller["email"], l["title"], buyer["email"], i["message"], i["budget"],
+                                 i["bought_before"])
+
+
+def release_held_inquiries(user_id=None):
+    """Send on every held message whose buyer has now confirmed their email, as a real inquiry. Each one is
+    claimed with a single UPDATE, so two workers can't send it twice. Returns how many were released."""
+    args, where = [], ""
+    if user_id is not None:
+        where, args = " AND h.buyer_id=?", [user_id]
+    flag = 1 if current_app.config.get("REQUIRE_EMAIL_VERIFICATION", True) else 0
+    n = 0
+    for h in db.query("SELECT h.* FROM held_inquiries h JOIN users u ON u.id=h.buyer_id JOIN listings l ON l.id=h.listing_id "
+                      "WHERE h.released_at IS NULL AND l.status='published' AND (u.email_verified_at IS NOT NULL OR ?=0)"
+                      + where, [flag] + args):
+        conn = db.get_db()
+        cur = conn.execute("UPDATE held_inquiries SET released_at=? WHERE id=? AND released_at IS NULL", (db.now(), h["id"]))
+        conn.commit()
+        if cur.rowcount != 1:
+            continue
+        iid = db.execute("INSERT INTO inquiries(listing_id, buyer_id, message, budget, bought_before, created_at) "
+                         "VALUES (?,?,?,?,?,?)", (h["listing_id"], h["buyer_id"], h["message"], h["budget"],
+                                                  h["bought_before"], db.now()))
+        analytics.server_event("listing_inquiry", {"listing": h["listing_id"]})
+        send_inquiry_to_seller(db.query("SELECT * FROM inquiries WHERE id=?", (iid,), one=True))
+        n += 1
+    return n
+
+
+# ---------------------------------------------------------------- seller reminders (24 and 72 hours)
+REMINDERS = ((24, "remind24_at", 72), (72, "remind72_at", 7 * 24))   # hours, column, stop-after hours
+
+
+def send_inquiry_reminders(now_ts=None):
+    """Email the seller when a buyer message has had no reply for 24 hours, and again at 72 hours.
+    Each reminder is claimed with one UPDATE. Only messages inside the window are considered, so old
+    messages from before this feature are never chased."""
+    now_ts = now_ts or db.now()
+    sent = 0
+    for hours, col, stop in REMINDERS:
+        rows = db.query(
+            f"SELECT i.id FROM inquiries i JOIN listings l ON l.id=i.listing_id WHERE i.{col} IS NULL "
+            "AND l.status='published' AND i.created_at<=? AND i.created_at>? "
+            "AND NOT EXISTS (SELECT 1 FROM messages m WHERE m.inquiry_id=i.id AND m.sender_id=l.seller_id)",
+            (now_ts - hours * 3600, now_ts - stop * 3600))
+        for r in rows:
+            conn = db.get_db()
+            cur = conn.execute(f"UPDATE inquiries SET {col}=? WHERE id=? AND {col} IS NULL", (now_ts, r["id"]))
+            conn.commit()
+            if cur.rowcount != 1:
+                continue
+            row = db.query("SELECT i.id, l.title, s.email FROM inquiries i JOIN listings l ON l.id=i.listing_id "
+                           "JOIN users s ON s.id=l.seller_id WHERE i.id=?", (r["id"],), one=True)
+            if row:
+                mailer.inquiry_reminder(row["email"], row["title"], hours, row["id"])
+                sent += 1
+    return sent
+
+
+# ---------------------------------------------------------------- weekly buyer email
+def _sig(uid):
+    import hashlib
+    import hmac
+    key = str(current_app.config["SECRET_KEY"]).encode()
+    return hmac.new(key, f"weekly-unsub|{uid}".encode(), hashlib.sha256).hexdigest()[:32]
+
+
+def unsub_token(uid):
+    return f"{uid}-{_sig(uid)}"   # lowercase hex and digits only, so the lowercase-URL redirect can't break it
+
+
+def unsub_user(token):
+    import hmac
+    try:
+        uid, sig = token.split("-")
+        uid = int(uid)
+    except ValueError:
+        return None
+    if not hmac.compare_digest(sig, _sig(uid)):
+        return None
+    return db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
+
+
+def unsub_url(uid):
+    return f"{current_app.config['SITE_URL']}/unsubscribe/weekly/{unsub_token(uid)}/"
+
+
+@bp.route("/unsubscribe/weekly/<token>/", methods=["GET", "POST"])
+def weekly_unsubscribe(token):
+    """Works without logging in. GET switches the weekly email off at once; a POST (the mail app's one-click
+    button) does the same. A small form on the page switches it back on."""
+    g.robots_header = "noindex, nofollow"
+    u = unsub_user(token)
+    if not u:
+        return render_template("account/weekly_unsub.html", state="bad"), 404
+    if request.method == "POST" and request.form.get("resume") == "1":
+        db.execute("UPDATE users SET weekly_opt_out=0 WHERE id=?", (u["id"],))
+        return render_template("account/weekly_unsub.html", state="on", token=token)
+    db.execute("UPDATE users SET weekly_opt_out=1 WHERE id=?", (u["id"],))
+    return render_template("account/weekly_unsub.html", state="off", token=token)
+
+
+def weekly_week(now_ts=None):
+    """The Monday (YYYY-MM-DD, Pakistan time) of this week's send, or None outside Monday from 09:00."""
+    import datetime
+    from .. import seoauto
+    if now_ts is None:
+        local = seoauto.local_now()
+    else:
+        local = (datetime.datetime.fromtimestamp(now_ts, datetime.timezone.utc)
+                 + datetime.timedelta(hours=seoauto.config()["tz_hours"]))
+    if local.weekday() != 0 or local.hour < WEEKLY_SEND_HOUR:
+        return None
+    return local.date().isoformat()
+
+
+def weekly_content(u, now_ts):
+    """What happened in the last 7 days that this user cares about. Empty lists mean: send nothing."""
+    since = now_ts - 7 * 86400
+    pro = auth.is_premium(u)   # buyers without Pro don't see listings still in first look
+    searches = db.query("SELECT * FROM saved_searches WHERE user_id=?", (u["id"],))
+    new = []
+    if searches:
+        rows = db.query("SELECT * FROM listings WHERE status='published' AND is_test=0 AND published_at>? AND seller_id!=?"
+                        + M.public_filter("published_at", viewer_has_pro=pro) + " ORDER BY published_at DESC",
+                        (since, u["id"]))
+        new = [l for l in rows if any(search_matches(s, l) for s in searches)]
+    drops = db.query("SELECT d.old_price, d.new_price, l.title, l.slug, l.id, l.category, l.currency FROM listing_price_drops d "
+                     "JOIN watchlist w ON w.listing_id=d.listing_id JOIN listings l ON l.id=d.listing_id "
+                     "WHERE w.user_id=? AND d.changed_at>? AND l.status='published' AND l.asking_price=d.new_price "
+                     "ORDER BY d.changed_at DESC", (u["id"], since))
+    sold = []
+    for l in db.query("SELECT l.* FROM watchlist w JOIN listings l ON l.id=w.listing_id WHERE w.user_id=? AND l.status='sold'",
+                      (u["id"],)):
+        hit = db.query("SELECT 1 FROM seo_change_log WHERE path=? AND field='listing_status' AND new_value='sold' "
+                       "AND changed_at>?", (M.listing_path(l), since), one=True)
+        if hit:
+            sold.append(l)
+    return new, list(drops), sold
+
+
+def send_weekly_digests(now_ts=None, limit=WEEKLY_BATCH):
+    """Monday email to buyers with a saved search or watchlist item, only when there is something real to
+    report. Each user-week is claimed with an insert first, so several workers never send twice."""
+    now_ts = now_ts or db.now()
+    week = weekly_week(now_ts)
+    if not week:
+        return 0
+    need_verified = bool(current_app.config.get("REQUIRE_EMAIL_VERIFICATION", True))
+    users = db.query(
+        "SELECT * FROM users u WHERE u.weekly_opt_out=0 AND (?=0 OR u.email_verified_at IS NOT NULL) "
+        "AND (EXISTS (SELECT 1 FROM saved_searches s WHERE s.user_id=u.id) "
+        "OR EXISTS (SELECT 1 FROM watchlist w WHERE w.user_id=u.id)) "
+        "AND NOT EXISTS (SELECT 1 FROM weekly_digest d WHERE d.user_id=u.id AND d.week=?) ORDER BY u.id LIMIT ?",
+        (1 if need_verified else 0, week, limit))
+    sent = 0
+    for u in users:
+        conn = db.get_db()
+        cur = conn.execute("INSERT OR IGNORE INTO weekly_digest(user_id, week, claimed_at, sent) VALUES (?,?,?,0)",
+                           (u["id"], week, now_ts))
+        conn.commit()
+        if cur.rowcount != 1:
+            continue
+        new, drops, sold = weekly_content(u, now_ts)
+        if not (new or drops or sold):
+            continue
+        mailer.weekly_buyer_digest(u, new[:WEEKLY_MAX_LISTINGS], len(new), drops[:WEEKLY_MAX_LISTINGS],
+                                   sold[:WEEKLY_MAX_LISTINGS], unsub_url(u["id"]))
+        conn.execute("UPDATE weekly_digest SET sent=1 WHERE user_id=? AND week=?", (u["id"], week))
+        conn.commit()
+        sent += 1
+    return sent
+
+
+def run_buyer_jobs():
+    """Everything the 10-minute hook does for buyers and sellers. Safe to call often and from several workers."""
+    release_held_inquiries()
+    send_inquiry_reminders()
+    send_weekly_digests()

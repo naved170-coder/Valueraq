@@ -104,7 +104,7 @@ def hub():
                                               [(c["name"], c["path"]) for c in catalog.CATEGORIES]))
     return render_page("bfs_hub.html", meta, cats=catalog.CATEGORIES, counts=counts, recent=recent,
                        sold=sold, doc=doc, featured=featured, most_viewed=most_viewed, most_saved=most_saved,
-                       top_cats=top_cats, first_look=first_look)
+                       top_cats=top_cats, first_look=first_look, demand=_demand() if not counts else None)
 
 
 # ---------------------------------------------------------------- category pages
@@ -151,7 +151,8 @@ def _category(cat, page):
     return render_page("category.html", meta, c=c, listings=listings, total=total, page=page, pages=pages,
                        base=base, doc=doc if page == 1 else None, body=body, related=rel, tool=tool,
                        models=catalog.BUSINESS_MODELS.get(cat, []), sorts=catalog.SORTS, filtered=filtered,
-                       args=request.args, save_search={"category": cat} if page == 1 else None)
+                       args=request.args, save_search={"category": cat} if page == 1 else None,
+                       demand=_demand(cat) if (not listings and not filtered) else None)
 
 
 # ---------------------------------------------------------------- all listings
@@ -249,11 +250,21 @@ def listing(cat, slug_id):
     deal = M.deal_check(l, c["tool"]) if l["status"] == "published" else None
     resp = current_app.make_response(render_page(
         "listing.html", meta, l=l, c=c, facts=facts, desc=desc_public, tool=tool, related=rel,
-        similar=similar, is_owner=is_owner, deal=deal, has_pro=has_pro, in_first_look=M.in_first_look(l), mult=M.implied_multiples(l), saved=_is_saved(u, l["id"]),
+        similar=similar, budgets=_budgets(), is_owner=is_owner, deal=deal, has_pro=has_pro, in_first_look=M.in_first_look(l), mult=M.implied_multiples(l), saved=_is_saved(u, l["id"]),
         breakdown={"segments": listing_info.segments(l), "costs": listing_info.expense_rows(l)},
         dd=insights.due_diligence(l, bool(l["ownership_verified_at"])) if l["status"] == "published" else None))
     resp.headers["Cache-Control"] = "no-cache"  # every view reaches the app: accurate view counts, instant updates
     return resp
+
+
+def _budgets():
+    from .market_account import BUDGETS
+    return BUDGETS
+
+
+def _demand(cat=None):
+    from .market_account import demand_text
+    return demand_text(cat)
 
 
 def _is_saved(user, listing_id):
@@ -289,9 +300,11 @@ def inquire(cat, slug_id):
     if auth.honeypot_tripped() or auth.rate_limited("inquiry", 10, 3600):
         abort(429)
     msg = (request.form.get("message") or "").strip()
-    if guard.needs_verification(g.user):
-        flash("Confirm your email address first (we sent you a link), then send your inquiry.", "error")
-    elif l["seller_id"] == g.user["id"]:
+    from .market_account import BUDGETS, HELD_LIMIT, send_inquiry_to_seller
+    budget = request.form.get("budget") if request.form.get("budget") in BUDGETS else None
+    bought = request.form.get("bought_before") if request.form.get("bought_before") in ("yes", "no") else None
+    hold = guard.needs_verification(g.user)
+    if l["seller_id"] == g.user["id"]:
         flash("You can't send an inquiry about your own listing.", "error")
     elif guard.too_many_links(msg):
         flash("Please remove the links from your message. You can share them once the seller replies.", "error")
@@ -301,13 +314,32 @@ def inquire(cat, slug_id):
               "about their business.", "error")
     elif len(msg) < 20:
         flash("Write at least a couple of sentences so the seller knows what you'd like to learn.", "error")
+    elif hold:
+        # Keep what they typed. It goes to the seller when they confirm their email.
+        same = db.query("SELECT id FROM held_inquiries WHERE buyer_id=? AND listing_id=? AND released_at IS NULL",
+                        (g.user["id"], l["id"]), one=True)
+        waiting = db.query("SELECT COUNT(*) n FROM held_inquiries WHERE buyer_id=? AND released_at IS NULL",
+                           (g.user["id"],), one=True)["n"]
+        if same:
+            db.execute("UPDATE held_inquiries SET message=?, budget=?, bought_before=?, created_at=? WHERE id=?",
+                       (msg[:4000], budget, bought, db.now(), same["id"]))
+        elif waiting >= HELD_LIMIT:
+            flash("You already have several messages waiting. Confirm your email address and they will all be sent.",
+                  "error")
+            return redirect(M.listing_path(l))
+        else:
+            db.execute("INSERT OR REPLACE INTO held_inquiries(listing_id, buyer_id, message, budget, bought_before, "
+                       "created_at) VALUES (?,?,?,?,?,?)", (l["id"], g.user["id"], msg[:4000], budget, bought, db.now()))
+        flash("Confirm your email and we'll send it. Your message is saved. We sent a confirmation link to "
+              f"{g.user['email']}; once you click it, the seller gets your message.", "ok")
+    elif db.query("SELECT 1 FROM inquiries WHERE buyer_id=? AND listing_id=? AND message=? AND created_at>?",
+                  (g.user["id"], l["id"], msg[:4000], db.now() - 3600), one=True):
+        flash("You've already sent this message to this seller.", "ok")
     else:
-        db.execute("INSERT INTO inquiries(listing_id, buyer_id, message, created_at) VALUES (?,?,?,?)",
-                   (l["id"], g.user["id"], msg[:4000], db.now()))
+        iid = db.execute("INSERT INTO inquiries(listing_id, buyer_id, message, budget, bought_before, created_at) "
+                         "VALUES (?,?,?,?,?,?)", (l["id"], g.user["id"], msg[:4000], budget, bought, db.now()))
         analytics.server_event("listing_inquiry", {"listing": l["id"]})
-        seller = db.query("SELECT email FROM users WHERE id=?", (l["seller_id"],), one=True)
-        if seller:
-            mailer.inquiry_to_seller(seller["email"], l["title"], g.user["email"], msg[:4000])
+        send_inquiry_to_seller(db.query("SELECT * FROM inquiries WHERE id=?", (iid,), one=True))
         flash("Inquiry sent. The seller will see it in their account.", "ok")
     return redirect(M.listing_path(l))
 
@@ -378,7 +410,7 @@ def sell():
                     description="List a website, SaaS, AI business, app, newsletter or ecommerce store for sale on VALUERAQ.",
                     robots="noindex, follow", template="form")
     if not g.get("user"):
-        return render_page("sell_intro.html", meta, nxt=request.full_path.rstrip("?"))
+        return render_page("sell_intro.html", meta, nxt=request.full_path.rstrip("?"), demand=_demand())
     data, errors = {}, {}
     prefilled = False
     if request.method == "GET" and request.args.get("from") == "valuation":

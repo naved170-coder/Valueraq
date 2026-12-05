@@ -1,0 +1,15 @@
+<form method="post" action="/marketplace/alerts/" class="email-capture" aria-label="Email me new listings">
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <input type="hidden" name="t0" value="{{ form_t0 }}">
+  <input type="hidden" name="next" value="{{ capture_back or '/businesses-for-sale/' }}">
+  <div class="hp" aria-hidden="true"><input name="vq_hp" tabindex="-1" autocomplete="off"></div>
+  {% if capture_cat %}<input type="hidden" name="category" value="{{ capture_cat }}">{% endif %}
+  <p class="eyebrow">Email me new listings</p>
+  <div class="row">
+    {% if not user %}<div class="field"><label for="ec-email">Your email</label><input id="ec-email" name="email" type="email" required autocomplete="email"></div>{% endif %}
+    {% if capture_choose %}<div class="field"><label for="ec-cat">Type of business (optional)</label><select id="ec-cat" name="category"><option value="">All businesses</option>{% for cc in cats %}<option value="{{ cc.slug }}">{{ cc.name|replace(' for Sale','') }}</option>{% endfor %}</select></div>{% endif %}
+    <button class="btn" type="submit">Email me new listings</button>
+  </div>
+  {% if not user %}{% include "partials/turnstile.html" %}
+  <p class="hint">Free. We'll make you a free account so we can email you. One click to stop.</p>{% endif %}
+</form>

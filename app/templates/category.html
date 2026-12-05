@@ -21,7 +21,7 @@
   {% endif %}
 
   {% if save_search is defined and save_search %}
-  <div class="save-search">
+  <div class="save-search" id="save-search">
     {% if user %}
     <form method="post" action="/account/searches/save/" class="row">
       <input type="hidden" name="csrf" value="{{ csrf_token() }}">
@@ -31,7 +31,10 @@
       <span class="hint">Get an email when a new listing matches{% if filtered %} these filters{% endif %}.</span>
     </form>
     {% else %}
-    <p class="hint"><a href="/login/?next={{ base|urlencode }}">Log in</a> to save this search and get an email when a new listing matches.</p>
+    <div class="signup-cta row">
+      <a class="btn small quiet" href="/signup/?next={{ request.full_path.rstrip('?')|urlencode }}">Create a free account to save this search</a>
+      <a class="small" href="/login/?next={{ request.full_path.rstrip('?')|urlencode }}" title="Log in to save this search and get an email when a new listing matches">Already have an account? Log in</a>
+    </div>
     {% endif %}
   </div>
   {% endif %}
@@ -46,7 +49,10 @@
     <div class="empty">
       <h2 class="h3">No {{ c.plural }} are listed for sale right now</h2>
       <p>{{ BRAND }} only shows real listings submitted by owners and checked by our team, so this category fills as sellers join. If you own a {{ c.singular }}, you can be among the first listed.</p>
-      <div class="row"><a class="btn" href="/sell/">List your {{ c.singular }}</a><a class="btn ghost" href="{{ tool.path }}">Value a {{ c.singular }} first</a></div>
+      {% if demand %}<p class="demand"><b>{{ demand }}.</b></p>{% endif %}
+      <div class="row"><a class="btn" href="/sell/">{% if demand %}List yours free{% else %}List your {{ c.singular }}{% endif %}</a><a class="btn ghost" href="{{ tool.path }}">Value a {{ c.singular }} first</a></div>
+      {% set capture_cat = c.slug %}{% set capture_back = base %}
+      {% include "partials/email_capture.html" %}
     </div>
   {% endif %}
   </section>
