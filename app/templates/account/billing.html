@@ -25,6 +25,7 @@
   <p class="lede mt">Current plan: <b>Free</b>.</p>
   {% endif %}
 
+{% if is_founder %}<p class="alert good founder-line mt" role="status"><b>Founding member:</b> Pro at ${{ cfg.FOUNDER_PRICE_MONTHLY }}/month or ${{ cfg.FOUNDER_PRICE_YEARLY }}/year for life after {{ founder_end|long_day }}.</p>{% endif %}
   {% if not enabled %}
   <p class="hint mt">Online payment opens soon. Until then the plans below can't be bought yet{% if user.plan == 'trial' %}, and your trial keeps full Pro access{% endif %}.</p>
   {% endif %}
@@ -55,7 +56,7 @@
       <h2>Featured listing</h2>
       {{ period_switch(fm.price_usd, fy.price_usd, "Featured listing") }}
       {{ prices(fm.price_usd, fy.price_usd) }}
-      <p class="muted small">Per listing. Shows a live listing first in its category with a "Featured" badge.</p>
+      <p class="muted small">Per listing. Shows a live listing first in its category with a "Featured" badge. Only {{ cfg.FEATURED_SLOTS_PER_CATEGORY }} Featured slots per category.</p>
       {% if enabled and fm.stripe_price_id %}
         <a class="btn" href="/account/listings/">Choose a listing to feature</a>
       {% else %}

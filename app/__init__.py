@@ -80,6 +80,23 @@ def _buyer_jobs_now_and_then(app):
         app.logger.error("buyer jobs error: %s", e)
 
 
+_offer_check = {"at": 0.0}
+
+
+def _offer_reminders_now_and_then(app):
+    """At most every 10 minutes per worker: send the launch-offer reminder (30, 7 or 1 days before free Pro ends)
+    to accounts that haven't had it. Each user and reminder is claimed in the database, so nobody gets it twice."""
+    t = time.time()
+    if app.config.get("TESTING") or t - _offer_check["at"] < 600:
+        return
+    _offer_check["at"] = t
+    try:
+        from . import founders
+        founders.run_reminders()
+    except Exception as e:  # never let an email job break a page view
+        app.logger.error("offer reminders error: %s", e)
+
+
 def _file_redirects():
     """Permanent redirects kept in the repository, so a merged page's old address keeps working."""
     import json
@@ -123,8 +140,8 @@ def create_app(config_object=Config, **overrides):
     from . import filters
     filters.register(app)
 
-    from .views import public, marketplace, account, api, admin, seo_files, market_account
-    for bp in (public.bp, marketplace.bp, account.bp, api.bp, admin.bp, seo_files.bp, market_account.bp):
+    from .views import public, marketplace, account, api, admin, seo_files, market_account, founders
+    for bp in (public.bp, marketplace.bp, account.bp, api.bp, admin.bp, seo_files.bp, market_account.bp, founders.bp):
         app.register_blueprint(bp)
 
     preferred = urlsplit(app.config["SITE_URL"])
@@ -163,6 +180,7 @@ def create_app(config_object=Config, **overrides):
         _release_first_look_now_and_then(app)
         _send_seller_digests_now_and_then(app)
         _buyer_jobs_now_and_then(app)
+        _offer_reminders_now_and_then(app)
         return None
 
     @app.after_request

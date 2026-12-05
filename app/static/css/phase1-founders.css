@@ -1,0 +1,9 @@
+/* Phase 1 founders: email-me-this-valuation box, founding-member notes, Featured slot lines. */
+.lead-box { margin: 1.5rem 0; padding: 1rem 1.25rem; border: 1px solid var(--rule); border-radius: var(--r); background: var(--surface); }
+.lead-box h3 { margin: 0 0 .5rem; }
+.lead-form .row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .75rem; }
+.lead-form .field { flex: 1 1 14rem; margin: 0; }
+.lead-form .hint { margin: .5rem 0 0; }
+.founder-note { margin: .5rem 0; padding: .6rem .75rem; border-left: 3px solid var(--accent); background: var(--surface); font-size: .95rem; }
+.founder-line { margin: 1rem 0; }
+.slots-line { margin: 0; }

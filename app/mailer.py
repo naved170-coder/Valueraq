@@ -610,3 +610,66 @@ def weekly_buyer_digest(user, new_listings, new_total, drops, sold, unsub_url):
               "Stop these weekly emails</a> (one click, no login).</p>")
     return send(user["email"], "Your week on " + c["BRAND"] + ": new listings and price changes", text, html,
                 headers={"List-Unsubscribe": f"<{unsub_url}>", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"})
+
+
+# ---------------------------------------------------------------- Phase 1 founders: valuation emails, founder reminders, Featured slots
+def valuation_email(to, tool_name, r, reopen_url, unsub_url):
+    """The valuation a visitor asked to be emailed. r is the valuation result dict."""
+    from .filters import money, mult
+    c = current_app.config
+    v, m = r["value"], r["multiple"]
+    levers = (r.get("levers") or [])[:3]
+    text = [f"Your {tool_name} estimate from {c['BRAND']}", "",
+            f"Estimated value: {money(v['low'])} to {money(v['high'])} (midpoint {money(v['mid'])}).",
+            f"Multiple used: {mult(m['low'])} to {mult(m['high'])}."]
+    html = (f"<p>Here is the valuation you asked us to email you.</p>"
+            f"<p style=\"font-size:20px;margin:8px 0\"><b>{_html.escape(money(v['low']))} to {_html.escape(money(v['high']))}</b><br>"
+            f"<span style=\"font-size:14px;color:#5b6b66\">Midpoint {_html.escape(money(v['mid']))}. "
+            f"Multiple used: {_html.escape(mult(m['low']))} to {_html.escape(mult(m['high']))}.</span></p>")
+    if levers:
+        text += ["", "Your biggest levers:"] + [f"- {lv['text']} (+{money(lv['gain'])})" for lv in levers]
+        html += ("<p><b>Your biggest levers</b></p><ul>"
+                 + "".join(f"<li>{_html.escape(lv['text'])} <b>(+{_html.escape(money(lv['gain']))})</b></li>" for lv in levers)
+                 + "</ul>")
+    text += ["", f"Open this valuation again: {reopen_url}",
+             "", f"We'll email you occasional tips on selling. Stop them any time (one click): {unsub_url}"]
+    html += (_btn(reopen_url, "Open this valuation")
+             + f'<p style="font-size:13px;color:#5b6b66">We\'ll email you occasional tips on selling. '
+               f'<a href="{_html.escape(unsub_url)}" style="color:#5b6b66">Unsubscribe</a> any time (one click, no login).</p>')
+    return send(to, f"Your {tool_name} estimate: {money(v['low'])} to {money(v['high'])}", "\n".join(text), html,
+                headers={"List-Unsubscribe": f"<{unsub_url}>", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"})
+
+
+def founder_reminder(user, days, end_label, unsub_url):
+    """Launch-offer reminder 30, 7 or 1 days before free Pro ends."""
+    c = current_app.config
+    site = c["SITE_URL"]
+    when = {1: "tomorrow", 7: "in 7 days", 30: "in 30 days"}.get(days, f"in {days} days")
+    price = f"${c['FOUNDER_PRICE_MONTHLY']} a month or ${c['FOUNDER_PRICE_YEARLY']} a year"
+    keep = ("All valuation tools and calculators, the full methodology, three saved reports, browsing listings, "
+            "messaging sellers and listing a business. VALUERAQ takes no commission when a business sells.")
+    text = (f"Free Pro ends on {end_label} ({when}).\n\n"
+            f"You joined before the offer ended, so you are a founding member. You keep Pro for life at "
+            f"{price} once payment opens. Normal Pro costs ${c['PLANS']['pro_monthly']['price_usd']} a month. "
+            f"Nothing is charged now, and we'll tell you before payment opens.\n\n"
+            f"What you keep for free anyway: {keep}\n\nYour plan: {site}/account/billing/\n\n"
+            f"Stop these reminders: {unsub_url}")
+    html = (f"<p><b>Free Pro ends on {_html.escape(end_label)}</b> ({when}).</p>"
+            f"<p>You joined before the offer ended, so you are a <b>founding member</b>. You keep Pro for life at "
+            f"<b>{_html.escape(price)}</b> once payment opens. Normal Pro costs "
+            f"${c['PLANS']['pro_monthly']['price_usd']} a month. Nothing is charged now, and we'll tell you before payment opens.</p>"
+            f"<p><b>What you keep for free anyway:</b> {_html.escape(keep)}</p>"
+            + _btn(site + "/account/billing/", "See your plan")
+            + f'<p style="font-size:13px;color:#5b6b66"><a href="{_html.escape(unsub_url)}" style="color:#5b6b66">'
+              "Stop these reminders</a> (one click, no login).</p>")
+    return send(user["email"], f"Free Pro ends {when}: you keep Pro at ${c['FOUNDER_PRICE_MONTHLY']} a month",
+                text, html, headers={"List-Unsubscribe": f"<{unsub_url}>", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"})
+
+
+def admin_featured_refused(listing_id, title, category_name):
+    text = (f"A Featured payment came in for listing #{listing_id} ({title}), but all Featured slots in "
+            f"{category_name} are taken, so the listing was NOT made Featured. Refund the payment or move the listing.")
+    html = (f"<p>A Featured payment came in for <b>#{listing_id} {_html.escape(title)}</b>, but all Featured slots in "
+            f"{_html.escape(category_name)} are taken, so the listing was <b>not</b> made Featured. "
+            "Refund the payment or move the listing.</p>")
+    return send(_admins(), f"Featured slot full: listing #{listing_id}", text, html)

@@ -277,6 +277,27 @@ CREATE TABLE IF NOT EXISTS feature_interest (
     created_at INTEGER NOT NULL
 );
 
+-- Phase 1 founders: people who asked for a valuation by email (a lead). token reopens the valuation at /v/<token>/
+CREATE TABLE IF NOT EXISTS valuation_leads (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    email TEXT NOT NULL,
+    tool TEXT NOT NULL,
+    inputs_json TEXT NOT NULL,
+    token TEXT NOT NULL UNIQUE,
+    consent INTEGER NOT NULL DEFAULT 1,
+    unsubscribed INTEGER NOT NULL DEFAULT 0,
+    created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_valuation_leads_email ON valuation_leads(email);
+
+-- Phase 1 founders: launch-offer reminder emails, one row per user per reminder (claimed before sending)
+CREATE TABLE IF NOT EXISTS offer_reminders (
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    days INTEGER NOT NULL,                   -- 30, 7 or 1 days before the offer ends
+    created_at INTEGER NOT NULL,
+    PRIMARY KEY (user_id, days)
+);
+
 -- Weekly seller email: one row per seller per week, inserted before sending so two workers never both send
 CREATE TABLE IF NOT EXISTS seller_digest_sent (
     seller_id INTEGER NOT NULL REFERENCES users(id),
@@ -639,6 +660,8 @@ MIGRATIONS = [
     ("inquiries", "remind24_at", "INTEGER"),                # seller reminder at 24 hours, claimed once
     ("inquiries", "remind72_at", "INTEGER"),                # seller reminder at 72 hours, claimed once
     ("users", "weekly_opt_out", "INTEGER NOT NULL DEFAULT 0"),
+    # Founders (Dec 2026): 1 once the person stops the launch-offer reminder emails.
+    ("users", "offer_optout", "INTEGER NOT NULL DEFAULT 0"),
 ]
 BACKFILL = {("users", "email_verified_at"): "UPDATE users SET email_verified_at=created_at",
             ("listings", "public_alert_at"): "UPDATE listings SET public_alert_at=published_at WHERE published_at IS NOT NULL"}

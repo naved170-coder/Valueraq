@@ -45,6 +45,28 @@ def pro_free_until():
     return end if end > db.now() else None
 
 
+def offer_end():
+    """End of the launch offer as a UTC timestamp, even after it has passed (None when no date is set).
+    Accounts created before this moment are founding members."""
+    import datetime as _dt
+    day = (current_app.config.get("PRO_FREE_UNTIL") or "").strip()
+    if not day:
+        return None
+    try:
+        return _dt.datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=_dt.timezone.utc).timestamp()
+    except ValueError:
+        return None
+
+
+def is_founder(u=None):
+    """A founding member: an account created before the launch offer ended. Keeps Pro for life at the founder price."""
+    u = u if u is not None else g.get("user")
+    end = offer_end()
+    if not u or not end:
+        return False
+    return (u["created_at"] or 0) < end
+
+
 def is_premium(u=None):
     u = u if u is not None else g.get("user")
     if not u:
@@ -178,6 +200,8 @@ def check_csrf():
         return  # verified by signature instead
     if request.path in ("/api/events/", "/api/vitals/"):
         return  # anonymous beacons, no state change for the user
+    if request.path.startswith(("/unsubscribe/valuation/", "/unsubscribe/offer/")):
+        return  # signed links in emails; mail apps send the one-click unsubscribe as a bare POST
     if request.path.startswith("/unsubscribe/weekly/"):
         return  # the signed link in the email is the proof; mail apps send the one-click unsubscribe as a bare POST
     if request.path.startswith(("/tools/result/", "/calculators/result/")):

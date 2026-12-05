@@ -30,6 +30,11 @@ class Config:
     PRO_FIRST_LOOK_HOURS = 72
     # Launch offer: every signed-in account gets Pro free until this date (UTC, YYYY-MM-DD). Empty = off.
     PRO_FREE_UNTIL = os.environ.get("PRO_FREE_UNTIL", "2027-03-01")
+    # Founding members: accounts created before the offer ends keep Pro for life at these prices (USD) once payment opens.
+    FOUNDER_PRICE_MONTHLY = 19
+    FOUNDER_PRICE_YEARLY = 169
+    # Featured listings: at most this many live Featured listings per marketplace category.
+    FEATURED_SLOTS_PER_CATEGORY = 3
     BRAND_DESCRIPTION = (
         "VALUERAQ is a digital business intelligence platform and marketplace. "
         "It provides free valuation tools for websites, SaaS, AI businesses, apps, "

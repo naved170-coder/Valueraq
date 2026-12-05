@@ -22,7 +22,7 @@ EVENTS = {
     "page_view", "organic_landing", "tool_started", "tool_completed", "valuation_generated", "report_viewed",
     "signup", "trial_started", "subscription", "marketplace_search", "listing_viewed", "listing_inquiry",
     "seller_registration", "listing_created", "premium_listing", "affiliate_click",
-    "result_click", "signup_started",
+    "result_click", "signup_started", "valuation_emailed",
 }
 
 # One completion event for every tool and calculator: "tool_completed" with props {"tool": key, "kind": "tool" or
@@ -37,6 +37,7 @@ BUTTON_LABELS = {
     "list_business": "List this business free",
     "value_another": "Value another business",
     "levers_signup": "Create a free account (biggest levers)",
+    "save_valuation": "Save this valuation",
 }
 
 

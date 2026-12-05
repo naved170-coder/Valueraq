@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Unsubscribe | {{ BRAND }}{% endblock %}
+{% block main %}
+<div class="wrap page-head narrow">
+  {% if state == 'off' %}
+  <h1>You're unsubscribed</h1>
+  <p class="lede">{% if what == 'offer' %}We won't send you the launch-offer reminders any more.{% else %}We won't email you valuation tips any more.{% endif %}</p>
+  <form method="post" action="/unsubscribe/{{ what }}/{{ token }}/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="resume" value="1"><button class="btn quiet" type="submit">Changed your mind? Turn them back on</button></form>
+  {% elif state == 'on' %}
+  <h1>These emails are back on</h1>
+  <p class="lede">Thanks. You can stop them again from any email we send.</p>
+  {% else %}
+  <h1>This link doesn't work</h1>
+  <p class="lede">It may be incomplete. Write to us from the contact page and we'll stop the emails by hand.</p>
+  {% endif %}
+  <p><a href="/tools/">Free valuation tools</a></p>
+</div>
+{% endblock %}

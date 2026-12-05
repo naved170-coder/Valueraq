@@ -4,7 +4,7 @@ meta_title: VALUERAQ Privacy Policy
 meta_description: What personal data VALUERAQ collects, why, who processes it, how long it's kept, the first-party cookies we use and the choices you have.
 h1: Privacy Policy
 answer: This policy explains what personal data VALUERAQ collects, why we collect it, who processes it for us, and the choices you have.
-updated: 2026-10-04
+updated: 2026-12-05
 related: /terms/, /contact/
 ---
 
@@ -24,6 +24,10 @@ related: /terms/, /contact/
 | Contact form messages | When you write to us | To reply |
 | Billing information | When you subscribe or pay | Processed by our payment provider; we don't store card numbers |
 | Usage and performance data | When you use the site | First-party analytics described below |
+
+## Valuation emails
+
+If you ask us to email you a valuation, we store your email address, the tool you used, the figures you entered (so the link in the email can reopen the same result) and the date. We use them to send you that valuation and occasional tips on selling. Every email has a one-click unsubscribe link, and you can ask us to delete your details at any time through the [contact page](/contact/).
 
 ## Cookies and analytics
 
