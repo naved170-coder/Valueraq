@@ -331,6 +331,9 @@ def glossary_term(slug):
         meta.robots, meta.sitemap, meta.noindex_reason = "noindex, nofollow", False, "not yet published"
     rel = linkgraph.related_for(path, explicit=doc.related, cluster=doc.cluster)
     body = linkgraph.autolink_glossary(doc.html, self_slug=slug)
+    tool = linkgraph.tool_for(doc.related, None, doc.cluster)
+    body += render_template("partials/value_box.html", tool=tool, noun=linkgraph.TOOL_NOUN[tool["key"]],
+                            track="glossary_value_box")
     return render_page("glossary_term.html", meta, doc=doc, body=body, related=rel, term=term, preview=preview)
 
 
