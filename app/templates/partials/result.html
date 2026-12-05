@@ -54,16 +54,34 @@
 
 <p><b>Confidence: {{ r.confidence }}.</b> {% for c in r.confidence_reasons %}{{ c }} {% endfor %}</p>
 
+{% set tool_key = (t.key if (t is defined and t) else (r.tool or '')) %}
+{% if r.levers %}
+{% set can_see_all = (report is defined and report) or (levers_open is defined and levers_open) %}
+<section class="stack levers" aria-labelledby="levers-h">
+  <h3 id="levers-h">Your biggest levers</h3>
+  <p class="hint">What your midpoint could become if one weak point got one realistic step better. We re-run your figures with only that change.</p>
+  <ol class="lever-list">
+    <li><span>{{ r.levers[0].text }}</span><b class="num">+{{ r.levers[0].gain|money }}</b></li>
+    {% if can_see_all %}{% for lv in r.levers[1:] %}<li><span>{{ lv.text }}</span><b class="num">+{{ lv.gain|money }}</b></li>{% endfor %}{% endif %}
+  </ol>
+  {% if r.levers|length > 1 and not can_see_all and not ex %}
+  {% set more = r.levers|length - 1 %}
+  {% if user %}<p class="no-print"><a href="/pricing/" data-track="levers_signup" data-tool="{{ tool_key }}">See {{ more }} more way{{ '' if more == 1 else 's' }} to raise your value with Pro</a></p>
+  {% else %}<p class="no-print"><a href="/signup/?next={{ '/account/reports/new/'|urlencode }}&amp;tool={{ tool_key|urlencode }}" data-track="levers_signup" data-tool="{{ tool_key }}">Create a free account to see {{ more }} more way{{ '' if more == 1 else 's' }} to raise your value</a></p>{% endif %}
+  {% endif %}
+</section>
+{% endif %}
+
 {% if not ex and not (report is defined and report) %}
 {% if list_url is defined and list_url %}
 <div class="sell-cta no-print">
   <div><b>Thinking of selling?</b> List this business free. Your figures are already filled in, and {{ BRAND }} charges {% if cfg.SALE_FEE_SELLER_PCT %}only {{ cfg.SALE_FEE_SELLER_PCT }}% when it sells{% else %}no commission when it sells{% endif %}.</div>
-  <a class="btn" href="{{ list_url }}">List this business free</a>
+  <a class="btn" href="{{ list_url }}" data-track="list_business" data-tool="{{ tool_key }}">List this business free</a>
 </div>
 {% endif %}
 <div class="row no-print">
-  <a class="btn{% if list_url is defined and list_url %} quiet{% endif %}" href="/account/reports/new/">Get the detailed report</a>
-  {% if t is defined and t %}<a class="btn quiet" href="{{ t.path }}#calc-h" data-new-valuation>Value another business</a>{% endif %}
-  <span class="hint">Free account. Adds a sensitivity table, a due-diligence checklist and a saved, printable copy.</span>
+  <a class="btn{% if list_url is defined and list_url %} quiet{% endif %}" href="/account/reports/new/" data-track="detailed_report" data-tool="{{ tool_key }}">Get the detailed report</a>
+  {% if t is defined and t %}<a class="btn quiet" href="{{ t.path }}#calc-h" data-new-valuation data-track="value_another" data-tool="{{ tool_key }}">Value another business</a>{% endif %}
+  <span class="hint">Free with an account. The report adds a table of your value at five other multiples, a checklist of the documents buyers ask for in your type of business, and a private saved copy you can print as a PDF.</span>
 </div>
 {% endif %}

@@ -304,6 +304,8 @@ def listings():
             d["waiting_h"] = max(0, int((now - r["updated_at"]) // 3600))   # oldest first; red past 24 hours
         d["path"] = M.listing_path(r)
         d["flags"] = M.decode_flags(r["quality_flags"])
+        from .. import listing_info
+        d["gaps"] = [] if r["is_test"] or r["status"] not in ("draft", "pending", "published") else listing_info.missing(r)
         out.append(d)
     counts = {r["status"]: r["n"] for r in db.query("SELECT status, COUNT(*) n FROM listings GROUP BY status")}
     waiting = db.query("SELECT COUNT(*) n FROM listings WHERE verification_requested_at IS NOT NULL", one=True)["n"]
@@ -487,7 +489,8 @@ def analytics_view():
                         "GROUP BY channel ORDER BY n DESC", (db.now() - days * 86400,))
     return render_template("admin/analytics.html", days=days, steps_all=steps_all, steps_org=steps_org,
                            market_all=market_all, market_org=market_org, landings=landings, channels=channels,
-                           vitals=analytics.vitals_summary(), section="analytics")
+                           vitals=analytics.vitals_summary(), section="analytics",
+                           buttons=analytics.result_buttons(days), by_tool=analytics.completions_by_tool(days))
 
 
 # ---------------------------------------------------------------- users & messages

@@ -115,6 +115,19 @@ REQUIRED = {
     "ai": ["mrr"],
 }
 
+# The fields shown first on a tool page (the rest sit under "Add detail to improve accuracy"), and the revenue input
+# that "monthly costs" is taken away from to give profit.
+FIRST_FIELDS = {
+    "website": ["monthly_revenue", "monthly_profit"],
+    "ecommerce": ["monthly_revenue", "monthly_profit"],
+    "newsletter": ["monthly_revenue", "monthly_profit"],
+    "app": ["monthly_revenue", "monthly_profit"],
+    "saas": ["mrr", "monthly_profit"],
+    "ai": ["mrr", "monthly_profit"],
+}
+REVENUE_KEY = {"website": "monthly_revenue", "ecommerce": "monthly_revenue", "newsletter": "monthly_revenue",
+               "app": "monthly_revenue", "saas": "mrr", "ai": "mrr"}
+
 # Example inputs shown pre-filled on tool pages. Clearly labelled as a
 # hypothetical example in the UI, never presented as real data.
 EXAMPLES = {
@@ -225,6 +238,21 @@ def parse_inputs(tool, form):
             if spec["kind"] == "money" and abs(val) > 1e10:
                 errors[key] = "That figure is too large to value here."
         out[key] = val
+    # "Don't know your profit?" Costs can be entered instead: profit = revenue - costs. Only used when profit is empty.
+    if out.get("monthly_profit") is None and "monthly_profit" not in errors:
+        try:
+            costs = _num(form.get("monthly_costs"))
+        except ValuationError as e:
+            errors["monthly_costs"] = str(e)
+            costs = None
+        if costs is not None:
+            rev = out.get(REVENUE_KEY[tool])
+            if costs < 0:
+                errors["monthly_costs"] = "This value can't be negative."
+            elif abs(costs) > 1e10:
+                errors["monthly_costs"] = "That figure is too large to value here."
+            elif rev:
+                out["monthly_profit"] = rev - costs
     for key in REQUIRED[tool]:
         if out.get(key) in (None, 0) and key not in errors:
             errors[key] = "Required."
@@ -421,7 +449,7 @@ def confidence(tool, x, adj):
     return level, reasons
 
 
-def value_business(tool, x):
+def value_business(tool, x, with_levers=True):
     """Return a fully labelled result dict. Raises ValuationError when the
     inputs cannot support an earnings-based estimate."""
     base = BASE[tool]
@@ -527,7 +555,77 @@ def value_business(tool, x):
         inputs={**{k: x.get(k) for k in TOOL_INPUTS[tool]},
                 **({"revenue_sources": x["revenue_sources"]} if x.get("revenue_sources") else {})},
         methodology_version=METHODOLOGY_VERSION,
+        levers=levers(tool, x, value["mid"]) if with_levers else [],
     )
+
+
+# --------------------------------------------------------------------------
+# Biggest levers: what the midpoint would be if one weak factor got one realistic step better
+# --------------------------------------------------------------------------
+LEVER_MIN_GAIN = 0.01   # a lever must add at least 1% of the midpoint
+
+# For a numeric factor: {band you move INTO (0 = worst): value that lands in that band, nearest to where you are},
+# and the sentence. Bands are the engine's own (see RULES); each lever is checked against them before it is used.
+LEVER_STEPS = {
+    "owner_hours": ({1: 40, 2: 20}, "Cut your hours to {t:g} a week"),
+    "top_channel_pct": ({1: 80, 2: 60}, "Get your biggest traffic or sales channel down to {t:g}% of the total"),
+    "top_customer_pct": ({1: 30, 2: 15}, "Get your biggest customer down to {t:g}% of revenue"),
+    "monthly_churn": ({1: 8, 2: 5, 3: 2}, "Bring monthly churn down to {t:g}%"),
+    "gross_margin": ({1: 50, 2: 70}, "Lift gross margin to {t:g}%"),
+    "open_rate": ({1: 25}, "Lift your open rate to {t:g}%"),
+}
+LEVER_GROWTH_TARGET = 10   # percent a year: the "growing steadily" band
+
+
+def _band(rule, v):
+    """(index, effect) of the band a numeric value falls in."""
+    for i, (_c, pred, eff, _r) in enumerate(rule["bands"]):
+        if pred(v):
+            return i, eff
+    return None, 0.0
+
+
+def _lever_candidates(tool, x):
+    """[(input, new value, sentence)] for each weak factor, one step better. Only factors that apply to this tool."""
+    out = []
+    for r in rules_for(tool):
+        key, v = r["input"], x.get(r["input"])
+        if v is None or v == "":
+            continue
+        if key == "growth_pct":
+            if v <= 0:
+                out.append((key, float(LEVER_GROWTH_TARGET), f"Get revenue growing {LEVER_GROWTH_TARGET}% a year"))
+        elif r["kind"] == "numeric" and key in LEVER_STEPS:
+            steps, text = LEVER_STEPS[key]
+            i, eff = _band(r, v)
+            if i is not None and eff < 0 and (i + 1) in steps:
+                t = steps[i + 1]
+                j, eff2 = _band(r, t)
+                if j == i + 1 and eff2 > eff:   # the target really is one band better in the engine
+                    out.append((key, float(t), text.format(t=t)))
+        elif key == "model_dependency" and v == "single":
+            out.append((key, "multi", "Be able to switch between several AI model providers"))
+        elif key == "monetization" and v == "affiliate":
+            out.append((key, "mixed", "Add a second income source so none is over 60% of revenue"))
+    return out
+
+
+def levers(tool, x, mid, top=3):
+    """The biggest ways to raise the midpoint, most valuable first: [{input, text, gain, gain_pct}].
+    Each one re-runs the engine with that single input improved. Levers that do not apply, fail, or add under 1% are left out."""
+    if not mid or mid <= 0:
+        return []
+    found = []
+    for key, new, text in _lever_candidates(tool, x):
+        try:
+            r2 = value_business(tool, {**x, key: new}, with_levers=False)
+        except ValuationError:
+            continue
+        gain = r2["value"]["mid"] - mid
+        if gain > 0 and gain >= LEVER_MIN_GAIN * mid:
+            found.append(dict(input=key, text=text, gain=gain, gain_pct=round(gain / mid * 100, 1)))
+    found.sort(key=lambda d: -d["gain"])
+    return found[:top]
 
 
 # --------------------------------------------------------------------------

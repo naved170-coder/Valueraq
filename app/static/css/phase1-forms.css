@@ -1,0 +1,36 @@
+/* Phase 1 forms: shorter sell form, faster listing from a valuation, easier valuation forms, biggest levers. */
+
+/* "Add before it goes live" label */
+.tag.later { background: var(--warn-soft); color: var(--warn); text-transform: none; letter-spacing: 0; font-family: inherit; font-weight: 600; font-size: .75rem; }
+
+/* Fold-outs inside forms (cost breakdown, more detail, add detail to a valuation) */
+details.breakdown, details.more-detail, details.more, details.cost-help details, .cost-help details {
+  border: 1px solid var(--rule); border-radius: var(--r); background: var(--surface); padding: 0 1rem;
+}
+details.breakdown > summary, details.more-detail > summary, details.more > summary, .cost-help summary {
+  cursor: pointer; padding: .8rem 0; font-weight: 600; color: var(--accent);
+}
+details.breakdown[open] > summary, details.more-detail[open] > summary, details.more[open] > summary, .cost-help details[open] > summary { border-bottom: 1px solid var(--rule); margin-bottom: .8rem; }
+details.breakdown > .form-grid, details.more > .form-grid, details.more-detail > .form-grid { padding-bottom: 1rem; }
+details.breakdown > p.hint, details.more-detail > p.hint { margin: 0 0 .8rem; }
+details.more-detail { margin-top: 1rem; }
+details.more > summary b { color: inherit; }
+fieldset.group details.more { border: 0; padding: 0; background: transparent; }
+fieldset.group details.more > summary { padding: 0; }
+
+/* "Don't know your profit?" sits under the profit box, full width */
+.cost-help { grid-column: 1 / -1; margin-top: -.4rem; }
+.cost-help details > .field { padding-bottom: 1rem; max-width: 28rem; }
+.need-note { margin: 0 0 .8rem; }
+
+/* Sign-up block inside the sell form */
+.signup-block { border-color: var(--accent); }
+
+/* Biggest levers */
+.levers { border: 1px solid var(--rule); border-radius: var(--r); background: var(--surface); padding: 1rem 1.1rem; margin-top: 1rem; }
+.levers h3 { margin: 0; }
+.lever-list { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.lever-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .55rem 0; border-top: 1px solid var(--rule); }
+.lever-list li:first-child { border-top: 0; }
+.lever-list b { color: var(--good); white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { .lever-list li { flex-direction: column; gap: .15rem; } }

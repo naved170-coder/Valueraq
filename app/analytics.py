@@ -22,7 +22,34 @@ EVENTS = {
     "page_view", "organic_landing", "tool_started", "tool_completed", "valuation_generated", "report_viewed",
     "signup", "trial_started", "subscription", "marketplace_search", "listing_viewed", "listing_inquiry",
     "seller_registration", "listing_created", "premium_listing", "affiliate_click",
+    "result_click", "signup_started",
 }
+
+# One completion event for every tool and calculator: "tool_completed" with props {"tool": key, "kind": "tool" or
+# "calculator"}. Before December 2026 the valuation tools wrote "valuation_generated" and the calculators wrote
+# "tool_completed" with {"calculator": key}. Those rows are still counted.
+COMPLETED_NAMES = ("tool_completed", "valuation_generated")
+# Valuation-tool completions only (calculators left out): the old name, or the new name with kind "tool".
+VALUATION_SQL = "(name='valuation_generated' OR (name='tool_completed' AND props LIKE '%\"kind\": \"tool\"%'))"
+
+BUTTON_LABELS = {
+    "detailed_report": "Get the detailed report",
+    "list_business": "List this business free",
+    "value_another": "Value another business",
+    "levers_signup": "Create a free account (biggest levers)",
+}
+
+
+def tool_context():
+    """The valuation tool a visitor is working with, if known: ?tool= on the link, else the last valuation in their
+    session. Only a real tool key is returned, so nothing a visitor types is ever stored."""
+    from flask import session
+    from . import valuation as V
+    key = (request.values.get("tool") or "").strip()
+    if key in V.TOOL_INPUTS:
+        return key
+    last = session.get("last_valuation") or {}
+    return last.get("tool") if last.get("tool") in V.TOOL_INPUTS else None
 
 
 def classify(referrer, own_host, utm_medium=None):
@@ -74,15 +101,18 @@ def server_event(name, props=None):
 def funnel(days=30, channel=None):
     since = db.now() - days * 86400
     steps = [("organic_landing", "Landing (organic)"), ("page_view", "Page views"), ("tool_started", "Tool started"),
-             ("valuation_generated", "Valuation generated"), ("report_viewed", "Report viewed"), ("signup", "Signup"),
-             ("trial_started", "Trial started"), ("subscription", "Subscription")]
+             (COMPLETED_NAMES, "Tool completed"), ("result_click", "Result button clicked"),
+             ("signup_started", "Sign-up started"), ("signup", "Sign-up finished"),
+             ("report_viewed", "Report viewed"), ("trial_started", "Trial started"), ("subscription", "Subscription")]
     market = [("marketplace_search", "Marketplace search"), ("listing_viewed", "Listing viewed"),
               ("listing_inquiry", "Buyer inquiry"), ("seller_registration", "Seller registration"),
               ("listing_created", "Listing created"), ("premium_listing", "Featured listing purchased")]
 
     def count(name):
-        sql = "SELECT COUNT(DISTINCT COALESCE(session_id, id)) n FROM events WHERE name=? AND created_at>=?"
-        args = [name, since]
+        names = list(name) if isinstance(name, (tuple, list)) else [name]
+        sql = (f"SELECT COUNT(DISTINCT COALESCE(session_id, id)) n FROM events WHERE name IN ({','.join('?' * len(names))})"
+               " AND created_at>=?")
+        args = [*names, since]
         if channel:
             sql += " AND channel=?"
             args.append(channel)
@@ -95,10 +125,28 @@ def landing_pages(days=30, channel="organic", limit=25):
     since = db.now() - days * 86400
     return db.query(
         "SELECT landing_path, COUNT(DISTINCT session_id) sessions, "
-        " SUM(CASE WHEN name='valuation_generated' THEN 1 ELSE 0 END) valuations, "
+        f" SUM(CASE WHEN {VALUATION_SQL} THEN 1 ELSE 0 END) valuations, "
         " SUM(CASE WHEN name='signup' THEN 1 ELSE 0 END) signups "
         "FROM events WHERE channel=? AND created_at>=? AND landing_path IS NOT NULL "
         "GROUP BY landing_path ORDER BY sessions DESC LIMIT ?", (channel, since, limit))
+
+
+def result_buttons(days=30):
+    """Clicks on the buttons under a valuation result, by button and tool: [(label, tool, clicks)]."""
+    since = db.now() - days * 86400
+    rows = db.query("SELECT json_extract(props,'$.button') b, COALESCE(json_extract(props,'$.tool'),'') t, COUNT(*) n "
+                    "FROM events WHERE name='result_click' AND created_at>=? AND props IS NOT NULL "
+                    "GROUP BY b, t ORDER BY n DESC", (since,))
+    return [(BUTTON_LABELS.get(r["b"], r["b"] or "?"), r["t"], r["n"]) for r in rows]
+
+
+def completions_by_tool(days=30):
+    """Completed valuations and calculators per tool, old and new rows together: [(tool, completions)]."""
+    since = db.now() - days * 86400
+    rows = db.query("SELECT COALESCE(json_extract(props,'$.tool'), json_extract(props,'$.calculator'), '?') t, COUNT(*) n "
+                    "FROM events WHERE name IN ('tool_completed','valuation_generated') AND created_at>=? "
+                    "GROUP BY t ORDER BY n DESC", (since,))
+    return [(r["t"], r["n"]) for r in rows]
 
 
 def vitals_summary(days=28):

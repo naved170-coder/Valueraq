@@ -1552,7 +1552,10 @@ class ConversionAudit(Base):
         self.assertIn("category=saas", url)
         self.assertIn("monthly_profit=9000", url)
         anon = self.client.get(url).get_data(as_text=True)
-        self.assertIn("/signup/?next=/sell/%3Ffrom%3Dvaluation", anon)
+        # Phase 1: a signed-out visitor now gets the prefilled form with the account block inside it
+        self.assertIn("Create your free account", anon)
+        self.assertIn('value="20000"', anon)
+        self.assertNotIn("Create a free account to list", anon)
         self.signup()
         form = self.client.get(url).get_data(as_text=True)
         self.assertIn("filled in the figures from your valuation", form)
@@ -2405,7 +2408,10 @@ class ConversionAudit(Base):
         self.assertIn("category=saas", url)
         self.assertIn("monthly_profit=9000", url)
         anon = self.client.get(url).get_data(as_text=True)
-        self.assertIn("/signup/?next=/sell/%3Ffrom%3Dvaluation", anon)
+        # Phase 1: a signed-out visitor now gets the prefilled form with the account block inside it
+        self.assertIn("Create your free account", anon)
+        self.assertIn('value="20000"', anon)
+        self.assertNotIn("Create a free account to list", anon)
         self.signup()
         form = self.client.get(url).get_data(as_text=True)
         self.assertIn("filled in the figures from your valuation", form)

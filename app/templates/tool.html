@@ -16,10 +16,30 @@
     <form method="post" action="/tools/result/{{ key }}/" data-calc="{{ key }}" data-out="result" novalidate>
       <p class="example-note">The grey figures are a hypothetical example. Type your own figures in each box; the example result below shows what you will get.</p>
       <p class="alert bad form-error" role="alert" hidden></p>
+      <p class="hint need-note">{% if key in ('saas', 'ai') %}Only your MRR is needed. Add your profit for a more useful result.{% else %}Only two figures are needed: revenue and profit. Everything else is optional.{% endif %}</p>
       <div class="form-grid">
         {% if key == 'website' %}{% include "partials/revenue_sources.html" %}{% endif %}
-        {% for k, spec in fields if not (key == 'website' and k in ('monthly_revenue', 'monetization')) %}{{ field(k, spec, example=values.get(k)) }}{% endfor %}
+        {% for k, spec in fields if k in first_keys and not (key == 'website' and k in ('monthly_revenue', 'monetization')) %}
+          {{ field(k, spec, example=values.get(k)) }}
+          {% if k == 'monthly_profit' %}
+          <div class="cost-help">
+            <details data-costs-help>
+              <summary>Don't know your profit? Enter monthly costs instead</summary>
+              <div class="field"><label for="f-monthly_costs">Average monthly costs</label>
+                <div class="input-affix"><span class="pre">$</span><input id="f-monthly_costs" name="monthly_costs" type="text" inputmode="decimal" autocomplete="off"></div>
+                <p class="hint" data-costs-note>Add up every cost except your own pay. We work out profit as revenue minus costs and fill it in above.</p></div>
+            </details>
+          </div>
+          {% endif %}
+        {% endfor %}
       </div>
+      <details class="more-detail" data-more>
+        <summary>Add detail to improve accuracy (optional)</summary>
+        <p class="hint">Each answer can move the value up or down. Skip any you don't know.</p>
+        <div class="form-grid">
+          {% for k, spec in fields if k not in first_keys and not (key == 'website' and k in ('monthly_revenue', 'monetization')) %}{{ field(k, spec, example=values.get(k)) }}{% endfor %}
+        </div>
+      </details>
       <div class="actions"><button class="btn" type="submit">Calculate value</button><button class="btn quiet" type="reset">Clear form</button><a class="hint" href="/methodology/">How the calculation works</a></div>
     </form>
     <div id="result" class="result" aria-live="polite">

@@ -22,7 +22,7 @@ def home():
         "SELECT category, COUNT(*) n FROM listings WHERE status='published' AND is_test=0"
         + M.public_filter() + " GROUP BY category")}
     guides = content.list_docs("guides")[:6]
-    valuations = db.query("SELECT COUNT(*) n FROM events WHERE name='valuation_generated'", one=True)["n"]
+    valuations = db.query(f"SELECT COUNT(*) n FROM events WHERE {analytics.VALUATION_SQL}", one=True)["n"]
     meta = PageMeta(
         path="/",
         title="Digital Business Valuation & Marketplace",
@@ -73,8 +73,9 @@ def tool(slug):
                                 cluster=linkgraph.TOOL_CLUSTER[key])
     body = linkgraph.autolink_glossary(_example_tokens(doc.html, example)) if doc else ""
     fields = [(k, V.F[k]) for k in V.TOOL_INPUTS[key]]
+    first_keys = V.FIRST_FIELDS[key]
     base = V.BASE[key]
-    return render_page("tool.html", meta, t=t, doc=doc, body=body, fields=fields, values=V.EXAMPLES[key],
+    return render_page("tool.html", meta, t=t, doc=doc, body=body, fields=fields, first_keys=first_keys, values=V.EXAMPLES[key],
                        monetization_options=V.F["monetization"]["options"],
                        example=example, related=rel, cat=cat, base=base, key=key,
                        guide_title=linkgraph.title_for(t["guide"]), calc_title=linkgraph.title_for(t["calculator"]))
@@ -111,7 +112,7 @@ def listing_prefill_url(t, x, r):
     """Link from a valuation result to the listing form with the figures already filled in."""
     from urllib.parse import urlencode
     rev = x.get("monthly_revenue") if x.get("monthly_revenue") is not None else x.get("mrr")
-    q = {"from": "valuation", "category": t["category"]}
+    q = {"from": "valuation", "category": t["category"], "tool": t["key"]}
     for k, v in (("monthly_revenue", rev), ("monthly_profit", x.get("monthly_profit")),
                  ("age_years", x.get("age_years"))):
         if v is not None:
@@ -142,8 +143,9 @@ def tool_result(key):
         return render_template("result_page.html", t=t, error=str(e), fields=fields, values=request.form,
                                field_specs=[(k, V.F[k]) for k in V.TOOL_INPUTS[key]]), 422
     session["last_valuation"] = {"tool": key, "inputs": x}
-    analytics.server_event("valuation_generated", {"tool": key, "confidence": r["confidence"]})
-    html = render_template("partials/result.html", r=r, t=t, list_url=listing_prefill_url(t, x, r))
+    analytics.server_event("tool_completed", {"tool": key, "kind": "tool", "confidence": r["confidence"]})
+    html = render_template("partials/result.html", r=r, t=t, list_url=listing_prefill_url(t, x, r),
+                           levers_open=auth.is_premium())
     if wants_json:
         return jsonify(ok=True, html=html, value=r["value"])
     return render_template("result_page.html", t=t, r=r, html=html)
@@ -220,7 +222,7 @@ def calculator_result(key):
         return render_template("calc_result_page.html", c=c, error=str(e)), 422
     if key == "saas_quick":
         session["last_valuation"] = {"tool": "saas", "inputs": {k: r["inputs"].get(k) for k in r["inputs"]}}
-    analytics.server_event("tool_completed", {"calculator": key})
+    analytics.server_event("tool_completed", {"tool": key, "kind": "calculator", "calculator": key})
     html = render_template("partials/calc_result.html", c=c, r=r, type_label=V.TYPE_LABEL)
     if wants_json:
         return jsonify(ok=True, html=html)

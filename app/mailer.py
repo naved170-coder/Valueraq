@@ -262,10 +262,12 @@ def seller_welcome(to, listing_title, edit_url, gaps):
     return send(to, f"Welcome on board: your {c['BRAND']} listing", text, html)
 
 
-def listing_missing_info(to, listing_title, gaps, n, edit_url, is_live=False):
+def listing_missing_info(to, listing_title, gaps, n, edit_url, is_live=False, before_live=False):
     """Reminder 1 (after 24 hours) and 2 (day 3) for a listing that is missing details."""
     c = current_app.config
-    lead = ("Buyers skip listings without figures, so" if is_live else "Your listing can't be reviewed yet:")
+    lead = ("Buyers skip listings without figures, so" if is_live else
+            "Almost there. Our reviewers have your listing, but it can't go live yet." if before_live
+            else "Your listing can't be reviewed yet:")
     subject = (f"Your listing needs a few details: {listing_title[:50]}" if n == 1
                else f"Last reminder: complete your listing \"{listing_title[:45]}\"")
     text = (f"{lead} \"{listing_title}\" is missing:\n" + "\n".join(f"- {g}" for g in gaps)
