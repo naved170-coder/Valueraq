@@ -3360,29 +3360,6 @@
    ]
   },
   {
-   "day": 86,
-   "pages": [
-    {
-     "kind": "guides",
-     "type": "Question answered",
-     "slug": "how-do-you-find-out-what-a-company-is-worth",
-     "title": "How Do You Find Out What a Company Is Worth?",
-     "primary_keyword": "how to find out the value of a company",
-     "secondary_keywords": [
-      "how to determine valuation"
-     ],
-     "cluster": "buying",
-     "section": "Quick answers",
-     "words": "300-600",
-     "tool_link": "/tools/website-valuation/",
-     "brief": "Direct answer first, then three quick methods for small online companies; link to /guides/business-valuation/.",
-     "hold": false,
-     "hold_reason": null,
-     "priority": "valuable keyword (2026-12-01 keyword list, duplicate check passed)"
-    }
-   ]
-  },
-  {
    "day": 87,
    "pages": [
     {
@@ -4173,6 +4150,25 @@
    "hold_reason": null,
    "images": "1 featured image",
    "parked_reason": "paused 2026-11-23: low buyer/seller value (or overlaps an existing page); valuable keywords first"
+  },
+  {
+   "kind": "guides",
+   "type": "Question answered",
+   "slug": "how-do-you-find-out-what-a-company-is-worth",
+   "title": "How Do You Find Out What a Company Is Worth?",
+   "primary_keyword": "how to find out the value of a company",
+   "secondary_keywords": [
+    "how to determine valuation"
+   ],
+   "cluster": "buying",
+   "section": "Quick answers",
+   "words": "300-600",
+   "tool_link": "/tools/website-valuation/",
+   "brief": "Direct answer first, then three quick methods for small online companies; link to /guides/business-valuation/.",
+   "hold": false,
+   "hold_reason": null,
+   "priority": "valuable keyword (2026-12-01 keyword list, duplicate check passed)",
+   "parked_reason": "2026-12-05: duplicate of /guides/how-to-find-out-what-a-business-is-worth/ (same search); research used to improve that page"
   }
  ]
 }

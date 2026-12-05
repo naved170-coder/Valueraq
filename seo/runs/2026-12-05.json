@@ -1,0 +1,52 @@
+{
+ "summary": "Wrote 1 article (selling an online business in Australia), held for your approval in Admin, Approvals. The one researched short-answer topic duplicated an existing page, so it was not written.",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  {
+   "path": "/guides/selling-an-online-business-in-australia/",
+   "action": "new",
+   "type": "Article",
+   "score": 8.8,
+   "duplicate": "pass (closest: /guides/selling-an-online-business-in-canada/, /guides/selling-an-online-business-from-the-uk/)",
+   "images": "1 featured, 2 charts",
+   "serp": "used",
+   "keywords": [
+    "sell online business australia",
+    "selling a business australia tax",
+    "cgt small business concessions online business"
+   ],
+   "note": "HELD: states Australian tax, privacy, employment and registration points from government pages. Release 6 Dec 6 am Pakistan (2026-12-06T01:00Z) once approved."
+  },
+  {
+   "path": "/guides/how-do-you-find-out-what-a-company-is-worth/",
+   "action": "skipped",
+   "type": "Question answered",
+   "note": "Duplicate of /guides/how-to-find-out-what-a-business-is-worth/ (same search). Moved to parked in the calendar; its research is used to improve the existing page."
+  }
+ ],
+ "tasks": [
+  "duplicate_check",
+  "research",
+  "article",
+  "images",
+  "editorial_review",
+  "gates",
+  "scheduled",
+  "link_check",
+  "serp_compare",
+  "report"
+ ],
+ "checks": [
+  "Tests: 153 passed",
+  "SEO audit: 0 critical, 0 warnings",
+  "seo-check: 0 problems",
+  "Internal links: 0 broken",
+  "External links: 9 Australian government pages opened tonight; the SBA link was taken from sources.json"
+ ],
+ "notes": [
+  "Please approve (or reject) the Australia article in Admin, Approvals. A tax agent's read is worthwhile: Australia's capital gains tax rules change from 1 July 2027.",
+  "No other researched reference pages are left, so only the article was written.",
+  "The duplicate topic was not replaced: the unused high-volume keywords left in keywords.json are variants of pages we already have."
+ ],
+ "improved": 0
+}
