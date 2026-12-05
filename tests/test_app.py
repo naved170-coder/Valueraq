@@ -2630,3 +2630,17 @@ class CtrPagesLog(Base):
             self.assertIn("ctr-pages", "\n".join(cm.output))
             self.assertIn("website worth", "\n".join(cm.output))
             self.assertFalse(agents.log_ctr_pages_once())
+
+
+class KwPositionsLog(Base):
+    def test_logged_once_per_day(self):
+        from app import agents
+        with self.app.app_context():
+            db.execute("INSERT INTO gsc_daily(date, query, page, country, device, clicks, impressions, ctr, position) "
+                       "VALUES ('2026-12-01','website worth calculator','/tools/website-valuation/','usa','DESKTOP',0,40,0,35.2)")
+            with self.assertLogs(self.app.logger, level="INFO") as cm:
+                self.assertTrue(agents.log_kw_positions_once())
+            self.assertIn("kw-positions", "\n".join(cm.output))
+            self.assertIn("website worth calculator", "\n".join(cm.output))
+            self.assertFalse(agents.log_kw_positions_once())
+

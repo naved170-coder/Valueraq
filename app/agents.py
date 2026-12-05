@@ -272,3 +272,33 @@ def log_ctr_pages_once(limit=150, chunk=25):
         current_app.logger.info("ctr-pages %s", json.dumps(dict(window=win, part=n // chunk + 1,
                                                                  of=(len(rows) + chunk - 1) // chunk, rows=rows[n:n + chunk])))
     return True
+
+
+def log_kw_positions_once(chunk=40):
+    """Once a day: log Google positions (last 28 days) for every Keyword Planner keyword and tracked keyword we
+    appear for, plus our 100 most-shown queries, so keyword checks can read them from Render's logs."""
+    from . import rankings
+    key = "kw-positions:" + seoauto.local_now().date().isoformat()
+    conn = db.get_db()
+    cur = conn.execute("INSERT OR IGNORE INTO seo_alerts(day, sent_at) VALUES (?,?)", (key, db.now()))
+    conn.commit()
+    if not cur.rowcount:
+        return False
+    win = rankings.window(28)
+    if not win:
+        return False
+    vols = rankings.search_volumes()
+    try:
+        with open(os.path.join(os.path.dirname(current_app.root_path), "seo", "tracked.json")) as fh:
+            vols.update({k.get("kw", "").lower(): vols.get(k.get("kw", "").lower(), "tracked")
+                         for k in json.load(fh).get("keywords", [])})
+    except (OSError, ValueError):
+        pass
+    q = {k.lower(): v for k, v in rankings.agg(win, "query").items()}
+    top = {k for k, _ in sorted(q.items(), key=lambda kv: -kv[1]["impressions"])[:100]}
+    keep = sorted((k for k in q if k in vols or k in top), key=lambda k: q[k]["position"])
+    rows = [[k, q[k]["position"], q[k]["impressions"], q[k]["clicks"], vols.get(k, "")] for k in keep]
+    for n in range(0, len(rows), chunk):
+        current_app.logger.info("kw-positions %s", json.dumps(dict(window=win, part=n // chunk + 1,
+                                                                    of=(len(rows) + chunk - 1) // chunk, rows=rows[n:n + chunk])))
+    return True
