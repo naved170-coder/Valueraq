@@ -8,6 +8,7 @@ h1: Conversion Rate
 definition: Conversion rate is the percentage of visitors or users who complete a desired action, such as making a purchase, starting a subscription or submitting a lead form.
 cluster: ecommerce
 related: /glossary/traffic/, /glossary/cac/, /tools/ecommerce-valuation/
+keywords: conversion rate, conversion rate formula, what is conversion rate
 updated: 2026-11-16
 ---
 

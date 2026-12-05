@@ -16,8 +16,8 @@ image: /static/img/articles/how-long-to-sell-an-online-business.png
 image_alt: Featured image for the guide on how long it takes to sell an online business, showing the six stages of a sale
 score: 8.6
 related: /guides/ways-to-sell-a-digital-business/, /guides/how-to-sell-a-website/, /guides/data-room-checklist/, /guides/digital-business-due-diligence/, /guides/how-escrow-works-for-website-sales/, /guides/when-to-sell-an-online-business/
-cta: /sell/
-cta_text: When your records are ready, you can list your business for free and see how buyers respond.
+cta: /tools/website-valuation/
+cta_text: Start with a free value range, so the price is settled before the clock starts.
 ---
 
 ## Key takeaway

@@ -16,8 +16,8 @@ image: /static/img/articles/how-to-find-the-book-value-of-a-company.png
 image_alt: How Do You Find the Book Value of a Company? (VALUERAQ quick answer)
 score: 8.5
 related: /glossary/book-value/, /glossary/goodwill/, /glossary/fair-market-value/, /glossary/working-capital/, /guides/business-valuation-formula/
-cta: /tools/
-cta_text: To see what an online business is worth on its earnings, try one of the free valuation tools. They take about a minute and need no sign-up.
+cta: /tools/website-valuation/
+cta_text: For a small online business, a free profit-based estimate is the quicker starting point.
 ---
 
 ## Short answer

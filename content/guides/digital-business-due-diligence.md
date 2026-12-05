@@ -8,7 +8,8 @@ cluster: buying
 order: 11
 answer: Due diligence on a digital business means independently verifying its revenue, profit, traffic or usage, customers, costs and ownership of every asset before you buy. The core rule is to check sources directly, through read-only access to accounts and bank-level records, rather than relying on screenshots or summaries.
 published: 2026-09-30
-updated: 2026-11-11
+keywords: digital due diligence checklist, online business due diligence, due diligence checklist for online business, digital business due diligence, how long does due diligence take, due diligence period, due diligence timeline for buying a website
+updated: 2026-12-05
 related: /guides/buying-digital-businesses/, /glossary/due-diligence/, /businesses-for-sale/, /verification/
 cta: /businesses-for-sale/
 cta_text: Browse listings, then use this checklist before you make an offer.
@@ -111,11 +112,34 @@ A single Fail on revenue, ownership or access is usually reason to stop. Concern
 
 Some listings on {{BRAND}} show a [verification status](/verification/), which means our team has checked specific evidence, such as revenue against payment-processor records. Verification reduces risk but doesn't replace your own due diligence.
 
+## How long due diligence takes
+
+Plan on a few weeks for a small online business such as a website, store, newsletter or app. It is shorter when the seller has organized records and gives access quickly, and longer when numbers do not match or accounts sit in someone else's name. No reliable average exists for small online deals, so build your plan from the stages below and adapt it. The U.S. Small Business Administration describes due diligence as a "thorough, objective investigation" of the business you plan to buy.
+
+This example assumes a buyer who starts the day the offer is accepted and a seller who responds within a day or two.
+
+| Week | What happens | What slows it down |
+|---|---|---|
+| 1 | Seller shares records. Buyer checks profit and loss against payout reports and bank lines | Records not ready, figures that disagree |
+| 2 | Buyer checks traffic or customer data, accounts and ownership of the domain and platforms | Access given late, accounts in a third party's name |
+| 3 | Buyer reviews contracts, costs and risks, and raises questions. Price or terms may change | Long answer times, new findings |
+| 4 | Agreed changes are put in the contract. Escrow is set up | Legal edits, buyer funding |
+
+Small, clean deals can move faster, and complex ones slower. A sale with an [exclusivity period](/glossary/exclusivity-period/) usually sets a deadline, so ask for a length that fits the work.
+
+**To keep it short:**
+
+1. **Seller:** gather records before listing. The [data room checklist](/guides/data-room-checklist/) shows the folders.
+2. **Buyer:** send one complete list of requests on day one, not new requests each week. The [financial due diligence checklist](/guides/financial-due-diligence-checklist/) is a starting list.
+3. **Both:** agree who answers questions and by when.
+
+For where this fits in the whole sale, see [how long it takes to sell an online business](/guides/how-long-to-sell-an-online-business/).
+
 ## Frequently asked questions
 
 ### How long does due diligence take?
 
-For small websites, days to a couple of weeks. For SaaS or larger businesses with code reviews and legal checks, several weeks.
+A few weeks is a sensible plan for a small online business, and very simple sites with tidy records can be faster. SaaS or larger businesses with code reviews and legal checks usually take longer. See the week-by-week plan above.
 
 ### Should I pay for professional help?
 

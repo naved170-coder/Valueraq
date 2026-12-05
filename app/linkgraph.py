@@ -21,6 +21,25 @@ TOOL_CLUSTER = {"website": "website", "saas": "saas", "ai": "ai", "app": "app",
                 "newsletter": "newsletter", "ecommerce": "ecommerce"}
 CAT_CLUSTER = {c["slug"]: TOOL_CLUSTER[c["tool"]] for c in catalog.CATEGORIES}
 
+# Guides in these clusters are read by sellers and buyers who are ready to act, so they always show a
+# valuation tool and the matching "for sale" category, even when the guide's own links name neither.
+MONEY_CLUSTERS = {"selling", "analysis", "valuation", "domains"}
+DEFAULT_TOOL = "website"
+# Short noun used in "Value your ___ free".
+TOOL_NOUN = {"website": "site", "saas": "SaaS business", "ai": "AI business", "app": "app",
+             "newsletter": "newsletter", "ecommerce": "store"}
+
+
+def tool_for(explicit=None, cta=None, cluster=None):
+    """The catalog tool that best fits a guide: the first tool it links to, else its cluster's tool, else the
+    website tool."""
+    for p in list(explicit or []) + ([cta] if cta else []):
+        t = catalog.TOOLS_BY_SLUG.get((p or "").strip("/").split("/")[-1]) if (p or "").startswith("/tools/") else None
+        if t:
+            return t
+    key = TOOL_CLUSTER.get(cluster)
+    return catalog.TOOLS_BY_KEY[key or DEFAULT_TOOL]
+
 
 def registry():
     return _registry(content.epoch())
@@ -67,7 +86,7 @@ def title_for(path):
     return p["title"] if p else None
 
 
-def related_for(path, explicit=None, cluster=None, limit_per_group=4):
+def related_for(path, explicit=None, cluster=None, limit_per_group=4, cta=None):
     """Return [(group_label, [(title, path)])] of contextual links.
 
     Explicit links from front matter come first; the cluster fills the rest.
@@ -93,6 +112,14 @@ def related_for(path, explicit=None, cluster=None, limit_per_group=4):
         for p, info in reg.items():
             if info["cluster"] == cluster and info["kind"] in ("tool", "calculator", "category", "guide"):
                 put(p)
+    # Selling, analysis, valuation and domain guides always include a valuation tool and its category.
+    if path.startswith("/guides/") and cluster in MONEY_CLUSTERS:
+        tool = tool_for(explicit, cta, cluster)
+        cat = catalog.CAT_BY_TOOL[tool["key"]]
+        for label, p in (("Tools", tool["path"]), ("Marketplace", cat["path"])):
+            if p in reg and all(p != x[1] for x in groups[label]):
+                groups[label].insert(0, (reg[p]["title"], p))
+                del groups[label][limit_per_group:]
     # Every page should reach the methodology page (trust hub).
     if len(groups["Guides"]) < limit_per_group:
         put("/methodology/")

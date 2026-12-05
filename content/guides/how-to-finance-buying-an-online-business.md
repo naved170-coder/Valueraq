@@ -10,8 +10,7 @@ page_type: reference
 answer: Buyers usually combine their own cash with seller financing, an earnout or a loan from a lender. Which mix is available depends on the deal, the seller and the buyer's finances, so settle the structure before you agree a price.
 keywords: finance buying online business, how to finance buying a website, seller financing online business, loan to buy an online business
 published: 2026-10-20
-updated: 2026-11-17
-publish_at: 2026-10-20T07:00Z
+updated: 2026-12-05
 image: /static/img/articles/how-to-finance-buying-an-online-business.png
 image_alt: Featured image for the quick answer How Can You Finance Buying an Online Business
 score: 8.5
@@ -65,6 +64,39 @@ A buyer who works in the business also needs pay for their time, so a ratio near
 
 You can find listings on {{BRAND}}, where messaging sellers is free. The [how to buy a website](/guides/how-to-buy-a-website/) guide covers the steps.
 
+## Worked example: an earnout on the same price
+
+An earnout changes when you pay, not only how much. A buyer agrees a $120,000 price as $90,000 at closing and $30,000 later, paid in full only if the site's profit in the next twelve months is at least $48,000. The terms below are invented to show the arithmetic.
+
+| Result in year 1 | Earnout paid | Total paid |
+|---|---|---|
+| Profit of $48,000 or more | $30,000 | $120,000 |
+| Profit below $48,000 | $0 | $90,000 |
+
+The buyer's cash at closing is $30,000 lower than for an all-cash deal, and the seller carries the risk on that part. Both sides should write down how profit is counted, who controls costs after the sale, and what happens if the buyer changes the business. See [earnout](/glossary/earnout/).
+
+Keep your own cash for what comes after the purchase, too. New owners often need money for tools, contractors and ads in the first months, and a payment schedule that uses every dollar of profit leaves nothing for that.
+
+## Questions a lender will ask
+
+Lenders differ by country, but expect to be asked for:
+
+- Twelve to twenty-four months of profit and loss statements, tax returns and bank records.
+- Proof the figures match payout reports. Our [due diligence checklist](/guides/digital-business-due-diligence/) lists them.
+- Your own funds in the deal, your experience and your other debts.
+- What the lender can claim if the loan is not repaid.
+
+## Checklist before you accept seller financing
+
+1. A written note with the amount, the interest rate, the term and the payment dates.
+2. What happens if you miss a payment, and any grace period.
+3. Whether you can pay early without a penalty.
+4. What the seller can claim if the business fails, and whether the note is secured on the business assets.
+5. A right to hold back payments if the seller breaks the handover promises.
+6. Who holds the money and the documents. Use an independent [escrow](/glossary/escrow/) service for the cash at closing.
+
+Before you choose, run the numbers on the listing itself. The free [Website Valuation Tool](/tools/website-valuation/) shows a value range, so you know how much debt the price justifies.
+
 ## Frequently asked questions
 
 ### Can I buy an online business with no money down?
@@ -78,3 +110,11 @@ It can. Sellers often ask for interest or a higher price. Compare the total you 
 ### Do I need a lawyer?
 
 Yes, for the agreement. Loan terms and tax treatment differ by country, so also ask an accountant.
+
+### What happens if I miss a seller note payment?
+
+It depends on the note you signed. Agree the remedies in advance, and ask an attorney to review them. Never rely on a verbal promise from the seller.
+
+### Is an earnout cheaper than seller financing?
+
+Not always. An earnout can lower the cash you pay now, but it may raise the headline price, and the targets can lead to disputes. Compare the total you may pay under each case.

@@ -8,10 +8,11 @@ cluster: selling
 order: 34
 answer: There are three ways to sell a digital business. A broker runs the sale for you and charges a commission on the price. A marketplace lets you list the business yourself and deal with buyers directly, for a listing fee, a smaller success fee, or nothing. A direct sale means approaching a buyer you already know, with no intermediary and no fee. Brokers suit larger businesses and owners short of time, marketplaces suit smaller businesses and owners willing to do the work, and a direct sale suits anyone with an obvious buyer in mind.
 published: 2026-10-02
+keywords: ways to sell a digital business, broker vs marketplace, sell a business broker or marketplace
 updated: 2026-11-27
 related: /guides/selling-digital-businesses/, /guides/digital-business-due-diligence/, /sell/, /marketplace-rules/, /guides/business-valuation/
-cta: /sell/
-cta_text: List your business on the marketplace.
+cta: /tools/website-valuation/
+cta_text: Get a free value range first, so you can judge any broker or marketplace offer.
 ---
 
 ## Key takeaway

@@ -8,6 +8,7 @@ h1: Seller Financing
 definition: Seller financing is an arrangement in which the seller of a business agrees to receive part of the purchase price in instalments after closing, in effect lending that part to the buyer.
 cluster: buying
 related: /glossary/earnout/, /glossary/escrow/, /glossary/letter-of-intent/, /guides/buying-digital-businesses/, /guides/selling-digital-businesses/
+keywords: what is seller financing, seller financing meaning, seller financing business
 updated: 2026-12-01
 ---
 

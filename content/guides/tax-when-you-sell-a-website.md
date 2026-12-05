@@ -10,16 +10,15 @@ page_type: reference
 answer: Often yes: a profit from selling a website is usually taxable somewhere, but the rate, the rules and the deadline depend on your country, how you own the business and how the sale price is split between assets. Because it varies, get the figure from a qualified accountant before you agree a price.
 keywords: tax on selling a website, do you pay tax when you sell a website, tax on selling an online business
 published: 2026-11-24
-updated: 2026-11-24
-publish_at: 2026-11-24T07:00Z
+updated: 2026-12-05
 image: /static/img/articles/tax-when-you-sell-a-website.png
 image_alt: Featured image for the quick answer on tax when you sell a website
 score: 8.6
 hold: yes
 hold_reason: Tax topic across US, UK, Canada and Australia. It states no rates or rules, only questions for an accountant, but the owner should read it before approving.
 related: /guides/how-much-does-it-cost-to-sell-an-online-business/, /guides/deal-structures-for-online-business-sales/, /glossary/asset-sale/, /glossary/purchase-price-allocation/, /guides/selling-an-online-business-from-the-uk/, /disclaimer/
-cta: /disclaimer/
-cta_text: Read our disclaimer: this page is general information, not tax advice.
+cta: /tools/website-valuation/
+cta_text: Not tax advice. To see a sale price range before you talk to an accountant, use the free tool.
 ---
 
 ## The short answer
@@ -66,6 +65,41 @@ In every country, also ask about sales-tax or VAT registration for the business,
 
 The U.S. Small Business Administration recommends hiring an attorney and an accountant when a business changes hands. Do this before the [letter of intent](/glossary/letter-of-intent/), because the structure is agreed there.
 
+## Worked example: what you keep after costs and tax
+
+This example uses an invented tax figure to show the arithmetic. It is not a rate, and {{BRAND}} cannot say what you will owe. Say a site sells for $100,000. Costs of the sale, such as escrow, legal and accounting, come to $5,000. Your accountant estimates the tax on the sale at $16,000 once the price is split between assets.
+
+| Line | Amount |
+|---|---|
+| Sale price | $100,000 |
+| Costs of the sale | −$5,000 |
+| Tax estimated by your accountant (invented figure) | −$16,000 |
+| **Left after costs and tax** | **$79,000** |
+
+$100,000 − $5,000 − $16,000 = $79,000. Ask your accountant for your own figure before you agree a price, so you know what you keep. [How much does it cost to sell an online business?](/guides/how-much-does-it-cost-to-sell-an-online-business/) lists the other costs.
+
+## Why timing matters
+
+If part of the price is paid later, through an [earnout](/glossary/earnout/) or [seller financing](/glossary/seller-financing/), the tax on that part may fall in a later year. For example, a $100,000 sale paid as $60,000 at closing and $40,000 over the next two years may be taxed in more than one period. Whether and how depends on your country and your structure, so ask before you sign.
+
+## Records to gather before you meet an accountant
+
+- The sale agreement, or the letter of intent if it is not signed yet.
+- What you paid for the site, and what you spent on it since, if you kept records.
+- A list of the assets sold and the proposed price split.
+- Your yearly profit and loss statements and tax returns for the site.
+- Whether the business is registered for sales tax or VAT, and in which countries.
+- The date you bought or started the business.
+
+## Common mistakes
+
+- Agreeing a price split in the contract before asking an accountant.
+- Assuming that a buyer in another country changes which country taxes you.
+- Treating a forum answer as advice for your own case.
+- Forgetting sales tax or VAT registrations that stay open after the sale.
+
+To see what a sale might bring before tax, start with a range from the free [Website Valuation Tool](/tools/website-valuation/).
+
 ## Frequently asked questions
 
 ### Do I pay tax if I sell at a loss?
@@ -79,6 +113,14 @@ Not directly, but timing can: a payment spread over time may be taxed over time.
 ### Where do I see what I keep after costs?
 
 [How much does it cost to sell an online business?](/guides/how-much-does-it-cost-to-sell-an-online-business/) has a worked example, and for UK sellers see [selling an online business from the UK](/guides/selling-an-online-business-from-the-uk/).
+
+### When should I talk to an accountant?
+
+Before the letter of intent. The structure of the deal, such as asset sale or stock sale and the price split, is agreed there, and it can change the tax result.
+
+### Does it matter if the buyer is in another country?
+
+The rules that apply to you depend on where you are taxed, and the buyer's country can add its own rules. Ask an accountant who knows both countries before you agree terms.
 
 ## Sources
 

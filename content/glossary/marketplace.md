@@ -8,6 +8,7 @@ h1: Online Marketplace
 definition: An online marketplace is a platform that connects buyers and sellers and typically earns revenue from commissions, listing fees or subscriptions rather than by selling its own inventory.
 cluster: ecommerce
 related: /glossary/customer-concentration/, /tools/ecommerce-valuation/, /businesses-for-sale/ecommerce/
+keywords: online marketplace, what is a marketplace, marketplace meaning
 updated: 2026-11-28
 ---
 

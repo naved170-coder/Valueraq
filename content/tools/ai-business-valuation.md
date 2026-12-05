@@ -2,6 +2,7 @@
 title: AI Business Valuation Tool
 h1: AI Business Valuation Tool
 answer: The AI Business Valuation Tool estimates what an AI tool, AI SaaS product or AI API business is worth as a multiple of its annual recurring revenue. It adjusts for growth, churn, gross margin and how dependent the product is on third-party model providers, the risks buyers look at most closely in AI businesses.
+keywords: ai business valuation, ai business valuation calculator, ai tool valuation, ai saas valuation
 updated: 2026-11-05
 related: /guides/ai-business-valuation/, /guides/saas-valuation/, /glossary/gross-margin/, /glossary/churn/
 ---
@@ -46,6 +47,8 @@ The form opens with a hypothetical AI tool: $12,000 MRR, $4,000 monthly profit, 
 [[ex:adjustments]]
 
 Strong growth lifts the multiple, but short history, high churn, a below-software gross margin and single-provider dependence each pull it down. That combination is common in young AI products.
+
+Want to see where your number sits? Browse [AI businesses for sale](/businesses-for-sale/ai-businesses/) to compare how other sellers price an AI tool. If you already have a figure in mind, you can [list it free](/sell/). Listing is free and {{BRAND}} takes no commission on the sale.
 
 ## What buyers look for in an AI business
 

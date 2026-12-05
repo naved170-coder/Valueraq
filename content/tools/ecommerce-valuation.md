@@ -2,6 +2,7 @@
 title: Ecommerce Valuation Tool
 h1: Ecommerce Valuation Tool
 answer: The Ecommerce Valuation Tool estimates what an online store is worth as a multiple of its annual net profit, adjusted for fulfillment model, sales-channel concentration, growth, age and owner workload, and then shows inventory at cost separately, because stock is usually paid for on top of the earnings-based price.
+keywords: ecommerce valuation calculator, how much is my store worth, online store valuation calculator, shopify store value calculator
 updated: 2026-11-05
 related: /guides/business-valuation/, /glossary/sde/, /glossary/conversion-rate/, /glossary/customer-concentration/
 ---
@@ -43,6 +44,8 @@ The hypothetical store in the form turns over $40,000 a month and keeps $7,000 a
 - Including inventory at cost: [[ex:incl_low]] to [[ex:incl_high]]
 
 [[ex:adjustments]]
+
+Want to see where your number sits? Browse [ecommerce businesses for sale](/businesses-for-sale/ecommerce/) to compare how other sellers price an online store. If you already have a figure in mind, you can [list it free](/sell/). Listing is free and {{BRAND}} takes no commission on the sale.
 
 ## What affects an online store's value
 

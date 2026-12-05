@@ -8,6 +8,7 @@ h1: Revenue Multiple
 definition: A revenue multiple is a business's price or value divided by its annual revenue, showing how many years of revenue a buyer is paying for.
 cluster: analysis
 related: /glossary/profit-multiple/, /guides/revenue-vs-profit-multiples/, /calculators/business-multiple-calculator/, /glossary/arr/, /glossary/valuation-multiple/
+keywords: revenue multiple formula, what is a revenue multiple, price to revenue multiple
 updated: 2026-11-30
 ---
 

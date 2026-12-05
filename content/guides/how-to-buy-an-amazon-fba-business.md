@@ -69,7 +69,7 @@ Use this list before you make an offer. Every "no" is a question for the seller,
 | Money owed | Chargebacks, returns or fees not yet taken from the account | ☐ |
 | Sales by channel | Monthly sales split by marketplace, own website and other channels | ☐ |
 
-The [digital business due diligence checklist](/guides/digital-business-due-diligence/) covers the wider set of questions, and [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) lists the paperwork to request.
+The [digital business due diligence checklist](/guides/digital-business-due-diligence/) covers the wider set of questions, and [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) lists the paperwork to request.
 
 ### Account health is the first gate
 
@@ -127,7 +127,7 @@ These are planning stages, not promises. A first-time buyer should leave room fo
 | Handover | Account, brand, listings, suppliers, stock | Move control step by step |
 | First 90 days | Hold prices and ads steady; learn the product | Protect the profit you paid for |
 
-BizBuySell reports a median of 71 days on market for sold website and ecommerce listings in its data, which gives a rough sense of how long listings can sit. Your own pace will depend on how quickly the seller supplies records. See [how long due diligence takes](/guides/how-long-does-due-diligence-take/) for a closer look.
+BizBuySell reports a median of 71 days on market for sold website and ecommerce listings in its data, which gives a rough sense of how long listings can sit. Your own pace will depend on how quickly the seller supplies records. See [how long due diligence takes](/guides/digital-business-due-diligence/#how-long-due-diligence-takes) for a closer look.
 
 ## Red flags that should stop the deal
 

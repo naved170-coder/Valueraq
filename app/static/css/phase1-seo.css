@@ -1,0 +1,5 @@
+/* Phase 1 SEO additions: the "Value your site free" box inside guides. */
+.value-box { display: grid; gap: .35rem; margin: 1.6rem 0; padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: var(--r); }
+.value-box p { margin: 0; }
+.value-box-title { font-weight: 600; color: var(--ink); }
+.value-box .btn { justify-self: start; }

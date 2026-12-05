@@ -12,7 +12,7 @@ TOOLS = [
          category="websites", guide="/guides/website-valuation/", calculator="/calculators/business-multiple-calculator/",
          glossary=["sde", "profit-multiple", "traffic"]),
     dict(key="saas", slug="saas-valuation", name="SaaS Valuation Tool",
-         meta_title="Free SaaS Valuation Calculator: ARR Multiple, No Sign-Up",
+         meta_title="Free SaaS Valuation Calculator: Full Value Table, No Sign-Up",
          description="Free: value your SaaS from ARR, growth, churn and margin. See the ARR multiple, every adjustment and a value table from $60k to $1M ARR. No email needed.",
          short="Subscription software businesses",
          category="saas", guide="/guides/saas-valuation/", calculator="/calculators/saas-valuation-calculator/",
@@ -48,9 +48,9 @@ for t in TOOLS:
     t["path"] = f"/tools/{t['slug']}/"
 
 CALCULATORS = [
-    dict(key="saas_quick", slug="saas-valuation-calculator", name="SaaS Valuation Calculator",
-         meta_title="Free ARR Multiple Calculator: SaaS Value in 3 Inputs",
-         description="Free: enter MRR, growth and churn to see ARR, the adjusted ARR multiple and a value range, plus a value table from $60k to $1M ARR and 5 ways to raise it.",
+    dict(key="saas_quick", slug="saas-valuation-calculator", name="ARR Multiple Calculator",
+         meta_title="Free ARR Multiple Calculator: Value from MRR in 3 Inputs",
+         description="Free: enter MRR, growth and churn to get ARR, your adjusted ARR multiple and a value range. Includes a value table from $60k to $1M ARR. No sign-up.",
          short="MRR, growth and churn → ARR multiple", cluster="saas",
          tool="/tools/saas-valuation/"),
     dict(key="business_multiple", slug="business-multiple-calculator", name="Business Multiple Calculator",

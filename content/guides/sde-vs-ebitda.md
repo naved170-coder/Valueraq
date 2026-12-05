@@ -8,6 +8,7 @@ cluster: analysis
 order: 33
 answer: SDE (seller's discretionary earnings) is profit before the owner's own pay, so it shows what one working owner takes home. EBITDA is profit after paying a manager to do the owner's job, so it shows what an investor who doesn't work in the business would earn. Small owner-run digital businesses are normally valued on SDE; larger businesses with a management team are valued on EBITDA. The same business has a lower EBITDA than SDE and therefore needs a higher multiple on EBITDA to reach the same price.
 published: 2026-10-02
+keywords: sde vs ebitda, ebitda vs sde, discretionary earnings vs ebitda, seller's discretionary earnings vs ebitda
 updated: 2026-11-26
 related: /glossary/sde/, /glossary/ebitda/, /guides/revenue-vs-profit-multiples/, /guides/business-valuation/, /calculators/business-multiple-calculator/
 cta: /calculators/business-multiple-calculator/

@@ -8,6 +8,7 @@ h1: ARR (Annual Recurring Revenue)
 definition: Annual recurring revenue (ARR) is the yearly value of a business's active subscription contracts, usually calculated as monthly recurring revenue (MRR) multiplied by 12.
 cluster: saas
 related: /glossary/mrr/, /glossary/churn/, /tools/saas-valuation/, /calculators/saas-valuation-calculator/
+keywords: annual recurring revenue, arr, arr formula, what is arr
 updated: 2026-12-03
 ---
 

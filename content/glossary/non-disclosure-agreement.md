@@ -9,7 +9,7 @@ definition: A non-disclosure agreement (NDA), also called a confidentiality agre
 cluster: buying
 page_type: reference
 keywords: non-disclosure agreement, nda, confidentiality agreement business sale, nda for buyers
-related: /glossary/due-diligence/, /glossary/letter-of-intent/, /guides/digital-business-due-diligence/, /guides/what-documents-do-buyers-ask-for/, /guides/how-to-sell-a-website/
+related: /glossary/due-diligence/, /glossary/letter-of-intent/, /guides/digital-business-due-diligence/, /guides/data-room-checklist/, /guides/how-to-sell-a-website/
 updated: 2026-11-29
 publish_at: 2026-10-26T07:00Z
 image: /static/img/articles/non-disclosure-agreement.png
@@ -47,7 +47,7 @@ The stages above show a common pattern, not a rule. Share only what the buyer ne
 
 ## Why it matters in a valuation
 
-Buyers cannot judge profit, churn or traffic without real records, and sellers will not share real records with strangers. A sensible NDA lets the checking happen. Some listing sites show only summary figures until a buyer signs, and release the detail afterward. See the [due diligence checklist](/guides/digital-business-due-diligence/) for what a buyer will want to see and [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
+Buyers cannot judge profit, churn or traffic without real records, and sellers will not share real records with strangers. A sensible NDA lets the checking happen. Some listing sites show only summary figures until a buyer signs, and release the detail afterward. See the [due diligence checklist](/guides/digital-business-due-diligence/) for what a buyer will want to see and [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 
 For sellers, share in stages: summary numbers first, then detail after the NDA, and the most sensitive items such as customer names late in the process. An NDA does not make a careless seller safe, so remove anything the buyer does not yet need.
 

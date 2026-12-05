@@ -8,6 +8,7 @@ h1: Asset Sale
 definition: An asset sale is a sale in which the buyer purchases specified assets of a business, such as its domain, website, code, customer list and brand, instead of buying the company that owns them.
 cluster: buying
 related: /glossary/escrow/, /glossary/letter-of-intent/, /glossary/due-diligence/, /guides/ways-to-sell-a-digital-business/, /guides/buying-digital-businesses/
+keywords: asset sale, what is an asset sale, asset sale meaning
 updated: 2026-11-07
 ---
 

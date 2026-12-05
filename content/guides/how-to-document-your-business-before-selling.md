@@ -15,7 +15,7 @@ publish_at: 2026-11-14T01:00Z
 image: /static/img/articles/how-to-document-your-business-before-selling.png
 image_alt: Featured image for the guide on how to document your business before selling
 score: 8.6
-related: /guides/data-room-checklist/, /guides/what-documents-do-buyers-ask-for/, /guides/how-to-transfer-a-website-to-a-new-owner/, /guides/increase-website-value-before-selling/, /guides/how-to-sell-a-website/, /glossary/key-person-risk/
+related: /guides/data-room-checklist/, /guides/how-to-transfer-a-website-to-a-new-owner/, /guides/increase-website-value-before-selling/, /guides/how-to-sell-a-website/, /glossary/key-person-risk/
 cta: /tools/website-valuation/
 cta_text: Once your documents are in order, try the free Website Valuation Tool to see the range a buyer is likely to start from.
 ---
@@ -187,7 +187,7 @@ Good documentation is short and plain. A few habits keep it that way.
 
 ## What to share, and when
 
-Not everything goes to every enquirer. Share the business overview early, since it is the least sensitive. Share the task list and traffic summary once a buyer is serious. Share the access inventory, supplier terms and anything with customer details only after a [non-disclosure agreement](/glossary/non-disclosure-agreement/) is signed. Credentials move last, at closing. See [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) for the full list.
+Not everything goes to every enquirer. Share the business overview early, since it is the least sensitive. Share the task list and traffic summary once a buyer is serious. Share the access inventory, supplier terms and anything with customer details only after a [non-disclosure agreement](/glossary/non-disclosure-agreement/) is signed. Credentials move last, at closing. See [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) for the full list.
 
 ## Common mistakes
 

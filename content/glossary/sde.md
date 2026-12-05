@@ -8,6 +8,7 @@ h1: SDE (Seller's Discretionary Earnings)
 definition: Seller's discretionary earnings (SDE) is a business's net profit before the owner's own pay and before personal or one-off expenses that a new owner wouldn't incur.
 cluster: analysis
 related: /glossary/ebitda/, /glossary/profit-multiple/, /tools/website-valuation/, /guides/business-valuation/
+keywords: sde, sde meaning, what is sde, sde business valuation
 updated: 2026-12-01
 ---
 

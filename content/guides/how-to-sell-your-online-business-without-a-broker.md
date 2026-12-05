@@ -15,7 +15,7 @@ publish_at: 2026-11-19T01:00Z
 image: /static/img/articles/how-to-sell-your-online-business-without-a-broker.png
 image_alt: Featured image for the guide How to Sell an Online Business Without a Broker
 score: 8.6
-related: /guides/ways-to-sell-a-digital-business/, /guides/how-to-sell-a-website/, /guides/how-escrow-works-for-website-sales/, /guides/how-to-write-a-business-for-sale-listing/, /guides/what-documents-do-buyers-ask-for/, /glossary/business-broker/
+related: /guides/ways-to-sell-a-digital-business/, /guides/how-to-sell-a-website/, /guides/how-escrow-works-for-website-sales/, /guides/how-to-write-a-business-for-sale-listing/, /guides/data-room-checklist/, /glossary/business-broker/
 cta: /tools/website-valuation/
 cta_text: Start with a price you can explain: run the free Website Valuation Tool before you list.
 ---
@@ -35,7 +35,7 @@ Selling alone means each of those jobs becomes yours. The table shows the swap.
 | Broker job | What you do instead | Where to start |
 |---|---|---|
 | Set the price | Value the business and be ready to explain the figure | [Website Valuation Tool](/tools/website-valuation/) and the [methodology](/methodology/) |
-| Prepare the records | Collect 12 months of revenue, costs and traffic proof | [What documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) |
+| Prepare the records | Collect 12 months of revenue, costs and traffic proof | [What documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) |
 | Write the sales summary | Write a clear, honest listing | [How to write a listing](/guides/how-to-write-a-business-for-sale-listing/) |
 | Find buyers | List on a marketplace, tell your network | [Broker, marketplace or direct](/guides/ways-to-sell-a-digital-business/) |
 | Screen buyers | Ask for proof of funds and a short call before sharing details | [Proof of funds](/glossary/proof-of-funds/) |

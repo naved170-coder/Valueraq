@@ -8,6 +8,7 @@ h1: Website Traffic
 definition: Website traffic is the number of visits, and the visitors behind them, that a website or online business receives over a period, usually broken down by the channel they came from.
 cluster: website
 related: /glossary/conversion-rate/, /tools/website-valuation/, /guides/website-valuation/, /guides/digital-business-due-diligence/
+keywords: website traffic, what is website traffic, traffic meaning
 updated: 2026-12-01
 ---
 

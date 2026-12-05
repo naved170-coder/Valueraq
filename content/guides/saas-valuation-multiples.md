@@ -8,9 +8,9 @@ cluster: saas
 order: 60
 page_type: article
 answer: A SaaS valuation multiple is the number you multiply annual recurring revenue (ARR) by to estimate what a subscription software business is worth. VALUERAQ's default range for a small SaaS business is 2.0 to 5.0 times ARR, and growth, churn, gross margin, customer concentration, age and owner workload move a business up or down from there.
-keywords: saas valuation multiples, saas revenue multiples, saas company valuation multiples, saas ebitda multiples, saas valuation
+keywords: saas valuation multiples, saas revenue multiples, saas company valuation multiples, saas ebitda multiples, saas valuation, fair price for a saas business, saas business valuation, saas company valuation, saas worth
 published: 2026-10-07
-updated: 2026-11-26
+updated: 2026-12-05
 publish_at: 2026-10-07T01:00Z
 image: /static/img/articles/saas-valuation-multiples.png
 image_alt: Featured image for the guide SaaS Valuation Multiples, What They Are and How to Use Them
@@ -138,11 +138,37 @@ Size, concentration and difficulty of selling all reduce what a buyer will pay. 
 2. **Gather the six inputs:** churn, growth, gross margin, largest customer, age and your weekly hours.
 3. **Run them through the tool** and read the adjustment list, not only the result.
 4. **Divide the midpoint by yearly profit** and ask whether growth and retention support the answer.
-5. **If you are buying,** work backwards from an asking price with the [SaaS valuation calculator](/calculators/saas-valuation-calculator/), then verify churn and MRR from the billing system. The guide to [buying a SaaS business](/guides/how-to-buy-a-saas-business/) covers the checks.
+5. **If you are buying,** work backwards from an asking price with the [ARR multiple calculator](/calculators/saas-valuation-calculator/), then verify churn and MRR from the billing system. The guide to [buying a SaaS business](/guides/how-to-buy-a-saas-business/) covers the checks.
 
 Once you have a multiple, the [how to value a SaaS company guide](/guides/saas-valuation/) shows how to apply it, and the [valuation SaaS tool](/tools/saas-valuation/) runs a SaaS business valuation on your own ARR and churn.
 
 For how buyers judge an AI product, see [how AI helps buyers evaluate a business](/guides/ai-business-valuation/).
+
+## What is a fair price for a small SaaS business?
+
+A fair price starts with [annual recurring revenue (ARR)](/glossary/arr/): monthly recurring revenue times 12, multiplied by a figure from the 2.0x to 5.0x default range (midpoint 3.5x). The range is {{BRAND}}'s own assumption, not market data. Adjustments then move it up or down, and they multiply.
+
+Take a SaaS business with **$4,000** of MRR, so ARR is $4,000 × 12 = **$48,000**. Before adjustments the range is $96,000 at 2.0x, $168,000 at 3.5x and $240,000 at 5.0x. Now suppose a buyer finds four things in the records:
+
+| Finding | Default rule | Effect |
+|---|---|---|
+| Monthly churn 6% | Over 5% to 8% | −10% |
+| One customer pays 35% | Over 30% from one customer | −12% |
+| Gross margin 85% | Above 80% | +5% |
+| Revenue up 10% in 12 months | Above +5% to +25% | +8% |
+
+The factor is 0.90 × 0.88 × 1.05 × 1.08 = **0.898**. The midpoint falls from 3.5x to 3.14x, so the value is about **$151,000** instead of $168,000, and the low and high ends become about $86,000 and $216,000.
+
+A fair-price checklist before you agree to a number:
+
+1. MRR matches payment processor reports, not a dashboard.
+2. Churn is counted the same way by both sides.
+3. No customer is above 15% of revenue, or the risk is priced.
+4. Gross margin includes hosting, support and payment fees.
+5. Growth compares the latest three months with the same months a year earlier.
+6. The owner is replaceable, and the code and accounts transfer.
+
+Churn above 5% a month, one customer above 30%, a founder doing all the support and code, a margin under 50% or falling revenue all point to the low end. See [SaaS metrics buyers check](/guides/saas-metrics-buyers-check/).
 
 ## Frequently asked questions
 
@@ -165,6 +191,14 @@ Profit multiples apply once a SaaS business is mature and reliably profitable. F
 ### Do AI products get the same multiples?
 
 {{BRAND}} uses a lower default range for AI businesses, 1.5 to 4.5 times ARR, because many depend on an outside model provider for both cost and capability. The [AI business valuation tool](/tools/ai-business-valuation/) applies it. To see how AI products are priced, read [AI business value explained](/guides/ai-business-valuation/).
+
+### How do I find the multiple behind an asking price?
+
+Divide the asking price by ARR. A $168,000 ask on $48,000 of ARR is 3.5x, the default midpoint before adjustments. No public figure in this guide covers small SaaS sales, so none is quoted.
+
+### Can I rely on this range as an appraisal?
+
+No. It is an estimate from default assumptions, a starting point for a conversation. To sell, see [how to sell a SaaS business](/guides/how-to-sell-a-saas-business/).
 
 ### Does annual billing change the multiple?
 

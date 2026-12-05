@@ -15,7 +15,7 @@ publish_at: 2026-12-02T01:00Z
 image: /static/img/articles/what-to-look-for-in-an-online-business-to-buy.png
 image_alt: What to Look for in an Online Business to Buy: A Buyer's Checklist (VALUERAQ guide)
 score: 8.6
-related: /tools/website-valuation/, /guides/how-to-buy-a-website/, /guides/red-flags-when-buying-a-website/, /guides/digital-business-due-diligence/, /guides/what-documents-do-buyers-ask-for/, /guides/how-to-prove-your-revenue-to-a-buyer/
+related: /tools/website-valuation/, /guides/how-to-buy-a-website/, /guides/red-flags-when-buying-a-website/, /guides/digital-business-due-diligence/, /guides/data-room-checklist/, /guides/how-to-prove-your-revenue-to-a-buyer/
 cta: /tools/website-valuation/
 cta_text: Enter a listing's monthly revenue and profit into the free Website Valuation Tool to see whether the asking price sits inside a reasonable range.
 ---
@@ -125,7 +125,7 @@ For a longer list with examples, read [red flags when buying a website](/guides/
 2. Request the proof column for every row you cannot answer.
 3. Work out price as a multiple of yearly profit and compare it with the range for the business type. Use the free [Website Valuation Tool](/tools/website-valuation/) for a quick check.
 4. Put your offer in a [letter of intent](/glossary/letter-of-intent/), with checks still to come.
-5. Complete [due diligence](/guides/digital-business-due-diligence/), using the list in [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
+5. Complete [due diligence](/guides/digital-business-due-diligence/), using the list in [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 6. Pay through [escrow](/glossary/escrow/), and consider hiring an attorney and an accountant. The SBA recommends both when buying an existing business.
 
 If you are earlier in the process, [how to buy a website](/guides/how-to-buy-a-website/) walks through the full steps.

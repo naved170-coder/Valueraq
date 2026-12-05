@@ -168,7 +168,7 @@ A buyer should not rely on a spreadsheet the seller built. Typical checks:
 - **Tax returns and financial statements.** The SBA lists financial statements and tax returns among documents a buyer should evaluate.
 - **Cost records.** Hosting, tools and contractor invoices, to check the gross margin and the add-backs. BizBuySell warns that "some add-backs can unrealistically overvalue the company" ([BizBuySell](https://www.bizbuysell.com/learning-center/article/add-backs-sde/)).
 
-More on documents is in [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/).
+More on documents is in [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 
 ## Common mistakes with SaaS metrics
 

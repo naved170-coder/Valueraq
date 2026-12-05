@@ -8,6 +8,7 @@ h1: Gross Margin
 definition: Gross margin is the share of revenue a business keeps after paying the direct costs of delivering its product or service, before overheads such as marketing and administration.
 cluster: saas
 related: /glossary/ltv/, /tools/saas-valuation/, /tools/ai-business-valuation/, /guides/ai-business-valuation/
+keywords: gross margin formula, what is gross margin, gross margin meaning
 updated: 2026-11-26
 ---
 

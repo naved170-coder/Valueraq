@@ -8,6 +8,7 @@ cluster: saas
 order: 9
 answer: SaaS businesses are valued in five main ways: a multiple of recurring revenue (ARR or MRR), a multiple of profit (SDE or EBITDA), discounted cash flow, growth-plus-margin screens such as the rule of 40, and comparison with similar businesses that have sold. Small SaaS businesses are usually priced on an ARR multiple and checked against a profit multiple, and the two often give different answers.
 published: 2026-10-04
+keywords: saas valuation methods, valuation of a saas company, saas valuation approaches
 updated: 2026-11-25
 methodology_version: 1.0
 related: /tools/saas-valuation/, /calculators/saas-valuation-calculator/, /guides/saas-valuation/, /guides/sde-vs-ebitda/, /guides/revenue-vs-profit-multiples/, /businesses-for-sale/saas/, /glossary/arr/, /glossary/mrr/

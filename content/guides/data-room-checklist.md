@@ -8,23 +8,23 @@ cluster: selling
 order: 60
 page_type: article
 answer: A data room for an online business is one organized, access-controlled folder holding financials, traffic and sales records, account and asset proof, contracts and operating notes. Build it before you list, name every file clearly, and open folders to a buyer in stages after a signed confidentiality agreement.
-keywords: due diligence data room checklist, data room folders, seller data room
+keywords: due diligence data room checklist, data room folders, seller data room, documents for due diligence, what documents do buyers ask for, documents to sell a business, due diligence documents online business
 published: 2026-10-30
-updated: 2026-11-10
+updated: 2026-12-05
 publish_at: 2026-10-30T01:00Z
 image: /static/img/articles/data-room-checklist.png
 image_alt: Featured image for the data room checklist guide for selling an online business
 score: 8.6
-related: /guides/digital-business-due-diligence/, /guides/what-documents-do-buyers-ask-for/, /guides/financial-due-diligence-checklist/, /guides/how-many-months-of-data-do-buyers-want/, /guides/how-to-sell-a-website/, /glossary/data-room/
-cta: /guides/digital-business-due-diligence/
-cta_text: See the same checklist from the buyer's side so you know what each question is for.
+related: /guides/digital-business-due-diligence/, /guides/financial-due-diligence-checklist/, /guides/how-many-months-of-data-do-buyers-want/, /guides/how-to-sell-a-website/, /glossary/data-room/
+cta: /tools/website-valuation/
+cta_text: Know your number before buyers ask. Value your site free in about two minutes.
 ---
 
 ## Key takeaway
 
 A data room is the folder a serious buyer works through before they commit. If it is complete, labeled and easy to follow, due diligence moves quickly and the buyer has fewer reasons to lower the offer. If it is patchy, every gap becomes a question, and every question becomes a delay.
 
-This guide is written for the seller. It gives a 30-item checklist split into five folders, a way to share the folders in stages, and a worked example of what a $7,000 gap between your books and your bank can cost. It does not repeat the buyer's view of the process, which is in the [digital business due diligence guide](/guides/digital-business-due-diligence/), or the short list in [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/). The multiples used below are {{BRAND}}'s own default assumptions from the [methodology](/methodology/), not market data. Nothing here is legal, tax or financial advice.
+This guide is written for the seller. It gives a 30-item checklist split into five folders, a way to share the folders in stages, and a worked example of what a $7,000 gap between your books and your bank can cost. It does not repeat the buyer's view of the process, which is in the [digital business due diligence guide](/guides/digital-business-due-diligence/), and it includes a short table of [the documents buyers ask for](#documents-buyers-ask-for-and-where-to-get-each). The multiples used below are {{BRAND}}'s own default assumptions from the [methodology](/methodology/), not market data. Nothing here is legal, tax or financial advice.
 
 ## What a data room is, and why build it before you list
 
@@ -116,6 +116,21 @@ Copy this structure into your cloud drive. The numbers keep the folders in order
 
 Notes on privacy and access: share read-only, never share passwords in a document, and replace customer names and emails with totals unless a lawyer has said the buyer may see them. Turn access off for any buyer who walks away, and keep a note of who saw which folder and when.
 
+## Documents buyers ask for, and where to get each
+
+A buyer wants to confirm three things: that the profit is real, that you own what you are selling, and that nothing hidden will land on them after closing. The U.S. Small Business Administration says to carry out a "thorough, objective investigation" before buying a business, and a buyer of an online business works from the same list with platform records added.
+
+| Buyer's question | Documents they usually ask for | Where it comes from |
+|---|---|---|
+| Is the profit real? | Monthly profit and loss and balance sheets, 12 to 24 months; tax returns | Bookkeeping software or a spreadsheet; your accountant |
+| Is the revenue real? | Payout reports matched to bank deposits | Payment processor, store or marketplace export; bank portal |
+| Is the audience real? | Traffic or sales by source | Read-only analytics access; a read-only Search Console user |
+| Do you own it? | Registrar, hosting, app store and code accounts | Your own accounts; confirm the login email is yours |
+| What comes with it? | Customer and supplier contracts, subscriptions, contractor list | Your files and email |
+| What does it owe? | Unpaid bills, loans, refunds, disputes | Your books and platform dashboards |
+
+Build a [trailing twelve months](/glossary/trailing-twelve-months/) view month by month, match every figure to a second source, and document each add-back with an invoice or a note. Where books and payouts differ, write one line to say why.
+
 ## Share in stages, not all at once
 
 You do not need to give everything to everyone. A staged release keeps sensitive information with fewer people until a sale is likely.
@@ -198,6 +213,10 @@ Fix what you can and explain the rest. A short written note about a gap is bette
 ### Who should see the data room first?
 
 Only buyers who have signed a confidentiality agreement and shown they can fund the purchase. See [proof of funds](/glossary/proof-of-funds/). Start with the summaries in folders 01 and 02.
+
+### Do I need audited accounts?
+
+No. Most small online businesses are sold on management accounts and platform records. What matters is that each figure traces to a source the buyer can check.
 
 ### Should I put customer data in the data room?
 

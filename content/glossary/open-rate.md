@@ -8,6 +8,7 @@ h1: Open Rate
 definition: Open rate is the percentage of delivered emails that are recorded as opened by their recipients.
 cluster: newsletter
 related: /glossary/conversion-rate/, /glossary/churn/, /guides/newsletter-valuation/, /tools/newsletter-valuation/, /businesses-for-sale/newsletters/
+keywords: open rate, email open rate, what is open rate
 updated: 2026-11-29
 ---
 

@@ -8,10 +8,11 @@ cluster: selling
 order: 36
 answer: Acquire.com, formerly MicroAcquire, is an established marketplace for startups and online businesses where sellers pay a monthly listing fee and a closing fee, buyers pay an annual subscription to contact founders, and deals can close through escrow. {{BRAND}} launched in 2026, offers free valuation tools with a published method and free listings with no commission, but has few listings, no record of completed sales yet, and does not handle payment. Acquire.com suits sellers who want an established buyer base and a guided closing; {{BRAND}} suits pricing a business and listing it at no cost.
 published: 2026-10-04
+keywords: valueraq vs acquire, acquire.com vs valueraq, acquire.com fees compared
 updated: 2026-10-04
 related: /guides/valueraq-vs-flippa/, /guides/ways-to-sell-a-digital-business/, /fees/, /how-it-works/, /buyer-safety/, /methodology/, /businesses-for-sale/
-cta: /sell/
-cta_text: List your business free, with no commission.
+cta: /tools/saas-valuation/
+cta_text: Check what your software business is worth with the free SaaS Valuation Tool, whichever route you choose.
 ---
 
 ## Key takeaway

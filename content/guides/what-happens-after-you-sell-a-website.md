@@ -16,8 +16,8 @@ image: /static/img/articles/what-happens-after-you-sell-a-website.png
 image_alt: Featured image for the quick answer What Happens After You Sell Your Website
 score: 8.5
 related: /guides/how-to-sell-a-website/, /guides/how-to-transfer-a-website-to-a-new-owner/, /guides/how-escrow-works-for-website-sales/, /glossary/escrow/, /glossary/earnout/, /glossary/seller-financing/
-cta: /guides/how-to-sell-a-website/
-cta_text: Read the full selling guide to plan the sale, the records and the handover from the start.
+cta: /tools/website-valuation/
+cta_text: Thinking of selling? See what your site could be worth with the free tool.
 ---
 
 ## The short answer

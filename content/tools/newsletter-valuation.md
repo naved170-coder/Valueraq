@@ -2,6 +2,7 @@
 title: Newsletter Valuation Tool
 h1: Newsletter Valuation Tool
 answer: The Newsletter Valuation Tool estimates what an email newsletter business is worth as a multiple of its annual net profit, adjusted for audience engagement, revenue model, sponsor concentration, growth, age and the owner's workload. Subscriber counts are recorded but don't set the value on their own, because profit and engagement matter more to buyers.
+keywords: newsletter valuation calculator, how much is my newsletter worth, newsletter value calculator
 updated: 2026-11-05
 related: /guides/business-valuation/, /glossary/customer-concentration/, /glossary/sde/, /guides/selling-digital-businesses/
 ---
@@ -42,6 +43,8 @@ The hypothetical newsletter in the form has 45,000 subscribers, a 42% open rate,
 - Estimated value: **[[ex:low]] to [[ex:high]]**, midpoint [[ex:mid]]
 
 [[ex:adjustments]]
+
+Want to see where your number sits? Browse [newsletters for sale](/businesses-for-sale/newsletters/) to compare how other sellers price a newsletter. If you already have a figure in mind, you can [list it free](/sell/). Listing is free and {{BRAND}} takes no commission on the sale.
 
 ## What affects a newsletter's value
 

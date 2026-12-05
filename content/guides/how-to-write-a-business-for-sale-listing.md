@@ -15,9 +15,9 @@ publish_at: 2026-10-15T19:00Z
 image: /static/img/articles/how-to-write-a-business-for-sale-listing.png
 image_alt: Featured image for the quick answer on how to write a business-for-sale listing
 score: 8.6
-related: /guides/how-to-sell-a-website/, /guides/selling-digital-businesses/, /guides/what-documents-do-buyers-ask-for/, /guides/digital-business-due-diligence/, /glossary/asking-price/
-cta: /sell/
-cta_text: When your figures are ready, you can create a free listing and see how it reads before buyers do.
+related: /guides/how-to-sell-a-website/, /guides/selling-digital-businesses/, /guides/data-room-checklist/, /guides/digital-business-due-diligence/, /glossary/asking-price/
+cta: /tools/website-valuation/
+cta_text: Put a defensible price in your listing. Value your site free first.
 ---
 
 ## The short answer
@@ -69,7 +69,7 @@ Weak: "Amazing website, huge potential, passive income!" Strong: "Four-year-old 
 
 ## Be ready for the follow-up
 
-A good listing gets questions. Have the records from [the documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) in one folder so you can answer quickly. For the full sale process, read [how to sell a website](/guides/how-to-sell-a-website/).
+A good listing gets questions. Have the records from [the documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) in one folder so you can answer quickly. For the full sale process, read [how to sell a website](/guides/how-to-sell-a-website/).
 
 ## Frequently asked questions
 

@@ -8,6 +8,7 @@ cluster: analysis
 order: 30
 answer: A revenue multiple divides a business's price by its annual revenue; a profit multiple divides it by annual profit. Profit multiples are used for most small, owner-run online businesses because they reflect what the owner keeps. Revenue multiples are used mainly for SaaS and other recurring-revenue businesses, especially when profit is being reinvested in growth.
 published: 2026-09-30
+keywords: revenue vs profit multiples, revenue multiple vs profit multiple, revenue or profit multiple
 updated: 2026-11-24
 related: /glossary/revenue-multiple/, /glossary/profit-multiple/, /calculators/business-multiple-calculator/, /calculators/, /guides/business-valuation/
 cta: /calculators/business-multiple-calculator/

@@ -15,7 +15,7 @@ publish_at: 2026-10-20T13:00Z
 image: /static/img/articles/what-is-included-when-you-buy-a-website.png
 image_alt: Featured image for the quick answer What Is Included When You Buy a Website
 score: 8.5
-related: /guides/how-to-buy-a-website/, /guides/buying-digital-businesses/, /guides/how-to-transfer-a-website-to-a-new-owner/, /guides/what-documents-do-buyers-ask-for/, /guides/digital-business-due-diligence/, /glossary/escrow/
+related: /guides/how-to-buy-a-website/, /guides/buying-digital-businesses/, /guides/how-to-transfer-a-website-to-a-new-owner/, /guides/data-room-checklist/, /guides/digital-business-due-diligence/, /glossary/escrow/
 cta: /businesses-for-sale/websites/
 cta_text: Browse websites for sale to see what sellers say is included in each listing.
 ---

@@ -8,6 +8,7 @@ h1: MRR (Monthly Recurring Revenue)
 definition: Monthly recurring revenue (MRR) is the predictable subscription revenue a business expects to receive each month from its active customers.
 cluster: saas
 related: /glossary/arr/, /glossary/churn/, /tools/saas-valuation/, /guides/saas-valuation/, /glossary/run-rate/, /guides/saas-metrics-buyers-check/
+keywords: monthly recurring revenue, mrr, mrr formula, what is mrr
 updated: 2026-12-03
 ---
 

@@ -15,7 +15,7 @@ publish_at: 2026-11-10T01:00Z
 image: /static/img/articles/how-to-buy-a-shopify-store.png
 image_alt: How to Buy a Shopify Store (VALUERAQ guide)
 score: 8.6
-related: /guides/shopify-store-valuation/, /guides/how-to-buy-an-ecommerce-business/, /guides/how-to-sell-a-shopify-store/, /guides/digital-business-due-diligence/, /guides/how-escrow-works-for-website-sales/, /guides/what-documents-do-buyers-ask-for/
+related: /guides/shopify-store-valuation/, /guides/how-to-buy-an-ecommerce-business/, /guides/how-to-sell-a-shopify-store/, /guides/digital-business-due-diligence/, /guides/how-escrow-works-for-website-sales/, /guides/data-room-checklist/
 cta: /tools/ecommerce-valuation/
 cta_text: Enter a store's profit, fulfillment and stock into the free Ecommerce Valuation Tool to see whether the asking price sits inside a range you can defend.
 ---
@@ -63,7 +63,7 @@ The U.S. Small Business Administration advises anyone buying a business to carry
 6. Supplier agreements, price lists and open orders.
 7. Advertising account history, including spend and results by month.
 
-A seller who cannot produce these is asking you to pay for a number you cannot check. The fuller list is in [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/). Share your own information in stages and sign a [non-disclosure agreement](/glossary/non-disclosure-agreement/) before you see anything private.
+A seller who cannot produce these is asking you to pay for a number you cannot check. The fuller list is in [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each). Share your own information in stages and sign a [non-disclosure agreement](/glossary/non-disclosure-agreement/) before you see anything private.
 
 ## Step 4: Run the 10-point Shopify check
 

@@ -8,6 +8,7 @@ h1: Earnout
 definition: An earnout is a part of a business's sale price that the buyer pays after closing, and only if the business meets targets agreed in the sale contract, such as a revenue or profit figure.
 cluster: buying
 related: /glossary/seller-financing/, /glossary/escrow/, /glossary/letter-of-intent/, /glossary/holdback/, /guides/buying-digital-businesses/, /guides/selling-digital-businesses/
+keywords: what is an earnout, earnout meaning, earn-out
 updated: 2026-11-20
 ---
 

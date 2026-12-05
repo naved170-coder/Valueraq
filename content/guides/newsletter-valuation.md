@@ -8,6 +8,7 @@ cluster: newsletter
 order: 5
 answer: Most small newsletters are valued as a multiple of annual net profit. The multiple moves up or down with how engaged the readers are, whether revenue comes from paid subscriptions or sponsors, how much depends on one sponsor, the revenue trend, the newsletter's age and the hours the owner puts in. Subscriber count alone does not set the price.
 published: 2026-10-02
+keywords: newsletter valuation, how to value a newsletter, newsletter valuation formula
 updated: 2026-11-24
 methodology_version: 1.0
 related: /tools/newsletter-valuation/, /businesses-for-sale/newsletters/, /glossary/open-rate/, /glossary/sde/, /glossary/customer-concentration/, /guides/business-valuation/

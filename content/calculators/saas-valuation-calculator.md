@@ -1,11 +1,13 @@
 ---
-title: SaaS Valuation Calculator
-answer: This calculator gives a quick SaaS valuation from three numbers, MRR, annual growth and monthly churn. It converts MRR to ARR, starts from VALUERAQ's default ARR multiple range, adjusts it for growth and churn, and returns a low-to-high value range. For a fuller estimate that includes margins, customer concentration and owner time, use the SaaS Valuation Tool.
+title: ARR Multiple Calculator
+h1: ARR Multiple Calculator
+keywords: arr multiple calculator, saas arr multiple calculator, mrr to arr calculator
+answer: This ARR multiple calculator turns three numbers, MRR, annual growth and monthly churn, into ARR, an adjusted ARR multiple and a low-to-high value range. It starts from VALUERAQ's default ARR multiple range and adjusts it for growth and churn. For a full SaaS valuation that includes margins, customer concentration and owner time, use the SaaS Valuation Tool.
 updated: 2026-11-05
 related: /tools/saas-valuation/, /guides/saas-valuation/, /glossary/arr/, /glossary/mrr/, /glossary/churn/
 ---
 
-## How the SaaS valuation calculator works
+## How the ARR multiple calculator works
 
 1. **ARR = MRR × 12.** Annual recurring revenue is the standard base for SaaS multiples.
 2. **Base range.** {{BRAND}}'s default assumption for small SaaS businesses is 2× to 5× ARR, midpoint 3.5×. It is an editorial assumption, published on the [methodology page](/methodology/).
@@ -13,7 +15,7 @@ related: /tools/saas-valuation/, /guides/saas-valuation/, /glossary/arr/, /gloss
 4. **Churn adjustment.** Monthly churn under 2% raises the multiple by 10%. Churn between 5% and 8% lowers it by 10%, and churn above 8% lowers it by 20%.
 5. **Value range** = ARR × adjusted low, midpoint and high multiples.
 
-The calculator uses the same engine as the [SaaS Valuation Tool](/tools/saas-valuation/) with fewer inputs, so its results are consistent with the full tool.
+This calculator is the quick version. For a full SaaS valuation, with margin, customer concentration, age and owner hours, use the [SaaS Valuation Tool](/tools/saas-valuation/). It uses the same engine with more inputs, so its results are consistent with this page.
 
 ## Why growth and churn matter most
 

@@ -15,7 +15,7 @@ publish_at: 2026-11-02T01:00Z
 image: /static/img/articles/micro-saas-valuation.png
 image_alt: Featured image for the guide to micro-SaaS valuation, covering ARR, profit, churn and founder hours
 score: 8.6
-related: /guides/saas-valuation/, /guides/saas-valuation-methods/, /guides/what-is-a-fair-price-for-a-small-saas/, /guides/saas-metrics-buyers-check/, /guides/how-to-sell-a-saas-business/, /glossary/key-person-risk/
+related: /guides/saas-valuation/, /guides/saas-valuation-methods/, /guides/saas-valuation-multiples/, /guides/saas-metrics-buyers-check/, /guides/how-to-sell-a-saas-business/, /glossary/key-person-risk/
 cta: /tools/saas-valuation/
 cta_text: Enter your MRR, churn and owner hours in the free SaaS Valuation Tool to see a range for your own product.
 ---
@@ -178,7 +178,7 @@ Any one of these costs the seller $14,000 to $17,000 at the midpoint. Each is so
 3. Ask how many hours the founder really spends, and on what.
 4. Check what happens to the product if the largest customer leaves.
 
-The U.S. Small Business Administration advises "thorough, objective investigation" before buying an existing business, and says: "Consider hiring an attorney and an accountant." That applies to a $50,000 software product as much as to a larger one. For the sale process, see [how to sell a SaaS business](/guides/how-to-sell-a-saas-business/). For the single-page version of the price question, see [what is a fair price for a small SaaS](/guides/what-is-a-fair-price-for-a-small-saas/).
+The U.S. Small Business Administration advises "thorough, objective investigation" before buying an existing business, and says: "Consider hiring an attorney and an accountant." That applies to a $50,000 software product as much as to a larger one. For the sale process, see [how to sell a SaaS business](/guides/how-to-sell-a-saas-business/). For the single-page version of the price question, see [what is a fair price for a small SaaS](/guides/saas-valuation-multiples/#what-is-a-fair-price-for-a-small-saas-business).
 
 ## Formulas for the metrics buyers check
 
@@ -222,7 +222,7 @@ In {{BRAND}}'s rules it can. Over 40 hours a week of owner time cuts the multipl
 
 ### Can I use the free tool for a very small product?
 
-Yes. Enter your MRR and, for a better estimate, profit, growth, churn, margin, largest-customer share, age and owner hours. The [SaaS valuation calculator](/calculators/saas-valuation-calculator/) gives a range, not an appraisal.
+Yes. Enter your MRR and, for a better estimate, profit, growth, churn, margin, largest-customer share, age and owner hours. The [ARR multiple calculator](/calculators/saas-valuation-calculator/) gives a range, not an appraisal.
 
 ## Sources
 

@@ -9,7 +9,7 @@ definition: A data room is a secure, organized collection of documents and recor
 cluster: buying
 page_type: reference
 keywords: data room, virtual data room, data room for selling a business, due diligence folder
-related: /glossary/due-diligence/, /glossary/non-disclosure-agreement/, /glossary/letter-of-intent/, /guides/digital-business-due-diligence/, /guides/what-documents-do-buyers-ask-for/, /guides/how-many-months-of-data-do-buyers-want/
+related: /glossary/due-diligence/, /glossary/non-disclosure-agreement/, /glossary/letter-of-intent/, /guides/digital-business-due-diligence/, /guides/data-room-checklist/, /guides/how-many-months-of-data-do-buyers-want/
 updated: 2026-11-16
 publish_at: 2026-10-26T19:00Z
 image: /static/img/articles/data-room.png
@@ -66,7 +66,7 @@ A buyer prices a business on the figures they can verify. A tidy data room makes
 
 It also protects the seller. Sharing records in stages, only with people who have signed an NDA, limits how much sensitive information leaves their hands before a sale is likely.
 
-See [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) and the [due diligence checklist](/guides/digital-business-due-diligence/) for a full list, and [how many months of data buyers want](/guides/how-many-months-of-data-do-buyers-want/) for how much history to include.
+See [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) and the [due diligence checklist](/guides/digital-business-due-diligence/) for a full list, and [how many months of data buyers want](/guides/how-many-months-of-data-do-buyers-want/) for how much history to include.
 
 ## Frequently asked questions
 

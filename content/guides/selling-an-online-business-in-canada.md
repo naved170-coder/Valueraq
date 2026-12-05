@@ -18,8 +18,8 @@ score: 8.8
 hold: yes
 hold_reason: Country-specific guide (Canada). It states Canadian tax and privacy rules from government pages (GST/HST election, capital gains, restrictive covenants, PIPEDA). Please read it, ideally with an accountant, before approving.
 related: /guides/how-to-sell-a-website/, /guides/deal-structures-for-online-business-sales/, /guides/how-escrow-works-for-website-sales/, /guides/data-room-checklist/, /guides/how-to-transfer-a-website-to-a-new-owner/
-cta: /sell/
-cta_text: When your figures are ready, you can list your business for free and talk to buyers directly.
+cta: /tools/website-valuation/
+cta_text: Value your business free in US dollars, then compare it with what you hope to receive.
 ---
 
 ## Key takeaway

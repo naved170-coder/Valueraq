@@ -1,6 +1,6 @@
 ---
 title: Business Valuation Calculators
-answer: The calculators answer one question each, quickly. The Website Worth Calculator multiplies monthly profit by a number of months. The SaaS Valuation Calculator estimates a value range from MRR, growth and churn. The Business Multiple Calculator turns an asking price into revenue and profit multiples.
+answer: The calculators answer one question each, quickly. The Website Worth Calculator multiplies monthly profit by a number of months. The ARR Multiple Calculator estimates a value range from MRR, growth and churn. The Business Multiple Calculator turns an asking price into revenue and profit multiples.
 ---
 
 ## Calculators or tools?

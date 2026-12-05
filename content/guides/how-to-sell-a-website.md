@@ -8,6 +8,7 @@ cluster: website
 order: 21
 answer: To sell a content, affiliate or ad-funded website, gather 12 months of revenue, cost and traffic records, tidy the site and its accounts, price it from its average monthly profit, write a factual listing, answer buyer questions with read-only access to your data, agree terms in a letter of intent and a purchase agreement, and close through escrow while you transfer the domain, hosting, content and accounts in an agreed order.
 published: 2026-10-04
+keywords: how to sell a website, sell website, how to sell my website, steps to sell a website
 updated: 2026-11-20
 methodology_version: 1.0
 related: /tools/website-valuation/, /guides/website-valuation/, /guides/selling-digital-businesses/, /guides/ways-to-sell-a-digital-business/, /businesses-for-sale/websites/, /sell/, /glossary/escrow/, /glossary/letter-of-intent/

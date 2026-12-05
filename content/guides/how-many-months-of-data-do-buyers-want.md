@@ -15,14 +15,14 @@ publish_at: 2026-10-25T19:00Z
 image: /static/img/articles/how-many-months-of-data-do-buyers-want.png
 image_alt: How Many Months of Records Do Buyers Want to See? (VALUERAQ quick answer)
 score: 8.5
-related: /guides/what-documents-do-buyers-ask-for/, /guides/digital-business-due-diligence/, /guides/how-to-sell-a-website/, /glossary/trailing-twelve-months/, /guides/how-to-verify-website-revenue/, /guides/how-to-calculate-sde/
-cta: /guides/digital-business-due-diligence/
-cta_text: Read the due diligence checklist to see which records back up each number.
+related: /guides/data-room-checklist/, /guides/digital-business-due-diligence/, /guides/how-to-sell-a-website/, /glossary/trailing-twelve-months/, /guides/how-to-verify-website-revenue/, /guides/how-to-calculate-sde/
+cta: /tools/website-valuation/
+cta_text: Enter your profit from the last twelve months to see what buyers might offer.
 ---
 
 ## The short answer
 
-Plan for 12 months at the least. A full year is the usual starting point because it shows every season once and gives a buyer a [trailing twelve months](/glossary/trailing-twelve-months/) figure to base an offer on. If you have 24 months, offer those too. {{BRAND}}'s guides on [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) and the [due diligence checklist](/guides/digital-business-due-diligence/) both use 12 months as the minimum and 24 as the better case.
+Plan for 12 months at the least. A full year is the usual starting point because it shows every season once and gives a buyer a [trailing twelve months](/glossary/trailing-twelve-months/) figure to base an offer on. If you have 24 months, offer those too. {{BRAND}}'s guides on [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) and the [due diligence checklist](/guides/digital-business-due-diligence/) both use 12 months as the minimum and 24 as the better case.
 
 This is a general guide, not a rule. A buyer may ask for more, and a very young business will simply have less to show.
 
@@ -76,7 +76,7 @@ Yes. A buyer will find it in the records anyway, and a clear explanation builds 
 
 ### Do I need tax returns as well?
 
-Buyers often ask for them as a second check on profit. See [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) for the full list.
+Buyers often ask for them as a second check on profit. See [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) for the full list.
 
 ### Do buyers look at my best 12 months or my latest 12?
 

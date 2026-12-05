@@ -15,7 +15,7 @@ publish_at: 2026-11-13T01:00Z
 image: /static/img/articles/how-to-prove-your-revenue-to-a-buyer.png
 image_alt: Featured image for the guide on how to prove your revenue to a buyer
 score: 8.6
-related: /guides/how-to-verify-website-revenue/, /guides/data-room-checklist/, /guides/what-documents-do-buyers-ask-for/, /guides/how-many-months-of-data-do-buyers-want/, /guides/how-to-calculate-sde/, /guides/how-to-sell-a-website/
+related: /guides/how-to-verify-website-revenue/, /guides/data-room-checklist/, /guides/how-many-months-of-data-do-buyers-want/, /guides/how-to-calculate-sde/, /guides/how-to-sell-a-website/
 cta: /tools/website-valuation/
 cta_text: Once your revenue is proven, enter it into the free Website Valuation Tool to see the range a buyer is likely to work from.
 ---
@@ -170,7 +170,7 @@ A screenshot can be edited and shows one moment. Exports with dates, plus bank l
 
 ## Sharing your proof safely
 
-Send the reconciliation sheet first, and give access to the underlying records only when the buyer is serious and has signed an NDA. The [data room checklist](/guides/data-room-checklist/) explains how to share in stages, and [what documents buyers ask for](/guides/what-documents-do-buyers-ask-for/) lists the rest of the pack. Remove customer personal details unless they are needed, and give read-only access wherever you can, so nothing can be changed by mistake. On {{BRAND}}, sellers can ask for a [revenue verified](/verification/) status on a listing, which means our team has compared the evidence they provide with the stated revenue. It is a check on the evidence supplied, not a guarantee of future results, and a buyer should still check the records before paying.
+Send the reconciliation sheet first, and give access to the underlying records only when the buyer is serious and has signed an NDA. The [data room checklist](/guides/data-room-checklist/) explains how to share in stages, and [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each) lists the rest of the pack. Remove customer personal details unless they are needed, and give read-only access wherever you can, so nothing can be changed by mistake. On {{BRAND}}, sellers can ask for a [revenue verified](/verification/) status on a listing, which means our team has compared the evidence they provide with the stated revenue. It is a check on the evidence supplied, not a guarantee of future results, and a buyer should still check the records before paying.
 
 ## A pre-listing checklist
 
