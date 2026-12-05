@@ -2617,3 +2617,16 @@ class AgentTeam(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CtrPagesLog(Base):
+    def test_logged_once_per_day(self):
+        from app import agents
+        with self.app.app_context():
+            db.execute("INSERT INTO gsc_daily(date, query, page, country, device, clicks, impressions, ctr, position) "
+                       "VALUES ('2026-12-01','website worth','/tools/website-valuation/','usa','DESKTOP',1,100,0.01,8.5)")
+            with self.assertLogs(self.app.logger, level="INFO") as cm:
+                self.assertTrue(agents.log_ctr_pages_once())
+            self.assertIn("ctr-pages", "\n".join(cm.output))
+            self.assertIn("website worth", "\n".join(cm.output))
+            self.assertFalse(agents.log_ctr_pages_once())

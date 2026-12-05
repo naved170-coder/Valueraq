@@ -242,3 +242,33 @@ def validate(r):
     if (r.get("usage") or {}).get("opus", 0) > 1:
         probs.append("more than one Opus call in a run")
     return probs
+
+
+def log_ctr_pages_once(limit=150, chunk=25):
+    """Once a day: log each page's last-28-day Search Console figures (clicks, impressions, CTR, position, top
+    queries) so Rehan and title/description work can read them from Render's logs. Several short lines, not one huge one."""
+    from . import rankings
+    key = "ctr-pages:" + seoauto.local_now().date().isoformat()
+    conn = db.get_db()
+    cur = conn.execute("INSERT OR IGNORE INTO seo_alerts(day, sent_at) VALUES (?,?)", (key, db.now()))
+    conn.commit()
+    if not cur.rowcount:
+        return False
+    win = rankings.window(28)
+    if not win:
+        return False
+    pages = rankings.agg(win, "page")
+    qp = rankings.agg(win, "query_page")
+    tops = {}
+    for k, v in qp.items():
+        q, p = k.split("\t", 1)
+        tops.setdefault(p, []).append((v["impressions"], q, v["position"], v["clicks"]))
+    rows = []
+    for p, v in sorted(pages.items(), key=lambda kv: -kv[1]["impressions"])[:limit]:
+        qs = sorted(tops.get(p, []), reverse=True)[:3]
+        rows.append(dict(p=p.replace(current_app.config.get("SITE_URL", ""), ""), c=v["clicks"], i=v["impressions"],
+                         ctr=v["ctr"], pos=v["position"], q=[[q, pos, imp] for imp, q, pos, _ in qs]))
+    for n in range(0, len(rows), chunk):
+        current_app.logger.info("ctr-pages %s", json.dumps(dict(window=win, part=n // chunk + 1,
+                                                                 of=(len(rows) + chunk - 1) // chunk, rows=rows[n:n + chunk])))
+    return True
