@@ -109,11 +109,10 @@ def login_user(u):
 
 
 def change_password(u, new_password):
-    """Store the new password and sign out every other session; this one stays signed in."""
-    # Using a link from the inbox also proves the email address is theirs.
-    db.execute("UPDATE users SET password_hash=?, session_version=COALESCE(session_version, 0) + 1, "
-               "email_verified_at=COALESCE(email_verified_at, ?) WHERE id=?",
-               (generate_password_hash(new_password), db.now(), u["id"]))
+    """Store the new password and sign out every other session; this one stays signed in.
+    Changing it in Settings uses no emailed link, so it does not confirm the email address."""
+    db.execute("UPDATE users SET password_hash=?, session_version=COALESCE(session_version, 0) + 1 WHERE id=?",
+               (generate_password_hash(new_password), u["id"]))
     session["sv"] = (u["session_version"] or 0) + 1
     session["csrf"] = secrets.token_urlsafe(24)
 
