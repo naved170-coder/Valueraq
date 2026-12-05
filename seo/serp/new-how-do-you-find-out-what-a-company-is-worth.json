@@ -29,6 +29,7 @@
   "Avoid repeating our longer business-valuation guide; link to it for depth"
  ],
  "collected": "2026-12-04",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
+ "applied": "2026-12-05",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
+ "applied_note": "Used on /guides/how-to-find-out-what-a-business-is-worth/ (duplicate topic): listed/private/online route table"
 }

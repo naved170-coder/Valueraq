@@ -1,7 +1,7 @@
 ---
 title: What Is a Good Profit Margin for an Online Business?
-meta_title: Profit Margin for an Online Business: What's Good?
-meta_description: What is a good profit margin for an online business? It depends on the model and margin type. See margin formulas, an example and how margin moves value.
+meta_title: Profit Margin for an Online Business: By Business Type
+meta_description: Profit margin online business guide: no single good net figure exists. Compare by business type, convert markup to margin. Free calculator included.
 h1: What Is a Good Profit Margin for an Online Business?
 section: Valuation
 cluster: valuation
@@ -10,7 +10,7 @@ page_type: article
 answer: A good profit margin for an online business is one that is stable or rising and high enough to leave real profit after every cost. There is no single number, because gross, operating and net margin measure different things, and a content site, a software product and a store carry very different costs. Compare a business with its own history and with similar models, not with one average.
 keywords: profit margin online business, net profit margin, good profit margin for ecommerce
 published: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-05
 publish_at: 2026-11-06T01:00Z
 image: /static/img/articles/what-is-a-good-profit-margin-for-an-online-business.png
 image_alt: What Is a Good Profit Margin for an Online Business? (VALUERAQ guide)
@@ -22,7 +22,7 @@ cta_text: Turn an asking price and your profit into a multiple with the free cal
 
 ## Key takeaway
 
-There is no single "good" profit margin for an online business. A good margin is one that is high enough to leave real profit after every cost, that has been steady or rising, and that makes sense for the kind of business. A content site, a software product and an online store spend their money in very different places, so their margins look different even when all three are healthy.
+A good net profit margin for an online business is one that stays positive after every cost, including pay for the owner's work, and holds steady or rises over 12 months. There is no single "good" percentage. A good margin is one that is high enough to leave real profit after every cost, that has been steady or rising, and that makes sense for the kind of business. A content site, a software product and an online store spend their money in very different places, so their margins look different even when all three are healthy.
 
 Margin also matters for a second reason. Small online businesses are usually priced as a multiple of profit, so for the same revenue a higher margin means a larger profit and a higher price. This guide explains the three margins people mix up, shows the arithmetic on one example store, compares the business models in plain terms and then follows margin through to the sale price.
 
@@ -92,6 +92,33 @@ Where an online business spends its money depends on what it sells. These are ty
 
 So a 30% net margin might be ordinary for a lean content site and unusual for a store that ships physical goods. Quoting a single "good" figure for all online businesses would mislead. Without a published source, this guide does not give industry averages. If you need a comparison, take the margins of several similar businesses from their own records.
 
+### Compare by business type
+
+We have no official, current margin benchmark for these business types, so this table gives no percentages. It shows what to compare instead.
+
+| Business type | Margin to ask for first | Cost to test | VALUERAQ default value basis |
+|---|---|---|---|
+| Content site | SDE margin | Writing and traffic costs | 2.5x to 4.0x annual profit |
+| Online store | Gross, then net | Product, shipping and ads | 2.0x to 3.5x annual profit |
+| SaaS | Gross margin | Hosting and support | 2.0x to 5.0x annual recurring revenue |
+| Newsletter | SDE margin | Owner's writing time | 2.5x to 4.0x annual profit |
+| Mobile app | Net margin | Store fees and development | 2.0x to 3.5x annual profit |
+
+The ranges are defaults before adjustments, from the [methodology](/methodology/), not market data.
+
+## Markup is not margin
+
+**Markup** is profit divided by cost. **Margin** is profit divided by the selling price. An item that costs $20 and sells for $30 earns $10: the markup is $10 ÷ $20 = 50%, but the gross margin is $10 ÷ $30 = 33%.
+
+To convert: **margin = markup ÷ (1 + markup)**.
+
+| Markup | Gross margin |
+|---|---|
+| 25% | 20% |
+| 50% | 33% |
+| 100% | 50% |
+| 200% | 67% |
+
 ### What VALUERAQ's tools do with margin
 
 The SaaS and AI valuation tools ask for gross margin and adjust their range on it. VALUERAQ's default adjustments are: under 50% lowers the range by 15%, 50% to under 70% lowers it by 7%, 70% to 80% leaves it unchanged, and above 80% raises it by 5%. These are defaults from the [methodology](/methodology/), set by VALUERAQ, not market data. The profit-based tools (website, ecommerce, newsletter and app) value the business on annual profit, so margin works through the profit figure itself.
@@ -160,6 +187,14 @@ More ideas are in [increase website value before selling](/guides/increase-websi
 ### What is a good net profit margin for an online business?
 
 It depends on the model and on what is counted. A lean content site and a store that ships products will not have the same margin, so no single figure is right for all. A better test is whether the margin is steady or rising, whether the profit is real after paying for the work, and how it compares with similar businesses you can see records for.
+
+### What is the average profit margin for a small online business?
+
+We do not quote one. We have no official figure that covers online businesses as a group, and mixing content sites, stores and software into one average would mislead. Compare against businesses of the same type, using their own monthly records.
+
+### Is a 50% markup the same as a 50% margin?
+
+No. A 50% markup is about a 33% gross margin, because markup is measured on cost and margin on price.
 
 ### What is the difference between gross margin and net margin?
 

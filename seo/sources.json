@@ -352,6 +352,22 @@
    "facts": [
     "Conditions for sharing personal information in business transactions; not for deals mainly about acquiring personal information."
    ]
+  },
+  {
+   "id": "shopify-transfer-ownership",
+   "title": "Shopify Help Center, Change or transfer store ownership",
+   "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership",
+   "verified": "2026-12-05",
+   "quotes": [],
+   "facts": [
+    "Current owner: Settings > General, Transfer store section, Manage; enter the new owner's email; new owner clicks Get started, logs in and Accept store.",
+    "Deactivate Shopify Payments before transferring.",
+    "A store cannot be transferred while Shopify Capital or Shopify Credit is active.",
+    "Empty Shopify Balance, then contact Shopify Support.",
+    "Transfer custom domain ownership too.",
+    "If the billing threshold has not been met, the new owner pays outstanding bills.",
+    "The store can only be added to an organization or store with the same billing currency."
+   ]
   }
  ]
 }

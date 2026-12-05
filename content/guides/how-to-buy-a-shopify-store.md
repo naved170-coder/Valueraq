@@ -1,7 +1,7 @@
 ---
 title: How to Buy a Shopify Store
-meta_title: Shopify Business for Sale: How to Buy One, Checks & Prices
-meta_description: Found a Shopify business for sale? A store often sells for yearly profit times 2.0 to 3.5, plus stock. Get a 10-point check table and example. Free tool.
+meta_title: Shopify Business for Sale: 10 Checks Before You Buy
+meta_description: Shopify business for sale? Price it at 2.0 to 3.5 times yearly profit plus stock, then run 10 checks and the transfer blockers list. Free calculator.
 h1: How to Buy a Shopify Store
 section: Buying
 cluster: ecommerce
@@ -10,7 +10,7 @@ page_type: article
 answer: To buy a Shopify store, set a budget, browse stores for sale, ask for 12 months of records, check the profit, ads, suppliers, apps and payment history, price it as yearly profit times a multiple plus sellable stock at cost, agree terms in writing and pay through escrow before taking over every account.
 keywords: shopify business for sale, how to buy a shopify store, buy shopify store, shopify store for sale, buying an ecommerce business, shopify store price
 published: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-05
 publish_at: 2026-11-10T01:00Z
 image: /static/img/articles/how-to-buy-a-shopify-store.png
 image_alt: How to Buy a Shopify Store (VALUERAQ guide)
@@ -22,7 +22,7 @@ cta_text: Enter a store's profit, fulfillment and stock into the free Ecommerce 
 
 ## Key takeaway
 
-A Shopify store is worth what its profit, its stock and its risks say, not what its sales page says. The working price is usually **yearly net profit × a multiple, plus sellable stock at cost**. Most of a buyer's effort goes into proving that the profit is real and that it will survive the change of owner.
+To price a Shopify store, start with **yearly net profit × 2.0 to 3.5, plus sellable stock at cost**. That is {{BRAND}}'s default range for ecommerce, an assumption rather than market data. A store is worth what its profit, its stock and its risks say, not what its sales page says. Most of a buyer's effort goes into proving that the profit is real and that it will survive the change of owner.
 
 This guide walks through a purchase in order: what you are actually buying, where to look, what to check, how to price the store and how to take it over safely. The price examples use {{BRAND}}'s published default assumptions. They are estimates, not records of real sales.
 
@@ -135,6 +135,8 @@ The SBA suggests that you consider hiring an attorney and an accountant. Have a 
 
 ## Step 8: Pay through escrow and take over
 
+Before you fund escrow, check what Shopify itself requires. Its [store ownership transfer page](https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership) says the seller must deactivate Shopify Payments first, a store with active Shopify Capital or Shopify Credit cannot be transferred, a custom domain's ownership should move too, and the new owner pays any outstanding bills if the billing threshold has not been met.
+
 Use an independent escrow service so your money is held until the assets move. Read [how escrow works for website sales](/guides/how-escrow-works-for-website-sales/) for the sequence. {{BRAND}} is not part of the sale, takes no commission and does not handle the payment.
 
 Agree a handover order and tick each item off:
@@ -147,6 +149,27 @@ Agree a handover order and tick each item off:
 6. Release the escrow once both sides confirm the list is complete.
 
 Do not assume payment accounts and advertising accounts move across automatically. Many are tied to the person or business behind them, so plan to open your own and ask the seller to help you connect them. The same applies to the apps. A longer walk-through is in [how to transfer a website to a new owner](/guides/how-to-transfer-a-website-to-a-new-owner/).
+
+## Day one or after escrow: what to change when
+
+| Change on day one | Leave until escrow is settled, unless the contract says otherwise |
+|---|---|
+| Passwords and two-step sign-in on accounts handed to you | Prices, products and discount rules |
+| Notification and contact emails | Theme and checkout design |
+| Staff and contractor access you did not agree to keep | Advertising strategy and budgets |
+| Your own payment and payout details, so new sales reach the right account | Suppliers and shipping methods |
+
+Agree with the seller and the escrow service who receives sales money on each date, and write it into the contract.
+
+## App and theme licence check
+
+Ask for a list of every paid app and the theme, then mark for each one:
+
+- Whose account or card pays for it.
+- Whether the licence can move with the store or must be bought again.
+- The monthly cost you will carry.
+- Whether custom code was written, and who owns it.
+- What stops working if the app is removed.
 
 ## Your first 30 days
 
@@ -175,6 +198,10 @@ It depends on the profit. A common starting range is yearly net profit times 2.0
 
 It is as safe as the checks you run. Ask for reports from the sales platform itself, match payouts to bank deposits, use a written agreement and pay through an independent escrow service. Follow the steps in {{BRAND}}'s [buyer safety](/buyer-safety/) page.
 
+### Can a Shopify store with Shopify Capital be sold?
+
+You can agree a sale, but Shopify's help page says the store cannot be transferred while Shopify Capital or Shopify Credit is active. The seller has to clear that first, so make it a condition before any money is released.
+
 ### Do I need an accountant or a lawyer?
 
 It is wise to have both. An accountant can check the profit and the tax treatment, and a lawyer can review the sale agreement.
@@ -189,6 +216,7 @@ Often it is priced separately, at cost, on top of the business. Agree in writing
 
 ## Sources
 
+- Shopify Help Center, [Change or transfer store ownership](https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership), checked December 5, 2026.
 - [U.S. Small Business Administration: Buy an existing business or franchise](https://www.sba.gov/business-guide/plan-your-business/buy-existing-business-or-franchise)
 - [BizBuySell Learning Center: Add-Backs for Seller's Discretionary Earnings](https://www.bizbuysell.com/learning-center/article/add-backs-sde/)
 - [BizBuySell Learning Center: Website and ecommerce valuation benchmarks](https://www.bizbuysell.com/learning-center/valuation-benchmarks/websites-ecommerce/)

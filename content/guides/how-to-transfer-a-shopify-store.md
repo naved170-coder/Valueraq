@@ -1,7 +1,7 @@
 ---
 title: How Do You Transfer a Shopify Store?
-meta_title: Transfer Shopify Store Ownership: What Moves, What Doesn't
-meta_description: Transfer Shopify store ownership the right way: a table of what moves and what you rebuild, the order of steps and a 30-day checklist.
+meta_title: Transfer Shopify Store Ownership: Steps and Blockers
+meta_description: Transfer Shopify store ownership from Settings, General. See what blocks a transfer, the new owner’s steps and a seller and buyer checklist.
 h1: How Do You Transfer a Shopify Store?
 section: Quick answers
 cluster: ecommerce
@@ -21,7 +21,51 @@ cta_text: Selling or buying a store? Run its numbers through the free Ecommerce 
 
 ## Short answer
 
-A store transfer has two parts: moving the store account and the domain, and rebuilding everything that is tied to the seller as a person or business, such as payment accounts, advertising accounts and some apps. Shopify publishes its own steps for moving ownership, and they change, so read the current ones in its help center before you start. This page covers the order of operations around them.
+A store transfer has two parts: moving the store account and the domain, and rebuilding everything that is tied to the seller as a person or business, such as payment accounts, advertising accounts and some apps. In Shopify admin, the current owner starts under **Settings > General**, in the **Transfer store** section, and the new owner accepts by email. Shopify can change these steps, so check its help center before you start.
+
+## Shopify's official transfer steps
+
+These follow Shopify's help page on [changing or transferring store ownership](https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership), as checked on December 5, 2026.
+
+**Current owner:**
+
+1. In Shopify admin, go to **Settings > General**.
+2. In the **Transfer store** section, click **Manage**.
+3. Choose the option to transfer the store to a new owner outside your business, then continue.
+4. Authenticate if asked.
+5. Enter the new owner's email address and click **Transfer**.
+
+**New owner:**
+
+1. Click **Get started** in the transfer email.
+2. Log in to your Shopify account.
+3. Click **Accept store**.
+4. Choose an existing organization, create one, or skip that step to receive it as a single store.
+5. Set up your own payments, then place a test order.
+
+You can cancel while the transfer is still in progress.
+
+## What can block or complicate a transfer
+
+| Situation | What Shopify's page says to do | Who acts |
+|---|---|---|
+| Shopify Payments is active | Deactivate it before transferring | Seller |
+| Shopify Capital or Shopify Credit is active | The store can't be transferred while either is active | Seller |
+| Money in Shopify Balance | Empty the balance, then contact Shopify Support | Seller |
+| Custom domain | Transfer domain ownership to the new owner too | Seller, then buyer |
+| Bills outstanding, billing threshold not met | The new owner pays them | Buyer: price it in |
+| Different billing currency | The store can only join an organization or store with the same billing currency | Buyer |
+| Shopify Plus store | Contact Plus Support | Both |
+
+Ask the seller about each line before you fund escrow.
+
+## Seller and buyer checklist
+
+| Stage | Seller | Buyer |
+|---|---|---|
+| Before | Update contact, notification, domain, billing and payout details as agreed; export payout history | Confirm billing currency and open payment accounts |
+| Transfer | Send the transfer request | Accept it from the email |
+| After | Hand over supplier contacts and files | Review staff access and test an order |
 
 ## What moves and what you rebuild
 
@@ -41,7 +85,7 @@ A store transfer has two parts: moving the store account and the domain, and reb
 1. **Agree what is included** in the sale agreement and the [letter of intent](/glossary/letter-of-intent/).
 2. **Fund escrow.** The buyer pays an independent service, which holds the money. See [how escrow works](/guides/how-escrow-works-for-website-sales/).
 3. **Back up** the products, customers, orders and theme.
-4. **Transfer the store account** following Shopify's current steps.
+4. **Transfer the store account** using the steps above.
 5. **Move the domain** and test that the site loads.
 6. **Rebuild** payments, shipping, advertising and email under the buyer's own logins.
 7. **Introduce the suppliers.**
@@ -90,6 +134,10 @@ You can check what a store might sell for before you agree anything. The free [E
 
 ## Frequently asked questions
 
+### Why does my Shopify transfer still show the old owner?
+
+The new owner has to accept the request. Check that the email address entered is correct, that the new owner clicked **Get started** and then **Accept store**, and whether the transfer was cancelled. If it still has not changed, contact Shopify Support.
+
 ### Can I just copy a store instead of transferring it?
 
 Copying the contents is possible, but you lose order history, reviews and ranking that live on the original. Decide which of those you are paying for.
@@ -120,4 +168,5 @@ Yes. Knowing a range helps you set a price you can defend. Use the [ecommerce va
 
 ## Sources
 
+- Shopify Help Center, [Change or transfer store ownership](https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership), checked December 5, 2026.
 - {{BRAND}}, [how to sell a Shopify store](/guides/how-to-sell-a-shopify-store/) and [how to buy a Shopify store](/guides/how-to-buy-a-shopify-store/).

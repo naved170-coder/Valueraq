@@ -1,5 +1,5 @@
 {
- "summary": "Wrote 1 article (selling an online business in Australia), held for your approval in Admin, Approvals. The one researched short-answer topic duplicated an existing page, so it was not written.",
+ "summary": "Wrote 1 article (selling an online business in Australia), held for your approval in Admin, Approvals, and improved 4 existing pages. Improvement research is now used up.",
  "model": "claude-sonnet-5-5",
  "items": [
   {
@@ -22,6 +22,30 @@
    "action": "skipped",
    "type": "Question answered",
    "note": "Duplicate of /guides/how-to-find-out-what-a-business-is-worth/ (same search). Moved to parked in the calendar; its research is used to improve the existing page."
+  },
+  {
+   "path": "/guides/how-to-transfer-a-shopify-store/",
+   "action": "improve",
+   "score": 8.8,
+   "note": "Official Shopify transfer steps, blockers table, seller/buyer checklist, old-owner FAQ"
+  },
+  {
+   "path": "/guides/how-to-buy-a-shopify-store/",
+   "action": "improve",
+   "score": 8.9,
+   "note": "Shopify transfer requirements, day-one vs after-escrow table, app/theme licence check, Capital FAQ"
+  },
+  {
+   "path": "/guides/what-is-a-good-profit-margin-for-an-online-business/",
+   "action": "improve",
+   "score": 8.7,
+   "note": "Direct answer, business-type comparison table, markup vs margin table, two FAQs"
+  },
+  {
+   "path": "/guides/how-to-find-out-what-a-business-is-worth/",
+   "action": "improve",
+   "score": 8.8,
+   "note": "Added listed/private/online route table, online-asset checks and a secondary keyword; new title and description"
   }
  ],
  "tasks": [
@@ -34,19 +58,21 @@
   "scheduled",
   "link_check",
   "serp_compare",
-  "report"
+  "report",
+  "improve"
  ],
  "checks": [
   "Tests: 160 passed",
   "SEO audit: 0 critical, 0 warnings",
   "seo-check: 0 problems",
   "Internal links: 0 broken",
-  "External links: 9 Australian government pages opened tonight; the SBA link was taken from sources.json"
+  "External links: 9 Australian government pages and 1 Shopify help page opened tonight; the SBA link was taken from sources.json"
  ],
  "notes": [
   "Please approve (or reject) the Australia article in Admin, Approvals. A tax agent's read is worthwhile: Australia's capital gains tax rules change from 1 July 2027.",
   "No other researched reference pages are left, so only the article was written.",
-  "The duplicate topic was not replaced: the unused high-volume keywords left in keywords.json are variants of pages we already have."
+  "The duplicate topic was not replaced: the unused high-volume keywords left in keywords.json are variants of pages we already have.",
+  "Improvement research running out: no unused files are left (only deferred general finance terms), so 4 pages were improved, not 10. Please run a research session, pages Google shows at positions 4-30 first."
  ],
- "improved": 0
+ "improved": 4
 }
