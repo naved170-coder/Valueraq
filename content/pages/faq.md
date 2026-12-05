@@ -36,7 +36,7 @@ Calculate ARR (MRR × 12), start from a base multiple, and adjust it for growth,
 
 ### Is VALUERAQ free?
 
-Yes. All tools, calculators, guides and marketplace listings are free. An optional Pro plan adds unlimited saved reports and extra report features. See [pricing](/pricing/).
+Yes. All tools, calculators, guides and marketplace listings are free. Launch offer: Pro is free for every account until 1 March 2027: 72-hour first look at new listings, instant saved-search alerts, a deal check on every listing and unlimited saved reports. See [pricing](/pricing/).
 
 ### Do you store the figures I enter?
 

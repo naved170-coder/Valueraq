@@ -13,7 +13,7 @@ related: /tools/, /businesses-for-sale/, /sell/, /fees/, /buyer-safety/, /verifi
 1. **Choose a tool.** There is one each for websites, SaaS, AI businesses, apps, newsletters and ecommerce stores, on the [valuation tools](/tools/) page.
 2. **Enter your figures.** Revenue, profit or recurring revenue, age, growth and a few questions about risk. No account is needed and nothing you enter is published.
 3. **See the range.** You get a low, middle and high estimate, the multiple used and every adjustment with its reason. The method is published in full in the [methodology](/methodology/).
-4. **Save a report (optional).** Create a free account to save detailed reports. Free accounts keep three; [Pro](/pricing/) removes the limit and adds printable reports.
+4. **Save a report (optional).** Create a free account to save detailed reports. Free accounts keep three; [Pro](/pricing/) removes the limit and adds printable reports. Launch offer: Pro is free for every account until 1 March 2027: 72-hour first look at new listings, instant saved-search alerts, a deal check on every listing and unlimited saved reports.
 
 ## Buying a business
 
@@ -35,4 +35,4 @@ related: /tools/, /businesses-for-sale/, /sell/, /fees/, /buyer-safety/, /verifi
 
 ## What it costs
 
-The tools, browsing, messaging and standard listings are free. Pro and Featured listings are optional paid extras. See [fees](/fees/).
+The tools, browsing, messaging and standard listings are free. Pro and Featured listings are optional paid extras (Pro is free until 1 March 2027 as a launch offer). See [fees](/fees/).

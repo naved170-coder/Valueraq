@@ -78,8 +78,14 @@ def check_token(token):
     return u["id"]
 
 
-def verify_url(user):
-    return current_app.config["SITE_URL"] + f"/verify-email/{verify_token(user)}/"
+def verify_url(user, next_path=None):
+    """The confirmation link. `next_path` (a same-site path) is where the person lands after confirming."""
+    url = current_app.config["SITE_URL"] + f"/verify-email/{verify_token(user)}/"
+    if next_path and next_path.startswith("/") and not next_path.startswith("//") and "\\" not in next_path \
+            and next_path != "/account/":
+        from urllib.parse import quote
+        url += "?next=" + quote(next_path, safe="/")
+    return url
 
 
 def needs_verification(user):

@@ -12,7 +12,7 @@ bp = Blueprint("account", __name__)
 
 def _safe_next(default="/account/"):
     nxt = request.values.get("next") or ""
-    if nxt.startswith("/") and not nxt.startswith("//"):
+    if nxt.startswith("/") and not nxt.startswith("//") and "\\" not in nxt:
         return nxt
     return default
 
@@ -37,8 +37,8 @@ def signup():
         pw = request.form.get("password") or ""
         if "@" not in email or "." not in email.split("@")[-1]:
             error = "Enter a valid email address."
-        elif len(pw) < 10:
-            error = "Use a password of at least 10 characters."
+        elif len(pw) < 8:
+            error = "Use a password of at least 8 characters."
         elif guard.disposable(email):
             error = "Please use your regular email address. Temporary inboxes can't be used for accounts."
         elif not guard.turnstile_ok():
@@ -48,13 +48,13 @@ def signup():
         elif db.query("SELECT 1 FROM users WHERE email=?", (email,), one=True):
             error = "An account with this email already exists. Log in instead."
         else:
-            uid = auth.create_user(email, pw, (request.form.get("name") or "").strip()[:80] or None)
+            uid = auth.create_user(email, pw)
             u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
             auth.login_user(u)
             g.user = u
             analytics.server_event("signup")
             activity.record("signup", user=u)
-            mailer.welcome(u, guard.verify_url(u) if guard.needs_verification(u) else None)
+            mailer.welcome(u, guard.verify_url(u, _safe_next("")) if guard.needs_verification(u) else None)
             guard.check_signup_spike()
             return redirect(_safe_next())
     return _r("account/signup.html", error=error, next=_safe_next(""))
@@ -107,7 +107,10 @@ def verify_email(token):
     u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
     activity.record("email_verified", user=u)
     flash("Thanks, your email address is confirmed.", "ok")
-    return redirect(url_for("account.home") if g.get("user") else url_for("account.login"))
+    nxt = _safe_next("")   # same-site paths only; the sign-up page address rides along in the link
+    if g.get("user"):
+        return redirect(nxt or url_for("account.home"))
+    return redirect(url_for("account.login", next=nxt) if nxt else url_for("account.login"))
 
 
 @bp.post("/verify-email/resend/")
@@ -190,8 +193,8 @@ def reset_password(token):
     if request.method == "POST":
         new = request.form.get("new_password") or ""
         confirm = request.form.get("confirm_password") or ""
-        if len(new) < 10:
-            errors["new_password"] = "Use at least 10 characters."
+        if len(new) < 8:
+            errors["new_password"] = "Use at least 8 characters."
         elif new != confirm:
             errors["confirm_password"] = "The two passwords don't match."
         u = auth.reset_token_user(token)
@@ -223,8 +226,8 @@ def settings():
         from werkzeug.security import check_password_hash
         if not check_password_hash(g.user["password_hash"], cur):
             errors["current_password"] = "That isn't your current password."
-        if len(new) < 10:
-            errors["new_password"] = "Use at least 10 characters."
+        if len(new) < 8:
+            errors["new_password"] = "Use at least 8 characters."
         elif new == cur:
             errors["new_password"] = "Choose a password different from your current one."
         if not errors.get("new_password") and new != confirm:
@@ -236,6 +239,15 @@ def settings():
             flash("Your password has been changed. Other devices have been signed out.", "ok")
             return redirect(url_for("account.settings"))
     return _r("account/settings.html", errors=errors), (422 if errors else 200)
+
+
+@bp.post("/account/settings/name/")
+@auth.login_required
+def settings_name():
+    name = " ".join((request.form.get("name") or "").split())[:80] or None
+    db.execute("UPDATE users SET name=? WHERE id=?", (name, g.user["id"]))
+    flash("Your name is saved." if name else "Your name is removed.", "ok")
+    return redirect(url_for("account.settings"))
 
 
 @bp.post("/account/settings/two-step/")
@@ -515,6 +527,9 @@ def billing_page():
 @bp.post("/account/trial/")
 @auth.login_required
 def trial():
+    if auth.pro_free_until():
+        flash("Pro is already free for your account, so you don't need the trial. Your one free trial is saved for later.", "ok")
+        return redirect(_safe_next("/account/billing/"))
     if auth.start_trial(g.user):
         analytics.server_event("trial_started")
         flash(f"Your {current_app.config['TRIAL_DAYS']}-day Pro trial has started. No card needed.", "ok")

@@ -1,0 +1,10 @@
+/* Launch offer pieces: site bar, Pro card strip, tick lists, home offer section. */
+.offer-bar { background: var(--accent); color: #fff; font-size: .88rem; padding: .35rem 0; text-align: center; }
+.offer-bar .wrap { display: flex; flex-wrap: wrap; gap: .3rem .8rem; justify-content: center; }
+.offer-bar a { color: #fff; font-weight: 600; text-decoration: underline; }
+.offer-strip { margin: 0; padding: .35rem .7rem; border-radius: var(--r); background: var(--accent); color: #fff; font-weight: 600; font-size: .9rem; justify-self: start; }
+.tick-list { list-style: none; padding: 0; margin: .8rem 0; display: grid; gap: .45rem; }
+.tick-list li { position: relative; padding-left: 1.6rem; }
+.tick-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+.offer-home { background: var(--surface); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.plan .btn[disabled] { opacity: .6; cursor: default; }

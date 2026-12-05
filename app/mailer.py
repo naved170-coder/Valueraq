@@ -86,17 +86,27 @@ def _admins():
 def welcome(user, verify_url=None):
     c = current_app.config
     site = c["SITE_URL"]
+    from . import auth
+    until = auth.pro_free_until()
+    from .filters import long_day
+    day = long_day(until)
+    perks = "72-hour first look at new listings, instant saved-search alerts and a deal check on every listing"
+    offer_t = f"Pro is free for you until {day}: {perks}.\n\n" if until else ""
+    offer_h = f"<p><b>Pro is free for you until {day}:</b> {perks}.</p>" if until else ""
     confirm_t = (f"First, please confirm your email address (the link works for 7 days):\n{verify_url}\n\n"
                  if verify_url else "")
     text = (f"Welcome to {c['BRAND']}.\n\n{confirm_t}Your account is ready. You can value a website, SaaS, AI business, "
             f"app, newsletter or ecommerce store, save detailed reports, and browse or list businesses for sale.\n\n"
-            f"Start a valuation: {site}/tools/\n\nYour account: {site}/account/")
+            f"{offer_t}Start a valuation: {site}/tools/\n\nSave a search for instant alerts: {site}/businesses-for-sale/\n\n"
+            f"List a business free: {site}/sell/\n\nYour account: {site}/account/")
     html = (f"<p>Welcome to {c['BRAND']}.</p>"
             + ("<p>First, please confirm your email address. You need this to list a business or message sellers.</p>"
                + _btn(verify_url, "Confirm my email") + "<p>The link works for 7 days.</p>" if verify_url else "")
             + "<p>Your account is ready. You can value a website, SaaS, AI business, "
             "app, newsletter or ecommerce store, save detailed reports, and browse or list businesses for sale.</p>"
-            + _btn(site + "/tools/", "Start a valuation"))
+            + offer_h + _btn(site + "/tools/", "Start a valuation")
+            + _btn(site + "/businesses-for-sale/", "Save a search for instant alerts")
+            + _btn(site + "/sell/", "List a business free"))
     return send(user["email"], f"Welcome to {c['BRAND']}" + (": please confirm your email" if verify_url else ""),
                 text, html)
 

@@ -46,6 +46,21 @@
   </div>
 </section>
 
+{% if pro_free_until %}
+<section class="section offer-home" aria-labelledby="offer-h">
+  <div class="wrap">
+    <h2 id="offer-h">Pro is free until {{ pro_free_until|long_day }}</h2>
+    <ul class="tick-list">
+      <li>See new listings {{ cfg.PRO_FIRST_LOOK_HOURS }} hours before everyone else</li>
+      <li>Get instant alerts when a business matches your saved search</li>
+      <li>Get a deal check on every listing: is the asking price low, fair or high?</li>
+    </ul>
+    {% if user %}<p><b>You have Pro until {{ pro_free_until|long_day }}.</b> No card needed.</p>
+    {% else %}<p><a class="btn" href="/signup/">Get Pro free</a></p>{% endif %}
+  </div>
+</section>
+{% endif %}
+
 <section class="section" aria-labelledby="how-h">
   <div class="wrap">
     <h2 id="how-h">How a {{ BRAND }} valuation works</h2>

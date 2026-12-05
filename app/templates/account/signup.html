@@ -3,15 +3,19 @@
 {% block main %}
 <div class="wrap page-head narrow">
   <h1>Create a free account</h1>
-  <p class="muted">Save detailed valuation reports, list a business for sale and contact sellers. Free, with an optional {{ cfg.TRIAL_DAYS }}-day Pro trial.</p>
+  <p class="muted">{% if pro_free_until %}Pro is free for every account until {{ pro_free_until|long_day }}. No card needed.{% else %}It's free. Try Pro free for {{ cfg.TRIAL_DAYS }} days, no card needed.{% endif %}</p>
+  <ul class="tick-list">
+    <li>See new listings {{ cfg.PRO_FIRST_LOOK_HOURS }} hours before everyone else</li>
+    <li>Get instant alerts for your saved searches</li>
+    <li>Get a deal check on every listing</li>
+  </ul>
   {% if error %}<p class="alert bad" role="alert">{{ error }}</p>{% endif %}
   <form method="post" class="stack">
     <input type="hidden" name="csrf" value="{{ csrf_token() }}">
     <input type="hidden" name="t0" value="{{ form_t0 }}">
     <input type="hidden" name="next" value="{{ next }}">
-    <div class="field"><label for="s-name">Name (optional)</label><input id="s-name" name="name" type="text" autocomplete="name"></div>
     <div class="field"><label for="s-email">Email</label><input id="s-email" name="email" type="email" required autocomplete="email"></div>
-    <div class="field"><label for="s-pw">Password</label><div class="pw-wrap"><input id="s-pw" name="password" type="password" required minlength="10" autocomplete="new-password"><button type="button" class="pw-toggle" data-pw-toggle="s-pw" aria-label="Show password" aria-pressed="false"></button></div><p class="hint">At least 10 characters.</p></div>
+    <div class="field"><label for="s-pw">Password</label><div class="pw-wrap"><input id="s-pw" name="password" type="password" required minlength="8" autocomplete="new-password"><button type="button" class="pw-toggle" data-pw-toggle="s-pw" aria-label="Show password" aria-pressed="false"></button></div><p class="hint">At least 8 characters.</p></div>
     <label class="checkbox"><input type="checkbox" name="agree" value="1" required> I agree to the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>
     {% include "partials/turnstile.html" %}
     <button class="btn" type="submit">Create account</button>

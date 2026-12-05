@@ -19,6 +19,8 @@
   <p class="alert good mt" role="status">✓ Your Pro trial is active: <b>{{ trial_days }} day{{ '' if trial_days == 1 else 's' }} left</b>, ending <b>{{ trial_ends|human_date }}</b>. You have full Pro access until then. No card needed.</p>
   {% elif user.plan == 'pro' %}
   <p class="alert good mt" role="status">✓ You're on Pro{% if user.subscription_status %} ({{ user.subscription_status }}){% endif %}.</p>
+  {% elif pro_free_until %}
+  <p class="alert good mt" role="status">✓ <b>Pro, free until {{ pro_free_until|long_day }}</b> (launch offer). You have full Pro access. No card needed.</p>
   {% else %}
   <p class="lede mt">Current plan: <b>Free</b>.</p>
   {% endif %}
@@ -31,7 +33,7 @@
   {% set pm = plans.pro_monthly %}{% set py = plans.pro_yearly %}
   {% set fm = featured_plans.featured_monthly %}{% set fy = featured_plans.featured_yearly %}
   <div class="plans mt">
-    {% if not user.trial_used and user.plan == 'free' %}
+    {% if not user.trial_used and user.plan == 'free' and not pro_free_until %}
     <div class="plan"><h2>Free trial</h2><p>{{ cfg.TRIAL_DAYS }} days of Pro. No card needed.</p>
       <form method="post" action="/account/trial/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button class="btn" type="submit">Start free trial</button></form></div>
     {% endif %}
@@ -43,7 +45,7 @@
       {% if user.plan == 'pro' %}
         <button class="btn quiet" type="button" disabled>Your current plan</button>
       {% else %}
-        {% set tl = (' with ' ~ cfg.TRIAL_DAYS ~ '-day trial') if not user.trial_used else '' %}
+        {% set tl = (' with ' ~ cfg.TRIAL_DAYS ~ '-day trial') if (not user.trial_used and not pro_free_until) else '' %}
         <div class="m">{{ buy('pro_monthly', pm, 'Subscribe monthly' ~ tl, enabled) }}</div>
         <div class="y">{{ buy('pro_yearly', py, 'Subscribe yearly' ~ tl, enabled) }}</div>
       {% endif %}

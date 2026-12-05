@@ -40,6 +40,9 @@
 <body data-template="{{ m.template if m else 'app' }}">
 {% set ga_on = cfg.GA_MEASUREMENT_ID and not request.path.startswith(('/admin/', '/account/', '/reports/private/')) %}
 <a class="skip" href="#main">Skip to content</a>
+{% if pro_free_until and not user and not current_path.startswith(('/signup/', '/login/')) %}
+<div class="offer-bar" role="region" aria-label="Launch offer"><div class="wrap"><span>Pro is free until {{ pro_free_until|long_day }}.</span> <a href="/signup/">Create a free account</a></div></div>
+{% endif %}
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/" aria-label="{{ BRAND }} home">

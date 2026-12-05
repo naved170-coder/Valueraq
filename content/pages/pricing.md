@@ -1,9 +1,9 @@
 ---
 title: Pricing
 meta_title: VALUERAQ Pricing – Free Valuation Tools, Pro Plan & Featured Listings
-meta_description: VALUERAQ's valuation tools, calculators and marketplace listings are free. Pro adds unlimited saved reports and more, with a 14-day free trial and no card needed.
+meta_description: Free valuation tools and listings. Pro is free for every account until 1 March 2027: 72-hour first look at new listings, instant alerts and a deal check.
 h1: Pricing
-answer: The valuation tools, calculators, guides and marketplace listings are free. Pro adds unlimited saved reports and extra report features, with a 14-day free trial that doesn't need a card. Sellers can feature a live listing for $39 a month or $350 a year.
+answer: Pro is free for every account until 1 March 2027 (launch offer): 72-hour first look at new listings, instant saved-search alerts, a deal check on every listing and unlimited saved reports. The valuation tools, calculators, guides and listings are always free. Sellers can feature a live listing for $39 a month or $350 a year.
 updated: 2026-10-04
 related: /tools/, /sell/, /faq/
 ---

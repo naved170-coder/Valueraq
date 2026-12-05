@@ -65,6 +65,14 @@ def datetime_utc(v):
     return datetime.datetime.fromtimestamp(v, datetime.timezone.utc).strftime("%b %-d, %Y %H:%M")
 
 
+def long_day(v):
+    """A UTC timestamp as '1 March 2027' (used for the launch-offer date)."""
+    if not v:
+        return ""
+    d = datetime.datetime.fromtimestamp(v, datetime.timezone.utc)
+    return f"{d.day} {d.strftime('%B %Y')}"
+
+
 def mult(v):
     if v is None:
         return "—"
@@ -74,7 +82,7 @@ def mult(v):
 def register(app):
     import json as _json
     app.jinja_env.filters['fromjson'] = _json.loads
-    app.jinja_env.filters.update(money=money, num=num, pct=pct, effect=effect, human_date=human_date, mult=mult, datetime_utc=datetime_utc)
+    app.jinja_env.filters.update(money=money, num=num, pct=pct, effect=effect, human_date=human_date, mult=mult, datetime_utc=datetime_utc, long_day=long_day)
 
     def _unread():
         from .views.market_account import unread_count
