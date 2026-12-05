@@ -36,3 +36,20 @@
   <a class="btn" href="/sell/">Add your listing free</a>
 </aside>
 {% endmacro %}
+
+{% macro after_listing(collapsed=False) %}
+{% set fl = cfg.PRO_FIRST_LOOK_HOURS %}
+{% set body %}
+<ol class="after-list">
+  <li><b>We review it.</b> Usually within two business days.</li>
+  <li><b>It goes live and matching buyers are alerted.</b>{% if fl %} Pro buyers hear first, for {{ fl }} hours.{% endif %}</li>
+  <li><b>Buyers message you through {{ BRAND }}.</b> Your contact details stay private.</li>
+  <li><b>You agree terms and use escrow.</b> Read our <a href="/buyer-safety/">buyer safety guidance</a>.</li>
+</ol>
+{% endset %}
+{% if collapsed %}
+<details class="after-listing"><summary><b>What happens after you list</b></summary>{{ body }}</details>
+{% else %}
+<section class="section after-listing" aria-labelledby="after-list-h"><h2 id="after-list-h" class="h3">What happens after you list</h2>{{ body }}</section>
+{% endif %}
+{% endmacro %}

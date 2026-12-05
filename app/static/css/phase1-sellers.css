@@ -1,0 +1,15 @@
+/* Phase 1 sellers: featured interest, review checklist, timeline, admin waiting time. */
+.wait-time { font-size: .85rem; color: var(--muted); }
+.wait-time.wait-late { color: #b3261e; font-weight: 700; }
+.feature-interest { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.feature-interest .hint { margin: 0; }
+.interest-done { cursor: default; pointer-events: none; }
+.review-steps { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: 1rem; }
+.review-steps li { position: relative; border: 1px solid var(--rule); border-radius: var(--r); background: var(--surface); padding: 1rem 1rem 1rem 1.25rem; }
+.review-steps li.step-done { border-color: var(--accent); }
+.review-steps .step-state { float: right; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.review-steps li.step-done .step-state { color: var(--accent); }
+.review-steps h3 { margin: 0 0 .25rem; }
+.after-listing { margin: 1.5rem 0; }
+.after-listing summary { cursor: pointer; }
+.after-list { margin: .75rem 0 0; padding-left: 1.25rem; display: grid; gap: .4rem; }

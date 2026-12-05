@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/selling.html" import fee_compare, trust_strip, cross_list with context %}
+{% from "partials/selling.html" import fee_compare, trust_strip, cross_list, after_listing with context %}
 {% block main %}
 <div class="wrap">
   <header class="page-head">
@@ -10,10 +10,12 @@
     {{ trust_strip() }}
   </header>
   <ol class="steps">
-    <li><h2 class="h3">Value it first</h2><p>Use a <a href="/tools/">valuation tool</a> to see the range your figures support before you set a price.</p></li>
+    <li><h2 class="h3">Value it first (optional, 3 minutes), or list now</h2><p>Use a <a href="/tools/">valuation tool</a> to see the range your figures support before you set a price. Or skip this and list now.</p></li>
     <li><h2 class="h3">Submit the listing</h2><p>Add revenue, profit, age and a clear description. Your website address and contact details stay private.</p></li>
     <li><h2 class="h3">Review and publish</h2><p>We check the listing against our <a href="/marketplace-rules/">marketplace rules</a>, then publish it. Buyers contact you through your account.</p></li>
   </ol>
+  <p class="row"><a class="btn" href="/signup/?next={{ (nxt or '/sell/')|urlencode }}">Create a free account to list</a></p>
+  {{ after_listing() }}
   {{ cross_list() }}
   {{ fee_compare() }}
   <p class="mt">Read <a href="/guides/selling-digital-businesses/">how to sell a digital business</a> for preparation tips.</p>

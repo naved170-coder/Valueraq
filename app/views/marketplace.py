@@ -424,11 +424,10 @@ def sell():
                       "from your listings.", "ok")
             elif draft:
                 flash("Draft saved. Complete the missing details and submit it for review from your listings.", "ok")
-            else:
-                flash("Listing submitted for review. We check every listing before it goes live, usually within two "
-                      "business days.", "ok")
             if l["quality_flags"]:
                 flash("Fix the items flagged on your listing to help it pass review and appear in search engines.", "ok")
+            if not draft:
+                return redirect(url_for("account.listing_in_review", lid=lid))
             return redirect(url_for("account.listings"))
     return render_page("sell.html", meta, data=data, errors=errors, prefilled=prefilled, cats=catalog.CATEGORIES,
                        models=catalog.BUSINESS_MODELS, editing=None, **form_context(data))

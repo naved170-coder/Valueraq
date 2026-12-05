@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Your listing is in review | {{ BRAND }}{% endblock %}
+{% block main %}
+<div class="wrap">
+  {% include "account/_nav.html" %}
+  <header class="page-head">
+    <p class="eyebrow">{{ 'Your listing is live' if live else 'Submitted' }}</p>
+    <h1>{{ 'Your listing is live' if live else 'Your listing is in review' }}</h1>
+    <p class="lede"><b>{{ l.title }}</b>.
+      {% if pending %}We check every listing before it goes live, usually within two business days. We'll email you when it's live.
+      {% elif live %}It has passed review. Buyers can message you from the listing page.
+      {% else %}It is not waiting for review yet. Finish it from My listings.{% endif %}</p>
+  </header>
+  <h2 class="h3">While you wait: 3 steps</h2>
+  <ol class="review-steps">
+    <li class="{{ 'step-done' if l.ownership_verified_at else '' }}">
+      <span class="step-state">{{ 'Done' if l.ownership_verified_at else 'To do' }}</span>
+      <h3 class="h4">1. Add your website address and confirm you own it</h3>
+      {% if l.ownership_verified_at %}<p>Ownership of {{ l.ownership_host }} is confirmed. The badge shows on your listing.</p>
+      {% elif has_site %}<p>You added the address. Confirm you own it to get the free ownership badge. It takes a few minutes.</p>
+        <p><a class="btn small" href="/account/listings/#listing-{{ l.id }}">Confirm ownership</a></p>
+      {% else %}<p>Add the website address (it stays private). Then confirm you own it to get the free ownership badge.</p>
+        <p><a class="btn small" href="/account/listings/{{ l.id }}/edit/">Add the website address</a> <a class="btn small ghost" href="/account/listings/#listing-{{ l.id }}">See ownership steps</a></p>{% endif %}
+    </li>
+    <li class="{{ 'step-done' if verify_asked else '' }}">
+      <span class="step-state">{{ 'Done' if verify_asked else 'To do' }}</span>
+      <h3 class="h4">2. Request revenue verification</h3>
+      {% if l.verification != 'unverified' %}<p>Your listing shows the "{{ verify_labels[l.verification] }}" badge.</p>
+      {% elif l.verification_requested_at %}<p>Requested. A reviewer will email you to arrange the evidence check.</p>
+      {% elif live and verify_on %}<p>Verified figures sell faster. It's free.</p>
+        <p><a class="btn small" href="/account/listings/#listing-{{ l.id }}">Request verification</a></p>
+      {% else %}<p>You can ask for this once your listing is live. We'll remind you in the email that says it is live.</p>{% endif %}
+    </li>
+    <li class="{{ 'step-done' if strength.score >= 80 else '' }}">
+      <span class="step-state">{{ 'Done' if strength.score >= 80 else 'To do' }}</span>
+      <h3 class="h4">3. Check your price check and listing strength</h3>
+      <p>Listing strength: <b>{{ strength.score }}/100</b> ({{ strength.label }}){% if strength.tips %}. {{ strength.tips|length }} tip{{ '' if strength.tips|length == 1 else 's' }} to make it stronger.{% else %}. Nothing left to improve.{% endif %}</p>
+      <p><a class="btn small" href="/account/listings/#listing-{{ l.id }}">See price check and tips</a></p>
+    </li>
+  </ol>
+  <p class="row mt"><a class="btn quiet" href="/account/listings/">Go to My listings</a><a class="btn ghost" href="/tools/">Value another business</a></p>
+</div>
+{% endblock %}

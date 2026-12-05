@@ -505,3 +505,73 @@ def check_ownership(lid):
         flash(f"We couldn't find the code on {host} yet. Check it was saved exactly as shown. "
               "A DNS record can take up to an hour to appear; a file or meta tag works straight away.", "error")
     return redirect(url_for("account.listings") + f"#listing-{lid}")
+
+
+# ---------------------------------------------------------------- Phase 1 sellers: featured interest
+@bp.post("/account/listings/<int:lid>/feature-interest/")
+@auth.login_required
+def feature_interest(lid):
+    l = db.query("SELECT * FROM listings WHERE id=? AND seller_id=? AND status='published'", (lid, g.user["id"]), one=True)
+    if not l:
+        abort(404)
+    conn = db.get_db()
+    cur = conn.execute("INSERT OR IGNORE INTO feature_interest(listing_id, user_id, created_at) VALUES (?,?,?)",
+                       (lid, g.user["id"], db.now()))
+    conn.commit()
+    if cur.rowcount == 1:                      # the admins hear about each listing once
+        mailer.admin_feature_interest(l["title"], g.user["email"], l["view_count"], lid)
+        activity.record("feature_interest", target=f"listing #{lid}")
+        analytics.server_event("feature_interest", {"listing": lid})
+    flash("Thanks, we'll email you when featuring opens.", "ok")
+    return redirect(url_for("account.listings") + f"#listing-{lid}")
+
+
+# ---------------------------------------------------------------- Phase 1 sellers: links in the weekly email (no login)
+def _digest_page(title, message, **ctx):
+    return render_template("account/digest_action.html", page_title=title, message=message, **ctx)
+
+
+@bp.get("/account/still-for-sale/<token>/")
+def still_for_sale(token):
+    from .. import seller_digest
+    l = seller_digest.check_listing_token("still", token)
+    if not l:
+        return _digest_page("Link not valid", "This link is broken or has expired. Log in to manage your listing."), 404
+    if l["status"] != "published":
+        return _digest_page("Nothing to do", "This listing is not live, so there is nothing to confirm.",
+                            manage=True)
+    db.execute("UPDATE listings SET updated_at=? WHERE id=?", (db.now(), l["id"]))
+    activity.record("listing_still_for_sale", target=f"listing #{l['id']}")
+    return _digest_page("Thanks, noted", f"We've marked \"{l['title']}\" as still for sale.", manage=True)
+
+
+@bp.route("/account/mark-sold/<token>/", methods=["GET", "POST"])
+def mark_sold_link(token):
+    from .. import seller_digest
+    l = seller_digest.check_listing_token("sold", token)
+    if not l:
+        return _digest_page("Link not valid", "This link is broken or has expired. Log in to manage your listing."), 404
+    if l["status"] != "published":
+        return _digest_page("Nothing to do", "This listing is not live, so it can't be marked as sold here.", manage=True)
+    if request.method == "POST":
+        M.set_status(l["id"], "sold", by=f"user:{l['seller_id']}")   # the same flow as the Mark sold button
+        notify_watchers(l["id"], old_status=l["status"])
+        activity.record("listing_sold", target=f"listing #{l['id']}", detail="from weekly email")
+        return _digest_page("Marked as sold", f"\"{l['title']}\" is now marked as sold. Congratulations. "
+                            "The page stays visible with a sold notice and leaves search results.", manage=True)
+    return _digest_page("Mark this listing as sold?", f"\"{l['title']}\" will show a sold notice and leave search results.",
+                        confirm_sold=True, token=token)
+
+
+@bp.route("/account/unsubscribe/<token>/", methods=["GET", "POST"])
+def digest_unsubscribe(token):
+    from .. import seller_digest
+    u = seller_digest.check_unsub_token(token)
+    if not u:
+        return _digest_page("Link not valid", "This link is broken. You can manage your listings after you log in."), 404
+    if request.method == "POST" and request.form.get("resume") == "1":
+        db.execute("UPDATE users SET digest_optout=0 WHERE id=?", (u["id"],))
+        return _digest_page("Weekly emails are back on", "You'll get your weekly listing report again on Mondays.")
+    db.execute("UPDATE users SET digest_optout=1 WHERE id=?", (u["id"],))
+    return _digest_page("You're unsubscribed", "We won't send the weekly listing report any more. "
+                        "You'll still get emails about messages from buyers.", resume=True, token=token)

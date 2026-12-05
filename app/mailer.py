@@ -82,6 +82,17 @@ def _admins():
     return current_app.config.get("ADMIN_EMAILS") or []
 
 
+def _pro_free_line():
+    """'Pro is free on your account until 1 March 2027.' while the launch offer is on, else None."""
+    import datetime as _dt
+    from . import auth
+    end = auth.pro_free_until()
+    if not end:
+        return None
+    d = _dt.datetime.fromtimestamp(end, _dt.timezone.utc)
+    return f"Pro is free on your account until {d.day} {d:%B %Y}."
+
+
 # ---------------------------------------------------------------- the six messages
 def welcome(user, verify_url=None):
     c = current_app.config
@@ -148,14 +159,27 @@ def inquiry_to_seller(seller_email, listing_title, buyer_email, message):
     return send(seller_email, f"New inquiry about \"{listing_title[:60]}\"", text, html, reply_to=buyer_email)
 
 
-def listing_decision(seller_email, listing_title, status, note, public_url):
+def listing_decision(seller_email, listing_title, status, note, public_url, listing_id=None, ownership_done=False):
     c = current_app.config
     if status == "published":
         subject = f"Your listing is live on {c['BRAND']}"
+        site = c["SITE_URL"]
+        manage = f"{site}/account/listings/" + (f"#listing-{listing_id}" if listing_id else "")
+        feature = f"{site}/account/listings/" + (f"#feature-{listing_id}" if listing_id else "")
         text = (f"Good news: your listing \"{listing_title}\" has passed review and is now live.\n\n"
-                f"View it: {public_url}\n\nManage it: {c['SITE_URL']}/account/listings/")
+                f"View it: {public_url}\n\nManage it: {site}/account/listings/\n\n"
+                f"Get more buyers: share your listing\n{public_url}\n\n"
+                + ("" if ownership_done else f"Get the free ownership badge\n{manage}\n\n")
+                + f"Featured placement opens soon\n{feature}")
         html = (f"<p>Good news: your listing <b>{_html.escape(listing_title)}</b> has passed review and is now live.</p>"
-                + _btn(public_url, "View your listing"))
+                + _btn(public_url, "View your listing")
+                + f'<p style="margin:4px 0"><b>Get more buyers:</b> <a href="{_html.escape(public_url)}" '
+                  f'style="color:#0d6a54">share your listing</a></p>'
+                + ("" if ownership_done else
+                   f'<p style="margin:4px 0"><b><a href="{_html.escape(manage)}" style="color:#0d6a54">'
+                   f'Get the free ownership badge</a></b></p>')
+                + f'<p style="margin:4px 0">Featured placement opens soon. '
+                  f'<a href="{_html.escape(feature)}" style="color:#0d6a54">Tell me when it opens</a></p>')
     else:
         subject = f"Your {c['BRAND']} listing needs changes"
         reason = f"\n\nReviewer note: {note}" if note else ""
@@ -170,26 +194,40 @@ def listing_decision(seller_email, listing_title, status, note, public_url):
 
 def admin_new_listing(listing_title, category, seller_email):
     c = current_app.config
+    from . import db
     url = c["SITE_URL"] + "/admin/listings/?status=pending"
+    row = db.query("SELECT COUNT(*) n, MIN(updated_at) oldest FROM listings WHERE status='pending'", one=True)
+    waiting_n = row["n"] or 0
+    oldest_h = max(0, int((db.now() - row["oldest"]) // 3600)) if row["oldest"] else 0
+    tag = (f"{waiting_n} waiting, oldest {oldest_h}h" if oldest_h >= 1 else f"{waiting_n} waiting") if waiting_n else ""
     text = (f"A listing is waiting for review.\n\nTitle: {listing_title}\nCategory: {category}\n"
-            f"Seller: {seller_email}\n\nReview it: {url}")
+            f"Seller: {seller_email}\n\n"
+            + (f"Listings waiting now: {waiting_n}. The oldest has waited {oldest_h} hours.\n\n" if waiting_n else "")
+            + f"Review it: {url}")
     html = (f"<p>A listing is waiting for review.</p><p><b>{_html.escape(listing_title)}</b><br>"
             f"Category: {_html.escape(category)}<br>Seller: {_html.escape(seller_email)}</p>"
+            + (f"<p>Listings waiting now: <b>{waiting_n}</b>. The oldest has waited <b>{oldest_h} hours</b>.</p>"
+               if waiting_n else "")
             + _btn(url, "Review listings"))
-    return send(_admins(), f"New listing to review: {listing_title[:60]}", text, html)
+    subject = (f"New listing to review ({tag}): {listing_title[:50]}" if tag
+               else f"New listing to review: {listing_title[:60]}")
+    return send(_admins(), subject, text, html)
 
 
 def seller_welcome(to, listing_title, edit_url, gaps):
     """Sent once, when someone submits or saves their first listing."""
     c = current_app.config
     site = c["SITE_URL"]
+    pro = _pro_free_line()
     todo = ("\n\nTo send it for review, please add:\n" + "\n".join(f"- {g}" for g in gaps)) if gaps else ""
     text = (f"Welcome on board, and thank you for listing \"{listing_title}\" on {c['BRAND']}.\n\n"
             "What happens next:\n"
             "1. Our team reviews every listing, usually within two business days.\n"
             "2. Once it is live, buyers can message you from the listing page. You'll get an email for each inquiry.\n"
             "3. Verified figures sell faster: you can ask us to check your revenue and traffic from your account."
-            f"{todo}\n\nYour listing: {edit_url}\n\nWhile you wait, see what your business is worth: {site}/tools/")
+            f"{todo}\n\nFree ownership badge: confirm you own your website from My listings and a badge shows on your listing."
+            + (f"\n\n{pro}" if pro else "")
+            + f"\n\nYour listing: {edit_url}\n\nWhile you wait, see what your business is worth: {site}/tools/")
     html = (f"<p>Welcome on board, and thank you for listing <b>{_html.escape(listing_title)}</b> on {c['BRAND']}.</p>"
             "<p><b>What happens next</b></p><ol>"
             "<li>Our team reviews every listing, usually within two business days.</li>"
@@ -197,6 +235,8 @@ def seller_welcome(to, listing_title, edit_url, gaps):
             "<li>Verified figures sell faster: you can ask us to check your revenue and traffic from your account.</li></ol>"
             + ("<p><b>To send it for review, please add:</b></p><ul>" + "".join(f"<li>{_html.escape(g)}</li>" for g in gaps)
                + "</ul>" if gaps else "")
+            + "<p>Free ownership badge: confirm you own your website from My listings and a badge shows on your listing.</p>"
+            + (f"<p>{_html.escape(pro)}</p>" if pro else "")
             + _btn(edit_url, "Complete your listing" if gaps else "View your listing")
             + f'<p>While you wait, <a href="{site}/tools/" style="color:#0d6a54">see what your business is worth</a>.</p>')
     return send(to, f"Welcome on board: your {c['BRAND']} listing", text, html)
@@ -401,3 +441,60 @@ def agents_daily_report(r, pending_n=0):
             + (f"<p><b>{pending_n} proposal(s) wait for your Approve or Reject.</b></p>" if pending_n else "")
             + _btn(url, "Open Agents dashboard"))
     return send(_admins(), f"VALUERAQ daily report from Rehan, {r['date']}", text, html)
+
+
+# ---------------------------------------------------------------- Phase 1 sellers: featured interest and weekly seller email
+def admin_feature_interest(listing_title, seller_email, views, listing_id):
+    c = current_app.config
+    url = c["SITE_URL"] + "/admin/listings/?status=published"
+    text = (f"A seller wants to hear when Featured placement opens.\n\nListing: #{listing_id} {listing_title}\n"
+            f"Seller: {seller_email}\nViews so far: {views}\n\nPublished listings: {url}")
+    html = (f"<p>A seller wants to hear when Featured placement opens.</p><p><b>#{listing_id} "
+            f"{_html.escape(listing_title)}</b><br>Seller: {_html.escape(seller_email)}<br>Views so far: {views}</p>"
+            + _btn(url, "Published listings"))
+    return send(_admins(), f"Featured interest: {listing_title[:60]}", text, html, reply_to=seller_email)
+
+
+def seller_weekly_digest(to, blocks, unsub_url):
+    """Monday email for a seller. blocks: one dict per published listing (see seller_digest.build_block)."""
+    c = current_app.config
+    one = len(blocks) == 1
+    b0 = blocks[0]
+    subject = (f"Your listing this week: {b0['views']} views, {b0['saves']} saves, {b0['messages']} messages"
+               if one else f"Your weekly report for {len(blocks)} listings on {c['BRAND']}")
+    text_parts, html_parts = [], []
+    for b in blocks:
+        t = [f"{b['title']}", f"Last 7 days: {b['views']} views, {b['saves']} saves, {b['messages']} messages."]
+        h = [f"<h2 style=\"font-size:18px;margin:24px 0 4px\">{_html.escape(b['title'])}</h2>"
+             f"<p style=\"margin:0 0 8px\">Last 7 days: <b>{b['views']}</b> views, <b>{b['saves']}</b> saves, "
+             f"<b>{b['messages']}</b> messages.</p>"]
+        if b.get("low"):
+            low = b["low"]
+            t.append(f"Your listing has had only {low['views']} views since it went live {low['days']} days ago. "
+                     "Two things to try:\n" + "\n".join(f"- {x}" for x in low["suggestions"]))
+            h.append(f"<p><b>Your listing has had only {low['views']} views since it went live {low['days']} days ago.</b> "
+                     "Two things to try:</p><ul>" + "".join(f"<li>{_html.escape(x)}</li>" for x in low["suggestions"]) + "</ul>")
+        t.append(f"Listing strength: {b['score']}/100 ({b['label']})")
+        h.append(f"<p style=\"margin:0 0 4px\">Listing strength: <b>{b['score']}/100</b> ({_html.escape(b['label'])})</p>")
+        if b["tips"]:
+            t.append("Top tips:\n" + "\n".join(f"- {x}" for x in b["tips"]))
+            h.append("<ul>" + "".join(f"<li>{_html.escape(x)}</li>" for x in b["tips"]) + "</ul>")
+        t.append(f"Edit your listing: {b['edit_url']}")
+        h.append(_btn(b["edit_url"], "Edit your listing"))
+        if b.get("stale"):
+            st = b["stale"]
+            t.append(f"Is this still for sale? You haven't updated it in {st['days']} days.\n"
+                     f"Yes, still for sale: {st['still_url']}\nNo, it is sold: {st['sold_url']}")
+            h.append(f"<p><b>Is this still for sale?</b> You haven't updated it in {st['days']} days.</p>"
+                     f'<p style="margin:4px 0"><a href="{_html.escape(st["still_url"])}" style="color:#0d6a54">'
+                     f'Yes, still for sale</a></p>'
+                     f'<p style="margin:4px 0"><a href="{_html.escape(st["sold_url"])}" style="color:#0d6a54">'
+                     f'No, it is sold</a></p>')
+        text_parts.append("\n".join(t))
+        html_parts.append("".join(h))
+    text = ("Here is how your listing did over the last 7 days.\n\n" + "\n\n".join(text_parts)
+            + f"\n\nStop these weekly emails: {unsub_url}")
+    html = ("<p>Here is how your listing did over the last 7 days.</p>" + "".join(html_parts)
+            + f'<p style="font-size:13px;color:#5b6b66;margin-top:24px"><a href="{_html.escape(unsub_url)}" '
+              f'style="color:#5b6b66">Stop these weekly emails</a></p>')
+    return send(to, subject, text, html)

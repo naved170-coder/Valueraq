@@ -295,10 +295,13 @@ def listings():
                         "WHERE l.verification_requested_at IS NOT NULL ORDER BY l.verification_requested_at LIMIT 200")
     else:
         rows = db.query("SELECT l.*, u.email seller_email FROM listings l JOIN users u ON u.id=l.seller_id WHERE status=? "
-                        "ORDER BY updated_at DESC LIMIT 200", (status,))
+                        "ORDER BY updated_at " + ("ASC" if status == "pending" else "DESC") + " LIMIT 200", (status,))
     out = []
+    now = db.now()
     for r in rows:
         d = dict(r)
+        if r["status"] == "pending" and not requested:
+            d["waiting_h"] = max(0, int((now - r["updated_at"]) // 3600))   # oldest first; red past 24 hours
         d["path"] = M.listing_path(r)
         d["flags"] = M.decode_flags(r["quality_flags"])
         out.append(d)
@@ -344,7 +347,8 @@ def listing_action(lid):
             if seller:
                 from .. import mailer
                 mailer.listing_decision(seller["email"], l["title"], action, note,
-                                        current_app.config["SITE_URL"] + M.listing_path(l))
+                                        current_app.config["SITE_URL"] + M.listing_path(l), listing_id=lid,
+                                        ownership_done=bool(l["ownership_verified_at"]))
     elif action == "verify":
         v = request.form.get("verification")
         if v in ("unverified", "revenue_verified", "traffic_verified", "fully_verified"):

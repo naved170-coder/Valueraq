@@ -45,6 +45,23 @@ def _release_first_look_now_and_then(app):
         app.logger.error("first look release error: %s", e)
 
 
+_digest_check = {"at": 0.0}
+
+
+def _send_seller_digests_now_and_then(app):
+    """At most every 10 minutes per worker: on Mondays (Pakistan time) send the weekly seller email.
+    Each seller-week is claimed in the database, so several workers never send it twice."""
+    t = time.time()
+    if app.config.get("TESTING") or t - _digest_check["at"] < 600:
+        return
+    _digest_check["at"] = t
+    try:
+        from . import seller_digest
+        seller_digest.run()
+    except Exception as e:  # never let an email problem break a page view
+        app.logger.error("seller digest error: %s", e)
+
+
 def _file_redirects():
     """Permanent redirects kept in the repository, so a merged page's old address keeps working."""
     import json
@@ -126,6 +143,7 @@ def create_app(config_object=Config, **overrides):
         auth.load_user()
         auth.check_csrf()
         _release_first_look_now_and_then(app)
+        _send_seller_digests_now_and_then(app)
         return None
 
     @app.after_request
