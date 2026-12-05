@@ -63,7 +63,7 @@ def breadcrumb_list(crumbs):
     }
 
 
-def web_page(path, name, description, page_type="WebPage", updated=None):
+def web_page(path, name, description, page_type="WebPage", updated=None, reviewer=False):
     node = {
         "@type": page_type,
         "@id": abs_url(path) + "#webpage",
@@ -75,6 +75,8 @@ def web_page(path, name, description, page_type="WebPage", updated=None):
     }
     if updated:
         node["dateModified"] = updated
+    if reviewer:
+        node["reviewedBy"] = reviewer_node()
     return node
 
 
@@ -93,7 +95,7 @@ def web_application(path, name, description, category="BusinessApplication"):
     }
 
 
-def article(path, headline, description, author, published, updated, section=None, image=None):
+def article(path, headline, description, author, published, updated, section=None, image=None, reviewer=False):
     node = {
         "@type": "Article",
         "@id": abs_url(path) + "#article",
@@ -111,7 +113,16 @@ def article(path, headline, description, author, published, updated, section=Non
         node["articleSection"] = section
     if image:
         node["image"] = abs_url(image)
+    if reviewer:
+        node["reviewedBy"] = reviewer_node()
     return node
+
+
+def reviewer_node():
+    """The named reviewer as a Person, from the REVIEWER_* settings."""
+    cfg = current_app.config
+    return {"@type": "Person", "name": cfg["REVIEWER_NAME"], "jobTitle": cfg["REVIEWER_CREDENTIAL"],
+            "url": abs_url(cfg["REVIEWER_PATH"]), "worksFor": {"@id": org_id()}}
 
 
 def author_node(author):
@@ -234,6 +245,7 @@ REQUIRED = {
     "ItemList": ["itemListElement"],
     "Product": ["name"],
     "Offer": ["price", "priceCurrency"],
+    "Person": ["name"],
 }
 FORBIDDEN = {"Review", "AggregateRating"}
 

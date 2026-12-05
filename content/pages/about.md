@@ -22,6 +22,10 @@ Every tool follows the same approach: a base metric (annual profit or annual rec
 
 Our estimates are starting points for decisions, not appraisals, and they aren't investment, tax or legal advice.
 
+## Who reviews our work
+
+The editorial team writes our guides. [Naveed Anjum](/about/naveed-anjum/), a Chartered Accountant, reviews the valuation methodology and the guides for accuracy. Read about [our reviewer](/about/naveed-anjum/).
+
 ## What we don't do
 
 - We don't act as a broker, hold funds or run escrow. Buyers and sellers agree terms directly.

@@ -74,6 +74,9 @@ def _registry(_epoch):
         add(f"/guides/{g.slug}/", g.title, "guide", "guides", g.cluster, g.updated, g)
     for g in content.list_docs("glossary"):
         add(f"/glossary/{g.slug}/", g.term or g.title, "glossary", "guides", g.cluster, g.updated, g)
+    from flask import current_app
+    add(current_app.config["REVIEWER_PATH"], current_app.config["REVIEWER_NAME"] + ", " + current_app.config["REVIEWER_CREDENTIAL"],
+        "page", "pages")
     for slug, group in STATIC_PAGES:
         d = content.load("pages", slug)
         if d:

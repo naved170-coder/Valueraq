@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import related as related_block %}
+{% from "partials/macros.html" import related as related_block, reviewer_line with context %}
 {% block main %}
 {% set parts = body.split("<p>[[tables]]</p>") %}
 <div class="wrap">
@@ -7,6 +7,7 @@
     <h1>{{ meta.h1 }}</h1>
     {% if doc.answer %}<p class="answer">{{ doc.answer }}</p>{% endif %}
     <p class="meta-line"><span>Methodology version {{ version }}</span><span>Effective <time datetime="{{ version_date }}">{{ version_date|human_date }}</time></span>{% if doc.updated %}<span>Page updated <time datetime="{{ doc.updated }}">{{ doc.updated|human_date }}</time></span>{% endif %}</p>
+    {{ reviewer_line(doc.updated or version_date) }}
   </header>
   <article class="prose">
     {{ parts[0]|safe }}

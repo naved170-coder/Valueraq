@@ -77,6 +77,10 @@
 </div>
 {% endmacro %}
 
+{% macro reviewer_line(date=None) %}
+<p class="reviewer-line">Reviewed by <a href="{{ cfg.REVIEWER_PATH }}">{{ cfg.REVIEWER_NAME }}</a>, {{ cfg.REVIEWER_CREDENTIAL }}{% if date %} · Last reviewed <time datetime="{{ date }}">{{ date|human_date }}</time>{% endif %}</p>
+{% endmacro %}
+
 {% macro doc_meta(doc) %}
 <p class="meta-line">
   <span>By <a href="{{ doc.author.url }}">{{ doc.author.name }}</a></span>

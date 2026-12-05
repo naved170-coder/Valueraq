@@ -76,6 +76,16 @@ class Config:
     # Long random string. Lets the automatic SEO runs read search figures at /api/seo/feed/<token>.json.
     SEO_FEED_TOKEN = os.environ.get("SEO_FEED_TOKEN", "")
 
+    # --- Google sign-in ("Continue with Google"). Both empty = the button is hidden and the routes return 404.
+    GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
+    GOOGLE_CLIENT_SECRET = os.environ.get("GOOGLE_CLIENT_SECRET", "")
+
+    # --- Named expert reviewer: change the person, credential or page here, in one place -----------------
+    REVIEWER_NAME = "Naveed Anjum"
+    REVIEWER_CREDENTIAL = "Chartered Accountant"
+    REVIEWER_PATH = "/about/naveed-anjum/"
+    REVIEWER_LINK_TEXT = "Our reviewer"
+
     # --- Search engine verification --------------------------------------
     # Google Analytics 4. Runs cookie-free until the visitor accepts the cookie notice. Set to "" to switch it off.
     GA_MEASUREMENT_ID = os.environ.get("GA_MEASUREMENT_ID", "G-TR4Q35LERR")
@@ -184,3 +194,5 @@ class TestConfig(Config):
     PRO_FIRST_LOOK_HOURS = 0   # most tests publish and view at once; the ProFeatures tests switch it on
     TURNSTILE_SITE_KEY = ""
     TURNSTILE_SECRET = ""
+    GOOGLE_CLIENT_ID = ""
+    GOOGLE_CLIENT_SECRET = ""

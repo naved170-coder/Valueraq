@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import related as related_block, doc_meta %}
+{% from "partials/macros.html" import related as related_block, doc_meta, reviewer_line with context %}
 {% block main %}
 <div class="wrap">
   {% if preview %}<p class="flash error" role="status">Preview only. Visitors and search engines cannot see this page yet.</p>{% endif %}
@@ -8,6 +8,7 @@
     <h1>{{ meta.h1 }}</h1>
     {% if doc.answer %}<p class="answer">{{ doc.answer }}</p>{% endif %}
     {{ doc_meta(doc) }}
+    {{ reviewer_line(doc.reviewed or doc.updated or doc.published) }}
   </header>
   <div class="split">
     <article class="prose">
