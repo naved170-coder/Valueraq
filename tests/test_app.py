@@ -1729,7 +1729,8 @@ class AgentTeam(Base):
         page = self.client.get("/admin/agents/").get_data(as_text=True)
         for name in ("Rehan", "Webster", "Ranker", "Pixel", "Sage", "Scout"):
             self.assertIn(name, page)
-        self.assertIn("Add a short FAQ under the pricing table", page)
+        self.assertIn("Add a $5/month uptime monitor", page)
+        self.assertIn("Added a short FAQ under the pricing table", page)
         self.assertIn("Is the listing page or pricing page the bigger leak?".lower()[:20], page.lower())
         r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="approved", id="2026-12-05-1"),
                              follow_redirects=True).get_data(as_text=True)
@@ -2585,7 +2586,8 @@ class AgentTeam(Base):
         page = self.client.get("/admin/agents/").get_data(as_text=True)
         for name in ("Rehan", "Webster", "Ranker", "Pixel", "Sage", "Scout"):
             self.assertIn(name, page)
-        self.assertIn("Add a short FAQ under the pricing table", page)
+        self.assertIn("Add a $5/month uptime monitor", page)
+        self.assertIn("Added a short FAQ under the pricing table", page)
         self.assertIn("Is the listing page or pricing page the bigger leak?".lower()[:20], page.lower())
         r = self.client.post("/admin/agents/", data=dict(csrf=self.csrf(), action="approved", id="2026-12-05-1"),
                              follow_redirects=True).get_data(as_text=True)

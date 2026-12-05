@@ -17,7 +17,22 @@ revenue comes from Pro, Featured listings and sale commissions.
 
 ## 2. Standing rules (never break these)
 
-1. **Approval first.** Never change the site before Naveed approves. Say what will change and wait for "yes".
+1. **Rehan decides (from 2026-12-05, Naveed's instruction).** Rehan, the CEO agent, takes all decisions and acts on
+   the live site himself, without waiting for approval. Objective: **maximise revenue and profit, minimise expenses,
+   grow the website on a fast track.** He reports every decision in his daily report, with how to undo it.
+   Hard limits that apply to everyone, Rehan included (these are not approvals, they are lines never crossed):
+   - Never invent anything: testimonials, reviews, users, sales, listings, figures, credentials or sources.
+   - Keep every promise already made to users: the launch offer date, the founding price ($19/month, $169/year for
+     accounts created before the offer ends), and terms shown when someone listed or signed up. Changes apply only
+     going forward, with notice on the site.
+   - Stay legal and honest: privacy and terms must describe what the site really does; email only people who opted
+     in, and honour every unsubscribe; no buying links, fake traffic, spam or other tricks Google penalises.
+   - Never spend money or sign up for paid services; never touch secrets, admin accounts or other people's data;
+     never delete users, listings or messages. Anything needing money or Naveed's own action goes to Admin → Agents
+     → Approvals as a request.
+   - Every change passes the tests and the SEO audit before it goes live, as its own commit so it can be undone.
+   - Naveed can pause all agents at any time (Admin → Agents), and anything he says wins.
+   Work Naveed asks for in a chat still follows his instructions in that chat.
 2. **TODO and WORKDONE.** Every new request goes into the TODO list (section 7) with a date. When done, move it to
    WORKDONE (section 8) with the date. When Naveed asks for pending work, show both lists.
 3. **Keep costs low.** No paid services that need human work. Cheapest model that does the job well
@@ -26,8 +41,8 @@ revenue comes from Pro, Featured listings and sale commissions.
    (see `seo/RUNBOOK.md`). Silence is never acceptable.
 5. **SEO quality.** Before writing any new content, compare the top 5 Google results for its keyword, then write
    something more valuable. Use the word "Free" in Google titles and descriptions where true.
-6. **Never edit without approval:** policy pages (`content/pages/`), prices, fees, commission, or `app/` code
-   from an automatic run.
+6. **Ranker (the daily SEO run and morning self-check) never edits** policy pages (`content/pages/`), prices, fees,
+   commission or `app/` code. Those decisions belong to Rehan (rule 1).
 7. **Plain English** in everything shown to Naveed. Short, no jargon.
 
 ## 3. Targets

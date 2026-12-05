@@ -235,6 +235,10 @@ def validate(r):
         if p["id"] in ids:
             probs.append(f"duplicate proposal id {p['id']}")
         ids.add(p["id"])
+    for d in r.get("decisions") or []:
+        if not isinstance(d, dict) or not d.get("title"):
+            probs.append("decisions need a title")
+            break
     if (r.get("usage") or {}).get("opus", 0) > 1:
         probs.append("more than one Opus call in a run")
     return probs

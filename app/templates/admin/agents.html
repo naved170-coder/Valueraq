@@ -53,7 +53,7 @@
 </section>
 
 <section aria-labelledby="ap-h"><h2 id="ap-h" class="section-title">Approvals</h2>
-<p class="hint">Nothing that changes the live site or spends money happens without you.</p>
+<p class="hint">Rehan decides and acts himself. Only requests that need money or your own action wait here.</p>
 {% for p in pending %}
   <div class="panel agent-ap">
     <p class="meta-line"><b>{{ p.agent or 'Rehan' }}</b><span class="tag">{{ {'live_site':'Live site','spend':'Spends money','other':'Other'}[p.kind] }}</span><span class="muted">{{ p.date|human_date }}</span></p>
@@ -74,6 +74,8 @@
 <div class="panel agent-report">
   <h3>{{ rep.date|human_date }}{% if rep.status != 'done' %} ({{ rep.status }}){% endif %}</h3>
   <p><b>{{ rep.summary }}</b></p>
+  {% if rep.decisions %}<h4>Decisions Rehan took</h4>
+  <ul>{% for d in rep.decisions %}<li><b>{{ d.title }}</b>{% if d.agent %} ({{ d.agent }}){% endif %}{% if d.why %}. {{ d.why }}{% endif %}{% if d.commit %} <span class="muted small">Undo: tell me "undo {{ d.commit }}"</span>{% endif %}</li>{% endfor %}</ul>{% endif %}
   <h4>Done</h4>
   <ul>{% for n, info in rep.agents.items() %}{% for d in (info.did or []) %}<li><b>{{ n }}:</b> {{ d }}</li>{% endfor %}{% endfor %}</ul>
   {% if rep.figures %}<h4>Figures</h4><dl class="kv">{% for k, v in rep.figures.items() %}<dt>{{ k|replace('_',' ')|capitalize }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>{% endif %}

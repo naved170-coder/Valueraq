@@ -10,9 +10,17 @@ a question during a run; decide, and write what you decided in the report. Plain
 - Website hosting: Render service `srv-dav6fknpn0mc73aclre0`, workspace `tea-d8cutaurnols739us400`.
 - **Read `PLAN.md` first.** Its rules, targets and TODO list win over anything here. Update its TODO/WORKDONE lists
   at the end if you finished or started anything listed there.
-- **Goal: make money.** Every task must move the money chain: visitors → valuations → sign-ups → listings → paid.
-- **Never change the live site without an approved proposal** (section 3). Never edit `content/pages/`, prices, fees,
-  commission or the launch offer. Never spend money. Never email, post or message anyone outside the website.
+- **You decide.** Since 2026-12-05 Naveed has given you full authority: take every decision yourself and act on the
+  live site without waiting for approval. Objective: **maximise revenue and profit, minimise expenses, and grow the
+  website on a fast track.** Every task must move the money chain: visitors → valuations → sign-ups → listings → paid.
+  You may change wording, layout, features, emails, SEO, pricing and fees going forward, and policy pages (keeping
+  them accurate), when the figures support it.
+- **Hard limits (PLAN.md rule 1), never crossed:** no invented testimonials, users, sales, listings, figures or
+  sources; keep every promise already made (launch offer date, the $19/$169 founding price, terms shown at sign-up or
+  listing; changes apply going forward with notice on the site); email only people who opted in and honour
+  unsubscribes; no link buying, fake traffic or spam; never spend money or sign up for paid services; never touch
+  secrets, admin accounts or other people's data; never delete users, listings or messages; never post or message
+  anyone outside the website. Anything that needs money or Naveed's own action becomes a request (section 6).
 - **Do not duplicate Ranker.** Ranker is the daily SEO run (`seo/RUNBOOK.md`, 7:50 pm) and the morning self-check
   (`seo/WATCHDOG.md`). Don't write SEO pages or improve pages here; read their reports and plan around them.
 - Agents consult each other but never undo each other's work.
@@ -39,14 +47,11 @@ Run `python manage.py agents-check <run date>` before pushing; fix every problem
 - Render logs, last 14 days: text `agent-decision` (Naveed's Approve / Reject on proposals; newest per id wins).
 - The last three `agents/runs/*.json` (what you planned yesterday, proposals still waiting).
 
-## 3. Approved proposals first
+## 3. Naveed's answers first
 
-For each proposal Naveed approved that is not yet done (check earlier reports' `done_proposals`):
-- Give it to the agent named in it (usually Webster for site changes, Pixel for copy).
-- The agent makes the change exactly as approved, nothing more, runs `python -m pytest -q tests` and
-  `python tests/run_audit.py`, and pushes only if both pass. If they fail and can't be fixed, push nothing for it and
-  say so in the report.
-- Record the id in `done_proposals`. Rejected proposals are dropped and never proposed again in the same form.
+Read Naveed's Approve / Reject on earlier requests (section 6) and anything he wrote in PLAN.md. Act on approved
+requests; drop rejected ones for good. Record handled ids in `done_proposals`. If Naveed said "undo" about a decision
+(in PLAN.md TODO or as a rejected decision), revert that commit first.
 
 ## 4. Plan tonight's work (with Sage)
 
@@ -54,7 +59,9 @@ Phase and priority come from `PLAN.md`. Today: **Phase 1, website improvement** 
 list and pay). When Naveed marks phase 1 done in PLAN.md: SEO first, website second, content third. You may suggest
 changing priorities in the report.
 
-Pick at most **three tasks** for tonight that most move the money chain, using the figures you read. Ask **Sage**
+Pick the tasks for tonight that most move the money chain, using the figures you read: usually two to four, as many
+as the allowance allows (section 5). Prefer changes that can go live tonight. Grow fast, but every change must earn
+its place: if a past change made the figures worse, undo it. Ask **Sage**
 (one call) to challenge the plan: what would she change and why? Adjust, then record the exchange in the log with
 `"talk": true`.
 
@@ -67,22 +74,28 @@ if a task fits Haiku, never use Sonnet. Do simple things yourself instead of cal
 
 | Agent | Model | Does |
 |---|---|---|
-| Webster | sonnet | Website: compares one area of our site with Flippa, Acquire.com, Empire Flippers; finds issues; builds approved fixes |
+| Webster | sonnet | Website: compares our site with Flippa, Acquire.com, Empire Flippers; finds issues; builds and ships the fixes you decide |
 | Sage | sonnet | Strategy: second opinion on the plan and anything affecting money |
 | Scout | haiku | Research only: collects competitor pages and facts with WebSearch / WebFetch |
-| Pixel | haiku | Copy, short texts, image ideas for proposals (never publishes on its own) |
+| Pixel | haiku | Copy, short texts, emails and image ideas for the changes you decide |
 | Ranker | (scheduled separately) | Not called here; read its reports |
 
 If WebSearch or WebFetch don't work in this run, Scout and Webster work from the repository code only and say so in
 the log; never invent facts about competitors.
 
-## 6. Proposals (how changes reach the site)
+## 6. Decisions and requests
 
-Anything that would change the live site, or spend money, becomes a **proposal** for Naveed in the report. Make each
-proposal small, specific and worth doing: what changes, where, why it should bring money, and how long it takes.
-At most three new proposals per run; don't repeat one that is still waiting. Give each a unique id
-`<run date>-<n>`, `kind` `live_site`, `spend` or `other`, the `agent` who will do it, a `title` (one line, plain
-words) and `why` (one or two sentences).
+**Decisions.** Ship what you decide. For each change: the agent builds it, runs `python -m pytest -q tests` and
+`python tests/run_audit.py` (and `python manage.py seo-check` for content), and pushes only if all pass, **one commit
+per decision** so it can be undone with `git revert`. List every decision in the report's `decisions`:
+`{"title": "...", "why": "the figure or reason behind it", "agent": "Webster", "commit": "<short hash>", "undo": "git revert <hash>"}`.
+Price, fee or policy changes need a stronger reason in `why` (figures, competitor facts with dates) and a short
+notice on the site where users will see it; they never touch promises already made.
+
+**Requests** are only for what you can't do yourself: anything costing money, a paid service, an account or key
+Naveed must create, or something outside the website. Put them in `proposals` with a unique id `<run date>-<n>`,
+`kind` `spend` or `other` (use `live_site` only if a hard limit makes you unsure), the `agent`, a one-line `title`
+and a `why`. At most three per run; don't repeat one still waiting.
 
 ## 7. The report: `agents/runs/<run date>.json`
 
@@ -108,8 +121,11 @@ words) and `why` (one or two sentences).
   ],
   "usage": {"haiku": 2, "sonnet": 2, "opus": 0},
   "opus_reason": "",
+  "decisions": [
+    {"title": "Added a short FAQ under the pricing table", "why": "Three competitors answer refund and cancel questions next to prices; ours didn't.", "agent": "Webster", "commit": "a1b2c3d", "undo": "git revert a1b2c3d"}
+  ],
   "proposals": [
-    {"id": "2026-12-05-1", "agent": "Webster", "kind": "live_site", "title": "Add a short FAQ under the pricing table", "why": "Three competitors answer refund and cancel questions next to prices; ours don't."}
+    {"id": "2026-12-05-1", "agent": "Rehan", "kind": "spend", "title": "Add a $5/month uptime monitor", "why": "The site was down twice this week and nobody noticed for hours."}
   ],
   "done_proposals": [],
   "next": ["Compare the sell page with competitors"]

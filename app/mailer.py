@@ -454,6 +454,9 @@ def agents_daily_report(r, pending_n=0):
         for d in (info or {}).get("did", [])[:4]:
             did.append(f"{name}: {d}")
     nxt = r.get("next") or []
+    dec = [f"{d.get('title', '')}" + (f" ({d['why']})" if d.get("why") else "") + (f" [undo: {d['commit']}]" if d.get("commit") else "")
+           for d in (r.get("decisions") or []) if isinstance(d, dict)]
+    did = [f"Decision: {d}" for d in dec] + did
     text = (f"Daily report from Rehan for {r['date']}\n\n{r.get('summary', '')}\n\nDone:\n" + "\n".join(f"- {d}" for d in did)
             + ("\n\nTomorrow:\n" + "\n".join(f"- {n}" for n in nxt) if nxt else "")
             + (f"\n\n{pending_n} proposal(s) wait for your Approve or Reject." if pending_n else "") + f"\n\n{url}")
