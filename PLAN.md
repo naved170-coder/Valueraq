@@ -83,6 +83,10 @@ Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is alr
 
 - 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
+- 2026-12-05 — Phase 1 batch 1 decisions waiting for Naveed: 29 email capture on results, 30 plan for 1 March 2027,
+  31 Google sign-in, 32 named expert reviewer (Naveed, Chartered Accountant), 33 sourced multiples, 34 featured slots,
+  35 review promise, 37 competitor-named topics.
+- 2026-12-05 — Research needed for the 19 new calendar topics (days 91–109) before the daily run can write them.
 - 2026-12-04 — Sale fees: Naveed decided to keep "no commission" for now (config SALE_FEE_*). If fees are switched on later, change config and /fees/ together.
 - 2026-12-04 — Follow-up email to people who value a business but don't list: not built yet (needs their email; only for signed-in users).
 - 2026-12-04 — Step 4: build the agent team and Admin → Agents dashboard (after mockup approval).
@@ -144,3 +148,15 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   agents-paused), `manage.py agents-check`. Ranker stays the existing SEO run and self-check. 4 new tests; 151 pass.
 - 2026-12-04 — SEO research top-up: research for the 6 remaining calendar articles and 8 older guides; 3 general
   finance guides marked deferred.
+- 2026-12-05 — Phase 1 batch 1 built by 5 agents in parallel (approved items 1–28 and 36 of "VALUERAQ Phase 1 Findings,
+  Batch 1"): Pro card and offer on pricing/home/header/sign-up, no wasted trials during the offer, sign-up without
+  name and 8-character passwords, return to the right page after email confirmation, updated Pro wording (1–4, 6, 7);
+  sign-up links for buyers, contact-box questions and budget, real buyer demand on empty categories, "Email me new
+  listings" capture, held messages for unconfirmed buyers, buyer confirmation and seller reminders, weekly buyer email
+  (5, 10, 12, 19, 20, 24); Featured interest button, better seller emails, "listing in review" checklist, oldest-first
+  review queue, weekly seller email with still-for-sale check, sell timeline (8, 9, 11, 16, 25, 28); 7-field sell form,
+  list straight from a valuation with inline sign-up, biggest levers on results, two-field tool forms with costs
+  option, description template, one funnel event and button tracking (15, 17, 18, 21, 22, 23); guide → tool links and
+  value box, tool → marketplace links, keywords on every page, SaaS calculator renamed ARR Multiple Calculator, 3 thin
+  guides merged with 301s and 12 expanded, 19 new calendar topics (5 held because they name companies) (13, 14, 26,
+  27, 36). 164 new tests; 315 pass.
