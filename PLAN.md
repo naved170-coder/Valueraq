@@ -83,10 +83,13 @@ Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is alr
 
 - 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
-- 2026-12-05 — Phase 1 batch 1 decisions waiting for Naveed: 29 email capture on results, 30 plan for 1 March 2027,
-  31 Google sign-in, 32 named expert reviewer (Naveed, Chartered Accountant), 33 sourced multiples, 34 featured slots,
-  35 review promise, 37 competitor-named topics.
-- 2026-12-05 — Research needed for the 19 new calendar topics (days 91–109) before the daily run can write them.
+- 2026-12-05 — Naveed's decisions (build): 29 email capture on valuation results; 30 founding members (accounts created
+  before 1 March 2027) keep Pro for life at $19/month or $169/year (normal Pro $29/$250), reminders 30/7/1 days before;
+  31 "Continue with Google" (Naveed adds keys in Google Cloud project "Valueraq"); 32 Naveed named as expert reviewer
+  with full credentials and a profile page; 33 sourced outside multiples beside our ranges; 34 Featured limited to 3
+  slots per category; 35 keep "two business days" review promise (no change); 37 competitor-named articles allowed if
+  factual and fair (5 held topics released, 4 added as days 110-113).
+- 2026-12-05 — Research needed for the 23 new calendar topics (days 91–113) before the daily run can write them.
 - 2026-12-04 — Sale fees: Naveed decided to keep "no commission" for now (config SALE_FEE_*). If fees are switched on later, change config and /fees/ together.
 - 2026-12-04 — Follow-up email to people who value a business but don't list: not built yet (needs their email; only for signed-in users).
 - 2026-12-04 — Step 4: build the agent team and Admin → Agents dashboard (after mockup approval).

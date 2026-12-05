@@ -32,8 +32,7 @@ NEW_TOPICS = [
     "companies-that-buy-apps", "ecommerce-businesses-for-sale-uk", "one-word-domains-for-sale", "domain-flipping",
     "online-service-businesses-for-sale", "kdp-business-for-sale", "sell-your-business-online-for-free",
 ]
-EXCLUDED_TOPICS = ["shopify-exchange", "how-to-sell-a-website-on-flippa", "flippa-websites-for-sale",
-                   "valueraq-vs-bizequity", "how-to-value-a-pub", "construction-business-valuation"]
+EXCLUDED_TOPICS = ["how-to-value-a-pub", "construction-business-valuation"]   # competitor topics approved 2026-12-05
 
 
 def all_pages():
@@ -302,6 +301,8 @@ class Item36Calendar(Base):
     def setUp(self):
         super().setUp()
         self.cal = json.load(open(os.path.join(ROOT, "seo", "calendar.json")))
+        # The 19 Scout topics; on 2026-12-05 Naveed approved 4 competitor-named topics after them (days 110-113)
+        self.new19 = [d for d in self.cal["days"] if d["pages"][0]["slug"] in NEW_TOPICS]
 
     def test_nineteen_new_days_follow_the_last_existing_day(self):
         days = self.cal["days"]
@@ -310,12 +311,12 @@ class Item36Calendar(Base):
             self.assertEqual(slugs.count(s), 1, s)
         new_days = [d for d in days if d["pages"][0]["slug"] in NEW_TOPICS]
         self.assertEqual(len(new_days), 19)
-        old_days = [d for d in days if d not in new_days]
+        old_days = days[:-23]
         self.assertGreater(min(d["day"] for d in new_days), max(d["day"] for d in old_days))
         self.assertEqual([d["pages"][0]["slug"] for d in new_days], NEW_TOPICS)
         nums = [d["day"] for d in new_days]
         self.assertEqual(nums, list(range(nums[0], nums[0] + 19)))
-        self.assertEqual(days[-19:], new_days)
+        self.assertEqual(days[-23:-4], new_days)
 
     def test_each_new_day_is_one_long_guide_in_the_existing_format(self):
         keys = {"kind", "type", "slug", "title", "primary_keyword", "secondary_keywords", "cluster", "section",
@@ -323,7 +324,7 @@ class Item36Calendar(Base):
         existing = next(p for d in self.cal["days"] for p in d["pages"]
                         if p["slug"] == "online-businesses-for-sale-under-5000")
         self.assertEqual(set(existing), keys)
-        for d in self.cal["days"][-19:]:
+        for d in self.new19:
             self.assertEqual(len(d["pages"]), 1)
             p = d["pages"][0]
             self.assertEqual(set(p), keys, p["slug"])
@@ -341,8 +342,8 @@ class Item36Calendar(Base):
         slugs = {p["slug"] for d in self.cal["days"] for p in d["pages"]} | {p["slug"] for p in self.cal["parked"]}
         for s in EXCLUDED_TOPICS:
             self.assertNotIn(s, slugs)
-        for word in ("bizequity", "shopify exchange", "flippa"):
-            self.assertNotIn(word, json.dumps([d for d in self.cal["days"][-19:]]).lower())
+        for word in ("pub", "construction"):
+            self.assertNotIn(word + " ", " ".join(d["pages"][0]["slug"].replace("-", " ") + " " for d in self.new19))
 
     def test_no_new_keyword_collides_with_existing_pages_or_the_rest_of_the_calendar(self):
         owner = {}
@@ -350,7 +351,7 @@ class Item36Calendar(Base):
             for kw in d.keywords or []:
                 owner[kw.lower()] = f"{kind}/{d.slug}"
         seen = {}
-        for d in self.cal["days"][-19:]:
+        for d in self.cal["days"][-23:]:
             p = d["pages"][0]
             for kw in [p["primary_keyword"]] + p["secondary_keywords"]:
                 kw = kw.lower()
@@ -358,7 +359,7 @@ class Item36Calendar(Base):
                 self.assertNotIn(kw, seen, f"{p['slug']}: {kw} also on {seen.get(kw)}")
                 seen[kw] = p["slug"]
         older = {}
-        for d in self.cal["days"][:-19]:
+        for d in self.cal["days"][:-23]:
             for p in d["pages"]:
                 for kw in [p["primary_keyword"]] + p.get("secondary_keywords", []):
                     older[kw.lower()] = p["slug"]
@@ -377,7 +378,7 @@ class Item36Calendar(Base):
             cal = seoauto.calendar()
             last = cal["days"][-1]["pages"][0]
             self.assertFalse(last["written"])
-            self.assertEqual(last["path"], "/guides/sell-your-business-online-for-free/")
+            self.assertEqual(last["path"], "/guides/valueraq-vs-bizequity/")
 
 
 if __name__ == "__main__":

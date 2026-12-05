@@ -3511,8 +3511,8 @@
      "words": "1,500-2,500",
      "tool_link": "/guides/how-to-sell-a-website/",
      "brief": "Who acquires small online businesses (individual buyers, holding companies, strategic acquirers, marketplaces and brokers' clients), what each type pays attention to, and how a seller can reach each. Sellers see who is likely to buy; buyers see who they compete with.",
-     "hold": true,
-     "hold_reason": "Names acquirers, companies and marketplaces",
+     "hold": false,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3538,8 +3538,8 @@
      "words": "1,500-2,500",
      "tool_link": "/businesses-for-sale/websites/",
      "brief": "Country-by-country directory of where websites are listed (United States, United Kingdom, Canada, Australia), compared by listing type, who pays and buyer reach. Link to /guides/how-to-buy-a-website/ and /guides/how-to-choose-a-business-marketplace/ without repeating them.",
-     "hold": true,
-     "hold_reason": "Names other listing sites and their fees",
+     "hold": false,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3565,7 +3565,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "Options for getting a formal number instead of a DIY estimate: calculator, broker opinion, accountant, professional appraiser. What each gives, what it usually costs (ask-for-a-quote only, no invented prices), when each is worth it. Distinct from /guides/how-accurate-is-a-business-valuation-calculator/; link to it.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3589,7 +3589,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "How to find, price and buy an AI-related domain name (for example .ai): registry rules to check, renewal price, appraisal, escrow, transfer. Link to /guides/how-to-buy-a-domain-name/ and /guides/domain-appraisal-explained/ without repeating them.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3615,7 +3615,7 @@
      "tool_link": "/tools/ecommerce-valuation/",
      "brief": "How an Amazon seller account or FBA business changes hands, what can and cannot transfer, and what both sides check. Link to /guides/how-to-buy-an-amazon-fba-business/ and /guides/amazon-fba-business-valuation/ without repeating them. Only transfer rules from Amazon's own help pages, opened on the day.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3638,8 +3638,8 @@
      "words": "1,500-2,500",
      "tool_link": "/tools/website-valuation/",
      "brief": "Compare marketplaces and brokers for selling a domain by fees, buyer reach and speed, using only facts from each site's own public pages, opened on the day. Link to /glossary/domain-broker/ and /guides/domain-appraisal-explained/. Competitor content: held for approval.",
-     "hold": true,
-     "hold_reason": "Names competitors and their fees",
+     "hold": false,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3664,8 +3664,8 @@
      "words": "1,500-2,500",
      "tool_link": "/tools/saas-valuation/",
      "brief": "Marketplaces and brokers where SaaS businesses are listed, compared by fees, deal types and buyer type, using only facts from each site's own public pages. Builds on /guides/how-to-buy-a-saas-business/ and /guides/how-to-sell-a-saas-business/ without repeating them. Competitor content: held for approval.",
-     "hold": true,
-     "hold_reason": "Names competitors and their fees",
+     "hold": false,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3691,7 +3691,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "What \"automated\" means in a listing, how to check owner hours and what really runs without the owner, and how to price it. Link to /guides/turnkey-online-business/ and /guides/digital-business-due-diligence/ without repeating them.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3717,7 +3717,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "Acquisition criteria for comparing small businesses to buy as an investment (earnings, risk, owner hours, transfer), with a worked comparison using VALUERAQ's default ranges. No promises of returns. Link to /guides/what-to-look-for-in-an-online-business-to-buy/.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3743,7 +3743,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "How a seller sets a realistic asking price before going to market: value range, multiple check, pricing room, what buyers will test. Link to /guides/what-percentage-of-asking-price-do-online-businesses-sell-for/ and /glossary/asking-price/ without repeating them.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3765,7 +3765,7 @@
      "tool_link": "/sell/",
      "brief": "Buyer protection in owner-direct deals: checks, escrow, written agreement, what a broker would have done for you. Link to /guides/how-to-sell-your-online-business-without-a-broker/ without repeating it.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3791,7 +3791,7 @@
      "tool_link": "/guides/data-room-checklist/",
      "brief": "The seller's preparation list only: records, accounts, add-backs, documents and answers ready before a buyer asks. Do not repeat /guides/digital-business-due-diligence/ (the buyer's view) or /guides/data-room-checklist/ (folders); link to both.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3817,8 +3817,8 @@
      "words": "1,500-2,500",
      "tool_link": "/tools/app-valuation/",
      "brief": "Who buys apps and web apps (individual buyers, app portfolio companies, strategic buyers), what they check and how to approach them. Builds on /guides/how-to-sell-an-app/ and /guides/how-to-transfer-an-app-to-a-new-owner/. Names companies: held for approval.",
-     "hold": true,
-     "hold_reason": "Names companies and their acquisition terms",
+     "hold": false,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3845,7 +3845,7 @@
      "tool_link": "/tools/ecommerce-valuation/",
      "brief": "What UK buyers of ecommerce, Shopify and Amazon businesses should check, with a worked price example in US dollars using VALUERAQ's default ranges. No UK tax or legal rules. Pairs with /guides/selling-an-online-business-from-the-uk/.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3873,7 +3873,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "How to buy short, brandable one-word domains: what makes them expensive, how to value one, how to approach the owner, escrow and renewal cost. Link to /glossary/premium-domain/ and /guides/domain-appraisal-explained/ without repeating them.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3897,7 +3897,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "How buying and reselling domains works, a worked example of costs and profit with invented figures, the risks and whether it pays. Distinct from /guides/website-flipping-guide/; link to it.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3919,7 +3919,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "Buying an agency-style or done-for-you service business: owner dependence, client concentration, contracts, staff, and a worked price example. Do not repeat /guides/how-to-value-a-marketing-agency/; link to it.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3941,7 +3941,7 @@
      "tool_link": "/tools/website-valuation/",
      "brief": "What to check when buying a self-publishing business on Amazon KDP: royalty history, how the account and titles transfer, rights, rank risk, and how to value royalty-based income. Only Amazon's own help pages for platform rules.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
@@ -3965,7 +3965,107 @@
      "tool_link": "/sell/",
      "brief": "What \"free\" selling options really cost later (escrow, legal, time, tax), compared route by route. State VALUERAQ's own terms only by linking to /fees/. Overlaps /guides/ways-to-sell-a-digital-business/; link to it and focus on the costs that come later.",
      "hold": false,
-     "hold_reason": null,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 110,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "shopify-exchange-guide",
+     "title": "Shopify Exchange: How Buying and Selling Stores Works",
+     "primary_keyword": "shopify exchange",
+     "secondary_keywords": [
+      "shopify exchange marketplace",
+      "buy shopify store exchange"
+     ],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/ecommerce-valuation/",
+     "brief": "What Shopify Exchange is today (check Shopify's own pages; say plainly if it has closed or changed), how buying and selling a store worked there, its limits, and the alternatives. Facts only from Shopify's published pages, dated. Link the ecommerce tool and how-to-buy-a-shopify-store.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 111,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-sell-a-website-on-flippa",
+     "title": "How to Sell a Website on Flippa: Steps, Fees and Alternatives",
+     "primary_keyword": "sell website on flippa",
+     "secondary_keywords": [
+      "flippa sell website",
+      "selling on flippa"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/sell/",
+     "brief": "Fair, factual walkthrough of selling on Flippa using only Flippa's own published pages (dated): steps, listing and success fees, timeline, tips. Then a short neutral comparison of alternatives including VALUERAQ (free listing, no commission). No claims we can't source.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 112,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "flippa-website-buying-checklist",
+     "title": "Buying a Website on Flippa: A Due Diligence Checklist",
+     "primary_keyword": "flippa websites for sale",
+     "secondary_keywords": [
+      "buy website on flippa",
+      "flippa due diligence"
+     ],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Checklist for vetting listings on any marketplace, using Flippa as the worked case: verification, traffic and revenue proof, red flags, escrow. Facts about Flippa only from its own pages. Link the website tool and due diligence guide.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 113,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "valueraq-vs-bizequity",
+     "title": "VALUERAQ vs BizEquity: Online Business Valuation Compared",
+     "primary_keyword": "bizequity alternative",
+     "secondary_keywords": [
+      "bizequity vs",
+      "bizequity valuation"
+     ],
+     "cluster": "valuation",
+     "section": "Valuation",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/",
+     "brief": "Fair comparison: what BizEquity is (from its own pages, dated), who it suits (traditional small businesses, paid reports), versus VALUERAQ (free, online businesses, every step shown). Table, honest strengths of each. No claims we can't source.",
+     "hold": false,
+     "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
