@@ -18,6 +18,15 @@ def _noindex():
     g.robots_header = "noindex, nofollow"
 
 
+@bp.before_app_request
+def _lead_email_click():
+    """A visit that came from a lead follow-up email (?utm_source=lead&utm_campaign=day3 or day10) is recorded."""
+    if request.method == "GET" and request.args.get("utm_source") == "lead" and not request.path.startswith("/static/"):
+        camp = request.args.get("utm_campaign", "")[:20]
+        if camp in ("day3", "day10"):
+            analytics.server_event("lead_email_click", {"campaign": camp})
+
+
 @bp.post("/valuation/email/")
 def email_valuation():
     """Email the visitor their valuation and a link that reopens it. Protected by CSRF (global), a hidden trap field,
@@ -116,7 +125,15 @@ def _leads():
 @auth.admin_required
 def admin_leads():
     rows = _leads()
-    return render_template("admin/leads.html", rows=rows[:500], total=len(rows), section="leads",
+    from .. import nurture
+    shown = rows[:500]
+    extra = {}
+    for r in shown:
+        e = r["email"]
+        if e not in extra:
+            first = db.query("SELECT MIN(created_at) m FROM valuation_leads WHERE email=?", (e,), one=True)["m"]
+            extra[e] = dict(sent=sorted(nurture.followup_state(e)), listed=nurture.listed_since(e, first))
+    return render_template("admin/leads.html", rows=shown, total=len(rows), section="leads", extra=extra,
                            active=sum(1 for r in rows if not r["unsubscribed"]),
                            names={k: v["name"] for k, v in catalog.TOOLS_BY_KEY.items()})
 

@@ -9,8 +9,8 @@
     <thead><tr><th scope="col">Marketplace</th><th scope="col" class="r">Seller keeps</th><th scope="col">Fee when it sells</th><th scope="col">Listing fee</th></tr></thead>
     <tbody>
       <tr class="us"><th scope="row">{{ BRAND }}</th><td class="r num" data-l="Seller keeps"><b>{{ (sale - fee)|money }}</b></td><td data-l="Fee when it sells">{% if pct %}{{ pct }}%{% if cfg.SALE_FEE_MIN_USD %}, min. {{ cfg.SALE_FEE_MIN_USD|money }}{% endif %}{% else %}None{% endif %}</td><td data-l="Listing fee">Free</td></tr>
-      <tr><th scope="row">Flippa <span class="muted small">(self-service)</span></th><td class="r num" data-l="Seller keeps">{{ (sale - sale * 0.10 - 29)|money }}</td><td data-l="Fee when it sells">10%</td><td data-l="Listing fee">From $29, even if unsold</td></tr>
-      <tr><th scope="row">Empire Flippers</th><td class="r num" data-l="Seller keeps">{{ (sale - [sale * 0.15, 10000]|max)|money }}</td><td data-l="Fee when it sells">15%, min. $10,000</td><td data-l="Listing fee">None</td></tr>
+      <tr><th scope="row">Flippa <span class="muted small">(self-service)</span></th><td class="r num" data-l="Seller keeps">{{ (sale - sale * cfg.FEE_COMPARE_FLIPPA_PCT / 100 - cfg.FEE_COMPARE_FLIPPA_LISTING_USD)|money }}</td><td data-l="Fee when it sells">10%</td><td data-l="Listing fee">From $29, even if unsold</td></tr>
+      <tr><th scope="row">Empire Flippers</th><td class="r num" data-l="Seller keeps">{{ (sale - [sale * cfg.FEE_COMPARE_EF_PCT / 100, cfg.FEE_COMPARE_EF_MIN_USD]|max)|money }}</td><td data-l="Fee when it sells">15%, min. $10,000</td><td data-l="Listing fee">None</td></tr>
     </tbody>
   </table>
   </div>

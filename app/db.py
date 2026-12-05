@@ -298,6 +298,16 @@ CREATE TABLE IF NOT EXISTS offer_reminders (
     PRIMARY KEY (user_id, days)
 );
 
+-- Phase 1 nurture: follow-up emails to valuation leads, one row per email address per step (3 or 10 days),
+-- inserted before sending so two workers never both send it
+CREATE TABLE IF NOT EXISTS lead_followups (
+    email TEXT NOT NULL,
+    step INTEGER NOT NULL,                   -- 3 or 10 (days after the first valuation email)
+    lead_id INTEGER NOT NULL,
+    created_at INTEGER NOT NULL,
+    PRIMARY KEY (email, step)
+);
+
 -- Weekly seller email: one row per seller per week, inserted before sending so two workers never both send
 CREATE TABLE IF NOT EXISTS seller_digest_sent (
     seller_id INTEGER NOT NULL REFERENCES users(id),
