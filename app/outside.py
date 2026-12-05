@@ -38,7 +38,7 @@ def panel(key):
     b = V.BASE.get(key)
     if not rs or not b:
         return None
-    return dict(key=key, rows=rs, base=b, label=V.TYPE_LABEL[key], checked=load().get("checked", ""),
+    return dict(key=key, rows=rs, base=b, label=V.TYPE_LABEL[key], noun=V.TYPE_NOUN[key], checked=load().get("checked", ""),
                 measure="annual profit (SDE)" if b["method"] == "profit" else "annual recurring revenue (ARR)")
 
 
