@@ -5,13 +5,13 @@
 <form method="post"{% if not editing %} action="/sell/"{% endif %} class="stack" data-listing-form{% if is_anon %} data-anon{% endif %}>
   <input type="hidden" name="csrf" value="{{ csrf_token() }}">
   <input type="hidden" name="t0" value="{{ form_t0 }}">
-  {% if is_anon %}<input type="hidden" name="from" value="valuation">{% if tool_key %}<input type="hidden" name="tool" value="{{ tool_key }}">{% endif %}{% endif %}
+  {% if is_anon and tool_key %}<input type="hidden" name="tool" value="{{ tool_key }}">{% endif %}
   <div class="hp" aria-hidden="true"><label for="vq_hp">Leave empty</label><input id="vq_hp" name="vq_hp" tabindex="-1" autocomplete="off"></div>
   {% if errors._gaps %}
   <div class="alert bad" role="alert"><p><b>Almost there.</b> To send the listing for review, please add:</p>
     <ul>{% for gap in errors._gaps %}<li>{{ gap }}</li>{% endfor %}</ul>
     <p>Or use <b>Save as draft</b> and finish it later. We'll email you a reminder.</p></div>
-  {% elif errors._account %}<p class="alert bad" role="alert">{{ errors._account }}{% if 'already exists' in errors._account %} <a href="/login/?next={{ request.full_path.rstrip('?')|urlencode }}">Log in</a>{% endif %}</p>
+  {% elif errors._account %}<p class="alert bad" role="alert">{{ errors._account }}{% if 'already exists' in errors._account %} <a href="/login/?next=/sell/">Log in</a>{% endif %}</p>
   {% elif errors %}<p class="alert bad" role="alert">Please fix the highlighted fields.</p>{% endif %}
   {% if editing and live_gaps %}
   <div class="alert" role="status"><p><b>Add before it goes live:</b></p>
@@ -104,7 +104,7 @@
     </div>
     <label class="checkbox"><input type="checkbox" name="agree" value="1" required> I agree to the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>
     {% include "partials/turnstile.html" %}
-    <p>Already have an account? <a href="/login/?next={{ request.full_path.rstrip('?')|urlencode }}">Log in</a> first, then your figures stay filled in.</p>
+    <p>Already have an account? <a href="/login/?next={{ gnext|urlencode }}">Log in</a> first{% if prefilled is defined and prefilled %}, then your figures stay filled in{% endif %}.</p>
   </fieldset>
   {% endif %}
 

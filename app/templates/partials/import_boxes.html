@@ -1,19 +1,4 @@
-{# Phase 1 import: paste a listing from elsewhere, and the "we write it for you" link. #}
-
-{% macro paste_intro() %}
-<section class="paste-box paste-intro" aria-labelledby="paste-h">
-  <h2 id="paste-h" class="h3">Already listed elsewhere? Paste your listing</h2>
-  <p>Paste the text of your listing from another marketplace or your own website. We fill in what we can find, and you check it. We never open web links.</p>
-  <form method="post" action="/sell/import/" class="stack">
-    <input type="hidden" name="csrf" value="{{ csrf_token() }}">
-    <input type="hidden" name="t0" value="{{ form_t0 }}">
-    <div class="hp" aria-hidden="true"><label for="pi_hp">Leave empty</label><input id="pi_hp" name="vq_hp" tabindex="-1" autocomplete="off"></div>
-    <div class="field"><label for="pi-paste">Your listing text</label><textarea id="pi-paste" name="paste" rows="7" maxlength="20000" required></textarea></div>
-    <p class="hint">Only paste a listing you own.</p>
-    <div class="row"><button class="btn" type="submit">Fill in my listing from this text</button></div>
-  </form>
-</section>
-{% endmacro %}
+{# Phase 1 import: the "we write it for you" link and box. (The paste box lives in the listing form.) #}
 
 {% macro concierge_link(text="Rather not fill it in yourself?") %}
 <a class="concierge-link" href="/sell/concierge/">{{ text }} We'll write your listing for you.</a>

@@ -1,14 +1,40 @@
 {% extends "base.html" %}
-{% from "partials/selling.html" import after_listing with context %}
+{% from "partials/selling.html" import fee_compare, trust_strip, cross_list, after_listing with context %}
+{% from "partials/import_boxes.html" import concierge_box with context %}
+{# Signed-out visitors who did not come from a valuation also get the introduction, below the form. #}
+{% set intro = anon and not prefilled %}
+{% set here = request.full_path.rstrip('?') if request.method == 'GET' else '/sell/' %}
 {% block main %}
 <div class="wrap page-head">
   <p class="eyebrow">Sell</p>
+  {% if intro %}
+  <h1>Sell your digital business</h1>
+  <p class="lede">Free to list your website, SaaS, app, newsletter or store. Our team checks every listing before it goes live.</p>
+  <p>Start now: you create your free account at the bottom. Or <a href="/login/?next={{ here|urlencode }}">log in</a>.</p>
+  {% if demand %}<p class="demand"><b>{{ demand }}.</b> <a class="btn small" href="#list-form">List yours free</a></p>{% endif %}
+  {% else %}
   <h1>List your business</h1>
   <p class="lede">Listing is free. Our team reviews every listing before it goes live and may ask for evidence of the figures.</p>
   {% if not prefilled %}<p class="muted">Already listed on another marketplace? You can list here too, free, and keep your other listing.</p>{% endif %}
+  {% endif %}
   {% if import_note is defined %}<p class="alert import-note" role="status">{{ import_note }}</p>{% endif %}
   {% if prefilled %}<p class="alert">We've filled in the figures from your valuation, with the asking price set to its midpoint. Check them, then add a title and description.{% if anon %} You create your free account at the bottom of this page, so there is nothing to sign up for first.{% endif %}</p>{% endif %}
   {{ after_listing(collapsed=True) }}
 </div>
-<div class="wrap narrow-wide">{% include "partials/listing_form.html" %}</div>
+<div class="wrap narrow-wide" id="list-form">{% include "partials/listing_form.html" %}</div>
+{% if intro %}
+<div class="wrap sell-more">
+  {{ trust_strip() }}
+  <ol class="steps">
+    <li><h2 class="h3">Value it first (optional, 3 minutes), or list now</h2><p>Use a <a href="/tools/">valuation tool</a> to see the range your figures support before you set a price. Or skip this and list now.</p></li>
+    <li><h2 class="h3">Submit the listing</h2><p>Add revenue, profit, age and a clear description. Your website address and contact details stay private.</p></li>
+    <li><h2 class="h3">Review and publish</h2><p>We check the listing against our <a href="/marketplace-rules/">marketplace rules</a>, then publish it. Buyers contact you through your account.</p></li>
+  </ol>
+  {{ concierge_box() }}
+  {{ cross_list(href="#list-form") }}
+  {{ fee_compare() }}
+  <p class="mt broker-link"><b>Broker or agency?</b> <a href="/brokers/">List all your clients' businesses at once</a>. Free, no commission.</p>
+  <p class="mt">Read <a href="/guides/selling-digital-businesses/">how to sell a digital business</a> for preparation tips.</p>
+</div>
+{% endif %}
 {% endblock %}

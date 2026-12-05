@@ -5,8 +5,6 @@
 .paste-box textarea { width: 100%; min-height: 9rem; }
 .paste-box > p, .paste-box > .field, .paste-box > button { margin-top: 0; }
 .paste-box > .btn { margin-bottom: 1rem; }
-.paste-intro { padding: 1rem 1.1rem; margin: 1.5rem 0; }
-.paste-intro h2 { margin: 0 0 .4rem; }
 .import-note { margin: 0 0 1rem; }
 .sr-default { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 

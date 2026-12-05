@@ -29,11 +29,11 @@
 </ul>
 {% endmacro %}
 
-{% macro cross_list() %}
+{% macro cross_list(href="/sell/") %}
 <aside class="cross-list" aria-labelledby="cross-list-h">
   <h2 id="cross-list-h" class="h3">Already listed on Flippa, Acquire or Empire Flippers?</h2>
   <p>Add it here too, free. You keep your other listing, and {{ BRAND }} charges {% if cfg.SALE_FEE_SELLER_PCT %}only {{ cfg.SALE_FEE_SELLER_PCT }}% if it sells here{% else %}no listing fee and no commission{% endif %}, so a second marketplace only adds buyers.</p>
-  <a class="btn" href="/sell/">Add your listing free</a>
+  <a class="btn" href="{{ href }}">Add your listing free</a>
 </aside>
 {% endmacro %}
 

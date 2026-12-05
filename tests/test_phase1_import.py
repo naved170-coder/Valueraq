@@ -206,7 +206,6 @@ class PasteIntoForm(Base):
         self.assertIn("We filled in 7 fields", html)
         self.assertIn("5. Create your free account", html)
         self.assertIn('action="/sell/"', html)
-        self.assertIn('name="from" value="valuation"', html)
         desc = ("Loyal repeat customers buy pet accessories from the store every month. " * 4).strip()
         r = self.client.post("/sell/", data=dict(
             csrf=self.csrf(), **{"from": "valuation"}, category="ecommerce", title="Profitable Shopify pet accessories store",

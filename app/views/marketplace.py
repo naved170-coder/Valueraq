@@ -451,10 +451,8 @@ def sell():
                     description="List a website, SaaS, AI business, app, newsletter or ecommerce store for sale on VALUERAQ.",
                     robots="noindex, follow", template="form")
     anon = not g.get("user")
-    if anon and request.values.get("from") != "valuation":
-        return render_page("sell_intro.html", meta, nxt=request.full_path.rstrip("?"), demand=_demand())
-    # A signed-out visitor who arrives from a valuation result gets the prefilled form straight away;
-    # the account is created inline when they send it.
+    # Everyone gets the form straight away. A signed-out visitor's account is created inline when they send it.
+    demand = _demand() if anon else None
     data, errors = {}, {}
     prefilled = False
     if request.method == "GET" and request.args.get("from") == "valuation":
@@ -528,8 +526,8 @@ def sell():
             return redirect(url_for("account.listings"))
         return render_page("sell.html", meta, status=status_code, data=data, errors=errors, prefilled=prefilled,
                            cats=catalog.CATEGORIES, models=catalog.BUSINESS_MODELS, editing=None, anon=anon,
-                           tool_key=_tool_key(), **form_context(data))
-    return render_page("sell.html", meta, data=data, errors=errors, prefilled=prefilled, cats=catalog.CATEGORIES,
+                           tool_key=_tool_key(), demand=demand, **form_context(data))
+    return render_page("sell.html", meta, demand=demand, data=data, errors=errors, prefilled=prefilled, cats=catalog.CATEGORIES,
                        models=catalog.BUSINESS_MODELS, editing=None, anon=anon, tool_key=_tool_key(),
                        **form_context(data))
 
@@ -564,7 +562,8 @@ def sell_import():
         note = "Paste the text of your listing first, then press the button."
     return render_page("sell.html", meta, data=data, errors={}, prefilled=False, cats=catalog.CATEGORIES,
                        models=catalog.BUSINESS_MODELS, editing=None, anon=anon, tool_key=_tool_key(),
-                       import_note=note, import_filled=filled, **form_context(data))
+                       import_note=note, import_filled=filled, demand=_demand() if anon else None,
+                       **form_context(data))
 
 
 def _prefill_from_valuation():

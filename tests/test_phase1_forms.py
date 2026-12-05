@@ -165,10 +165,31 @@ class ListingFromValuation(Base):
         self.assertNotIn("Create a free account to list", page)
         self.assertNotIn("Value it first", page)
 
-    def test_plain_sell_page_still_shows_the_intro_when_signed_out(self):
+    def test_plain_sell_page_shows_the_form_first_when_signed_out(self):
         page = self.client.get("/sell/").get_data(as_text=True)
-        self.assertIn("Create a free account to list", page)
-        self.assertNotIn('name="password"', page)
+        self.assertIn('name="password"', page)
+        self.assertIn("Create your free account", page)
+        form = page.index("data-listing-form")
+        for later in ("Value it first", "trust-strip", 'id="fees-compared"', 'class="concierge-box"', 'href="/brokers/">List all'):
+            self.assertGreater(page.index(later), form, later)
+        self.assertEqual(page.count('name="paste"'), 1)
+
+    def test_plain_visitor_can_list_without_coming_from_a_valuation(self):
+        d = self.payload()
+        d.pop("from")
+        r = self.client.post("/sell/", data=d)
+        self.assertEqual(r.status_code, 302, r.get_data(as_text=True)[:300])
+        with self.app.app_context():
+            self.assertEqual(db.query("SELECT COUNT(*) n FROM users", one=True)["n"], 1)
+            self.assertEqual(db.query("SELECT status FROM listings", one=True)["status"], "pending")
+
+    def test_plain_anonymous_post_keeps_the_spam_trap(self):
+        d = self.payload(vq_hp="bot")
+        d.pop("from")
+        self.assertEqual(self.client.post("/sell/", data=d).status_code, 429)
+        d.pop("vq_hp")
+        d.pop("csrf")
+        self.assertEqual(self.client.post("/sell/", data=d).status_code, 400)
 
     def test_submit_creates_account_signs_in_and_saves_listing(self):
         r = self.client.post(self.URL, data=self.payload())
