@@ -62,6 +62,8 @@
   </details>
 
   <div class="field{% if errors.monthly_profit %} error{% endif %}"><label for="l-profit">Monthly profit ($)</label><input id="l-profit" name="monthly_profit" inputmode="decimal" data-profit value="{{ numval(data.get('monthly_profit')) }}" required><p class="hint" data-profit-hint>Profit is revenue minus costs. Enter your costs above and we work it out. Or type your profit if you know it.</p>{{ ferr('monthly_profit') }}</div>
+  <div class="alert" data-price-check role="status" hidden></div>
+  <script src="{{ static('js/price-check.js') }}" defer></script>
   </fieldset>
 
   <fieldset class="group"><legend>3. Add before it goes live</legend>

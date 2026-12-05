@@ -3,9 +3,9 @@ import datetime
 import json
 import math
 
-from flask import Blueprint, abort, current_app, flash, g, redirect, render_template, request, url_for
+from flask import Blueprint, abort, current_app, flash, g, jsonify, redirect, render_template, request, url_for
 
-from .. import brokers, guard, listing_import, listing_info, analytics, auth, catalog, content, db, insights, linkgraph, mailer, marketplace as M, schema
+from .. import brokers, guard, listing_import, listing_info, analytics, auth, catalog, content, db, insights, linkgraph, mailer, marketplace as M, schema, valuation as V
 from ..seo import PageMeta, abs_url, iso
 from . import render_page
 
@@ -443,6 +443,36 @@ def _inline_signup(data, min_password=8):
     mailer.welcome(u, guard.verify_url(u) if guard.needs_verification(u) else None)
     guard.check_signup_spike()
     return u, None
+
+
+@bp.post("/sell/price-check/")
+def price_check():
+    """Rough price check shown inside the sell form: where the asking price sits against the valuation engine's range
+    for these few figures. Same logic as the deal check on a listing page. Works signed out; the figures are not stored."""
+    if auth.rate_limited("price-check", 60, 600):
+        return jsonify({}), 429
+    c = catalog.CATS_BY_SLUG.get(request.form.get("category"))
+    nums = {}
+    for f in ("asking_price", "monthly_revenue", "monthly_profit", "age_years"):
+        raw = (request.form.get(f) or "").strip().replace(",", "").replace("$", "")
+        try:
+            n = float(raw) if raw else None
+        except ValueError:
+            return jsonify({})
+        if n is not None and not (math.isfinite(n) and abs(n) <= 1e10):
+            return jsonify({})
+        nums[f] = n
+    if not c or not nums["asking_price"] or nums["asking_price"] <= 0:
+        return jsonify({})
+    deal = M.deal_check(nums, c["tool"])
+    if not deal or not deal["low"] or not deal["high"]:
+        return jsonify({})
+    from ..filters import money
+    tool = catalog.TOOLS_BY_KEY[c["tool"]]
+    price = nums["asking_price"]
+    position = "below" if price < deal["low"] else "above" if price > deal["high"] else "within"
+    return jsonify(position=position, price=money(price), low=money(deal["low"]), high=money(deal["high"]),
+                   tool_path=tool["path"], tool_name=tool["name"], recurring=V.BASE[c["tool"]]["method"] == "arr")
 
 
 @bp.route("/sell/", methods=["GET", "POST"])

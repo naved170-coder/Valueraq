@@ -19,6 +19,7 @@ related: /terms/, /contact/
 | Email address, name (optional), password (stored as a secure hash) | When you create an account | To provide your account |
 | Figures you enter into a tool | When you calculate a valuation | To calculate the result. Stored only if you save a report |
 | Saved reports | When you save one | To show them to you later |
+| Category, asking price, monthly revenue, profit and age typed into the listing form | While you fill it in, before you send it | To show a rough price check. The check doesn't store them |
 | Listing details and private website URL | When you list a business | To review and publish your listing; the URL is shown only to reviewers |
 | Inquiry messages | When you contact a seller | To deliver them to the seller |
 | Contact form messages | When you write to us | To reply |
