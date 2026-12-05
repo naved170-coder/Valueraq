@@ -203,3 +203,7 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   Concierge (one click creates a draft for the seller); day-3 and day-10 "List it free" emails to valuation leads
   (US daytime, stop when they list or unsubscribe). Rehan's top priority: listing form better than competitors.
   458 tests pass.
+- 2026-12-05 — Ranker: primary keyword now in the meta title and the first sentence of the meta description on all 263
+  pages (guides, glossary, tools, categories; 252 rewritten, only meta lines changed); ecommerce category now "Ecommerce
+  Businesses for Sale". URL audit of 284 addresses: all lowercase, hyphenated, short, max 2 levels, redirects for
+  missing slash and capitals; no URL changes recommended (ranking history is tied to the address).
