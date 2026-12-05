@@ -1,0 +1,125 @@
+{
+ "checked": "2026-12-05",
+ "note": "Published multiples from named outside sources, read on the pages themselves on 2026-12-05. Figures are quoted as shown. AI businesses have no usable figure for small sales, so that type is left empty on purpose.",
+ "types": {
+  "website": [
+   {
+    "source": "Flippa",
+    "title": "Flippa H1 2026 insights: the new era of digital M&A",
+    "url": "https://flippa.com/blog/digital-ma-insights-h1-2026/",
+    "date": "Published 15 July 2026, updated 24 July 2026",
+    "figure": "Content site: 2.32x average profit multiple (4.68x top quartile)",
+    "measures": "Profit multiple, sold deals on Flippa, 1 Jan to 30 Jun 2026",
+    "note": "Flippa sales only."
+   },
+   {
+    "source": "FE International",
+    "title": "Website and content business valuation multiples in 2026",
+    "url": "https://www.feinternational.com/blog/website-and-content-business-valuation-multiples-in-2026",
+    "date": "October 16, 2026",
+    "figure": "Private internet businesses: roughly 3x to 10x annual earnings. Content sites, blogs and newsletters are usually priced on seller's discretionary earnings toward the lower-to-middle part of that range.",
+    "measures": "Annual earnings (SDE) multiple, 2026",
+    "note": "A range for all private internet businesses, not only content sites."
+   }
+  ],
+  "saas": [
+   {
+    "source": "FE International",
+    "title": "SaaS valuation multiples",
+    "url": "https://www.feinternational.com/blog/saas-valuation-multiples",
+    "date": "Published August 25, 2026",
+    "figure": "Private SaaS: roughly 2x to 7x ARR in 2026. Under $1M ARR: 2x to 3x ARR.",
+    "measures": "Annual recurring revenue (ARR) multiple, 2026",
+    "note": "Size bands as stated on the page."
+   },
+   {
+    "source": "Flippa",
+    "title": "Flippa H1 2026 insights: the new era of digital M&A",
+    "url": "https://flippa.com/blog/digital-ma-insights-h1-2026/",
+    "date": "Published 15 July 2026, updated 24 July 2026",
+    "figure": "SaaS: 2.47x average profit multiple (4.06x top quartile)",
+    "measures": "Profit multiple, sold deals on Flippa, 1 Jan to 30 Jun 2026",
+    "note": "A profit multiple, so not the same basis as ARR."
+   },
+   {
+    "source": "Acquire.com",
+    "title": "Acquire.com Biannual Acquisition Multiples Report (Feb 2023)",
+    "url": "https://blog.acquire.com/acquire-com-biannual-acquisition-multiples-report-feb-2023/",
+    "date": "Published April 7, 2023, last updated July 31, 2024",
+    "figure": "SaaS: about 2-3x revenue, or 5x profit",
+    "measures": "Revenue and profit multiples, startups acquired Aug 2022 to Feb 2023",
+    "note": "Older data."
+   }
+  ],
+  "ai": [],
+  "app": [
+   {
+    "source": "Flippa",
+    "title": "Flippa H1 2026 insights: the new era of digital M&A",
+    "url": "https://flippa.com/blog/digital-ma-insights-h1-2026/",
+    "date": "Published 15 July 2026, updated 24 July 2026",
+    "figure": "App: 2.62x average profit multiple (5.46x top quartile)",
+    "measures": "Profit multiple, sold deals on Flippa, 1 Jan to 30 Jun 2026",
+    "note": "Flippa sales only."
+   },
+   {
+    "source": "FE International",
+    "title": "How to sell a mobile app",
+    "url": "https://www.feinternational.com/blog/how-to-sell-a-mobile-app",
+    "date": "September 30, 2026",
+    "figure": "Advertising-monetised and single-platform utility apps: 1.8x to 3.5x. Subscription apps with genuine retention: 3.5x to 6.0x adjusted earnings.",
+    "measures": "Adjusted earnings multiple, 2026",
+    "note": "The 1.8x to 3.5x range is for ad-supported and single-platform apps."
+   }
+  ],
+  "newsletter": [
+   {
+    "source": "Flippa",
+    "title": "Newsletter channel multiples: how to evaluate a newsletter's worth",
+    "url": "https://flippa.com/blog/newsletter-channel-multiples-how-to-evaluate-a-newsletters-worth/",
+    "date": "November 24, 2025",
+    "figure": "Most profitable newsletters sell for 30 to 45x monthly net profit, which equals 2.5 to 3.75x annual profit",
+    "measures": "Net profit multiple",
+    "note": "Flippa's own benchmark. The page names no sample."
+   },
+   {
+    "source": "FE International",
+    "title": "Website and content business valuation multiples in 2026",
+    "url": "https://www.feinternational.com/blog/website-and-content-business-valuation-multiples-in-2026",
+    "date": "October 16, 2026",
+    "figure": "Content sites, blogs and newsletters are usually priced on seller's discretionary earnings toward the lower-to-middle part of roughly 3x to 10x annual earnings.",
+    "measures": "Annual earnings (SDE) multiple, 2026",
+    "note": "A range for private internet businesses, not newsletters only."
+   }
+  ],
+  "ecommerce": [
+   {
+    "source": "FE International",
+    "title": "How to Value a Shopify or DTC Ecommerce Brand in 2026",
+    "url": "https://www.feinternational.com/blog/shopify-ecommerce-brand-valuation",
+    "date": "July 15, 2026",
+    "figure": "Smaller owner-operated brands typically transact at 2.0x to 4.0x SDE",
+    "measures": "SDE multiple, brands under roughly $10M, 2026",
+    "note": "Larger brands are priced on EBITDA."
+   },
+   {
+    "source": "Quiet Light",
+    "title": "What are the current market multiples for ecommerce businesses in the US?",
+    "url": "https://quietlight.com/what-are-the-current-market-multiples-for-ecommerce-businesses-in-the-us-to-estimate-a-sale-price/",
+    "date": "no date shown",
+    "figure": "Most ecommerce businesses in the U.S. sell between 2.5x and 3.75x SDE; smaller six-figure businesses can fall between 2x and 3x",
+    "measures": "SDE multiple, last 12 months as stated on the page",
+    "note": "The page shows no date."
+   },
+   {
+    "source": "Flippa",
+    "title": "Flippa H1 2026 insights: the new era of digital M&A",
+    "url": "https://flippa.com/blog/digital-ma-insights-h1-2026/",
+    "date": "Published 15 July 2026, updated 24 July 2026",
+    "figure": "Ecommerce: 1.55x average profit multiple (2.75x top quartile)",
+    "measures": "Profit multiple, sold deals on Flippa, 1 Jan to 30 Jun 2026",
+    "note": "Flippa sales only."
+   }
+  ]
+ }
+}

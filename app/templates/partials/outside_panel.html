@@ -1,0 +1,13 @@
+{# Compact comparison panel. Needs `ok_key` (tool key). Shows nothing when the type has no rows. #}
+{% set op = outside_panel(ok_key) %}
+{% if op %}
+<section class="panel outside-panel" aria-labelledby="outside-h-{{ ok_key }}">
+  <h3 id="outside-h-{{ ok_key }}">How our range compares with published figures</h3>
+  <p class="muted">Our base range for a {{ op.label|lower }}: <b class="num">{{ op.base.low|mult }} to {{ op.base.high|mult }}</b> {{ op.measure }}. Our own method stays the main result.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Source</th><th>Published figure</th><th>What it measures</th><th>Date</th></tr></thead>
+    <tbody>{% for r in op.rows %}<tr><td><a href="{{ r.url }}" rel="nofollow noopener" target="_blank">{{ r.source }}</a></td><td>{{ r.figure }}</td><td>{{ r.measures }}</td><td>{{ r.date }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="hint">Published figures differ in what they measure (profit, SDE or revenue) and in business size; we show them so you can compare, not as a guarantee.</p>
+</section>
+{% endif %}

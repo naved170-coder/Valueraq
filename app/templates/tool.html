@@ -45,6 +45,7 @@
     <div id="result" class="result" aria-live="polite">
       {% with r=example, example=True %}{% include "partials/result.html" %}{% endwith %}
     </div>
+    {% with ok_key=key %}{% include "partials/outside_panel.html" %}{% endwith %}
   </div>
 </section>
 

@@ -1,0 +1,6 @@
+.outside-panel { margin-block: 1.25rem; }
+.outside-panel h3 { margin-top: 0; }
+.outside-panel table { font-size: .9rem; }
+.outside-panel td, .outside-panel th { vertical-align: top; }
+/* After a live result, the result carries its own panel: hide the static one below it. */
+.result:has(.outside-panel) + .outside-panel { display: none; }

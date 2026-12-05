@@ -55,6 +55,7 @@
 <p><b>Confidence: {{ r.confidence }}.</b> {% for c in r.confidence_reasons %}{{ c }} {% endfor %}</p>
 
 {% set tool_key = (t.key if (t is defined and t) else (r.tool or '')) %}
+{% if not ex %}{% with ok_key=tool_key %}{% include "partials/outside_panel.html" %}{% endwith %}{% endif %}
 {% if r.levers %}
 {% set can_see_all = (report is defined and report) or (levers_open is defined and levers_open) %}
 <section class="stack levers" aria-labelledby="levers-h">
