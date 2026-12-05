@@ -85,3 +85,24 @@
   <span class="hint">Free with an account. The report adds a table of your value at five other multiples, a checklist of the documents buyers ask for in your type of business, and a private saved copy you can print as a PDF.</span>
 </div>
 {% endif %}
+
+{% if lead_inputs is defined and lead_inputs and not ex and not (report is defined and report) %}
+<section class="lead-box no-print" aria-labelledby="lead-h">
+  {% if user %}
+  <h3 id="lead-h">Keep this valuation</h3>
+  <p><a class="btn quiet" href="/account/reports/new/" data-track="save_valuation" data-tool="{{ tool_key }}">Save this valuation</a></p>
+  {% else %}
+  <h3 id="lead-h">Email me this valuation and a link to come back to it</h3>
+  <form method="post" action="/valuation/email/" class="lead-form">
+    <input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="t0" value="{{ form_t0 }}">
+    <input type="hidden" name="tool" value="{{ tool_key }}"><input type="hidden" name="inputs" value="{{ lead_inputs }}">
+    <div class="hp" aria-hidden="true"><input name="vq_hp" tabindex="-1" autocomplete="off"></div>
+    <div class="row">
+      <div class="field"><label for="lead-email">Your email</label><input id="lead-email" name="email" type="email" required autocomplete="email"></div>
+      <button class="btn" type="submit">Email me this valuation</button>
+    </div>
+    <p class="hint">We'll email you this valuation and occasional tips on selling. Unsubscribe any time. <a href="/privacy/">Privacy</a></p>
+  </form>
+  {% endif %}
+</section>
+{% endif %}

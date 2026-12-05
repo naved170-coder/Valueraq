@@ -40,6 +40,7 @@
     {{ period_switch(pm, py, "Pro") }}
     {{ prices(pm, py) }}
     {% endif %}
+    {% if pro_free_until %}<p class="founder-note"><b>Sign up before {{ pro_free_until|long_day }} and keep Pro at ${{ cfg.FOUNDER_PRICE_MONTHLY }}/month for life.</b> Or ${{ cfg.FOUNDER_PRICE_YEARLY }}/year. Normal Pro stays ${{ pm }}/month or ${{ py }}/year.</p>{% endif %}
     <ul>
       <li>Everything in Free</li>
       <li><b>First look:</b> see new listings {{ cfg.PRO_FIRST_LOOK_HOURS }} hours before everyone else</li>
@@ -63,6 +64,7 @@
       <li>Add-on for one live listing, on Free or Pro</li>
       <li>Shown first in its marketplace category</li>
       <li>Marked "Featured" on listing cards</li>
+      <li><b>Only {{ cfg.FEATURED_SLOTS_PER_CATEGORY }} Featured slots per category</b></li>
       <li>Cancel any time; stays featured to the end of the paid period</li>
     </ul>
     {% if user %}<a class="btn quiet" href="/account/listings/">Feature a listing</a>{% else %}<a class="btn quiet" href="/sell/">List a business</a>{% endif %}

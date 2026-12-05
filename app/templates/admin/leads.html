@@ -1,0 +1,11 @@
+{% extends "admin/_layout.html" %}
+{% block admin %}
+<h1>Leads</h1>
+<p class="muted">People who asked for a valuation by email. {{ total }} in all, {{ active }} still subscribed.
+  <a class="btn small quiet" href="/admin/leads/export.csv">Download CSV</a></p>
+<div class="table-wrap mt"><table><thead><tr><th>Email</th><th>Tool</th><th>Date</th><th>Consent</th><th>Subscribed</th></tr></thead><tbody>
+{% for l in rows %}<tr><td>{{ l.email }}</td><td>{{ names.get(l.tool, l.tool) }}</td><td>{{ l.created_at|human_date }}</td><td>{{ 'Yes' if l.consent else 'No' }}</td><td>{{ 'No' if l.unsubscribed else 'Yes' }}</td></tr>
+{% else %}<tr><td colspan="5" class="muted">No leads yet.</td></tr>{% endfor %}
+</tbody></table></div>
+{% if total > rows|length %}<p class="hint">Showing the latest {{ rows|length }}. The CSV has all {{ total }}.</p>{% endif %}
+{% endblock %}

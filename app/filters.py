@@ -102,6 +102,8 @@ def register(app):
             user=g.get("user"),
             premium=auth.is_premium(),
             pro_free_until=auth.pro_free_until(),
+            founder_end=auth.offer_end(),
+            is_founder=auth.is_founder(g.get("user")),
             csrf_token=auth.csrf_token,
             needs_verify=__import__('app.guard', fromlist=['x']).needs_verification(g.get('user')),
             turnstile_key=cfg.get('TURNSTILE_SITE_KEY') or '',

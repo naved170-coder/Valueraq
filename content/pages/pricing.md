@@ -3,8 +3,8 @@ title: Pricing
 meta_title: VALUERAQ Pricing – Free Valuation Tools, Pro Plan & Featured Listings
 meta_description: Free valuation tools and listings. Pro is free for every account until 1 March 2027: 72-hour first look at new listings, instant alerts and a deal check.
 h1: Pricing
-answer: Pro is free for every account until 1 March 2027 (launch offer): 72-hour first look at new listings, instant saved-search alerts, a deal check on every listing and unlimited saved reports. The valuation tools, calculators, guides and listings are always free. Sellers can feature a live listing for $39 a month or $350 a year.
-updated: 2026-10-04
+answer: Pro is free for every account until 1 March 2027 (launch offer): 72-hour first look at new listings, instant saved-search alerts, a deal check on every listing and unlimited saved reports. Create your account before 1 March 2027 and you are a founding member: you keep Pro for life at $19 a month or $169 a year once payment opens (normal Pro is $29 a month or $250 a year). The valuation tools, calculators, guides and listings are always free. Sellers can feature a live listing for $39 a month or $350 a year, with only 3 Featured slots per category.
+updated: 2026-12-05
 related: /tools/, /sell/, /faq/
 ---
 

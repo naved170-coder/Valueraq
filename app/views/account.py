@@ -441,6 +441,7 @@ def listings():
                                                   (g.user["id"],))}
     return _r("account/listings.html", listings=decorated, billing_enabled=billing.enabled(),
               featured_plans=current_app.config["FEATURED_PLANS"], interest=interest,
+              slots={c: M.featured_slots(c) for c in {r["category"] for r in rows}},
               featured_ok=request.args.get("featured") == "success")
 
 

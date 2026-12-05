@@ -526,7 +526,12 @@ def feature_interest(lid):
         mailer.admin_feature_interest(l["title"], g.user["email"], l["view_count"], lid)
         activity.record("feature_interest", target=f"listing #{lid}")
         analytics.server_event("feature_interest", {"listing": lid})
-    flash("Thanks, we'll email you when featuring opens.", "ok")
+    sl = M.featured_slots(l["category"])
+    if sl["full"]:
+        flash(f"All {sl['total']} Featured slots in {sl['category']} are taken. You're on the waiting list, "
+              "and we'll email you when one opens.", "ok")
+    else:
+        flash("Thanks, we'll email you when featuring opens.", "ok")
     return redirect(url_for("account.listings") + f"#listing-{lid}")
 
 

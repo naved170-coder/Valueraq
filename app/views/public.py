@@ -145,7 +145,7 @@ def tool_result(key):
     session["last_valuation"] = {"tool": key, "inputs": x}
     analytics.server_event("tool_completed", {"tool": key, "kind": "tool", "confidence": r["confidence"]})
     html = render_template("partials/result.html", r=r, t=t, list_url=listing_prefill_url(t, x, r),
-                           levers_open=auth.is_premium())
+                           levers_open=auth.is_premium(), lead_inputs=json.dumps(x))
     if wants_json:
         return jsonify(ok=True, html=html, value=r["value"])
     return render_template("result_page.html", t=t, r=r, html=html)

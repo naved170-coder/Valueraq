@@ -308,3 +308,43 @@ def deal_check(l, tool_key):
         verdict, tone = "Within our range", "ok"
     return dict(verdict=verdict, tone=tone, low=v["low"], mid=v["mid"], high=v["high"],
                 vs_mid=round((price - v["mid"]) / v["mid"] * 100) if v["mid"] else None, tool=tool_key)
+
+
+# ---------------------------------------------------------------- Phase 1 founders: Featured slots per category
+FEATURED_LIVE_SQL = ("is_featured=1 AND status='published' AND is_test=0 "
+                     "AND (featured_until IS NULL OR featured_until>=?)")
+
+
+def featured_total():
+    return int(current_app.config.get("FEATURED_SLOTS_PER_CATEGORY") or 3)
+
+
+def featured_count(category):
+    """How many live Featured listings a category has right now."""
+    return db.query(f"SELECT COUNT(*) n FROM listings WHERE category=? AND {FEATURED_LIVE_SQL}",
+                    (category, db.now()), one=True)["n"]
+
+
+def featured_slots(category):
+    """{'taken', 'total', 'full', 'category'} for one category. 'category' is the plain name, e.g. 'SaaS'."""
+    total, taken = featured_total(), featured_count(category)
+    c = catalog.CATS_BY_SLUG.get(category)
+    name = (c["name"].replace(" for Sale", "") if c else category)
+    return dict(taken=taken, total=total, full=taken >= total, category=name)
+
+
+def featured_room(listing_id):
+    """True when this listing may be Featured: it already is, or its category has a free slot."""
+    l = db.query("SELECT id, category, is_featured, status, featured_until FROM listings WHERE id=?",
+                 (listing_id,), one=True)
+    if not l:
+        return False
+    live = (l["is_featured"] and l["status"] == "published"
+            and (l["featured_until"] is None or l["featured_until"] >= db.now()))
+    return bool(live) or not featured_slots(l["category"])["full"]
+
+
+def featured_full_message(category):
+    s = featured_slots(category)
+    return (f"All {s['total']} Featured slots in {s['category']} are taken. "
+            "Join the waiting list from My listings and we'll email you when one opens.")

@@ -102,6 +102,10 @@ def featured_checkout(u, listing_id, plan_key):
     plan = current_app.config["FEATURED_PLANS"].get(plan_key)
     if not plan or not plan["stripe_price_id"]:
         raise BillingError("Featured listings aren't available for purchase yet.")
+    from . import marketplace as M
+    row = db.query("SELECT category FROM listings WHERE id=?", (listing_id,), one=True)
+    if not row or not M.featured_room(listing_id):
+        raise BillingError(M.featured_full_message(row["category"]) if row else "Listing not found.")
     site = current_app.config["SITE_URL"]
     md = {"user_id": u["id"], "kind": "featured", "listing_id": listing_id, "plan": plan_key}
     return _post("checkout/sessions", {
@@ -160,6 +164,18 @@ def verify_signature(payload: bytes, header: str, secret: str, tolerance=300):
     return any(hmac.compare_digest(expected, s) for s in sigs)
 
 
+def _slot_free(listing_id):
+    """False (and an email to the admins) when making this listing Featured would go over the category's slots."""
+    from . import mailer, marketplace as M
+    if M.featured_room(listing_id):
+        return True
+    row = db.query("SELECT category, title FROM listings WHERE id=?", (listing_id,), one=True)
+    if row:
+        current_app.logger.error("featured refused: category %s is full (listing %s)", row["category"], listing_id)
+        mailer.admin_featured_refused(listing_id, row["title"], M.featured_slots(row["category"])["category"])
+    return False
+
+
 def handle_event(evt):
     """Idempotent webhook handling. Returns a short string for logs."""
     if db.query("SELECT 1 FROM stripe_events WHERE id=?", (evt["id"],), one=True):
@@ -171,6 +187,8 @@ def handle_event(evt):
     if t == "checkout.session.completed":
         md = obj.get("metadata") or {}
         uid = int(md.get("user_id") or obj.get("client_reference_id") or 0)
+        if md.get("kind") == "featured" and md.get("listing_id") and not _slot_free(int(md["listing_id"])):
+            return "featured refused: category full"
         if md.get("kind") == "featured" and md.get("listing_id"):
             # Featured until the subscription events say otherwise; a first period
             # end is set when customer.subscription.* arrives.
@@ -189,6 +207,8 @@ def handle_event(evt):
         if md.get("kind") == "featured":
             live = status in ("active", "trialing", "past_due")
             lid = int(md.get("listing_id") or 0)
+            if live and not _slot_free(lid):
+                return "featured refused: category full"
             db.execute("UPDATE listings SET is_featured=?, featured_subscription_id=?, featured_until=? "
                        "WHERE (id=? AND seller_id=?) OR featured_subscription_id=?",
                        (1 if live else 0, obj.get("id"), _featured_until(_period_end(obj)) if live else None,

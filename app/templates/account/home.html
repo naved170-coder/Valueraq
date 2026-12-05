@@ -6,6 +6,7 @@
   <header class="page-head"><h1>Hello{% if user.name %}, {{ user.name }}{% endif %}</h1>
     <p class="meta-line"><span>Plan: <b>{{ {'free':'Free','trial':'Pro trial','pro':'Pro'}[user.plan] }}</b>{% if trial_days is not none %} · {{ trial_days }} day{{ '' if trial_days == 1 else 's' }} left{% endif %}{% if pro_free_until and user.plan != 'pro' %} · <b>Pro free until {{ pro_free_until|datetime_utc|replace(' 00:00','') }}</b> (launch offer){% endif %}</span></p>
   </header>
+  {% if is_founder %}<p class="alert good founder-line" role="status"><b>Founding member:</b> Pro at ${{ cfg.FOUNDER_PRICE_MONTHLY }}/month or ${{ cfg.FOUNDER_PRICE_YEARLY }}/year for life after {{ founder_end|long_day }}.</p>{% endif %}
   {% if steps_done < steps|length %}
   <section class="panel start" aria-labelledby="start-h">
     <h2 id="start-h">Getting started <span class="muted">· {{ steps_done }} of {{ steps|length }} done</span></h2>
