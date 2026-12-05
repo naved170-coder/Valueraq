@@ -1,7 +1,7 @@
 ---
 title: How Accurate Is a Business Valuation Calculator?
-meta_title: How Accurate Is a Business Valuation Calculator?
-meta_description: A valuation calculator gives a range, not a price, and is only as accurate as your inputs. See a worked error example and checklist. Free calculator included.
+meta_title: How Accurate Is a Business Valuation Calculator? (Test It)
+meta_description: A calculator gives a range, not a price. See what it can't see, a worked input error, calculator vs appraisal and a 5-minute test. Free calculator included.
 h1: How Accurate Is a Business Valuation Calculator?
 section: Quick answers
 cluster: analysis
@@ -36,6 +36,18 @@ Two things set how close it gets: how true your inputs are, and how well the cal
 
 VALUERAQ states these limits in its [methodology](/methodology/): inputs are not verified, default multiples are editorial assumptions rather than averages from a transaction dataset, and results are not appraisals or advice. Each result also carries a confidence rating that describes how much information it rests on, not the chance of selling at that price.
 
+## What a calculator can and cannot see
+
+| Item | Can a calculator see it? | What to do about it |
+|---|---|---|
+| The profit you type | Yes, but it cannot check it | Match it to bank and payment records |
+| Add-backs | Only as part of your profit figure | List each one with proof |
+| Owner hours, age, growth, largest channel | If the tool asks | Enter the cautious figure when unsure |
+| One large customer | If the tool asks | Work out the largest customer's share first |
+| Platform risk, such as a rule change | Only in part | Write down which platforms you depend on |
+| Deal terms, such as an earnout or seller financing | No | Compare the cash paid at closing, not only the headline price |
+| Who the buyer is and how much they want it | No | Let real offers test the range |
+
 ## Worked example: how an input error becomes a value error
 
 Using VALUERAQ's default 3.2x midpoint for a profit-based business (an assumption, not market data):
@@ -54,6 +66,18 @@ A $1,000 monthly error is a 25% error in profit, and it moves the midpoint by $3
 - Run the calculator twice, with a cautious and a confident set of inputs, and look at the gap.
 - Compare the result with a second method, such as [revenue vs profit multiples](/guides/revenue-vs-profit-multiples/).
 - For a deal worth real money, ask an accountant or a professional appraiser to review it.
+
+## Calculator, professional appraisal or broker opinion?
+
+| | Calculator | Professional appraisal | Broker opinion |
+|---|---|---|---|
+| What you get | A range from fixed rules | A written opinion on your business and records | A view of what the business might list for |
+| Time needed | Minutes | Longer, because records are reviewed | Depends on the broker |
+| Cost | Often free | A paid service; ask for a quote | Ask how the broker is paid before you start |
+| Checks your records | No | Ask what will be checked | Ask what will be checked |
+| Fits | A first estimate | Lenders, disputes, tax or large deals | Sellers who want help finding a buyer |
+
+A broker may earn more if you list with them, so ask how the figure was reached and compare it with your own range.
 
 ## Same business, two sets of inputs
 
@@ -75,6 +99,12 @@ The profit is the same in both rows, yet the midpoints are $48,000 apart ($183,0
 5. Write down what the calculator left out, such as seasonality, a key supplier or a pending platform change, and decide how much each could move the price.
 
 For context only, BizBuySell reports a median sold earnings multiple of 3.28 for website and ecommerce businesses sold from 2021 to 2025, across 1,661 sold listings. {{BRAND}}'s default website midpoint is 3.2. They are different measures from different data, and those listings lean toward larger, broker-sold businesses, so use the figure as a reference point and not as proof that any calculator is right.
+
+## Why the result is a range, and why a sale price can differ
+
+{{BRAND}}'s valuation tools show a low, a midpoint and a high figure rather than one number. The tools start from a default range of multiples and move it for the risk factors you enter, as set out in the [methodology](/methodology/). A range does not remove the risk of a wrong input: if profit is overstated, all three figures are overstated.
+
+An asking price is what a seller hopes for, and a sale price is what a buyer agrees to pay. The two can differ after due diligence, negotiation and changes to the terms. A calculator result is neither of them. It is a starting point to test against offers.
 
 ## When a calculator is not enough
 

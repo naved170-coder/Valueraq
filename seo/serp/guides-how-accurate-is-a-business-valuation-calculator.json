@@ -39,6 +39,7 @@
   "Business Valuation Calculators: Not the Value They Seem to Be"
  ],
  "collected": "2026-12-04",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+ "applied": "2026-12-05",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped.",
+ "applied_note": "Added what-a-calculator-can-see table, calculator vs appraisal vs broker table, section on ranges and asking vs sale price; new title and description"
 }

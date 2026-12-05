@@ -37,6 +37,7 @@
   "How to Find Apps for Sale"
  ],
  "collected": "2026-12-04",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+ "applied": "2026-12-05",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped.",
+ "applied_note": "Added Apple vs Google transfer comparison, revenue cut-off section, third-party account handover and time-to-buy FAQ; new title and description"
 }

@@ -1,7 +1,7 @@
 ---
 title: Website Flipping: How It Works and What to Check
-meta_title: Website Flipping: How It Works, Risks, Worked Flip
-meta_description: Website flipping means buying a site, improving it and reselling it. See a flip with real arithmetic, three outcomes and a risk checklist. Free tool included.
+meta_title: Website Flipping: Worked Flip, Risks & 90-Day Plan
+meta_description: Buy, improve and resell a website: see one flip in three outcomes with real arithmetic, a transfer checklist and a 90-day plan. Free calculator included.
 h1: Website Flipping: How It Works and What to Check
 section: Buying
 cluster: website
@@ -10,7 +10,7 @@ page_type: article
 answer: Website flipping is buying an existing website, improving its profit or reducing its risk, and selling it for more than you paid. In the worked example below, a $45,000 purchase returns about 51% in the good case, roughly breaks even in the flat case and loses about 32% if traffic drops. The gain depends on the price you pay, not the work you do.
 keywords: website flipping, flipping websites, website flipping sites, how to flip a website, website flipping risks
 published: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-05
 publish_at: 2026-11-09T01:00Z
 image: /static/img/articles/website-flipping-guide.png
 image_alt: Website Flipping: How It Works and What to Check (VALUERAQ guide)
@@ -151,6 +151,35 @@ A flip's costs go beyond the price and the repairs. Plan for these:
 
 None of these is safer by default. They carry different risks.
 
+## Contract points for the buy side
+
+- **Asset list:** every domain, account, file, list and licence included in the price.
+- **Seller promises:** that they own what they sell and the figures given are true. See [representations and warranties](/glossary/representations-and-warranties/).
+- **Non-compete:** the seller does not start a copy of the site. See [non-compete agreement](/glossary/non-compete-agreement/).
+- **Training period:** how long the seller answers questions, and how many hours.
+- **Escrow release:** exactly what must be working in your accounts before money is released.
+
+## Transfer: treat it as its own step
+
+| Move | Check before releasing payment |
+|---|---|
+| Domain | It shows in your registrar account |
+| Hosting and files | The site loads from your hosting and you hold a backup |
+| Analytics and search data | You have access and history is intact |
+| Ad and affiliate accounts | Many cannot be handed over, so apply for your own and replace the codes |
+| Email list and tools | Privacy rules and consent allow the move, and test emails send |
+| Logins | Passwords and recovery details are changed to yours |
+
+## Your first 90 days after buying
+
+| Days | Focus | Why it can raise the sale price |
+|---|---|---|
+| 1 to 30 | Change little; record a baseline of traffic, income and costs | Later gains can be proved |
+| 31 to 60 | Fix broken pages, slow pages and lost income links; test one change at a time | Protects and lifts profit |
+| 61 to 90 | Add a second income source, write down processes, keep monthly records | Less dependence on one source and on you |
+
+Keep the records going after day 90. A buyer will want to see that the improvement lasted, not only one good month.
+
 ## A checklist before you pay for a site
 
 1. **Value it yourself first.** Use the [website valuation tool](/tools/website-valuation/) with your cautious figures, and compare the result with the asking price.
@@ -183,6 +212,10 @@ Overpaying, followed by a fall in traffic or profit before you sell. Both can be
 ### Do I need to pay tax on a flip?
 
 Usually a gain has some tax treatment, but the rules depend on where you live. This guide does not give tax rules. Ask an accountant.
+
+### How long should you hold a site before selling?
+
+Hold it long enough to show that the improvement lasts. Buyers often look at twelve months of profit, so a gain seen for only a few months may be discounted. The six months in the example is an assumption, not a recommendation.
 
 ## Sources
 

@@ -1,7 +1,7 @@
 ---
 title: How Do You Buy a Domain Name?
-meta_title: How to Buy a Domain Name: 4 Routes & Checklist
-meta_description: Buy a domain from a registrar, an aftermarket listing, an auction or a broker. See how the four routes differ, a buyer checklist and why to use escrow.
+meta_title: How to Buy a Domain Name, Even If It's Taken (Checklist)
+meta_description: Register a free name, or buy a taken one from its owner. Compare 4 routes, see how to set a price limit, check trademarks and pay safely through escrow.
 h1: How Do You Buy a Domain Name?
 section: Quick answers
 cluster: domains
@@ -52,6 +52,27 @@ A [premium domain](/glossary/premium-domain/) is one the registry or a seller pr
 - You have read the escrow service's terms.
 - The name does not infringe a known brand.
 - You can afford the yearly renewal fee.
+
+## How to buy a domain someone already owns
+
+1. **Visit the address.** A parked page or "for sale" notice may give a way to make an offer.
+2. **Look up the registration.** A WHOIS or RDAP lookup shows the registrar and may show contact details.
+3. **If the owner is hidden.** Many owners use privacy protection. Try the contact form or forwarding email shown in the record, ask the registrar how to reach the holder, or use a [domain broker](/glossary/domain-broker/).
+4. **Send a short, polite message.** Name the domain, ask if it is for sale and do not reveal your top price.
+5. **No reply?** Decide on a second choice name or ending rather than waiting without a date. You have no right to a name just because it is unused.
+
+## How to judge a fair price
+
+| Factor | Question to ask |
+|---|---|
+| Length and spelling | Can someone type it correctly after hearing it once? |
+| Ending | Is it the ending your customers expect? |
+| Comparable sales | What have similar names actually sold for, as opposed to being listed at? |
+| Existing visits | Can the seller show traffic from people typing the name, with records? |
+| Earnings | Does a live site on it make a profit you can verify? |
+| Risk | Is there a trademark, spam or penalty problem? |
+
+**Check trademarks before you offer.** Search the trademark register in each country where you will trade. In the main English-speaking markets that means the US, UK, Canadian and Australian offices. Buying a name does not give you the right to use someone else's brand.
 
 ## Worked example: setting your limit on a domain with a live site
 

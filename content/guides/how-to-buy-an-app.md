@@ -1,7 +1,7 @@
 ---
 title: How to Buy an App: What to Check Before You Pay
-meta_title: How to Buy an App: 12 Checks Before You Pay
-meta_description: Buying an app? Check payouts, subscribers, install sources and the store transfer before you pay, with a priced example. Free calculator included.
+meta_title: How to Buy an App: 12 Checks + Apple vs Google Transfer
+meta_description: Check payouts, subscribers, installs and transfer rules before you pay, with Apple vs Google compared and a priced example. Free calculator included.
 h1: How to Buy an App: What to Check Before You Pay
 section: Buying
 cluster: app
@@ -10,7 +10,7 @@ page_type: article
 answer: To buy an app, ask for 12 months of store payout statements, check how much of the profit is subscriptions and how many subscribers leave, see where installs come from, price it with a profit multiple, agree terms in writing, pay through escrow and move ownership with Apple's or Google's own transfer process.
 keywords: how to buy an app, mobile apps for sale, buy an app business, buying an app checklist, app for sale
 published: 2026-11-11
-updated: 2026-11-26
+updated: 2026-12-05
 publish_at: 2026-11-11T01:00Z
 image: /static/img/articles/how-to-buy-an-app.png
 image_alt: Featured image for the guide How to Buy an App
@@ -147,6 +147,21 @@ Google says "both Google Play developer accounts need to be registered and activ
 
 Open an account on each store you need well before the deal closes. The full process is in [how to transfer an app to a new owner](/guides/how-to-transfer-an-app-to-a-new-owner/).
 
+### Apple and Google side by side
+
+| Question | Apple App Store | Google Play |
+|---|---|---|
+| Reviews and ratings | Retained during and after transfer | Move with the app |
+| What stays behind or needs new setup | Apple Pay merchant ID, Game Center groups and matchmaking configuration | Promotions, test groups and earnings reports |
+| Earlier orders | Agree payout dates in your contract | Orders created before the transfer remain in the original account |
+| Receiving account | Latest agreements accepted, not pending | Registered and active; payments profile for paid apps |
+
+### Agree the revenue cut-off date
+
+Pick one date and time after which sales belong to you, and write down how each side will pay over money that lands in the other's account. Store payouts arrive after the sale itself, so money for the seller's period can still be outstanding at closing. Ask for the payout statements covering the changeover.
+
+List the third-party accounts too, such as analytics, crash reporting, push notifications, ads and servers. A store transfer does not move them by itself, so plan each one: transfer it, add you as owner, or replace it with your own.
+
 ## Step 6: Agree terms in writing
 
 Once you are happy with the checks, the usual order is a [letter of intent](/glossary/letter-of-intent/), a period of due diligence, and then a [purchase agreement](/glossary/purchase-agreement/). Settle these points:
@@ -192,6 +207,10 @@ Apple says an app retains its reviews and ratings during and after a transfer, a
 ### Is it safe to buy an app from a stranger online?
 
 It can be, with care. Check the payouts yourself, use escrow, and never accept a login instead of a transfer. Our [buyer safety](/buyer-safety/) page explains common problems.
+
+### How long does it take to buy an app?
+
+It depends on how fast the seller provides records, how long your checks take and whether both store accounts are ready. Open your developer accounts early and agree target dates in the letter of intent.
 
 ## Sources
 

@@ -1,7 +1,7 @@
 ---
 title: How to Value a Membership Site
-meta_title: How to Value a Membership Site (Worked Examples)
-meta_description: A membership site is valued on profit and how long members stay. See the formulas, a churn-adjusted worked example and a value table. Free tool, no sign-up.
+meta_title: How to Value a Membership Site (2.5x to 4x Profit Examples)
+meta_description: Membership sites often start at 2.5x to 4x yearly profit in our model, then churn moves it. See worked examples, LTV and a handover plan. Free tool included.
 h1: How to Value a Membership Site
 section: Valuation
 cluster: valuation
@@ -10,7 +10,7 @@ page_type: article
 answer: A membership site is usually valued as a multiple of its yearly profit, then adjusted for how long members stay. Recurring revenue and low churn raise the range; high churn, owner-made content and dependence on one platform lower it. Work out annual profit, pick the method that fits, and test the result at a few churn rates.
 keywords: membership site valuation, how to value a membership site, subscription business valuation, membership website worth, membership site churn
 published: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-05
 publish_at: 2026-11-07T01:00Z
 image: /static/img/articles/how-to-value-a-membership-site.png
 image_alt: How to Value a Membership Site (VALUERAQ guide)
@@ -23,6 +23,8 @@ cta_text: To see how churn and margin move a range, enter your own figures in th
 ## Key takeaway
 
 A membership site sells ongoing access: members pay every month or year for content, a community, courses, tools or support. That recurring payment is what buyers like. It makes income more predictable than one-off sales, so a membership site can earn a better multiple than a business that has to find every customer again each month.
+
+What multiple applies? For a profit-based membership site, VALUERAQ's default starting range is 2.5x to 4.0x yearly profit (a platform assumption, not market data), before adjustments.
 
 But recurring revenue is only worth what stays. Members leave, and the pace at which they leave (churn) decides how long the income lasts. In practice a buyer looks at five things: annual profit, how many members cancel each month, how much of the work the owner does, how members find the site, and how clean the records are.
 
@@ -130,6 +132,30 @@ If you only want a quick idea, here are the default profit-method ranges for a r
 
 These are starting points before adjustments. A site with rising revenue, low churn and little owner involvement could sit above the midpoint, and one with the opposite could sit below it.
 
+## Member lifetime value in one line
+
+**LTV = average monthly revenue per member × gross margin ÷ monthly churn.** For the example site that is $25 × 88% ÷ 4% = **$550** of gross profit per member over their expected stay. At 7% churn the same member is worth about $314. Compare it with what you spend to win a member. See [customer lifetime value](/glossary/ltv/).
+
+## How active subscriptions move to a new owner
+
+Ask this before you agree a price, because it decides how much recurring revenue the buyer really receives.
+
+| Route | What happens | Effect |
+|---|---|---|
+| The payment account or billing records move with the business | Renewals may carry on, if the payment provider allows it | Least disruption |
+| The buyer uses a new payment account and the provider moves saved payment details | Needs the provider's help and time | Plan it before closing and test a renewal |
+| Saved payment details cannot be moved | Members must subscribe again | Some will not, so handover-month churn rises |
+
+Payment providers set their own rules, so get their answer in writing. If members may need to sign up again, a buyer may offer less or hold part of the price back until renewals are confirmed. See [holdback](/glossary/holdback/).
+
+## Member data at the sale
+
+- Check that your privacy notice allows member data to pass to a new owner.
+- Check what consent members gave for emails and community access.
+- Export the member list, join dates, plans and renewal dates, and keep the file secure.
+- Do not copy card details yourself. Moving them is for the payment provider.
+- Ask a lawyer about the privacy rules where your members live, including the US, UK, Canada and Australia.
+
 ## What lowers the value of a membership site
 
 The adjustments buyers apply are the same ones VALUERAQ's tools use. The numbers below are default adjustments from the methodology, not market data.
@@ -203,6 +229,10 @@ They can. Annual plans bring cash earlier and reduce how often members choose to
 ### Can I sell a membership site that depends on me?
 
 Yes, but expect a lower price and more questions. Document how the site runs, train others to deliver the content or moderate, and offer a handover period. See [key person risk](/glossary/key-person-risk/).
+
+### Can I sell a membership site without losing members?
+
+Some loss is possible. You can reduce it by keeping billing in place where the provider allows it, telling members clearly what changes, keeping the content schedule and having the seller stay for a [transition period](/glossary/transition-period/).
 
 ## Sources
 

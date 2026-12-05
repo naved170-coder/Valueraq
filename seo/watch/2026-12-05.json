@@ -1,7 +1,28 @@
 {
- "status": "ok",
- "summary": "Morning self-check started.",
- "checks": [],
- "fixed": [],
- "needs_owner": []
+ "status": "needs_owner",
+ "summary": "The site checks passed and 5 pages were improved; the Canada article is waiting for your approval and saved research lasts about 6 days.",
+ "checks": [
+  "Last night's run (2026-12-04): done, 1 article (Canada, held for approval), 0 improvements",
+  "Queue: only last night's article is scheduled (5 Dec 6 am Pakistan, held); no researched reference pages are left, so no catch-up run was done",
+  "Tests: 151 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 287 URLs, 0 critical, 0 warnings",
+  "Deploy: the last code deploy before this check was live; no error-level log lines since 4 Dec 03:00 UTC",
+  "Pages live check: snapshot not read, skipped",
+  "Task data: last night's article, images and release time match the repository",
+  "Article written last night: yes (selling an online business in Canada)",
+  "Calendar supply: 12 days still have unwritten pages",
+  "Pages held for approval (held files in the repository): 6",
+  "Competitor research supply: 12 unwritten topics have saved research (4 of them held), about 6 days",
+  "Improvement research left: 3 unused files",
+  "Rankings snapshot read (logged 5 Dec, Google figures to 4 Dec): 4 clicks and 4,792 impressions in the last 7 days, against 9 and 4,636 the 7 days before (average positions, not live ranks)",
+  "Ranking review: not due today (Saturday)"
+ ],
+ "fixed": [
+  "Improved 5 pages from competitor research: /guides/how-accurate-is-a-business-valuation-calculator/, /guides/how-to-buy-a-domain-name/, /guides/how-to-value-a-membership-site/, /guides/website-flipping-guide/, /guides/how-to-buy-an-app/"
+ ],
+ "needs_owner": [
+  "Approve or reject the Canada article in Admin, Approvals. It was due to go live today at 6 am and stays hidden until you decide.",
+  "Competitor research runs out in 6 days (around 11 December): ask Claude to collect the next pages, including some glossary and question pages."
+ ]
 }

@@ -31,6 +31,7 @@
   "How to Price a Membership Site"
  ],
  "collected": "2026-12-04",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped."
+ "applied": "2026-12-05",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped.",
+ "applied_note": "Added LTV formula with example, subscription handover table, member data checklist, FAQ on keeping members; multiple range in title and description"
 }
