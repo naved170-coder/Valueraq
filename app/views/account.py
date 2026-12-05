@@ -422,8 +422,10 @@ def listings():
             d["own_host"] = ownership.host_of(r["website_url"])
             d["own_code"] = ownership.code_for(r) if d["own_host"] else None
         decorated.append(d)
+    interest = {r["listing_id"] for r in db.query("SELECT listing_id FROM feature_interest WHERE user_id=?",
+                                                  (g.user["id"],))}
     return _r("account/listings.html", listings=decorated, billing_enabled=billing.enabled(),
-              featured_plans=current_app.config["FEATURED_PLANS"],
+              featured_plans=current_app.config["FEATURED_PLANS"], interest=interest,
               featured_ok=request.args.get("featured") == "success")
 
 
@@ -465,6 +467,8 @@ def listing_edit(lid):
                 db.execute("UPDATE listings SET ownership_verified_at=NULL, ownership_method=NULL, ownership_host=NULL "
                            "WHERE id=?", (lid,))
             M.refresh(lid)
+            if new_status == "pending" and l["status"] == "draft":
+                return redirect(url_for("account.listing_in_review", lid=lid))
             flash("Changes saved. Edited listings are re-checked before they go live again.", "ok")
             return redirect(url_for("account.listings"))
     return _r("sell_form_page.html", data=data, errors=errors, cats=catalog.CATEGORIES,
@@ -496,7 +500,23 @@ def listing_status(lid):
     elif action == "submit" and l["status"] == "draft":
         M.set_status(lid, "pending", by=f"user:{g.user['id']}")
         mailer.admin_new_listing(l["title"], l["category"], g.user["email"])
+        return redirect(url_for("account.listing_in_review", lid=lid))
     return redirect(url_for("account.listings"))
+
+
+@bp.get("/account/listings/<int:lid>/in-review/")
+@auth.login_required
+def listing_in_review(lid):
+    """Where a seller lands after sending a listing for review: what to do while they wait."""
+    l = db.query("SELECT * FROM listings WHERE id=? AND seller_id=?", (lid, g.user["id"]), one=True)
+    if not l or l["status"] in ("removed", "suspended"):
+        abort(404)
+    s = insights.strength(l, ownership_verified=bool(l["ownership_verified_at"]))
+    has_site = bool(ownership.host_of(l["website_url"]))
+    return _r("account/listing_review.html", l=l, strength=s, has_site=has_site,
+              live=l["status"] == "published", pending=l["status"] == "pending",
+              verify_on=current_app.config["VERIFICATION_REQUESTS_ENABLED"],
+              verify_asked=bool(l["verification_requested_at"]) or (l["verification"] or "unverified") != "unverified")
 
 
 @bp.post("/account/listings/<int:lid>/feature/")

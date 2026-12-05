@@ -270,6 +270,21 @@ CREATE TABLE IF NOT EXISTS watchlist (
 );
 CREATE INDEX IF NOT EXISTS idx_watchlist_listing ON watchlist(listing_id);
 
+-- Phase 1 sellers: who asked to hear when Featured opens (one row per listing)
+CREATE TABLE IF NOT EXISTS feature_interest (
+    listing_id INTEGER PRIMARY KEY REFERENCES listings(id),
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    created_at INTEGER NOT NULL
+);
+
+-- Weekly seller email: one row per seller per week, inserted before sending so two workers never both send
+CREATE TABLE IF NOT EXISTS seller_digest_sent (
+    seller_id INTEGER NOT NULL REFERENCES users(id),
+    week TEXT NOT NULL,                      -- the Monday (Pakistan time), YYYY-MM-DD
+    created_at INTEGER NOT NULL,
+    PRIMARY KEY (seller_id, week)
+);
+
 CREATE TABLE IF NOT EXISTS listing_views (       -- one row per listing per UTC day, for seller analytics
     listing_id INTEGER NOT NULL REFERENCES listings(id),
     day TEXT NOT NULL,                       -- YYYY-MM-DD
@@ -586,6 +601,8 @@ MIGRATIONS = [
     ("users", "email_verified_at", "INTEGER"),
     # Pro first look (Dec 2026): when the saved-search alerts for buyers without Pro were sent.
     ("listings", "public_alert_at", "INTEGER"),
+    # Weekly seller email (Dec 2026): 1 once the seller unsubscribes with the link in the email.
+    ("users", "digest_optout", "INTEGER NOT NULL DEFAULT 0"),
 ]
 BACKFILL = {("users", "email_verified_at"): "UPDATE users SET email_verified_at=created_at",
             ("listings", "public_alert_at"): "UPDATE listings SET public_alert_at=published_at WHERE published_at IS NOT NULL"}

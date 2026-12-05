@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ page_title }} | {{ BRAND }}{% endblock %}
+{% block main %}
+<div class="wrap narrow-wide">
+  <header class="page-head"><h1>{{ page_title }}</h1><p class="lede">{{ message }}</p></header>
+  {% if confirm_sold %}
+  <form method="post" action="/account/mark-sold/{{ token }}/"><input type="hidden" name="csrf" value="{{ csrf_token() }}">
+    <button class="btn" type="submit">Yes, mark it as sold</button> <a class="btn ghost" href="/account/listings/">No, go back</a></form>
+  {% endif %}
+  {% if resume %}
+  <form method="post" action="/account/unsubscribe/{{ token }}/"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="resume" value="1">
+    <button class="btn ghost small" type="submit">Changed your mind? Turn them back on</button></form>
+  {% endif %}
+  {% if manage %}<p><a class="btn" href="/account/listings/">Go to My listings</a></p>{% endif %}
+</div>
+{% endblock %}
