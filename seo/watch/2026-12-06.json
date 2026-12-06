@@ -1,0 +1,26 @@
+{
+ "status": "needs_owner",
+ "summary": "The site checks passed; the Australia article is waiting for your approval and there is no research left for improving existing pages.",
+ "checks": [
+  "Last night's run (2026-12-05): done, 1 article (Australia, held for approval) and 4 pages improved",
+  "Queue: today's 6 am slot has the held Australia article; the 12 pm and 6 pm slots are empty because no researched reference pages are left, so no catch-up run was done",
+  "Tests: 160 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 290 URLs, 0 critical, 0 warnings",
+  "Deploy: newest deploy is live; no error-level log lines since 5 Dec 03:00 UTC",
+  "Pages live check: snapshot not read, skipped",
+  "Task data: last night's article, images, release time and improved pages match the repository",
+  "Article written last night: yes (selling an online business in Australia)",
+  "Calendar supply: 32 days still have unwritten pages",
+  "Pages held for approval (held files in the repository): 7",
+  "Competitor research supply: 33 unwritten topics have saved research (3 of them held), all of them articles; about 16 days by the runbook's count",
+  "Improvement research left: 0 unused files, so no pages were improved this morning",
+  "Rankings snapshot read (logged 5 Dec, Google figures to 4 Dec): 4 clicks and 5,103 impressions in the last 7 days, against 9 and 4,636 the 7 days before (average positions, not live ranks)",
+  "Ranking review and weekly report: not due today (Sunday)"
+ ],
+ "fixed": [],
+ "needs_owner": [
+  "Approve or reject the Australia article in Admin, Approvals. It was due to go live today at 6 am and stays hidden until you decide. If the Canada article is still waiting there, decide that one too.",
+  "Improvement research has run out: ask Claude to collect research for pages ranking 4-30, and for some new glossary and question pages, because none of those are left to write."
+ ]
+}
