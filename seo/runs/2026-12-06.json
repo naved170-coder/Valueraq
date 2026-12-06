@@ -1,0 +1,26 @@
+{
+ "summary": "Wrote 1 article (how to sell a newsletter), held for your approval in Admin, Approvals. No reference pages (none had saved research) and no improvements (all saved improvement research is used up).",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  {
+   "path": "/guides/how-to-sell-a-newsletter/",
+   "action": "new",
+   "type": "Article",
+   "score": 8.7,
+   "duplicate": "pass (closest: /guides/newsletter-valuation/, /guides/how-to-value-an-email-list/, /guides/how-to-sell-a-website/)",
+   "images": "1 featured, 2 charts",
+   "serp": "used",
+   "keywords": ["how to sell a newsletter", "sell my newsletter", "newsletter for sale", "sell a substack"],
+   "note": "HELD: mentions Canada's privacy law (PIPEDA) on sharing subscriber data and says rules differ by country. Releases 7 Dec 6 am Pakistan (2026-12-07T01:00Z) once approved."
+  }
+ ],
+ "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+ "checks": ["Tests: 160 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken"],
+ "improved": 0,
+ "notes": [
+  "Improvement research is used up: 0 files with applied null. Please run a research session to collect more.",
+  "No glossary or question pages today: the only topics with saved research are articles. Only one article is written per day.",
+  "Search figures from Render logs were not read this run; the topic was chosen by calendar order.",
+  "The platform transfer section stays general (no platform-specific claims) because no platform help pages are in the verified sources list."
+ ]
+}
