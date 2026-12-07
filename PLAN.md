@@ -124,6 +124,16 @@ Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is alr
 - 2026-12-04 — Naveed: create Product Hunt, Crunchbase and Indie Hackers profiles with hello@valueraq.com (texts given in chat, approved 9).
 - 2026-12-05 — Naveed: send 15-20 invitations a day to brokers and public sellers (kit: agents/outreach.md).
 - 2026-12-05 — Naveed: add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in Render (steps in agents/GOOGLE_SIGNIN_SETUP.md).
+- 2026-12-06 — Social media agent **Sonia** (VALUERAQ only; Facebook, LinkedIn, X). Pixel creates the posts (text,
+  code-made images, charts, short animations; no Higgsfield or other paid tools). Website posts 2 a day automatically
+  (7:30 pm and 3:30 am Pakistan time). Sonia replies to comments 4 times a day (3:40 am, 9:40 am, 3:40 pm, and inside
+  Rehan's 9:40 pm run; Haiku; stops at once if no new comments): simple ones answered, sensitive ones sent to Naveed in
+  Admin → Social. X posts without links (about $1/month in X credits; Naveed buys and sets a spending limit). LinkedIn
+  by "Copy and post" until LinkedIn approves the Community Management API for the LLC. Needs a rule change allowing
+  posts and replies on VALUERAQ's own three accounts only. Waiting for Naveed's go-ahead to build; Naveed to set up
+  the Facebook, X and LinkedIn developer apps and add their keys in Render.
+- 2026-12-07 — Admin → Agents: label the report's figures with the time they were taken (e.g. "Visitors (24 h, as of
+  9:15 pm)"), because the report keeps the snapshot Rehan used while the top cards are live. Agreed by Naveed.
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
 - 2026-12-05 — Naveed's decisions (build): 29 email capture on valuation results; 30 founding members (accounts created
   before 1 March 2027) keep Pro for life at $19/month or $169/year (normal Pro $29/$250), reminders 30/7/1 days before;
