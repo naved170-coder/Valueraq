@@ -4,6 +4,18 @@ Naveed sends 15 to 20 short, personal invitations a day. Agents never message an
 Pixel only prepare this list and the templates. Collected 2026-12-05. Rehan: top up this list in your runs when web
 search works, and track who listed in your report.
 
+## Send these 5 today (added 7 Dec 2026)
+
+Use the **Broker or agency** template. Write the date in "Sent" and any answer in "Reply" (or just tell Claude in a chat).
+
+| Firm | How to reach them | Sent | Reply |
+|---|---|---|---|
+| WeSellYourBusiness.com | info@wesellyourbusiness.com | | |
+| Acquisitions Direct | info@acquisitionsdirect.com | | |
+| Website Closers | websiteclosers.com/contact-us/ | | |
+| Latona's | form on latonas.com | | |
+| Windsor Drake | windsordrake.com/saas-business-brokers/ | | |
+
 ## Templates (copy, replace the [brackets])
 
 **Broker or agency** (use their contact page):
@@ -44,6 +56,8 @@ search works, and track who listed in your report.
 | 12 | L40 | l40.com | not stated | Tech, AI, SaaS M&A | homepage |
 | 13 | Livmo | livmo.com | not stated | SaaS M&A | homepage |
 | 14 | Linkbusiness | linkbusiness.com.au | Australia | General brokerage | broker page on site |
+| 15 | WeSellYourBusiness.com (added 7 Dec) | wesellyourbusiness.com | US (Delaware) | SaaS, ecommerce, agencies, apps | info@wesellyourbusiness.com |
+| 16 | Acquisitions Direct (added 7 Dec) | acquisitionsdirect.com | US | Ecommerce, FBA, SaaS | info@acquisitionsdirect.com |
 
 ## Public seller posts (reply on the same site; check the post is still open first)
 
