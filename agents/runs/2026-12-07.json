@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-07",
+ "status": "done",
+ "phase": "Phase 1: Website improvement",
+ "summary": "Still 0 live listings, so I added a 'send these 5 today' list of brokers at the top of the invitation kit (agents/outreach.md): please send those. I also fixed a misleading sign-up count and saved new research so the SEO run can improve 3 pages.",
+ "figures": {
+  "visitors_24h": 10,
+  "valuations_24h": 0,
+  "signups_7d": 1,
+  "listings_live": 0,
+  "paid": 0
+ },
+ "agents": {
+  "Rehan": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Read the figures and planned with Sage",
+    "Fixed the sign-up count",
+    "Added the 5-brokers list to the invitation kit"
+   ]
+  },
+  "Webster": {
+   "status": "idle",
+   "did": []
+  },
+  "Sage": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Challenged the plan: a short list to send beats a long one; research fewer pages"
+   ]
+  },
+  "Scout": {
+   "status": "done",
+   "model": "Haiku",
+   "did": [
+    "Found 2 new brokers; no usable new seller posts",
+    "Saved competitor research for 3 pages"
+   ]
+  },
+  "Pixel": {
+   "status": "idle",
+   "did": []
+  },
+  "Ranker": {
+   "status": "done",
+   "did": [
+    "Read: SEO run wrote 1 article (how to sell a domain name); self-check says improvement research had run out"
+   ]
+  }
+ },
+ "log": [
+  {
+   "t": "21:40",
+   "agent": "Rehan",
+   "text": "Not paused, no earlier run today. Figures logged 6 Dec: 480 visitors in 7 days (466 saw one page, 461 direct), 3 valuations, 1 sign-up, 0 live listings. Google: 2 clicks from 4,831 views."
+  },
+  {
+   "t": "21:42",
+   "agent": "Rehan",
+   "text": "Asked Sage to challenge the plan: more invitation leads, research for pages near page one, fix the sign-up count.",
+   "talk": true
+  },
+  {
+   "t": "21:42",
+   "agent": "Sage",
+   "text": "Give Naveed 5 to send today, research only a few pages, and label the old sign-up counts. Check the valuation-to-listing path.",
+   "talk": true,
+   "model": "Sonnet"
+  },
+  {
+   "t": "21:43",
+   "agent": "Scout",
+   "text": "Two brokers not yet in the kit. No open seller post from June to December could be confirmed.",
+   "model": "Haiku"
+  },
+  {
+   "t": "21:44",
+   "agent": "Scout",
+   "text": "Research saved for asking price, buying checklist, and marketplace vs broker. The documents page redirects elsewhere, so it was skipped.",
+   "model": "Haiku"
+  },
+  {
+   "t": "21:46",
+   "agent": "Rehan",
+   "text": "492 tests pass, audit has 0 warnings. I did not do Sage's path check tonight. Held articles are left for you in Admin, Approvals, as they state tax or privacy rules."
+  }
+ ],
+ "usage": {
+  "haiku": 2,
+  "sonnet": 1,
+  "opus": 0
+ },
+ "opus_reason": "",
+ "decisions": [
+  {
+   "title": "'Sign-up started' now counts only people who use the sign-up form",
+   "why": "It counted every opening of the page, crawlers included (10 starts against 1 sign-up in 7 days). Counts before 7 Dec are higher for that reason.",
+   "agent": "Rehan",
+   "commit": "5403d64",
+   "undo": "git revert 5403d64"
+  },
+  {
+   "title": "Invitation kit: 5 brokers to send today, 2 new brokers added",
+   "why": "0 live listings and very little real traffic. One broker can bring many listings.",
+   "agent": "Scout",
+   "commit": "37762a3",
+   "undo": "git revert 37762a3"
+  },
+  {
+   "title": "New competitor research for 3 pages near page one",
+   "why": "The SEO run had no research left for improving pages.",
+   "agent": "Scout",
+   "commit": "8c90325",
+   "undo": "git revert 8c90325"
+  }
+ ],
+ "proposals": [],
+ "done_proposals": [],
+ "next": [
+  "Ask which invitations were sent and watch for first listings",
+  "Walk the path from valuation to listing and look for drop-off points",
+  "SEO run to apply the 3 new research files"
+ ]
+}

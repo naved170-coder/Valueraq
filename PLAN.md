@@ -226,3 +226,6 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   confirmation; inline password minimum 8; rough price check and browser-saved draft in the form; password change no
   longer confirms email; daily `agents-funnel` log (sessions, channels, landing pages, sell-form starts and errors);
   tool box on glossary pages. Listing-form priority stays open (preview, progress, proof uploads).
+- 2026-12-07 — Rehan's run: "sign-up started" now counts only people who use the sign-up form (earlier counts include
+  crawlers); invitation kit has a "send these 5 today" list and 2 new brokers; fresh competitor research saved for 3
+  pages (asking price, buying checklist, marketplace vs broker) for Ranker to apply.
