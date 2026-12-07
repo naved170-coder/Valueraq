@@ -368,6 +368,20 @@
     "If the billing threshold has not been met, the new owner pays outstanding bills.",
     "The store can only be added to an organization or store with the same billing currency."
    ]
+  },
+  {
+   "id": "icann-transfer-faq",
+   "title": "ICANN, FAQs for registrants: transferring your domain name",
+   "url": "https://www.icann.org/resources/registrars/transfers/name-holder-faqs",
+   "verified": "2026-12-07",
+   "quotes": [
+    "An Auth-Code is required for a domain holder to transfer a domain name from one registrar to another.",
+    "Your registrar must provide you with the AuthInfo code within five (5) calendar days of your request.",
+    "You cannot transfer a domain name to a different registrar within 60 days of making changes to the registrant name"
+   ],
+   "facts": [
+    "Registrars must provide a reasonable way for name holders to remove lock status."
+   ]
   }
  ]
 }

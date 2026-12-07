@@ -1,0 +1,26 @@
+{
+ "summary": "Wrote 1 article (how to sell a domain name), set to publish 8 Dec 6 am Pakistan time. No reference pages and no improvements, because the saved research for those is used up.",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  {
+   "path": "/guides/how-to-sell-a-domain-name/",
+   "action": "new",
+   "type": "Article",
+   "score": 8.8,
+   "duplicate": "pass (closest: /guides/domain-appraisal-explained/, /guides/how-to-buy-a-domain-name/, /guides/how-to-transfer-a-website-to-a-new-owner/)",
+   "images": "1 featured, 2 charts",
+   "serp": "used",
+   "keywords": ["how to sell a domain name", "sell my domain name", "sell a domain", "domain name for sale"],
+   "note": "Not held. Example prices and fee rates are labelled as made up. Releases 2026-12-08T01:00Z."
+  }
+ ],
+ "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+ "checks": ["Tests: 160 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken", "External links: ICANN page opened today; SBA link is from the verified sources list"],
+ "improved": 0,
+ "notes": [
+  "Improvement research is used up: 0 pages waiting. Please run a research session to collect more, starting with pages Google shows at positions 4-30.",
+  "No glossary or question pages: the only unwritten topics with saved research are articles.",
+  "Google clicks are low: 2 clicks from 4,667 impressions in the 7 days to 6 Dec (0.04%), against 9 clicks the week before. Average position is about 55, so most pages are not on the first page yet.",
+  "The Admin rankings list still shows several searches where two of our pages compete (for example 'website worth' and 'net revenue')."
+ ]
+}
