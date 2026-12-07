@@ -1,0 +1,7 @@
+{
+ "status": "ok",
+ "summary": "Self-check started; tests, SEO audit and deploy are fine, remaining checks in progress.",
+ "checks": ["Tests: 160 passed", "seo-check: 0 problems", "SEO audit: 0 critical, 0 warnings", "Deploy: live"],
+ "fixed": [],
+ "needs_owner": []
+}
