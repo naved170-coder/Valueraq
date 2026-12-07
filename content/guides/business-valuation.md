@@ -9,7 +9,7 @@ order: 4
 answer: Most small digital businesses are valued with the market-multiple method, where a financial metric (usually annual profit, sometimes annual recurring revenue) is multiplied by a figure reflecting the business's risk and growth. Other methods, such as discounted cash flow or asset-based valuation, are used less often for small online businesses but help in specific cases.
 published: 2026-09-30
 keywords: digital business valuation, how to value an online business, how to value a digital business, online business valuation methods
-updated: 2026-11-08
+updated: 2026-12-07
 methodology_version: 1.0
 related: /tools/, /calculators/, /glossary/sde/, /glossary/ebitda/, /guides/revenue-vs-profit-multiples/, /tools/app-valuation/, /tools/newsletter-valuation/, /tools/ecommerce-valuation/
 cta: /tools/
@@ -27,7 +27,7 @@ A digital business is any business that earns most of its revenue online: websit
 The most common method for small online businesses. You take a financial metric and multiply it by a figure that reflects risk and growth.
 
 - **Profit multiples** apply to websites, apps, newsletters and ecommerce stores, using [seller's discretionary earnings (SDE)](/glossary/sde/) for owner-run businesses or [EBITDA](/glossary/ebitda/) for businesses with a management team.
-- **Revenue multiples**, usually on [ARR](/glossary/arr/), apply to SaaS and AI businesses whose recurring revenue is predictable, or which are investing their profit into growth. For AI products in particular, see [AI business value](/guides/ai-business-valuation/).
+- **Revenue multiples**, usually on [ARR](/glossary/arr/), apply to SaaS and AI businesses whose recurring revenue is predictable, or which are investing their profit into growth. For AI products in particular, see [AI business valuation](/guides/ai-business-valuation/).
 
 Multiples are quick to apply and easy to compare between listings. Their weakness is that the multiple itself involves judgement.
 

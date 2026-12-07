@@ -9,7 +9,7 @@ keywords: how to value a website, website valuation, website valuation formula, 
 order: 1
 answer: Most small websites are valued by multiplying their annual net profit by a multiple, typically a few times annual profit, and then moving that multiple up or down for the site's age, growth, traffic sources, monetization and the owner's workload. Traffic and revenue matter because they drive profit and signal risk, but profit is the number buyers pay for.
 published: 2026-09-30
-updated: 2026-12-03
+updated: 2026-12-07
 methodology_version: 1.0
 related: /tools/website-valuation/, /businesses-for-sale/websites/, /guides/digital-business-due-diligence/, /guides/revenue-vs-profit-multiples/
 cta: /tools/website-valuation/
@@ -113,7 +113,7 @@ The revenue figure uses the median revenue multiple of 0.90 from BizBuySell's pu
 
 Every method relies on the accuracy of the figures and on judgement about the future. Search engine changes, affiliate programme changes and new competitors can change a site's earnings quickly, and no model can predict them. Treat any estimate, including {{BRAND}}'s, as a starting point for negotiation and due diligence, not an appraisal.
 
-If you came here looking for a [website worth checker](/tools/website-valuation/), the tool takes your own profit, traffic and age figures and returns an estimated range, not an appraisal.
+If you are asking [how much is my website worth](/tools/website-valuation/), or came here looking for a [website worth checker](/tools/website-valuation/), the tool takes your own profit, traffic and age figures and returns an estimated range, not an appraisal.
 
 ## Frequently asked questions
 

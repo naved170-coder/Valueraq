@@ -10,7 +10,7 @@ page_type: article
 answer: A SaaS valuation multiple is the number you multiply annual recurring revenue (ARR) by to estimate what a subscription software business is worth. VALUERAQ's default range for a small SaaS business is 2.0 to 5.0 times ARR, and growth, churn, gross margin, customer concentration, age and owner workload move a business up or down from there.
 keywords: saas valuation multiples, saas revenue multiples, saas company valuation multiples, saas ebitda multiples, saas valuation, fair price for a saas business, saas business valuation, saas company valuation, saas worth
 published: 2026-10-07
-updated: 2026-12-05
+updated: 2026-12-07
 publish_at: 2026-10-07T01:00Z
 image: /static/img/articles/saas-valuation-multiples.png
 image_alt: Featured image for the guide SaaS Valuation Multiples, What They Are and How to Use Them
@@ -190,7 +190,7 @@ Profit multiples apply once a SaaS business is mature and reliably profitable. F
 
 ### Do AI products get the same multiples?
 
-{{BRAND}} uses a lower default range for AI businesses, 1.5 to 4.5 times ARR, because many depend on an outside model provider for both cost and capability. The [AI business valuation tool](/tools/ai-business-valuation/) applies it. To see how AI products are priced, read [AI business value explained](/guides/ai-business-valuation/).
+{{BRAND}} uses a lower default range for AI businesses, 1.5 to 4.5 times ARR, because many depend on an outside model provider for both cost and capability. The [AI business valuation tool](/tools/ai-business-valuation/) applies it. To see how AI products are priced, read our guide to [AI business valuation](/guides/ai-business-valuation/).
 
 ### How do I find the multiple behind an asking price?
 

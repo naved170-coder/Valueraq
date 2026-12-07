@@ -178,5 +178,20 @@
     "id": "e9862b4bad58",
     "date": "2026-12-03",
     "note": "Linked 'valuation of SaaS company' to /guides/saas-valuation/ from the ARR and MRR glossary pages"
+  },
+  {
+    "id": "81865c5aa53c",
+    "date": "2026-12-07",
+    "note": "Linked 'AI business valuation' to /guides/ai-business-valuation/ from the business valuation and SaaS multiples guides"
+  },
+  {
+    "id": "e93556b7260d",
+    "date": "2026-12-07",
+    "note": "Linked 'digital business valuation' to /guides/business-valuation/ from the buying and selling digital businesses guides"
+  },
+  {
+    "id": "d9c4c5616873",
+    "date": "2026-12-07",
+    "note": "Linked 'how much is my website worth' to /tools/website-valuation/ from the website selling and website valuation guides"
   }
 ]
