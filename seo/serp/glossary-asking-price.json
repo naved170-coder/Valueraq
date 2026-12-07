@@ -2,20 +2,62 @@
  "page": "glossary/asking-price",
  "query": "asking price",
  "results": [
+  "bizbuysell.com",
   "kvk.nl",
+  "quietlight.com",
   "loopnet.com",
-  "bizbuysell.com business value vs price",
-  "quietlight.com set asking price",
-  "bsale.com.au"
+  "inc.com"
  ],
- "studied": [],
+ "studied": [
+  {
+   "url": "https://www.bizbuysell.com/learning-center/article/business-value-vs-business-price/",
+   "words": 950,
+   "has": [
+    "value vs asking price vs sale price",
+    "asking price as opening number",
+    "sale price drivers (terms, diligence, market)",
+    "seller price padding for negotiation",
+    "sale-to-ask benchmark example"
+   ],
+   "figures": "sellers often ask 10-15% above valuation; 92% sale-to-ask example: $1M ask closes near $920K"
+  },
+  {
+   "url": "https://quietlight.com/set-asking-price-shouldnt-market-decide/",
+   "words": 875,
+   "has": [
+    "Make Offer listings and buyer interest",
+    "why not start high and negotiate down",
+    "pricing to market expectations",
+    "time cost to buyers"
+   ],
+   "figures": "no multiples or percentages; hypothetical seller wanting double the buyer's price"
+  },
+  {
+   "url": "https://kvk.nl/en/selling-and-takeovers/buying-a-business-determine-if-the-asking-price-is-realistic",
+   "words": 400,
+   "has": [
+    "asset-by-asset valuation check",
+    "corporate vs personal goodwill",
+    "memorandum of sale states asking price and basis",
+    "acquisition consultant"
+   ],
+   "figures": "none numeric"
+  }
+ ],
  "gaps": [
-  "Ranking pages are general glossary or finance definitions (one search checked, pages not opened). Our edge is the online-business angle: asking price vs value vs final sale price, and how to check if an online listing's asking price is fair (implied multiple)",
-  "Keep the first sentence a plain definition with the formula (if any), then a worked example using small online-business numbers",
-  "Add 2-3 FAQs that the ranking pages skip, and link to the related VALUERAQ tool or guide"
+  "Add the usual gap between asking and sale price with a benchmark: BizBuySell says sellers often list 10-15% above valuation and gives a 92% sale-to-ask example, so a $1M ask closes near $920K. Our page says the gap exists but gives no figure.",
+  "Explain the 'Make Offer' listing: Quiet Light argues it draws little serious interest because buyers cannot tell the seller's expectations. The page could say when to state a number and when to invite offers.",
+  "Tell readers to ask for the memorandum of sale, which should state the asking price and how it was set (kvk.nl). Our page does not say how a buyer can find the basis for a price.",
+  "Explain that the headline price is not always the cash received: seller financing and earnouts change what the seller gets (BizBuySell). Our sale-price section mentions only diligence findings and negotiation.",
+  "Separate corporate goodwill from personal goodwill when judging an asking price (kvk.nl). Personal goodwill leaves with the owner, so a price that counts it may not hold after the sale."
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-07",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added implied-multiple check table and three FAQs."
+ "titles": [
+  "Business Value vs. Sale Price: What Buyers and Sellers Need to Know",
+  "Setting the Asking Price For An Online Business",
+  "Buying a business? Determine if the asking price is realistic"
+ ],
+ "collected": "2026-12-07",
+ "applied": null,
+ "previous_applied": "2026-11-07: Added implied-multiple check table and three FAQs.",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
 }

@@ -1,54 +1,71 @@
 {
  "page": "guides/buying-digital-businesses",
- "query": "how to buy an online business",
+ "query": "buying an online business checklist",
  "results": [
-  "shopify.com/blog/how-to-buy-business-shopify-exchange",
-  "feinternational.com guide to buying an online business",
-  "flippa.com/blog/how-to-buy-a-money-making-online-business",
-  "revisionlegal.com",
-  "uk.businessesforsale.com"
+  "shopify.com",
+  "feinternational.com",
+  "bizbuysell.com",
+  "flippa.com",
+  "empireflippers.com"
  ],
  "studied": [
   {
-   "url": "feinternational.com/blog/guide-to-buying-an-online-business",
-   "words": 2800,
+   "url": "https://www.feinternational.com/blog/guide-to-buying-an-internet-business/",
+   "words": 2750,
    "has": [
-    "why buy",
     "7-step process",
     "what to look for",
-    "how much to pay",
+    "offer and LOI terms",
+    "due diligence",
     "completing the acquisition",
-    "checklists: prospectus, offer terms, due diligence, asset transfer",
-    "timelines"
+    "list of 12 assets to transfer",
+    "post-sale training",
+    "escrow options"
    ],
-   "figures": "due diligence 1-10 business days; 4-week training; 60-day domain lock"
+   "figures": "due diligence 1-10 business days; non-compete 2-3 years; about 4 weeks post-sale support; 60-day domain transfer lock; Escrow.com below $500K"
   },
   {
-   "url": "shopify.com/blog/how-to-buy-business-shopify-exchange",
-   "words": 2300,
+   "url": "https://www.shopify.com/blog/how-to-buy-business-shopify-exchange",
+   "words": 4500,
    "has": [
     "9-step process",
-    "where to buy online",
-    "why buy",
-    "things to consider",
-    "financing options",
-    "LOI contents",
-    "documents to review",
-    "owner quotes",
+    "how long it takes",
+    "pros and cons",
+    "9-item due diligence list",
+    "6 red flags",
+    "SBA financing",
     "FAQ"
    ],
-   "figures": "none"
+   "figures": "median US small business sale $349,250; average 2.7x SDE; SBA 7(a) cap $5M; at least 10% equity injection for change-of-ownership loans; 125-day average sale"
+  },
+  {
+   "url": "https://empireflippers.com/due-diligence-checklist/",
+   "words": 4750,
+   "has": [
+    "document checklist",
+    "transfer of accounts and assets",
+    "red flags",
+    "questions to ask seller before offer",
+    "ecommerce, SaaS and content extras",
+    "due diligence timing"
+   ],
+   "figures": "at least 12 months of P&L; due diligence 30-90 days for brick-and-mortar, 1-2 weeks for online; listing minimum $2,000 per month net profit; typical multiples 1.7x-5x"
   }
  ],
  "gaps": [
-  "Add a timeline table (search, offer, due diligence, escrow, handover) with typical durations",
-  "Add financing options summary (link)",
-  "Add LOI contents checklist",
-  "Add 'where to find businesses' section (neutral, no competitor names unless held)",
-  "Add FAQ"
+  "Give due diligence durations by deal type: 1-10 business days for small deals (FE International), and 1-2 weeks for online businesses against 30-90 days for brick-and-mortar (Empire Flippers). Our page says only that small deals close in weeks.",
+  "Add a red-flag list of six warning signs, such as financials that do not reconcile with tax returns, revenue concentrated in one or two customers, and a seller who will not share detail after an NDA (Shopify). Our page covers buyer mistakes, not warning signs in a listing.",
+  "State the typical non-compete length (2-3 years) and post-sale support (about four weeks), as FE International does. Step 5 and Step 7 leave both periods open.",
+  "Add the 60-day domain transfer lock that follows some registrant contact changes (ICANN rule, cited by FE International). Step 7 covers the handover order but not this timing.",
+  "Add the SBA 7(a) facts a buyer needs: a $5M loan cap and at least a 10% equity injection for change-of-ownership loans (Shopify). The financing section links out without figures."
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-09",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Stage timeline table, where-to-find section, offer checklist, financing link, two FAQs; new title and description."
+ "titles": [
+  "Buying an Online Business | FE International",
+  "How To Buy a Business: Step-by-Step Guide (2027) - Shopify",
+  "M&A Due Diligence Checklist for Buying a Business"
+ ],
+ "collected": "2026-12-07",
+ "applied": null,
+ "previous_applied": "2026-11-09: Stage timeline table, where-to-find section, offer checklist, financing link, two FAQs; new title and description.",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
 }

@@ -1,21 +1,65 @@
 {
  "page": "guides/ways-to-sell-a-digital-business",
- "query": "broker vs marketplace vs selling directly",
+ "query": "marketplace vs broker to sell business",
  "results": [
-  "websiteclosers.com marketplace versus website",
-  "baton.com broker vs marketplace",
-  "thedigitalmerchant.com advisory vs marketplace",
-  "exitbid where to sell an online business",
-  "investors.club 50 websites to buy or sell"
+  "baton.com",
+  "privsource.com",
+  "websiteclosers.com",
+  "thedigitalmerchant.com",
+  "hahnbeck.com"
  ],
- "studied": [],
+ "studied": [
+  {
+   "url": "https://www.baton.com/resources/own/marketplace-vs-broker",
+   "words": 950,
+   "has": [
+    "what a broker brings",
+    "what a marketplace offers",
+    "where most sellers land",
+    "what to consider before deciding"
+   ],
+   "figures": "broker commission 10-15% of final price, some brokers also charge upfront fees or retainers; marketplace flat or lower success fee; no closing timeline given"
+  },
+  {
+   "url": "https://www.privsource.com/posts/marketplace-or-ma-advisor-to-sell-a-business",
+   "words": 1250,
+   "has": [
+    "broker vs advisor line",
+    "cost of each route",
+    "marketplace listing role",
+    "questions to ask an advisor",
+    "size-based routing",
+    "fee comparison table"
+   ],
+   "figures": "broker 8-15% for sales of $1M or less, most often 10%, minimum fees $10K-$25K; broker under about $1M SDE; advisor above about $2M EBITDA; Main Street sales 6-10 months, lower-middle-market 11-12 months"
+  },
+  {
+   "url": "https://www.websiteclosers.com/resources/the-role-of-online-marketplaces-in-selling-a-business/",
+   "words": 2000,
+   "has": [
+    "why sellers choose marketplaces",
+    "types of marketplace",
+    "how to sell on a marketplace",
+    "benefits and challenges",
+    "marketplace vs broker"
+   ],
+   "figures": "about 45,000 BizBuySell listings from 80 countries; broker callback within 1-2 hours; no upfront fees, paid at closing; no commission percentages"
+  }
+ ],
  "gaps": [
-  "Comparison table: broker vs marketplace vs direct sale by deal size, cost model, time, effort, confidentiality, buyer quality (fee figures only from each platform's own page, held if named)",
-  "Decision flow by business size",
-  "FAQ"
+  "Give a commission range: Baton cites 10-15% of the final price, and PrivSource gives 8-15% for sales of $1M or less, most often 10%, with minimum fees of $10K-$25K. Our broker section says only 'a commission' and 'the largest cost'.",
+  "Warn that some brokers charge upfront fees or retainers as well as a commission at closing (Baton). Our broker section says the commission is taken only from the sale price at closing.",
+  "Add numeric size bands: PrivSource suggests a broker below about $1M SDE and an M&A advisor above about $2M EBITDA. Our size table says small, mid and large without numbers.",
+  "Give timelines by route: Main Street sales take 6-10 months and lower-middle-market sales 11-12 months (PrivSource). Our page says only 'several weeks at least'.",
+  "Note that marketplaces are not open to every business: Empire Flippers, a listing service, requires at least $2,000 a month in net profit and says it rejects over 90% of submissions. Our page says marketplaces are open to smaller businesses that brokers will not take."
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-27",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added route-by-size table, checklist, 2 FAQs"
+ "titles": [
+  "Should You Use a Marketplace or Broker to Sell Your Business?",
+  "Marketplace or M&A Advisor to Sell a Business?",
+  "The Role of Online Marketplaces in Selling a Business - Website Closers"
+ ],
+ "collected": "2026-12-07",
+ "applied": null,
+ "previous_applied": "2026-11-27: Added route-by-size table, checklist, 2 FAQs",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
 }
