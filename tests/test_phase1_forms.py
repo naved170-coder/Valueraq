@@ -639,16 +639,17 @@ class ToolFunnel(Base):
     def test_signup_started_and_finished_carry_the_tool(self):
         self.client.post("/tools/result/saas/", data={k: str(v) for k, v in V.EXAMPLES["saas"].items()},
                          headers={"Accept": "application/json"})
-        self.client.get("/signup/")
+        page = self.client.get("/signup/").get_data(as_text=True)
+        self.assertIn('data-track-once="signup_started" data-tool="saas"', page)
+        # Opening the page is not a start (crawlers open it too); typing in the form is, and the browser sends it.
+        self.assertEqual(len(self.events("signup_started")), 0)
         self.signup()
-        self.assertEqual(json.loads(self.events("signup_started")[0]["props"]), {"tool": "saas"})
         self.assertEqual(json.loads(self.events("signup")[0]["props"]), {"tool": "saas"})
 
     def test_signup_link_tool_name_must_be_a_real_tool(self):
-        self.client.get("/signup/?tool=<script>")
-        self.assertIsNone(self.events("signup_started")[0]["props"])
-        self.client.get("/signup/?tool=ai")
-        self.assertEqual(json.loads(self.events("signup_started")[1]["props"]), {"tool": "ai"})
+        bad = self.client.get("/signup/?tool=<script>").get_data(as_text=True)
+        self.assertNotIn("data-tool=", bad.split('data-track-once="signup_started"')[1].split(">")[0])
+        self.assertIn('data-tool="ai"', self.client.get("/signup/?tool=ai").get_data(as_text=True))
 
     def test_admin_analytics_page_reads_the_unified_name(self):
         with self.app.app_context():

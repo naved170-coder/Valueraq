@@ -58,9 +58,6 @@ def signup():
             mailer.welcome(u, guard.verify_url(u, _safe_next("")) if guard.needs_verification(u) else None)
             guard.check_signup_spike()
             return redirect(_safe_next())
-    if request.method == "GET":
-        tool = analytics.tool_context()
-        analytics.server_event("signup_started", {"tool": tool} if tool else None)
     return _r("account/signup.html", error=error, next=_safe_next(""), tool_key=analytics.tool_context())
 
 
