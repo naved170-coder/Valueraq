@@ -12,7 +12,9 @@
     <ul>{% for gap in errors._gaps %}<li>{{ gap }}</li>{% endfor %}</ul>
     <p>Or use <b>Save as draft</b> and finish it later. We'll email you a reminder.</p></div>
   {% elif errors._account %}<p class="alert bad" role="alert">{{ errors._account }}{% if 'already exists' in errors._account %} <a href="/login/?next=/sell/">Log in</a>{% endif %}</p>
-  {% elif errors %}<p class="alert bad" role="alert">Please fix the highlighted fields.</p>{% endif %}
+  {% elif errors %}{% set ids = {'category': 'l-cat', 'description': 'l-desc', 'headline': 'l-head', 'website_url': 'l-url', 'contact_phone': 'l-phone', 'costs_total': 'l-costs-total', 'monthly_profit': 'l-profit'} %}
+  <div class="alert bad error-list" role="alert"><p>Please fix the highlighted fields. Tap one to go to it:</p>
+    <ul>{% for k, msg in errors.items() %}<li><a href="#{{ ids.get(k) or (k|replace('seg_amount_', 'l-sega') if k.startswith('seg_amount_') else k|replace('exp_', 'l-exp-') if k.startswith('exp_') else 'l-' ~ k) }}">{{ msg }}</a></li>{% endfor %}</ul></div>{% endif %}
   {% if editing and live_gaps %}
   <div class="alert" role="status"><p><b>Add before it goes live:</b></p>
     <ul>{% for gap in live_gaps %}<li>{{ gap }}</li>{% endfor %}</ul></div>

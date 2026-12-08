@@ -23,3 +23,13 @@ class SellFormErrors(Base):
         page = self.client.get("/sell/").get_data(as_text=True)
         self.assertNotIn("checked", self.box(page, "agree"))
         self.assertNotIn("checked", self.box(page, "confirm"))
+
+    def test_error_box_links_to_each_wrong_field(self):
+        page = self.post(title="Short", asking_price="abc", seg_amount_1="x", exp_marketing="x", agree="1")
+        box = page[page.index("error-list"):]
+        box = box[:box.index("</ul>")]
+        targets = re.findall(r'href="#([^"]+)"', box)
+        for want in ("l-title", "l-asking_price", "l-sega1", "l-exp-marketing"):
+            self.assertIn(want, targets)
+        for t in targets:
+            self.assertIn('id="%s"' % t, page)

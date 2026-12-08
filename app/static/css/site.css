@@ -554,3 +554,6 @@ form.inline{display:inline;margin:0}
 .dates .tag.current { background: var(--accent); color: #fff; }
 @media (max-width: 900px) { .agent-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .agents-two { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 600px) { .agent-cards { grid-template-columns: minmax(0, 1fr); } .agent-feed li { grid-template-columns: auto minmax(0, 1fr); } .agent-feed li span { grid-column: 1 / -1; } }
+
+/* Jumping to a field from the error list must not hide its label under the sticky header. */
+[data-listing-form] :is(input, select, textarea) { scroll-margin-top: 8rem; }
