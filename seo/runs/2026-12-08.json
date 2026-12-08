@@ -1,0 +1,49 @@
+{
+ "summary": "Wrote 1 article (how to choose an online business broker), held for your approval in Admin, Approvals. No reference pages or improvements, because the saved research for those is used up.",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  {
+   "path": "/guides/how-to-choose-an-online-business-broker/",
+   "action": "new",
+   "type": "Article",
+   "score": 8.8,
+   "duplicate": "pass (closest: /guides/ways-to-sell-a-digital-business/, /guides/how-to-sell-your-online-business-without-a-broker/, /guides/how-to-choose-a-business-marketplace/)",
+   "images": "1 featured, 2 charts",
+   "serp": "used",
+   "keywords": [
+    "how to choose an online business broker",
+    "broker vs marketplace for selling a website",
+    "questions to ask a business broker"
+   ],
+   "note": "HELD: marked for approval in the calendar. Releases 9 Dec 6 am Pakistan (2026-12-09T01:00Z) once approved."
+  }
+ ],
+ "tasks": [
+  "duplicate_check",
+  "research",
+  "article",
+  "images",
+  "editorial_review",
+  "gates",
+  "scheduled",
+  "link_check",
+  "serp_compare",
+  "improve",
+  "report"
+ ],
+ "checks": [
+  "Tests: 160 passed",
+  "SEO audit: 0 critical, 0 warnings",
+  "seo-check: 0 problems",
+  "Internal links: 0 broken",
+  "External links: SBA link is from the verified sources list, not reopened"
+ ],
+ "improved": 0,
+ "notes": [
+  "Please approve (or reject) the broker article in Admin, Approvals.",
+  "Improvement research is used up: 0 pages waiting (the 3 collected on 7 Dec were applied by this morning's self-check). Please run a research session, pages Google shows at positions 4-30 first.",
+  "No glossary or question pages: the only unwritten topics with saved research are articles.",
+  "The keyword 'best online business brokers' was left out because the page does not name or rank brokers.",
+  "Google clicks are still low: 2 clicks from 4,460 impressions in the 7 days to 7 Dec (0.04%), average position about 55."
+ ]
+}
