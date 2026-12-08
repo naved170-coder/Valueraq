@@ -2,7 +2,7 @@
 title: What Is Asking Price?
 term: Asking Price
 aliases: asking price, listing price, list price
-meta_title: Asking Price: Meaning, Examples & Is It Fair?
+meta_title: Asking Price: Meaning, Example & Fairness Check
 meta_description: Asking price meaning: the price a seller lists a business or website for before offers. See examples, a quick fairness check and what buyers negotiate.
 h1: Asking Price
 definition: The asking price is the amount a seller lists a business for before any negotiation, which may be above, at or below what the business finally sells for.
@@ -10,7 +10,7 @@ cluster: selling
 page_type: reference
 keywords: asking price, asking price of a business, listing price, what is asking price
 related: /glossary/fair-market-value/, /glossary/valuation-multiple/, /glossary/profit-multiple/, /guides/how-to-sell-a-website/, /guides/selling-digital-businesses/
-updated: 2026-11-07
+updated: 2026-12-08
 publish_at: 2026-10-10T01:00Z
 image: /static/img/articles/asking-price.png
 image_alt: Featured image for the glossary entry What Is Asking Price
@@ -48,6 +48,14 @@ The range is {{BRAND}}'s own assumption (see the [methodology](/methodology/)), 
 ## Asking price vs sale price
 
 The sale price is the amount actually agreed. It can be lower than the asking price after negotiation, or after a buyer's checks find that revenue or profit was lower than stated. Buyers should compare the asking price with proven profit, and sellers should expect to be asked to prove it.
+
+The headline price is also not always the cash received at closing. With [seller financing](/glossary/seller-financing/), part is paid over time. With an [earnout](/glossary/earnout/), part depends on later results.
+
+## State a price or invite offers?
+
+A stated price tells buyers what you expect and lets them check the multiple. "Make an offer" can suit a business that is hard to price, but buyers can't tell whether your expectations match their budget. If you're the buyer, ask how the price was set: which profit figure, which period and which multiple.
+
+Check what [goodwill](/glossary/goodwill/) the price counts. Value tied to the owner personally, such as their name or relationships, may leave when they do.
 
 ## Why it matters in a valuation
 

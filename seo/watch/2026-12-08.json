@@ -1,7 +1,27 @@
 {
- "status": "ok",
- "summary": "Morning check started.",
- "checks": [],
- "fixed": [],
- "needs_owner": []
+ "status": "needs_owner",
+ "summary": "The site is healthy and three pages were improved; held articles still wait for your decision and the research for improving pages is now used up.",
+ "checks": [
+  "Last night's run (2026-12-07): done, 1 article (how to sell a domain name)",
+  "Queue: today's 6 am slot has the domain article; the 12 pm and 6 pm slots are empty because no researched reference pages are left, so no catch-up run was done",
+  "Tests: 160 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 0 critical, 0 warnings",
+  "Deploy: newest deploy is live; no error-level log lines since 7 Dec 03:00 UTC",
+  "Pages live check: not compared, skipped",
+  "Task data: last night's article, images and release time match the repository",
+  "Article written last night: yes",
+  "Calendar supply: 30 days still have unwritten pages",
+  "Pages held for approval (held files in the repository): 8",
+  "Competitor research supply: 31 unwritten topics have saved research (4 of them held), about 15 days by the runbook's count",
+  "Improvement research left: 0 unused files after this morning",
+  "Rankings snapshot read (logged 7 Dec, Google figures to 6 Dec): 2 clicks and 4,667 impressions in the last 7 days, against 9 and 5,128 the 7 days before (average positions, not live ranks)"
+ ],
+ "fixed": [
+  "Improved 3 pages from competitor research (only 3 were left): /guides/buying-digital-businesses/, /guides/ways-to-sell-a-digital-business/, /glossary/asking-price/"
+ ],
+ "needs_owner": [
+  "In Admin, Approvals, approve or reject any articles still waiting, including the newsletter article.",
+  "Improvement research has run out: ask Claude to collect research for pages ranking 4-30, and for some new glossary and question pages, because none of those are left to write."
+ ]
 }

@@ -1,7 +1,7 @@
 ---
 title: Broker vs Marketplace vs Selling Directly
-meta_title: Ways to Sell a Digital Business: Broker vs Marketplace
-meta_description: Ways to sell a digital business: through a broker, a marketplace or directly, with a size-based fit table and a checklist. List free on VALUERAQ.
+meta_title: Marketplace vs Broker: Ways to Sell a Digital Business
+meta_description: Marketplace vs broker vs direct sale: compare costs, work and fit by business size, with questions to ask before you sign. List free, no commission.
 h1: Broker vs Marketplace vs Selling Directly
 section: Comparisons
 cluster: selling
@@ -9,7 +9,7 @@ order: 34
 answer: There are three ways to sell a digital business. A broker runs the sale for you and charges a commission on the price. A marketplace lets you list the business yourself and deal with buyers directly, for a listing fee, a smaller success fee, or nothing. A direct sale means approaching a buyer you already know, with no intermediary and no fee. Brokers suit larger businesses and owners short of time, marketplaces suit smaller businesses and owners willing to do the work, and a direct sale suits anyone with an obvious buyer in mind.
 published: 2026-10-02
 keywords: ways to sell a digital business, broker vs marketplace, sell a business broker or marketplace
-updated: 2026-11-27
+updated: 2026-12-08
 related: /guides/selling-digital-businesses/, /guides/digital-business-due-diligence/, /sell/, /marketplace-rules/, /guides/business-valuation/
 cta: /tools/website-valuation/
 cta_text: Get a free value range first, so you can judge any broker or marketplace offer.
@@ -35,7 +35,7 @@ Fees and requirements differ between providers and change over time. Read the cu
 
 ## Selling through a broker
 
-A broker values the business, prepares the sale documents, presents it to buyers they already know, screens enquiries, and manages negotiation and handover. You pay a commission, taken from the sale price when the deal closes.
+A broker values the business, prepares the sale documents, presents it to buyers they already know, screens enquiries, and manages negotiation and handover. You pay a commission, usually taken from the sale price when the deal closes. Some brokers also charge an upfront fee or retainer, so ask for every charge in writing, including any minimum fee.
 
 **Advantages**
 
@@ -56,7 +56,7 @@ You write the listing, set the asking price, answer buyers' questions and agree 
 **Advantages**
 
 - Lower cost than a broker.
-- Open to smaller businesses that brokers won't take.
+- Often open to smaller businesses that brokers won't take, though some marketplaces set their own minimum earnings and reject listings that fall short.
 - You control the price, the pace and who you talk to.
 
 **Disadvantages**
@@ -107,6 +107,21 @@ Routes can be combined. Some owners test the price with a marketplace listing an
 | You already know a likely buyer | Direct sale, with a written agreement |
 
 This is a rule of thumb, not a guarantee. Fees vary by provider, so check each one's own page before you decide.
+
+### Put numbers on your size
+
+"Small" and "large" mean different things to different firms. Work out your yearly profit first, including the owner's pay and benefits if you run it yourself. Then ask each broker and marketplace for its minimum, and rule out the ones you don't meet.
+
+## What to ask before you sign with either
+
+| Question | Why it matters |
+|---|---|
+| What do I pay upfront, at closing, and if nothing sells? | Shows the real cost of each route |
+| Is there a minimum fee? | A minimum takes a bigger share of a small sale |
+| Is the agreement exclusive, and for how long? | Decides whether you can try another route |
+| Do I owe a fee if a buyer returns after the agreement ends? | Avoids a surprise charge later |
+| What are the minimum size and record requirements? | Shows whether you'll be accepted |
+| How long have sales like mine taken, from listing to payment? | Helps you plan around a realistic timeline |
 
 ## Quick decision checklist
 

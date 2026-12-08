@@ -1,15 +1,15 @@
 ---
 title: How to Buy an Online Business
 keywords: how to buy an online business, buying an online business, how to buy a small online business
-meta_title: How to Buy an Online Business: 7 Steps & Free Checklists
-meta_description: How to buy an online business in 7 steps: where to find one, what to check, how to make an offer and close safely. Free checklists and valuation calculator.
+meta_title: How to Buy an Online Business: 7 Steps & Red Flags
+meta_description: How to buy an online business in 7 steps: where to find one, what to verify, warning signs, offer terms and a safe handover. Free calculator included.
 h1: How to Buy an Online Business
 section: Buying
 cluster: buying
 order: 10
 answer: To buy an online business, decide what you want to own and can run, shortlist listings whose figures match, check each asking price against its earnings, verify every important figure through due diligence, agree terms in a written purchase agreement, pay through escrow, and follow a planned handover of every asset and account.
 published: 2026-09-30
-updated: 2026-12-07
+updated: 2026-12-08
 related: /businesses-for-sale/, /guides/digital-business-due-diligence/, /calculators/business-multiple-calculator/, /glossary/due-diligence/
 cta: /businesses-for-sale/
 cta_text: Browse digital businesses for sale, with implied multiples calculated on every listing.
@@ -73,14 +73,29 @@ Many sellers will ask you to sign a non-disclosure agreement before sharing deta
 
 Due diligence means checking that the business is what the seller says it is. Verify revenue against payment-processor and bank records, traffic against analytics access, and ownership of every asset. The full checklist is in the [due diligence guide](/guides/digital-business-due-diligence/). For larger deals, bring in an accountant and a lawyer, and a developer for SaaS or apps.
 
+### How long due diligence takes
+
+There is no fixed period. It depends on how many income sources, accounts and assets there are to check, and how quickly the seller gives access. Agree the length in the letter of intent, and ask for an extension in writing if key records arrive late.
+
+### Warning signs to stop and check
+
+- Revenue figures that don't match payment-processor, bank or tax records.
+- One or two customers, one traffic source or one platform behind most of the income.
+- A seller who still won't share detail after you sign a non-disclosure agreement.
+- A recent jump in revenue or traffic that nobody can explain.
+- No clear proof that the seller owns the domain, code or content.
+- Pressure to pay quickly or outside escrow.
+
+One warning sign doesn't always end a deal, but each needs an answer backed by evidence.
+
 ## Step 5: Negotiate price and terms
 
 Price is one part of the deal. Terms can matter as much:
 
 - **Asset sale or share sale.** Most small online deals buy the assets, not the company. The choice affects liabilities and tax. Take professional advice.
 - **Payment structure.** Full payment at closing, instalments, seller financing or an **earn-out** (part of the price paid later if the business hits agreed targets). Earn-outs shift some risk back to the seller.
-- **Transition support.** How long the seller helps after closing, and how.
-- **Non-compete.** An agreement that the seller won't start a competing business for a period.
+- **Transition support.** How long the seller helps after closing, and how. Write down the number of weeks, the hours included and what extra help costs.
+- **Non-compete.** An agreement that the seller won't start a competing business for a period. State the length, the activities covered and the places it applies. What can be enforced differs by country and state.
 - **Inventory**, for ecommerce, usually paid at cost after a stock count.
 
 A short offer is easier to compare when it uses a checklist. A [letter of intent](/glossary/letter-of-intent/) usually covers:
@@ -100,6 +115,10 @@ Use a reputable escrow service: the buyer's money is held until the assets have 
 ## Step 7: Take over carefully
 
 Plan the handover asset by asset: domain, hosting, code repositories, payment accounts, marketplace and app-store accounts, email lists, social accounts, supplier and contractor agreements. Change passwords and access keys once the transfer is complete. Avoid big changes in the first months, so you can tell whether any change in results comes from the handover or from your changes.
+
+### Check the domain's transfer timing
+
+A recent change of owner details can delay a domain move. The Internet Corporation for Assigned Names and Numbers (ICANN) says: "You cannot transfer a domain name to a different registrar within 60 days of making changes to the registrant name". Ask the seller about recent changes before you agree a closing date. See ICANN's [domain transfer questions](https://www.icann.org/resources/registrars/transfers/name-holder-faqs).
 
 ## Financing a purchase
 
