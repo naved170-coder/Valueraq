@@ -2,46 +2,37 @@
  "page": "guides/website-valuation-methods",
  "query": "website valuation methods",
  "results": [
-  "eqvista.com website valuation",
-  "thenextweb.com art and science of valuing websites",
-  "feinternational.com how to value a website or internet business",
+  "flippa.com",
+  "feinternational.com",
+  "eqvista.com",
   "hostscore.net",
-  "flippa.com/blog/website-valuation"
+  "ionos.com"
  ],
  "studied": [
   {
-   "url": "feinternational.com/blog/how-to-value-a-website-or-internet-business-in-2025",
-   "words": 3000,
+   "url": "https://hostscore.net/learn/how-much-is-my-website-worth/",
+   "words": 1000,
    "has": [
-    "market conditions",
-    "valuation challenges",
-    "methods: DCF, precedent transactions, public comps, traffic valuation",
-    "critique of automated tools",
-    "multiples deep dive",
-    "business models",
-    "buyer profiles",
-    "due diligence",
-    "5 FAQs"
+    "income approach (net income multiple)",
+    "market approach (sales of similar sites)",
+    "cost approach (rebuild cost)",
+    "list of nine valuation tools, with a warning not to rely on them alone"
    ],
-   "figures": "3x-10x range across deal sizes"
-  },
-  {
-   "url": "eqvista.com website valuation",
-   "words": 1400,
-   "has": [
-    "5 methods with worked $ examples"
-   ],
-   "figures": "$1 per visitor per month rule"
+   "figures": "word count approximate (about 1,000 for the article body, per the fetch); income approach: sold at 2 to 3 times annual net income; market approach: 20x to 40x monthly revenue; cost approach: example marks price up 35% from cost"
   }
  ],
  "gaps": [
-  "Apply all six methods to one example site in a single comparison table",
-  "Add 'which buyers use which method' (individual vs fund)",
-  "Add critique of domain-only tools",
-  "Add FAQ"
+  "Add the monthly-revenue rule of thumb for the market approach: hostscore gives 20x to 40x monthly revenue. Our page has no monthly-revenue figure, so a reader who sees it elsewhere cannot check it against our methods.",
+  "Explain why the cost approach is seldom the main price: hostscore says buyers value a site on its earnings, so rebuild cost sets a floor, not the price. Our page says the same in its table but could spell out the reasoning in the method section."
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-27",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added buyer-by-method table, domain-only critique, 2 FAQs"
+ "titles": [
+  "Sell Your Online Business With Flippa: Website Valuation",
+  "How to Value a Website or Internet Business in 2025",
+  "Website Valuation – All You Need to Know",
+  "How Much is My Website Worth? 4 Ways to Value a Website"
+ ],
+ "collected": "2026-12-08",
+ "applied": null,
+ "previous_applied": "2026-11-27: Added buyer-by-method table, domain-only critique, 2 FAQs",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Flippa's page could not be opened this run (client error), so it is not in studied."
 }

@@ -1,0 +1,59 @@
+{
+ "page": "guides/how-to-buy-a-blog",
+ "query": "buy a blog",
+ "results": [
+  "flippa.com",
+  "quietlight.com",
+  "ryrob.com",
+  "nichepursuits.com",
+  "hostadvice.com"
+ ],
+ "studied": [
+  {
+   "url": "https://www.nichepursuits.com/how-to-buy-a-blog/",
+   "words": 3000,
+   "has": [
+    "9 steps (niche, original content, operations, traffic, revenue, growth, ownership history, due diligence, escrow)",
+    "10-question competition checklist (content, backlinks, platform, theme, domain)",
+    "WHOIS history and Wayback Machine check for past penalties",
+    "basic requirements list: at least 50% organic traffic, 500 to 1,000 email subscribers, at least one year old, about 10,000 monthly visits, two years of revenue history",
+    "contract with non-compete and optional transition support"
+   ],
+   "figures": "word count approximate (roughly 3,000 to 3,500 for the article body, per the fetch); valuation example: $24,000 blog earning $1,000/month pays back in 24 months; purchase price 18 to 24x monthly income; $1,000/month x 36 = $36,000 example; sites over 5 seconds lose 27% of traffic"
+  },
+  {
+   "url": "https://flippa.com/blog/how-to-buy-a-blog/",
+   "words": 2000,
+   "has": [
+    "9 steps (budget, shortlist to 3, competition check, traffic and income verification, growth, price check)",
+    "P&L statement and affiliate or ad reports to verify income",
+    "ask for Google Analytics reports",
+    "broker support at least 30 days after sale",
+    "escrow and file transfer checks"
+   ],
+   "figures": "word count approximate (roughly 2,000 to 2,500 for the article body, per the fetch); valuation multiplier: 12 months of after-expense income x 36 example; no FAQ section"
+  }
+ ],
+ "gaps": [
+  "Add a competition check before buying: NichePursuits uses a 10-question list (content, backlinks, platform, theme, domain). Our 12 checks cover traffic, income and Google risk but not how the blog compares with its rivals.",
+  "Name the tools for checking a blog's history: WHOIS history and the Wayback Machine show past penalties and problem content (NichePursuits). Our penalties check does not say how a buyer can see the history.",
+  "Give a short minimum-requirements list before a buyer shortlists: NichePursuits sets at least one year of age, at least 50% organic traffic, two years of revenue history and a monetization path that could repay the price in 1 to 2 years. Present these as one competitor's rule of thumb, not an industry standard.",
+  "Shortlist method: Flippa suggests about 10 candidates narrowed to 3 before deep checks. Our page has no shortlisting step between finding blogs for sale and checking them."
+ ],
+ "titles": [
+  "How to Buy a Blog: Your Complete Guide to Acquisition Success",
+  "How to Buy a Blog in 9 Easy Steps",
+  "How to Buy a Blog: A Step-By-Step Guide",
+  "How to Buy a Blog Website (tips + costs)",
+  "Blogs for Sale: How to Buy an Established Blog"
+ ],
+ "keywords": [
+  "how to buy a blog",
+  "blogs for sale",
+  "buy an existing blog",
+  "buying a blog checklist"
+ ],
+ "collected": "2026-12-08",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Empire Flippers and QuietLight were studied in an earlier run and are not re-opened here."
+}
