@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-08",
+ "status": "done",
+ "phase": "Phase 1: Website improvement",
+ "summary": "I made listing easier: the form now keeps ticks and shows errors at the top, and valuation results offer 'List this business free' much higher up. Still 0 live listings, so please send the 5 broker invitations (agents/outreach.md) and approve or reject the broker article in Admin, Approvals.",
+ "figures": {
+  "visitors_24h": 13,
+  "valuations_24h": 0,
+  "signups_7d": 1,
+  "listings_live": 0,
+  "paid": 0
+ },
+ "figures_at": "12:00 am, 8 Dec (Pakistan time)",
+ "agents": {
+  "Rehan": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Read figures and planned with Sage",
+    "Added the higher listing link and the time label on figures",
+    "Wrote this report"
+   ]
+  },
+  "Webster": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Walked valuation to listing on a phone-sized screen",
+    "Fixed two problems in the sell form"
+   ]
+  },
+  "Sage": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Challenged the plan: fix only real blockers; research only pages with a chance; watch out for bots in the figures"
+   ]
+  },
+  "Scout": {
+   "status": "done",
+   "model": "Haiku",
+   "did": [
+    "Saved competitor research for 3 pages"
+   ]
+  },
+  "Pixel": {
+   "status": "idle",
+   "did": []
+  },
+  "Ranker": {
+   "status": "done",
+   "did": [
+    "Read: SEO run wrote 1 article (how to choose an online business broker), held for approval"
+   ]
+  }
+ },
+ "log": [
+  {
+   "t": "21:40",
+   "agent": "Rehan",
+   "text": "Not paused, no earlier run today. 13 visitors in the last counted day; 398 in 7 days, of which 384 saw one page (likely mostly bots). 3 valuations, 1 sign-up, 0 live listings. Google: 2 clicks from 4,460 views."
+  },
+  {
+   "t": "21:42",
+   "agent": "Rehan",
+   "text": "Asked Sage to challenge the plan: test the path to listing, label the figures, refill page research.",
+   "talk": true
+  },
+  {
+   "t": "21:42",
+   "agent": "Sage",
+   "text": "Traffic is tiny, so fix only real blockers. Research pages close to page one. Filter bots out of the figures.",
+   "talk": true,
+   "model": "Sonnet"
+  },
+  {
+   "t": "21:52",
+   "agent": "Webster",
+   "text": "Both ways of listing work. Found ticks cleared after an error and errors far down the page; fixed both. The email confirmation step was not tested (email is off in the test copy).",
+   "model": "Sonnet"
+  },
+  {
+   "t": "21:54",
+   "agent": "Scout",
+   "text": "Research saved: website valuation methods, representations and warranties, how to buy a blog. One Flippa page would not open and was left out.",
+   "model": "Haiku"
+  },
+  {
+   "t": "21:58",
+   "agent": "Rehan",
+   "text": "496 tests pass, audit has no site issues. Filtering bots from the figures is left for the next run."
+  }
+ ],
+ "usage": {
+  "haiku": 1,
+  "sonnet": 2,
+  "opus": 0
+ },
+ "opus_reason": "",
+ "decisions": [
+  {
+   "title": "Sell form keeps both tick boxes after an error",
+   "why": "Sellers had to tick terms and ownership again after any mistake.",
+   "agent": "Webster",
+   "commit": "193a803",
+   "undo": "git revert 193a803"
+  },
+  {
+   "title": "Sell form lists each error at the top, with a link to the field",
+   "why": "On a phone the real error was 600 to 1,300 pixels further down.",
+   "agent": "Webster",
+   "commit": "2e709e8",
+   "undo": "git revert 2e709e8"
+  },
+  {
+   "title": "'List this business free' link near the top of valuation results",
+   "why": "The only button was far down the result page; 3 valuations and 0 listings in 7 days.",
+   "agent": "Rehan",
+   "commit": "369acb4",
+   "undo": "git revert 369acb4"
+  },
+  {
+   "title": "Report figures now say when they were taken",
+   "why": "You agreed this on 7 Dec; the top boxes are live and the report is a snapshot.",
+   "agent": "Rehan",
+   "commit": "20fbc91",
+   "undo": "git revert 20fbc91"
+  },
+  {
+   "title": "New competitor research for 3 pages",
+   "why": "The SEO run had no research left for improving pages.",
+   "agent": "Scout",
+   "commit": "da0ee2d",
+   "undo": "git revert da0ee2d"
+  }
+ ],
+ "proposals": [],
+ "done_proposals": [],
+ "next": [
+  "Separate likely bot visits from real ones in the figures",
+  "SEO run to apply the 3 new research files",
+  "Watch whether valuation results now lead to more listing clicks"
+ ]
+}

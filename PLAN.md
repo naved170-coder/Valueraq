@@ -132,8 +132,6 @@ Moved here from chat notes on 2026-12-04. Naveed: tell Claude if any item is alr
   by "Copy and post" until LinkedIn approves the Community Management API for the LLC. Needs a rule change allowing
   posts and replies on VALUERAQ's own three accounts only. Waiting for Naveed's go-ahead to build; Naveed to set up
   the Facebook, X and LinkedIn developer apps and add their keys in Render.
-- 2026-12-07 — Admin → Agents: label the report's figures with the time they were taken (e.g. "Visitors (24 h, as of
-  9:15 pm)"), because the report keeps the snapshot Rehan used while the top cards are live. Agreed by Naveed.
 - 2026-12-04 — Audit item 1 (payments) and item 10 (phone speed): not approved for now.
 - 2026-12-05 — Naveed's decisions (build): 29 email capture on valuation results; 30 founding members (accounts created
   before 1 March 2027) keep Pro for life at $19/month or $169/year (normal Pro $29/$250), reminders 30/7/1 days before;
@@ -181,6 +179,9 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   the website-worth "competition" was the old /calculators/website-worth-calculator/ address already merged on
   2026-12-01, so the rankings check now counts a redirected page as the page it moved to (no more false alerts);
   first two community posts written in marketing/community-posts.md (2c). 6 new tests; 145 tests pass.
+
+- 2026-12-08 — Rehan's run: sell form keeps ticked boxes after an error and lists each error at the top; valuation
+  results show a "List this business free" link near the top; Admin → Agents report figures say when they were taken.
 
 ## 9. How to update this file
 
