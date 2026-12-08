@@ -105,13 +105,13 @@
       <div class="field"><label for="s-email">Email</label><input id="s-email" name="email" type="email" required autocomplete="email" value="{{ request.form.get('email', '') }}"></div>
       <div class="field"><label for="s-pw">Password</label><div class="pw-wrap"><input id="s-pw" name="password" type="password" required minlength="8" autocomplete="new-password"><button type="button" class="pw-toggle" data-pw-toggle="s-pw" aria-label="Show password" aria-pressed="false"></button></div><p class="hint">At least 8 characters.</p></div>
     </div>
-    <label class="checkbox"><input type="checkbox" name="agree" value="1" required> I agree to the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>
+    <label class="checkbox"><input type="checkbox" name="agree" value="1" required{% if request.form.get('agree') %} checked{% endif %}> I agree to the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>
     {% include "partials/turnstile.html" %}
     <p>Already have an account? <a href="/login/?next={{ gnext|urlencode }}">Log in</a> first{% if prefilled is defined and prefilled %}, then your figures stay filled in{% endif %}.</p>
   </fieldset>
   {% endif %}
 
-  <label class="checkbox"><input type="checkbox" name="confirm" required> I own this business, and the figures above are accurate to the best of my knowledge.</label>
+  <label class="checkbox"><input type="checkbox" name="confirm" required{% if request.form.get('confirm') %} checked{% endif %}> I own this business, and the figures above are accurate to the best of my knowledge.</label>
   <div class="row"><button class="btn" type="submit" name="intent" value="submit">{% if is_anon %}Create account and submit for review{% else %}{{ 'Save and submit for review' if editing else 'Submit for review' }}{% endif %}</button>
     <button class="btn ghost" type="submit" name="intent" value="draft" formnovalidate>{% if is_anon %}Create account and save draft{% else %}Save as draft{% endif %}</button>
     <a href="/marketplace-rules/">Marketplace rules</a></div>
