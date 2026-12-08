@@ -6,6 +6,9 @@
 <div class="stack">
   <p class="summary">Estimated value of this {{ r.type_noun or r.type_label }}: <b class="num">{{ r.value.low|money }} – {{ r.value.high|money }}</b>, with a midpoint of <b class="num">{{ r.value.mid|money }}</b>. Method: {{ r.method[0]|lower }}{{ r.method[1:] }}.</p>
   {{ range_bar(r.value) }}
+  {% if not ex and not (report is defined and report) and list_url is defined and list_url %}
+  <p class="no-print"><a href="{{ list_url }}" data-track="list_business" data-tool="{{ r.tool or '' }}">Selling? List this business free, with your figures filled in</a></p>
+  {% endif %}
   {% if r.value_including_extras %}
   <p class="alert">Including inventory at cost: <b class="num">{{ r.value_including_extras.low|money }} – {{ r.value_including_extras.high|money }}</b>.</p>
   {% endif %}
