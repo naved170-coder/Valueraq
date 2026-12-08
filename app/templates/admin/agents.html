@@ -78,7 +78,7 @@
   <ul>{% for d in rep.decisions %}<li><b>{{ d.title }}</b>{% if d.agent %} ({{ d.agent }}){% endif %}{% if d.why %}. {{ d.why }}{% endif %}{% if d.commit %} <span class="muted small">Undo: tell me "undo {{ d.commit }}"</span>{% endif %}</li>{% endfor %}</ul>{% endif %}
   <h4>Done</h4>
   <ul>{% for n, info in rep.agents.items() %}{% for d in (info.did or []) %}<li><b>{{ n }}:</b> {{ d }}</li>{% endfor %}{% endfor %}</ul>
-  {% if rep.figures %}<h4>Figures</h4><dl class="kv">{% for k, v in rep.figures.items() %}<dt>{{ k|replace('_',' ')|capitalize }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>{% endif %}
+  {% if rep.figures %}<h4>Figures{% if rep.figures_at %} (as of {{ rep.figures_at }}){% endif %}</h4><p class="hint">Taken when the report was written. The boxes at the top of this page are live.</p><dl class="kv">{% for k, v in rep.figures.items() %}<dt>{{ k|replace('_',' ')|capitalize }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>{% endif %}
   <h4>Allowance used</h4><p>Haiku {{ rep.usage.haiku or 0 }} · Sonnet {{ rep.usage.sonnet or 0 }} · Opus {{ rep.usage.opus or 0 }}{% if rep.opus_reason %} (Opus: {{ rep.opus_reason }}){% endif %}</p>
   {% if rep.next %}<h4>Plan for the next run</h4><ul>{% for n in rep.next %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
 </div>

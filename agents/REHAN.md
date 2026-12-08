@@ -132,6 +132,9 @@ and a `why`. At most three per run; don't repeat one still waiting.
 }
 ```
 
+`figures_at` is when the figures were counted by the website, in Pakistan time (e.g. `"12:00 am, 8 Dec"`, from the
+`agents-metrics` log line).
+
 Times are Pakistan time. Agent names must be exactly Rehan, Webster, Ranker, Pixel, Sage, Scout. The Admin → Agents
 page reads this file, and the website emails Naveed the report after it deploys, so write the summary for him.
 
