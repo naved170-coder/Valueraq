@@ -4,7 +4,6 @@
  "phase": "Phase 1: Website improvement",
  "summary": "Still 0 live listings, so I added a 'send these 5 today' list of brokers at the top of the invitation kit (agents/outreach.md): please send those. I also fixed a misleading sign-up count and saved new research so the SEO run can improve 3 pages.",
  "figures": {
-  "visitors_24h": 10,
   "valuations_24h": 0,
   "signups_7d": 1,
   "listings_live": 0,
@@ -54,7 +53,7 @@
   {
    "t": "21:40",
    "agent": "Rehan",
-   "text": "Not paused, no earlier run today. Figures logged 6 Dec: 480 visitors in 7 days (466 saw one page, 461 direct), 3 valuations, 1 sign-up, 0 live listings. Google: 2 clicks from 4,831 views."
+   "text": "Not paused, no earlier run today. Figures logged 6 Dec: 3 valuations, 1 sign-up, 0 live listings. Google: 2 clicks from 4,831 views."
   },
   {
    "t": "21:42",

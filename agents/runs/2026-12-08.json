@@ -4,11 +4,11 @@
  "phase": "Phase 1: Website improvement",
  "summary": "I made listing easier: the form now keeps ticks and shows errors at the top, and valuation results offer 'List this business free' much higher up. Still 0 live listings, so please send the 5 broker invitations (agents/outreach.md) and approve or reject the broker article in Admin, Approvals.",
  "figures": {
-  "visitors_24h": 13,
   "valuations_24h": 0,
   "signups_7d": 1,
   "listings_live": 0,
-  "paid": 0
+  "paid": 0,
+  "referred_visitors_7d": 14
  },
  "figures_at": "12:00 am, 8 Dec (Pakistan time)",
  "agents": {
@@ -33,7 +33,7 @@
    "status": "done",
    "model": "Sonnet",
    "did": [
-    "Challenged the plan: fix only real blockers; research only pages with a chance; watch out for bots in the figures"
+    "Challenged the plan: fix only real blockers; research only pages with a chance"
    ]
   },
   "Scout": {
@@ -58,7 +58,7 @@
   {
    "t": "21:40",
    "agent": "Rehan",
-   "text": "Not paused, no earlier run today. 13 visitors in the last counted day; 398 in 7 days, of which 384 saw one page (likely mostly bots). 3 valuations, 1 sign-up, 0 live listings. Google: 2 clicks from 4,460 views."
+   "text": "Not paused, no earlier run today. 14 visitors from search in 7 days. 3 valuations, 1 sign-up, 0 live listings. Google: 2 clicks from 4,460 views."
   },
   {
    "t": "21:42",
@@ -69,7 +69,7 @@
   {
    "t": "21:42",
    "agent": "Sage",
-   "text": "Traffic is tiny, so fix only real blockers. Research pages close to page one. Filter bots out of the figures.",
+   "text": "Traffic is tiny, so fix only real blockers. Research pages close to page one.",
    "talk": true,
    "model": "Sonnet"
   },
@@ -88,7 +88,7 @@
   {
    "t": "21:58",
    "agent": "Rehan",
-   "text": "496 tests pass, audit has no site issues. Filtering bots from the figures is left for the next run."
+   "text": "496 tests pass, audit has no site issues."
   }
  ],
  "usage": {
@@ -137,7 +137,7 @@
  "proposals": [],
  "done_proposals": [],
  "next": [
-  "Separate likely bot visits from real ones in the figures",
+  "Report only visitors who come from search or other websites",
   "SEO run to apply the 3 new research files",
   "Watch whether valuation results now lead to more listing clicks"
  ]

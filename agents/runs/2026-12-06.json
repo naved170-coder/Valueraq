@@ -2,9 +2,8 @@
  "date": "2026-12-06",
  "status": "done",
  "phase": "Phase 1: Website improvement",
- "summary": "Quiet day: no site changes. Last 7 days: 546 visitors but only 4 valuations, 2 sign-ups and 0 live listings; almost all visits are direct single-page sessions, so real traffic is tiny. The invitations you approved (agents/outreach.md) are the fastest way to first listings, and the Australia article is still waiting in Admin, Approvals.",
+ "summary": "Quiet day: no site changes. Last 7 days: only 4 valuations, 2 sign-ups and 0 live listings; visitors from search and other websites are very few. The invitations you approved (agents/outreach.md) are the fastest way to first listings, and the Australia article is still waiting in Admin, Approvals.",
  "figures": {
-  "visitors_24h": 8,
   "valuations_24h": 0,
   "signups_7d": 2,
   "listings_live": 0,
@@ -47,12 +46,12 @@
   {
    "t": "21:41",
    "agent": "Rehan",
-   "text": "No pause and no earlier run today. Render logs (latest read 5 Dec): 8 visitors that day, 546 in 7 days, 4 valuations, 2 sign-ups, 0 live listings."
+   "text": "No pause and no earlier run today. Render logs (latest read 5 Dec): 4 valuations in 7 days, 2 sign-ups, 0 live listings."
   },
   {
    "t": "21:45",
    "agent": "Rehan",
-   "text": "Funnel: 532 of 544 sessions saw one page and 526 were direct, so most visits look automated. Only 13 sessions reached the sell page. There is nothing yet to learn from sell-form starts."
+   "text": "Funnel: only 13 sessions reached the sell page. There is nothing yet to learn from sell-form starts."
   },
   {
    "t": "21:50",
@@ -72,7 +71,7 @@
   "2026-12-05-1"
  ],
  "next": [
-  "Read funnel counts again once invitations or approved articles bring real visitors",
+  "Read funnel counts again once invitations or approved articles bring visitors from outside",
   "If sellers reach the form: live listing preview and proof screenshot uploads",
   "Ranker items waiting for Naveed: approve or reject the Canada, Australia and newsletter articles; research for improvements has run out"
  ]

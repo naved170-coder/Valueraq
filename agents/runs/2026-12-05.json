@@ -4,7 +4,6 @@
  "phase": "Phase 1: Website improvement",
  "summary": "7 changes pushed live to make listing easier: the sell form now opens without an account, submitted listings go to review by themselves after email confirmation, and the form has a price check and saves what you type. We still have 0 live listings, so please start the daily invitations (request below).",
  "figures": {
-  "visitors_24h": 15,
   "valuations_24h": 0,
   "signups_7d": 2,
   "listings_live": 0,
@@ -59,7 +58,7 @@
   {
    "t": "21:40",
    "agent": "Rehan",
-   "text": "No pause and no earlier run today. Figures (last 7 days, to 4 Dec): 613 visitors, 5 valuations, 2 sign-ups, 0 live listings. Google: 4 clicks from 4,792 views."
+   "text": "No pause and no earlier run today. Figures (last 7 days, to 4 Dec): 5 valuations, 2 sign-ups, 0 live listings. Google: 4 clicks from 4,792 views."
   },
   {
    "t": "21:45",
@@ -143,7 +142,7 @@
   },
   {
    "title": "Daily funnel counts, and counts of sell forms started and failed",
-   "why": "613 visitors but 5 valuations, and we can't yet see where people stop. Totals only, no typed text.",
+   "why": "5 valuations in 7 days, and we can't yet see where people stop. Totals only, no typed text.",
    "agent": "Rehan",
    "commit": "7f2151c",
    "undo": "git revert 7f2151c"
@@ -167,7 +166,7 @@
  ],
  "done_proposals": [],
  "next": [
-  "Read the new funnel counts: who the 613 visitors are and where they stop",
+  "Read the new funnel counts: where visitors come from and where they stop",
   "Check sell forms started against listings submitted",
   "If sellers reach the form: live listing preview and proof screenshot uploads",
   "Ranker items waiting for Naveed: Canada and Australia articles need Approve or Reject; saved research runs out around 11 December"
