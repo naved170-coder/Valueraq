@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-09",
+ "status": "done",
+ "phase": "Phase 1: Website improvement",
+ "summary": "Quiet day: 11 visitors, 0 valuations, 0 live listings, 0 paid. I added an 'engaged visitors' figure so bots stop hiding the real numbers. Still no listings, so please send the broker invitations (agents/outreach.md); I did not add a sample listing because that would be invented.",
+ "figures": {"visitors_24h": 11, "valuations_24h": 0, "signups_7d": 1, "listings_live": 0, "paid": 0},
+ "figures_at": "12:00 am, 9 Dec (Pakistan time)",
+ "agents": {
+  "Rehan": {"status": "done", "model": "Sonnet", "did": ["Read figures and Ranker reports", "Added engaged-visitor figure", "Wrote this report"]},
+  "Webster": {"status": "idle", "did": []},
+  "Sage": {"status": "done", "model": "Sonnet", "did": ["Challenged the plan: fix valuation to listing first; no more bot filtering or SEO work"]},
+  "Scout": {"status": "idle", "did": []},
+  "Pixel": {"status": "idle", "did": []},
+  "Ranker": {"status": "done", "did": ["Read: SEO run improved 1 page; self-check says 9 held articles wait for Naveed and page research is used up"]}
+ },
+ "log": [
+  {"t": "21:40", "agent": "Rehan", "text": "Not paused, no earlier run today. 11 visitors in the last counted day, 253 in 7 days (237 saw one page). 3 valuations, 1 sign-up, 0 live listings. Render logs worked; web search not used."},
+  {"t": "21:50", "agent": "Rehan", "text": "Added 'engaged' visitors (2+ pages or an action) to the daily figures. Tests and audit pass.", "model": "Sonnet"},
+  {"t": "21:55", "agent": "Rehan", "text": "Asked Sage: what is the one change to move visitors to listings?", "talk": true},
+  {"t": "21:56", "agent": "Sage", "text": "Prefill the listing from the valuation, and add a labelled sample listing. Don't spend time on SEO, more bot filtering or polish.", "talk": true, "model": "Sonnet"},
+  {"t": "21:58", "agent": "Rehan", "text": "Prefill and the top-of-results link are already live (Dec 5 and 8). Rejected the sample listing: it would be invented content, against the plan's rules. Listings need real sellers, so outreach by Naveed is the lever."}
+ ],
+ "usage": {"haiku": 0, "sonnet": 1, "opus": 0},
+ "opus_reason": "",
+ "decisions": [
+  {"title": "Daily figures now include engaged visitors", "why": "237 of 253 weekly visits saw one page, probably bots; real traffic was hidden.", "agent": "Rehan", "commit": "241d00a", "undo": "git revert 241d00a"}
+ ],
+ "proposals": [],
+ "done_proposals": [],
+ "next": ["Watch engaged visitors and valuation-to-listing clicks", "Keep the listing form improvements (preview, progress) going", "Naveed: send broker invitations"]
+}
