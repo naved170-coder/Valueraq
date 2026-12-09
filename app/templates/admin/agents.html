@@ -15,7 +15,7 @@
 {% if paused %}<div class="alert bad" role="status"><b>All agents are paused.</b> Tonight's run will stop at the start until you press Resume.</div>{% endif %}
 
 <div class="stat-row mt">
-  <div class="stat"><small>Visitors from search and other sites (24 h)</small><b>{{ m1.referred }}</b></div>
+  <div class="stat"><small>Visitors, bots excluded (24 h)</small><b>{{ m1.visitors }}</b></div>
   <div class="stat"><small>Valuations (24 h)</small><b>{{ m1.valuations }}</b></div>
   <div class="stat"><small>Sign-ups (7 days)</small><b>{{ m7.signups }}</b></div>
   <div class="stat"><small>Live listings</small><b>{{ m1.listings_live }}</b></div>

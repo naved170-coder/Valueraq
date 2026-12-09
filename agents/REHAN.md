@@ -105,7 +105,7 @@ and a `why`. At most three per run; don't repeat one still waiting.
   "status": "done",
   "phase": "Phase 1: Website improvement",
   "summary": "One or two plain sentences for Naveed: what happened and what matters.",
-  "figures": {"referred_visitors_24h": 3, "valuations_24h": 6, "signups_7d": 3, "listings_live": 2, "paid": 0},
+  "figures": {"visitors_24h": 3, "valuations_24h": 6, "signups_7d": 3, "listings_live": 2, "paid": 0},
   "agents": {
     "Rehan": {"status": "done", "model": "Sonnet", "did": ["Planned 3 tasks with Sage", "Wrote this report"]},
     "Webster": {"status": "done", "model": "Sonnet", "did": ["Compared our listing page with three competitors"], "now": "Proposal waiting for approval"},
@@ -132,11 +132,10 @@ and a `why`. At most three per run; don't repeat one still waiting.
 }
 ```
 
-**Visitors in the report (Naveed, 2026-12-09):** never mention raw visitor totals, one-page sessions or bots anywhere
-in the report (summary, figures, log). Report only **referred visitors**: people who arrived from search, social media
-or any other website, never direct or internal visits (the `referred` figure in `agents-metrics`; for older days, the
-non-direct, non-internal channels in `agents-funnel`). Put it in `figures` as `"referred_visitors_24h"` (or
-`"referred_visitors_7d"`), replacing `visitors_24h`. Keep valuations, sign-ups, listings and paid as before.
+**Visitors in the report (Naveed, 2026-12-09):** report visitors with bots excluded, and never mention bots,
+one-page sessions or raw totals. Use the `visitors` figure in `agents-metrics` (it already leaves out likely bots:
+direct, one-page visits with no action; search, social and other-site visits always count). Put it in `figures` as
+`"visitors_24h"`. Keep valuations, sign-ups, listings and paid as before.
 
 `figures_at` is when the figures were counted by the website, in Pakistan time (e.g. `"12:00 am, 8 Dec"`, from the
 `agents-metrics` log line).

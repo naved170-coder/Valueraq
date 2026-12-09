@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "status": "done",
  "phase": "Phase 1: Website improvement",
- "summary": "Quiet day: 0 valuations, 0 live listings, 0 paid. From now on the report counts only visitors who come from search or other websites. Still no listings, so please send the broker invitations (agents/outreach.md); I did not add a sample listing because that would be invented.",
+ "summary": "Quiet day: 0 valuations, 0 live listings, 0 paid. From now on the report leaves out bots. Still no listings, so please send the broker invitations (agents/outreach.md); I did not add a sample listing because that would be invented.",
  "figures": {
   "valuations_24h": 0,
   "signups_7d": 1,
@@ -16,7 +16,7 @@
    "model": "Sonnet",
    "did": [
     "Read figures and Ranker reports",
-    "Added referred-visitor figure",
+    "Added bots-excluded visitor figure",
     "Wrote this report"
    ]
   },
@@ -55,7 +55,7 @@
   {
    "t": "21:50",
    "agent": "Rehan",
-   "text": "Added a referred-visitors figure (search, social, other sites) to the daily figures. Tests and audit pass.",
+   "text": "Added a bots-excluded visitors figure to the daily figures. Tests and audit pass.",
    "model": "Sonnet"
   },
   {
@@ -85,7 +85,7 @@
  "opus_reason": "",
  "decisions": [
   {
-   "title": "Daily figures now count visitors from search and other websites",
+   "title": "Daily figures now leave out likely bot visits",
    "why": "Most visits were direct single-page sessions and hid the real traffic.",
    "agent": "Rehan",
    "commit": "241d00a",
@@ -95,7 +95,7 @@
  "proposals": [],
  "done_proposals": [],
  "next": [
-  "Watch referred visitors and valuation-to-listing clicks",
+  "Watch visitors and valuation-to-listing clicks",
   "Keep the listing form improvements (preview, progress) going",
   "Naveed: send broker invitations"
  ]

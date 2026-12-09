@@ -151,12 +151,12 @@ def metrics(days=1):
     since = db.now() - days * 86400
     q = lambda sql, *a: db.query(sql, a, one=True)["n"]
     return dict(
-        visitors=q("SELECT COUNT(DISTINCT session_id) n FROM events WHERE created_at>=?", since),
-        # engaged = visitors who viewed 2+ pages or did something (tool, sign-up, sell form); the rest are mostly bots
-        engaged=q("SELECT COUNT(*) n FROM (SELECT session_id FROM events WHERE created_at>=? AND session_id IS NOT NULL "
-                  "GROUP BY session_id HAVING SUM(CASE WHEN name='page_view' THEN 1 ELSE 0 END)>=2 "
-                  "OR SUM(CASE WHEN name<>'page_view' THEN 1 ELSE 0 END)>=1)", since),
-        # referred = visitors who arrived from search, social media or another site (not direct, not internal)
+        # visitors = real people: everyone except likely bots. A visit counts as a bot when it is direct (no referrer),
+        # looked at one page and did nothing; visits from search, social media or other sites always count.
+        visitors=q("SELECT COUNT(*) n FROM (SELECT session_id, MAX(CASE WHEN channel IS NOT NULL AND channel NOT IN "
+                   "('direct','internal','?','') THEN 1 ELSE 0 END) ref, SUM(CASE WHEN name='page_view' THEN 1 ELSE 0 END) pv, "
+                   "SUM(CASE WHEN name<>'page_view' THEN 1 ELSE 0 END) acts FROM events WHERE created_at>=? "
+                   "AND session_id IS NOT NULL GROUP BY session_id) WHERE ref=1 OR pv>=2 OR acts>=1", since),
         referred=q("SELECT COUNT(DISTINCT session_id) n FROM events WHERE created_at>=? AND channel IS NOT NULL "
                    "AND channel NOT IN ('direct','internal','?','')", since),
         valuations=q(f"SELECT COUNT(*) n FROM events WHERE {analytics.VALUATION_SQL} AND created_at>=?", since),
