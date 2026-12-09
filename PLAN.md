@@ -240,3 +240,4 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-07 — Rehan's run: "sign-up started" now counts only people who use the sign-up form (earlier counts include
   crawlers); invitation kit has a "send these 5 today" list and 2 new brokers; fresh competitor research saved for 3
   pages (asking price, buying checklist, marketplace vs broker) for Ranker to apply.
+- 2026-12-09 - Naveed asked for an outreach agent, Irum Guestpost (agents/IRUM.md): finds free guest-post sites daily, Rehan approves each batch; sending waits for the mailbox Naveed must create.
