@@ -1,7 +1,7 @@
 ---
 title: Website Valuation Methods
-meta_title: Website Valuation Methods: 6 Ways Compared + Free Calculator
-meta_description: Website valuation methods compared: the 6 ways buyers value a site, which one fits yours, and a worked example. Then check your own number free, no sign-up.
+meta_title: Website Valuation Methods: 6 Compared (Worked Example)
+meta_description: Website valuation methods: see the 6 ways to value a site, which one fits yours and how revenue and profit multiples compare. Free calculator included.
 h1: Website Valuation Methods
 section: Valuation
 cluster: website
@@ -9,7 +9,7 @@ order: 8
 answer: There are six common ways to value a website: a multiple of annual profit, a multiple of revenue, a value per visitor, the cost to rebuild it, discounted cash flow, and comparison with similar sites that have sold. For a profitable site, the profit multiple is the method most buyers use, and the others serve as cross-checks or as fallbacks when there is little or no profit.
 published: 2026-10-04
 keywords: website valuation methods, ways to value a website, website valuation methods compared
-updated: 2026-12-03
+updated: 2026-12-09
 methodology_version: 1.0
 related: /tools/website-valuation/, /guides/website-valuation/, /guides/revenue-vs-profit-multiples/, /guides/business-valuation/, /businesses-for-sale/websites/, /glossary/sde/, /glossary/profit-multiple/
 cta: /tools/website-valuation/
@@ -51,6 +51,10 @@ A website valuation method is a rule for turning what you know about a site into
 
 **Weaknesses.** Two sites with the same revenue can keep very different amounts of it. A site that spends heavily on content or paid traffic looks as valuable as one that doesn't. See [revenue vs profit multiples](/guides/revenue-vs-profit-multiples/) for how to convert between the two.
 
+### If a price is quoted as a multiple of monthly revenue
+
+Some prices are stated as so many times monthly revenue. Divide by 12 to get the yearly revenue multiple, then check what it means for profit. In the worked example below, a $115,200 value on $5,000 of monthly revenue is about 23 times monthly revenue, or 1.92 times annual revenue ($115,200 ÷ $60,000). The same figure is 3.2 times the $36,000 of annual profit. A second site with the same revenue but half the profit would be worth $57,600 at 3.2 times profit, so one monthly-revenue rule cannot fit both.
+
 ## 3. Traffic-based value
 
 **What it is.** A value per visitor or per thousand pageviews, multiplied by the site's traffic. Some versions estimate what the same visits would cost to buy through advertising.
@@ -68,6 +72,8 @@ A website valuation method is a rule for turning what you know about a site into
 **When it's used.** For loss-making, very young or non-earning sites, and as a floor. A buyer who can build the same thing for less than your price will usually do so.
 
 **Strengths.** It rests on costs that can be quoted and checked.
+
+**Why it is seldom the main price.** A buyer of a profitable site is paying for income. What it cost to build says what someone spent, not what the site will return, so for an earning site rebuild cost works as a floor rather than as its price.
 
 **Weaknesses.** It ignores earning power. A site earning well is worth more than its articles cost to write, and a site earning nothing may be worth less, because money spent is not the same as value created.
 

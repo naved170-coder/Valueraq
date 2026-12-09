@@ -54,6 +54,7 @@
   "buying a blog checklist"
  ],
  "collected": "2026-12-08",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Empire Flippers and QuietLight were studied in an earlier run and are not re-opened here."
+ "applied": "2026-12-09",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Empire Flippers and QuietLight were studied in an earlier run and are not re-opened here.",
+ "applied_note": "Added minimums and shortlist, rival comparison table, history check"
 }

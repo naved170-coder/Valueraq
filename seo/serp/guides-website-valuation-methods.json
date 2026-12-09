@@ -32,7 +32,8 @@
   "How Much is My Website Worth? 4 Ways to Value a Website"
  ],
  "collected": "2026-12-08",
- "applied": null,
+ "applied": "2026-12-09",
  "previous_applied": "2026-11-27: Added buyer-by-method table, domain-only critique, 2 FAQs",
- "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Flippa's page could not be opened this run (client error), so it is not in studied."
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Flippa's page could not be opened this run (client error), so it is not in studied.",
+ "applied_note": "Added monthly-revenue conversion example and why rebuild cost is not the main price"
 }

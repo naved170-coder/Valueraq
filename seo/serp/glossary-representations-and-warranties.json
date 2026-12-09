@@ -50,7 +50,8 @@
   "The Phrase 'Represents and Warrants' Is Pointless and Confusing"
  ],
  "collected": "2026-12-08",
- "applied": null,
+ "applied": "2026-12-09",
  "previous_applied": "2026-11-30: Added typical-statements table and three FAQs.",
- "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. This is legal-reference material: VALUERAQ gives no legal advice."
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. This is legal-reference material: VALUERAQ gives no legal advice.",
+ "applied_note": "Added representations vs warranties, indemnification, basket and cap illustration, SaaS code example"
 }

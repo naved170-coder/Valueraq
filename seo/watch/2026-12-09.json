@@ -1,7 +1,27 @@
 {
- "status": "ok",
- "summary": "Morning check started.",
- "checks": [],
- "fixed": [],
- "needs_owner": []
+ "status": "needs_owner",
+ "summary": "The site is healthy and three more pages were improved; held articles still wait for your decision and the research for improving pages is used up again.",
+ "checks": [
+  "Last night's run (2026-12-08): done, 1 article (how to choose an online business broker), held for your approval",
+  "Queue: the 6 am slot has the broker article (held); the 12 pm and 6 pm slots are empty because no researched reference pages are left, so no catch-up run was done",
+  "Tests: 160 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 0 critical, 0 warnings",
+  "Deploy: newest finished deploy at the time of the check was live; no error-level log lines since 8 Dec 03:00 UTC",
+  "Pages live check: not compared, skipped",
+  "Task data: last night's article, image files and release time match the repository",
+  "Article written last night: yes",
+  "Calendar supply: 29 days still have unwritten pages",
+  "Pages held for approval (held files in the repository): 9",
+  "Competitor research supply: 30 unwritten topics have saved research (2 marked held in the calendar), about 15 days; none of them is a reference page",
+  "Improvement research left: 0 unused files after this morning",
+  "Rankings snapshot is being saved (latest read: 8 Dec, Google figures to 7 Dec)"
+ ],
+ "fixed": [
+  "Improved 3 pages from competitor research (only 3 were left): /glossary/representations-and-warranties/, /guides/how-to-buy-a-blog/, /guides/website-valuation-methods/"
+ ],
+ "needs_owner": [
+  "In Admin, Approvals, approve or reject the articles still waiting, including the one on choosing an online business broker.",
+  "Improvement research has run out: ask Claude to collect research for pages ranking 4-30, and for some new glossary and question pages."
+ ]
 }

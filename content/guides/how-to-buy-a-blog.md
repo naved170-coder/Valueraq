@@ -1,7 +1,7 @@
 ---
 title: How to Buy a Blog: Price, Checks and First 90 Days
-meta_title: How to Buy a Blog: 12 Checks and a Priced Example
-meta_description: How to buy a blog: check traffic, income, Google risk and what transfers, with a priced example and a 90-day plan. Free calculator included.
+meta_title: How to Buy a Blog: 12 Checks, Rivals and a Priced Example
+meta_description: How to buy a blog: shortlist, check traffic, income, history and rivals, then price it with a worked example and 90-day plan. Free calculator included.
 h1: How to Buy a Blog: Price, Checks and First 90 Days
 section: Buying
 cluster: buying
@@ -10,7 +10,7 @@ page_type: article
 answer: To buy a blog, verify 12 months of income and traffic yourself, price it on profit after the real cost of running it, check how much traffic depends on a few pages or one search engine, agree in writing what transfers, pay through escrow and follow a 90-day plan after closing.
 keywords: how to buy a blog, blogs for sale, buy an existing blog, buying a blog checklist
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-09
 publish_at: 2026-11-28T01:00Z
 image: /static/img/articles/how-to-buy-a-blog.png
 image_alt: Featured image for the guide How to Buy a Blog: Price, Checks and First 90 Days
@@ -62,6 +62,24 @@ A blog with several income sources is usually safer than one that depends on a s
 You can browse [websites for sale](/businesses-for-sale/websites/) on VALUERAQ, where listing and contacting sellers is free (see [fees](/fees/)). Each listing shows the asking price and the multiple it implies, so you can compare before you message anyone. You can also approach blog owners directly.
 
 A good listing states the age of the blog, 12 months of revenue and profit, the main traffic sources, how the income is earned, and what the owner does each week. If a listing hides these, ask before you spend time on it.
+
+### Set your minimums, then shortlist
+
+Before you open any records, write down the least you will accept. For example: 12 months of income you can verify, more than one traffic source or a clear plan to add one, a way of earning that you understand, and weekly work you can cover. These are your own filters, not an industry standard.
+
+Collect several candidates, drop any that miss a minimum, and run the full checks only on the few that remain. Having a second choice also makes it easier to walk away from a weak first one.
+
+### Compare it with its rivals
+
+Search the topics of the blog's best pages and look at who ranks beside and above it.
+
+| Question | Why it matters |
+|---|---|
+| Are rival articles more detailed or more current? | You may need to rewrite to hold the ranking |
+| Are the rivals small blogs or large publishers? | Large publishers are harder to overtake |
+| Do respected sites link to this blog, and to the rivals? | Links are one sign of trust that takes time to build |
+| Is the design easy to read on a phone? | A dated theme is a cost you would take on |
+| Is the domain name easy to remember? | It affects direct and repeat visits |
 
 ## Step 3: Work out what you would pay
 
@@ -136,6 +154,10 @@ The U.S. Small Business Administration advises buyers to carry out a "thorough, 
 ### Verify traffic yourself
 
 Ask the seller to add you as a read-only user on the analytics account and on the search performance report, and look at them on a call. Check three things: the trend over 12 to 16 months, how much traffic arrives through search compared with other sources, and whether any sharp drops line up with a Google update. [How to verify website traffic](/guides/how-to-verify-website-traffic/) walks through each step.
+
+### Check the blog's history
+
+Look up the domain in the Internet Archive's Wayback Machine to see what was published there in earlier years. A WHOIS history service can show changes of ownership. Look for a sudden change of topic, thin or copied pages, or a period when the site was parked. None of these proves a penalty, but each is a question for the seller. Compare the dates with the traffic reports.
 
 ### Verify income yourself
 
