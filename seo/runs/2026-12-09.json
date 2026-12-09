@@ -1,0 +1,31 @@
+{
+ "summary": "Wrote 1 article (how to find online businesses to buy), releasing 10 Dec 6 am Pakistan. No reference pages or improvements, because every remaining researched topic is an article and the improvement research is used up.",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  {
+   "path": "/guides/how-to-find-online-businesses-to-buy/",
+   "action": "new",
+   "type": "Article",
+   "score": 8.7,
+   "duplicate": "pass (closest: /guides/how-to-buy-a-website/, /guides/what-to-look-for-in-an-online-business-to-buy/, /guides/red-flags-when-buying-a-website/)",
+   "images": "1 featured, 2 charts",
+   "serp": "used",
+   "keywords": ["online businesses to buy", "buy internet business", "buy online companies"],
+   "note": "Not held: no competitor named, no country tax rules, no VALUERAQ prices. Releases 2026-12-10T01:00Z."
+  }
+ ],
+ "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+ "checks": [
+  "Tests: 160 passed",
+  "SEO audit: 0 critical, 0 warnings",
+  "seo-check: 0 problems",
+  "Internal links: all related and in-text links point to existing pages",
+  "External links: SBA link is from the verified sources list, not reopened"
+ ],
+ "improved": 0,
+ "notes": [
+  "Improvement research is used up: 0 unapplied files in seo/serp/. Collect more in the next owner session (pages at positions 4-30 first).",
+  "No reference-page topics have saved research: all 30 researched calendar topics left are articles. Glossary and question topics need research files.",
+  "Rankings snapshot from Render logs was not read in this run."
+ ]
+}
