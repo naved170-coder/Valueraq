@@ -30,3 +30,14 @@ class Funnel(Base):
 
     def test_form_markup(self):
         self.assertIn('data-track-once="sell_form_started"', self.client.get("/sell/").get_data(as_text=True))
+
+    def test_metrics_engaged_excludes_one_page_sessions(self):
+        with self.app.app_context():
+            analytics.record("page_view", path="/", session_id="bot1", channel="direct", landing="/")
+            analytics.record("page_view", path="/", session_id="h1", channel="direct", landing="/")
+            analytics.record("page_view", path="/sell/", session_id="h1", channel="direct", landing="/")
+            analytics.record("page_view", path="/", session_id="h2", channel="direct", landing="/")
+            analytics.record("tool_started", path="/tools/x/", session_id="h2")
+            m = agents.metrics(1)
+            self.assertEqual(m["visitors"], 3)
+            self.assertEqual(m["engaged"], 2)

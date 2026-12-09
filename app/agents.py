@@ -152,6 +152,10 @@ def metrics(days=1):
     q = lambda sql, *a: db.query(sql, a, one=True)["n"]
     return dict(
         visitors=q("SELECT COUNT(DISTINCT session_id) n FROM events WHERE created_at>=?", since),
+        # engaged = visitors who viewed 2+ pages or did something (tool, sign-up, sell form); the rest are mostly bots
+        engaged=q("SELECT COUNT(*) n FROM (SELECT session_id FROM events WHERE created_at>=? AND session_id IS NOT NULL "
+                  "GROUP BY session_id HAVING SUM(CASE WHEN name='page_view' THEN 1 ELSE 0 END)>=2 "
+                  "OR SUM(CASE WHEN name<>'page_view' THEN 1 ELSE 0 END)>=1)", since),
         valuations=q(f"SELECT COUNT(*) n FROM events WHERE {analytics.VALUATION_SQL} AND created_at>=?", since),
         signups=q("SELECT COUNT(*) n FROM users WHERE created_at>=?", since),
         listings_new=q("SELECT COUNT(*) n FROM listings WHERE is_test=0 AND created_at>=?", since),
