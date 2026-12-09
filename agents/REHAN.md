@@ -105,7 +105,7 @@ and a `why`. At most three per run; don't repeat one still waiting.
   "status": "done",
   "phase": "Phase 1: Website improvement",
   "summary": "One or two plain sentences for Naveed: what happened and what matters.",
-  "figures": {"visitors_24h": 41, "valuations_24h": 6, "signups_7d": 3, "listings_live": 2, "paid": 0},
+  "figures": {"organic_visitors_24h": 3, "valuations_24h": 6, "signups_7d": 3, "listings_live": 2, "paid": 0},
   "agents": {
     "Rehan": {"status": "done", "model": "Sonnet", "did": ["Planned 3 tasks with Sage", "Wrote this report"]},
     "Webster": {"status": "done", "model": "Sonnet", "did": ["Compared our listing page with three competitors"], "now": "Proposal waiting for approval"},
@@ -131,6 +131,11 @@ and a `why`. At most three per run; don't repeat one still waiting.
   "next": ["Compare the sell page with competitors"]
 }
 ```
+
+**Visitors in the report (Naveed, 2026-12-09):** never mention raw visitor totals or bot numbers anywhere in the
+report (summary, figures, log). Report only **organic visitors** (people who came from search; the `organic` figure in
+`agents-metrics`, else the organic count in `agents-funnel`) as `"organic_visitors_24h"` in `figures`, replacing
+`visitors_24h`. Keep valuations, sign-ups, listings and paid as before.
 
 `figures_at` is when the figures were counted by the website, in Pakistan time (e.g. `"12:00 am, 8 Dec"`, from the
 `agents-metrics` log line).
