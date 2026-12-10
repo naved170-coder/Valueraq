@@ -1,33 +1,31 @@
 {
   "date": "2026-12-10",
-  "agent": "Irum Guestpost",
-  "topic_slice": "small business, small-business finance, accounting/bookkeeping for owners, entrepreneurship",
   "status": "proposed",
-  "summary": "Thin day: 2 verified sites with a free guest-post route. Rejected: paid fees (ProfitBooks $100, Big Ideas for Small Business $125, Startup Donut 300 GBP, StartupSavant $600), no published contact or no stated free policy (Bench, SELFMADE, SmallBusinessBC, Startups UK, Lumi, ASBN, IED, Mean CEO, Metrobi-type exposure-only pages, KC Source Link, Startup OG, Prowess). Near misses held back for lack of an explicit 'free' statement: Patriot Software (contributor email published, says it does not pay for posts), Botkeeper (marketing email and form, exposure-only benefit), Metrobi (talha@getmetrobi.com, exposure-only benefit). One fetch was blocked by a permission prompt and skipped (bizwitty.com.au).",
+  "owner": "Irum Guestpost",
+  "topic_slice": "online business, blogging as a business, affiliate/content sites, side hustles, digital entrepreneurs, SEO/marketing blogs",
+  "summary": "Only 2 sites verified this run out of about 31 page checks. Most candidates were paid (sponsored or per-post fees), had no stated free policy, or were off-topic. Nothing sent; no email or contact made.",
   "sites": [
+    {
+      "site": "Linkody",
+      "domain": "linkody.com",
+      "url": "https://blog.linkody.com/write-for-us/",
+      "contact": "email: blog@linkody.com (subject line per page: \"I have carefully read, and I accept the guidelines.\")",
+      "proof": "\"We seek no payments for guest post submissions.\"",
+      "link_type": "dofollow",
+      "activity": "recent",
+      "market": "global",
+      "topic_fit": "SEO, link building, content marketing and e-commerce articles for online business owners"
+    },
     {
       "site": "StartupBros",
       "domain": "startupbros.com",
       "url": "https://startupbros.com/guest-blogging",
-      "contact": "form: https://startupbros.com/guest-blogging",
-      "proof": "We don't offer sponsored posts and do not require payments to post.",
-      "link_type": "unknown",
+      "contact": "form: https://startupbros.com/guest-blogging (online form on the page; no email published, page says not to email without the form)",
+      "proof": "\"We don't offer sponsored posts and do not require payments to post.\"",
+      "link_type": "unknown (page allows two links to own site in body and one in bio; follow status not stated)",
       "activity": "unclear",
-      "market": "US",
-      "topic_fit": "startup and entrepreneurship advice",
-      "approved": false
-    },
-    {
-      "site": "YFS Magazine (Young, Fabulous & Self-Employed)",
-      "domain": "yfsmedia.submittable.com",
-      "url": "https://yfsmedia.submittable.com/submit/355965/business-contributors-free",
-      "contact": "form: https://yfsmedia.submittable.com/submit/355965/business-contributors-free",
-      "proof": "To submit a complimentary guest post for editorial consideration, create your free Submittable account below.",
-      "link_type": "unknown",
-      "activity": "unclear",
-      "market": "unclear",
-      "topic_fit": "small business and self-employed women entrepreneurs",
-      "approved": false
+      "market": "global",
+      "topic_fit": "online business and entrepreneurship guides, Amazon seller guides, private label sourcing"
     }
   ]
 }
