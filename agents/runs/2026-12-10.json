@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "status": "done",
+  "phase": "Phase 1: Website improvement",
+  "summary": "The sell form now shows a live preview of the card buyers will see, and I saved fresh research for 5 pages close to Google's first page so the SEO run can improve them again. Still 0 listings and 0 paid: please send the broker invitations (agents/outreach.md).",
+  "figures": {"visitors_24h": 7, "valuations_24h": 0, "signups_7d": 0, "listings_live": 0, "paid": 0},
+  "figures_at": "12:09 am, 10 Dec",
+  "agents": {
+    "Rehan": {"status": "done", "model": "Sonnet", "did": ["Read figures, Ranker's reports and Naveed's decisions", "Planned 2 tasks with Sage", "Wrote this report"]},
+    "Webster": {"status": "done", "model": "Sonnet", "did": ["Built a live listing-card preview on the sell form (500 tests pass, audit clean)"]},
+    "Sage": {"status": "done", "model": "Sonnet", "did": ["Challenged the plan: suggested snippet rewrites instead of the preview"]},
+    "Scout": {"status": "done", "model": "Haiku", "did": ["Collected fresh competitor research for 5 pages near page one"]},
+    "Pixel": {"status": "idle", "did": []},
+    "Ranker": {"status": "done", "did": ["Read: SEO run wrote 1 article (how to sell software); page research was used up, so no pages improved", "Read: morning self-check says the site is healthy; 9 articles wait for your decision in Admin, Approvals"]}
+  },
+  "log": [
+    {"t": "21:41", "agent": "Rehan", "text": "Not paused, no run yet today. Figures: 7 visitors yesterday, 32 in 7 days; 0 valuations yesterday, 3 in 7 days; 0 sign-ups; 0 live listings; 0 paid."},
+    {"t": "21:42", "agent": "Rehan", "text": "Google, last 7 days: 8 clicks from 4,224 times shown, up from 7 clicks the week before. The SEO run has no page research left, so it stopped improving pages."},
+    {"t": "21:43", "agent": "Rehan", "text": "No new Approve or Reject from Naveed since 5 Dec. Web search works tonight."},
+    {"t": "21:44", "agent": "Rehan", "text": "Asked Sage: build the listing preview (Naveed's top priority) and refresh research for 5 pages near page one. What would you change?", "talk": true},
+    {"t": "21:44", "agent": "Sage", "text": "Keep the research. Swap the preview for title and description rewrites on top-10 pages: only 6 visits reached the sell page this week, so clicks from Google matter more.", "talk": true, "model": "Sonnet"},
+    {"t": "21:45", "agent": "Rehan", "text": "Kept the plan. Titles and descriptions are Ranker's work, and the 5 Dec rewrites are only checked after 14 days (19 Dec). The fresh research also feeds Ranker's title rewrites. The preview is small and is Naveed's top priority.", "talk": true},
+    {"t": "21:47", "agent": "Webster", "text": "Sell form: live card preview beside the form on wide screens, below the figures on phones. Uses the same profit sum as the server, never shows the website address or contact details. 500 tests pass, audit 0 critical.", "model": "Sonnet"},
+    {"t": "21:47", "agent": "Scout", "text": "Research saved: app valuation guide and tool, newsletter valuation, ROI when buying a website, website flipping. One page (Ahrefs) would not open and was left out.", "model": "Haiku"},
+    {"t": "21:50", "agent": "Rehan", "text": "Pushed both changes and this report."}
+  ],
+  "usage": {"haiku": 1, "sonnet": 2, "opus": 0},
+  "opus_reason": "",
+  "decisions": [
+    {"title": "Sell form shows a live preview of the listing card buyers will see", "why": "Naveed's top priority is a listing form better than competitors'; showing sellers their card as they type was on the list of ideas to test.", "agent": "Webster", "commit": "e227eef", "undo": "git revert e227eef"},
+    {"title": "Fresh competitor research for 5 pages near page one", "why": "The SEO run had 0 research files left, so page improvements stopped; three of them already rank around 8 to 14 on Google (app valuation, newsletter valuation, website flipping).", "agent": "Scout", "commit": "461046a", "undo": "git revert 461046a"}
+  ],
+  "proposals": [],
+  "done_proposals": [],
+  "next": ["Watch whether sell-form starts rise after the preview", "Collect research for 5 more pages near page one", "Naveed: send broker invitations and decide the 9 held articles"]
+}

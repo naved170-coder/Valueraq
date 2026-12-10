@@ -242,4 +242,5 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
   pages (asking price, buying checklist, marketplace vs broker) for Ranker to apply.
 - 2026-12-09 - Naveed asked for an outreach agent, Irum Guestpost (agents/IRUM.md): finds free guest-post sites daily, Rehan approves each batch; sending waits for the mailbox Naveed must create.
 - 2026-12-09 - Rehan's run: daily figures now show engaged visitors (2+ pages or an action) beside raw visitors.
+- 2026-12-10 - Rehan's run: sell form shows a live preview of the listing card buyers will see (listing-form priority stays open: progress steps, proof uploads); fresh research for 5 pages near page one.
 - 2026-12-10 - Irum Guestpost daily run: 4 free guest-post sites prepared, 11 near misses held (agents/outreach/2026-12-10.json, status proposed); none sent.
