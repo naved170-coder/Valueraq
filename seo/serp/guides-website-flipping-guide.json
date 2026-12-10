@@ -1,40 +1,50 @@
 {
- "page": "guides/website-flipping-guide",
- "query": "website flipping",
- "results": [
-  "quicksprout.com how to start a website flipping business",
-  "entrepreneur.com website flipping side hustle",
-  "zenbusiness.com website flipping",
-  "nichepursuits.com flipping websites",
-  "fourweekmba.com website flipping"
- ],
- "studied": [
-  {
-   "url": "quicksprout.com/how-to-start-a-website-flipping-business/",
-   "words": 3000,
-   "has": [
-    "5 steps: find, buy, transfer, improve, sell",
-    "24-48x monthly profit",
-    "hold 6-12 months",
-    "risks: toxic links, spam history, one traffic source"
-   ],
-   "figures": "no ROI or cost breakdown; multiples undated"
-  }
- ],
- "gaps": [
-  "Add a simple flip return calculation (buy price + costs + time -> sale price) showing return after fees and taxes, which no ranking page gives; keep it labelled as an illustration",
-  "Add a transfer step section (domain, hosting, analytics, ad/affiliate accounts, email) since the top page treats it as a full step",
-  "Add contract points for the buy side: non-compete, asset list, training period, escrow release",
-  "Add a 'first 90 days after buying' improvement plan with the changes that raise sale price most",
-  "FAQ: 'How long should you hold a site before selling?' and 'Is website flipping still profitable?' (answer honestly with risks)"
- ],
- "titles": [
-  "How to Start a Website Flipping Business in 5 Simple Steps",
-  "How to Start a Website-Flipping Side Hustle",
-  "Website Flipping: A Comprehensive Guide"
- ],
- "collected": "2026-12-04",
- "applied": "2026-12-05",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped.",
- "applied_note": "Added buy-side contract points, transfer checklist table, first 90 days plan and holding-period FAQ; new title and description"
+  "page": "guides/website-flipping-guide",
+  "query": "website flipping",
+  "results": [
+    "fourweekmba.com",
+    "websiteclosers.com",
+    "quicksprout.com",
+    "nichepursuits.com",
+    "sitepoint.com"
+  ],
+  "studied": [
+    {
+      "url": "https://fourweekmba.com/website-flipping/",
+      "words": 900,
+      "has": [
+        "definition: buy, scale and resell web properties, compared with property flipping",
+        "where to buy and sell: marketplaces and private deals",
+        "choosing a site that already performs and can grow",
+        "acquisition entrepreneurship, due diligence and pitfalls (interview-based)",
+        "Thras.io screening model for Amazon third-party sellers"
+      ],
+      "figures": "illustrative growth path (not a real business): year 2 +200%, year 3 +200%, year 4 +100%, year 5 +50%, year 6 +20%; most sellers are not simply offloading a problem; negative issues usually surface right after the letter of intent is signed; Thras.io targets businesses with $1M to $30M revenue; no purchase prices or multiples given"
+    },
+    {
+      "url": "https://www.websiteclosers.com/resources/how-to-successfully-navigate-website-flipping/",
+      "words": 1700,
+      "has": [
+        "five-stage flip table: acquisition, optimization, monetization, scaling, exit",
+        "acquisition criterion: 12+ months of stable traffic with low conversion",
+        "tips: competitor research, SEO, content, UX and revenue growth",
+        "broker's role in valuation, buyer search, NDAs, negotiation and due diligence"
+      ],
+      "figures": "annual sales bands under $1M, $1M to $5M, $5M to $10M, above $10M; annual profit bands under $25K up to above $2M; broker claims over $4 billion in deal flow (promotional); no valuation multiple given, though the page mentions 2026 market multiples; the page is a broker's marketing page"
+    }
+  ],
+  "titles": [
+    "Website Flipping: A Comprehensive Guide",
+    "How to Successfully Navigate Website Flipping - Website Closers"
+  ],
+  "gaps": [
+    "Add the timing point from the buy-side guide: negative issues usually come out right after the letter of intent is signed, so the deposit, escrow release and walk-away terms must be agreed before that point. Our contract section covers the terms but not when they must be in place.",
+    "Add the 12-month stable-traffic test for choosing a flip target (Website Closers: 12+ months of stable traffic with low conversion is the upside to buy). Our page says buyers look at twelve months of profit, but does not tell the flipper what to look for when picking a site.",
+    "Add a scaling stage between improvement and sale, using the five-stage model (acquisition, optimization, monetization, scaling, exit). Our flip steps stop at improving the site and do not cover adding sales channels, which is where many flips add value.",
+    "Use Deibel's growth path (200%, 200%, 100%, 50%, 20% across years two to six) as an illustration of how a flip's profit should build over time, clearly labelled as an example and not a benchmark."
+  ],
+  "collected": "2026-12-10",
+  "applied": null,
+  "previous_applied": "2026-12-05: Added buy-side contract points, transfer checklist table, first 90 days plan and holding-period FAQ; new title and description",
+  "note": "Results come from Claude's web search, which is not Google. Studied: the FourWeekMBA and Website Closers pages. Quicksprout was studied in an earlier run and is not re-opened here. The Sitepoint and NichePursuits pages appeared in search but were not opened. The Website Closers page is a broker's marketing page, so its advice promotes brokerage services."
 }

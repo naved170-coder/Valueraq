@@ -1,35 +1,37 @@
 {
- "page": "tools/app-valuation",
- "query": "app valuation calculator",
- "results": [
-  "apps.apple.com (an app)",
-  "eqvista.com/mobile-app-valuation",
-  "taylorsicard.com/tools/shopify-app-valuation",
-  "appgoblin.info",
-  "taskade.com"
- ],
- "studied": [
-  {
-   "url": "eqvista.com/mobile-app-valuation",
-   "words": 3000,
-   "has": [
-    "calculator section",
-    "app valuation multiples table",
-    "5 valuation methods with formulas",
-    "case study",
-    "public company multiples table"
-   ],
-   "figures": "per-user value example 100,000 users x $5; average multiple 2.34x"
-  }
- ],
- "gaps": [
-  "Weak competition: few real calculators rank. Add a value-by-monthly-profit table for apps",
-  "Explain per-user valuation and why buyers rarely pay per user for small apps",
-  "Add app-specific factors: iOS vs Android split, subscription vs ads vs one-off, store rating, reliance on paid installs, platform policy risk",
-  "Add FAQ"
- ],
- "collected": "2026-11-04",
- "applied": "2026-11-05",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Improved by Claude in the owner session: value table, competitor rule-of-thumb gaps, factor tables, extra FAQs"
+  "page": "tools/app-valuation",
+  "query": "app valuation calculator",
+  "results": [
+    "apps.apple.com",
+    "eqvista.com",
+    "taylorsicard.com",
+    "producthunt.com",
+    "approck.vc"
+  ],
+  "studied": [
+    {
+      "url": "https://eqvista.com/mobile-app-valuation/",
+      "words": 4000,
+      "has": [
+        "valuation calculator formula, valuation = (R x P) / (I x T), with no sample inputs",
+        "five valuation methods: income, market, cost, user-based, intangible assets",
+        "public company multiples table",
+        "hypothetical fitness app case study with a pre-money offer and a 25% stake"
+      ],
+      "figures": "calculator formula gives no sample figures; generic examples: 5x revenue, 10x downloads, 20x active users; user-based example 100,000 users x $5 = $500K; case study market result $22.8M and stated average revenue multiple 2.27x (table works out to about 2.34x, so the article contradicts itself); the article calls its case study hypothetical"
+    }
+  ],
+  "titles": [
+    "Mobile App Valuation: How to Value an App in 2024? | Eqvista"
+  ],
+  "gaps": [
+    "Competition is weak: most ranking results are apps, company pages or a single calculator. Our tool can win by showing a worked output for each input (monthly profit and multiple) rather than only a formula, which Eqvista does not do.",
+    "Explain why buyers pay for profit and not per user, using Flippa's example of $10 per user on 50,000 MAU ($500K) set against a profit-based price for the same app. Our tool page already has a per-user section; make it show the number.",
+    "Check that the calculator asks for owner hours per week and for the revenue model (subscription, ads or one-off). Buildfire flags owner involvement above 20 hours a week as a value concern, and Flippa treats subscription revenue as a driver.",
+    "Name the five valuation methods Eqvista lists and say which one the tool uses, so readers who compare the two can see why the results differ. Do not quote Eqvista's 2.27x multiple, because its own table does not match it."
+  ],
+  "collected": "2026-12-10",
+  "applied": null,
+  "previous_applied": "2026-11-05: Improved by Claude in the owner session: value table, competitor rule-of-thumb gaps, factor tables, extra FAQs",
+  "note": "Results come from Claude's web search, which is not Google. Studied: the Eqvista page only. Apple App Store calculator listings, Product Hunt (EvalyMe and a valuation calculator), taylorsicard.com and approck.vc appeared in search but were not opened this run."
 }

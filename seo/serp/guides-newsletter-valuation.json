@@ -1,54 +1,51 @@
 {
   "page": "guides/newsletter-valuation",
-  "query": "how to value a newsletter (studied with 'newsletter valuation')",
+  "query": "newsletter valuation",
   "results": [
-    "flippa.com/blog/newsletter-valuation-multiples",
-    "get.pelcro.com newsletter valuation calculator",
-    "empireflippers.com/selling-your-newsletter",
-    "microns.io/blog/newsletter-valuation",
-    "create.beehiiv.com/p/newsletter-valuation"
+    "flippa.com",
+    "get.pelcro.com",
+    "empireflippers.com",
+    "microns.io",
+    "beehiiv.com"
   ],
   "studied": [
     {
-      "url": "flippa.com/blog/newsletter-valuation-multiples",
-      "words": 1900,
+      "url": "https://flippa.com/blog/newsletter-valuation-multiples/",
+      "words": 2400,
       "has": [
-        "fundamentals",
-        "methods and ranges",
-        "key metrics",
-        "monetization models",
-        "engagement vs subscriber count",
-        "platform",
-        "operational factors",
-        "risk adjustments",
-        "preparing for sale",
-        "mistakes",
-        "5 FAQs"
+        "profit multiples, revenue multiples, per-subscriber ranges and hybrid approaches",
+        "key metrics: subscriber growth, open rate, CTR, churn, acquisition cost",
+        "monetization models: subscriptions, sponsorships, affiliate and product revenue",
+        "engagement quality versus subscriber count",
+        "premium and discount factors including sponsor concentration",
+        "preparing for sale and common mistakes"
       ],
-      "figures": "30-45x monthly profit; $1-$10 per subscriber; 20-40% open rates; 40% single-sponsor threshold"
+      "figures": "30 to 45x monthly net profit (2.5 to 3.75x annual profit); $1 to $10 per subscriber; growth above 30% a year raises multiples; open rate 20% to 40% typical, above 40% premium, under 20% a red flag, under 15% a discount; monthly churn under 5% premium, above 10% lowers value; under 10 hours a week owner time premium, 20+ hours discount; single sponsor above 40% of revenue triggers a discount"
     },
     {
-      "url": "empireflippers.com/selling-your-newsletter",
-      "words": 2000,
+      "url": "https://www.microns.io/blog/newsletter-valuation",
+      "words": 1800,
       "has": [
-        "is there a market",
-        "why sell",
-        "how much is it worth (formula only)",
-        "where to find buyers",
-        "migrating assets"
+        "factors to check before buying: age, list source, subscriber count, open and click rates, send frequency, revenue sources, margins",
+        "valuation formula based on six-month profit plus operating costs times a multiplier",
+        "monetization options: products, sponsorships, classifieds, donations, paid subscriptions, affiliate",
+        "organic growth tactics"
       ],
-      "figures": "no multiple given"
+      "figures": "valuation = (last 6 months profit + operating costs) x multiplier; 10x to 20x multiplier for newsletters (Microns' own figure); worked example $500 six-month profit at 10x = about $5,000; sponsorship $30 to $50 per 1,000 subscribers; up to 2 sponsors per issue"
     }
   ],
-  "gaps": [
-    "Add per-subscriber value sense-check (and why profit comes first)",
-    "Explain engagement vs list size, and why open rates are inflated (Apple privacy)",
-    "Add monetization models table (sponsorship, paid subscriptions, affiliate) and how each affects value",
-    "Add sponsor-concentration risk section",
-    "Add worked example and FAQ"
+  "titles": [
+    "Newsletter Channel Multiples: How to Evaluate a Newsletter's Worth in 2026",
+    "2024: How to Evaluate a Newsletter's Worth"
   ],
-  "collected": "2026-11-04",
-  "applied": "2026-11-24",
-  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
-  "applied_note": "Added list-size vs engagement section and income-model table"
+  "gaps": [
+    "Add the annual equivalent beside our monthly profit multiple: Flippa's 30 to 45x monthly profit is 2.5 to 3.75x annual profit, so a buyer comparing listings can match the two.",
+    "Add a churn band to the factor table. Flippa treats under 5% monthly churn as premium and above 10% as a discount; our page covers open rate and owner time but not churn.",
+    "Set the sponsor-concentration trigger at the 40% single-sponsor level that Flippa cites as a buyer discount, and show how a 40%+ share changes the worked example.",
+    "Cross-check against a second method: Microns uses six-month profit plus operating costs at 10x to 20x for newsletters, which is a useful sanity range to show next to our multiple."
+  ],
+  "collected": "2026-12-10",
+  "applied": null,
+  "previous_applied": "2026-11-24: Added list-size vs engagement section and income-model table",
+  "note": "Results come from Claude's web search, which is not Google. Studied pages are the two actually opened (Flippa 2026 and Microns 2024). Empire Flippers, Pelcro and Beehiiv appeared in search but were not opened this run."
 }

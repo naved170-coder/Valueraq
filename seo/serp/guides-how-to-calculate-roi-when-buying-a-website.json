@@ -1,21 +1,38 @@
 {
- "page": "guides/how-to-calculate-roi-when-buying-a-website",
- "query": "roi of buying a website",
- "results": [
-  "flippa.com how to generate roi from buying a starter site",
-  "quietlight.com",
-  "nestify.io buying a website guide",
-  "empireflippers.com analyzing websites for beginners",
-  "getsiimple.com website roi calculator"
- ],
- "studied": [],
- "gaps": [
-  "Competitors talk generally: add worked ROI and payback example (price from multiple, annual profit, costs of running, time value) and an ROI table at different multiples",
-  "Compare with other investments (no promised returns)",
-  "Calculator link and FAQ"
- ],
- "collected": "2026-11-04",
- "applied": "2026-11-16",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added comparison with another use of money (made-up rate), calculator link and a quick-ROI FAQ; new title and description."
+  "page": "guides/how-to-calculate-roi-when-buying-a-website",
+  "query": "roi of buying a website",
+  "results": [
+    "flippa.com",
+    "quietlight.com",
+    "issuu.com",
+    "ionos.com",
+    "ahrefs.com"
+  ],
+  "studied": [
+    {
+      "url": "https://flippa.com/blog/how-to-generate-roi-from-buying-a-starter-site/",
+      "words": 800,
+      "has": [
+        "starter sites (content plus rankings, little revenue) as a second investment option",
+        "per-word content valuation and link cost",
+        "growing value through new content and link building",
+        "risk of established sites to Google core updates",
+        "expected-value method for deciding on new content"
+      ],
+      "figures": "content worth 10c per word for top writers, 3c or less for adequate content, 5c per word replacement cost example; 50K-word site = $2,500; 50 backlinks at $50 = $2,500; $5K total starter price; a core update can cut traffic and revenue 10% to 20%, or up to 80%; example $100K site falls to $50K; a 30x monthly net revenue multiple is quoted with a 40% stated payout yield (the page does not explain the yield clearly)"
+    }
+  ],
+  "titles": [
+    "How to Generate ROI from Buying a Starter Site - Flippa"
+  ],
+  "gaps": [
+    "Add a downside scenario from Flippa's core-update example: a 20% to 80% traffic and revenue loss on an established site. Our profit-drop table stops at 30%, so a stress case at 50% or more would show how much a single algorithm change can cost.",
+    "Cover the starter-site route as a separate ROI case: Flippa prices a starter site from content (for example $5K total for content plus links) and shows its upside and downside. Our page assumes an established site with profit; readers comparing the two need a short section.",
+    "Answer the 'average ROI of a real estate website' query directly. Our search for it returned real estate agent marketing ROI pages, not returns on buying a site, and no source gave a reliable average, so the page should say that rather than quote one.",
+    "Ahrefs' buying-a-website guide was in search results but its fetch was refused this run, so it is not studied. Re-check it before using it as a comparison."
+  ],
+  "collected": "2026-12-10",
+  "applied": null,
+  "previous_applied": "2026-11-16: Added comparison with another use of money (made-up rate), calculator link and a quick-ROI FAQ; new title and description.",
+  "note": "Results come from Claude's web search, which is not Google. Studied: the Flippa starter-site page only. The Ahrefs page was refused (not opened). A second search, 'what is the average roi of a real estate website?', returned mostly agent marketing ROI pages (realtybiznews, luxurypresence, agentfire, placester, avenuehq); none was opened and none was about buying a site."
 }
