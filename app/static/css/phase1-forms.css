@@ -34,3 +34,18 @@ fieldset.group details.more > summary { padding: 0; }
 .lever-list li:first-child { border-top: 0; }
 .lever-list b { color: var(--good); white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media (max-width: 520px) { .lever-list li { flex-direction: column; gap: .15rem; } }
+
+/* Sell form: live preview of the marketplace card (js/listing-preview.js). Below the figures on phones, beside the form on wide screens. */
+.lpreview-in { display: grid; gap: .6rem; min-width: 0; }
+.lpreview-in > h2 { margin: 0; }
+.lpreview-in > .hint { margin: 0; }
+.lpreview .lcard { min-width: 0; }
+.lpreview .lcard:hover { border-color: var(--rule); }
+.lpreview .lcard h3, .lpreview .lcard p { overflow-wrap: anywhere; }
+.lpreview .lcard h3.lp-empty { color: var(--muted); font-style: italic; }
+@media (min-width: 1180px) {
+  #list-form.narrow-wide { max-width: 1180px; }
+  form.with-preview { position: relative; padding-right: 350px; }
+  form.with-preview > .lpreview { position: absolute; top: 0; bottom: 0; right: 0; width: 320px; }
+  form.with-preview > .lpreview > .lpreview-in { position: sticky; top: 84px; }
+}
