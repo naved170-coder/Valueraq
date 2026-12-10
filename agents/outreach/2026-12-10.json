@@ -3,7 +3,7 @@
   "agent": "Irum Guestpost",
   "topic_slice": "small business, small-business finance, accounting/bookkeeping for owners, entrepreneurship",
   "status": "proposed",
-  "summary": "Thin day: 2 verified sites with a free guest-post route. Many candidates were rejected for a paid fee (ProfitBooks $100, Big Ideas $125, Startups UK GB300, StartupSavant $600, TRUiC, Startup Donut 300 GBP), no published contact, or no stated free policy. One fetch was blocked by a permission prompt and skipped (bizwitty.com.au).",
+  "summary": "Thin day: 2 verified sites with a free guest-post route. Rejected: paid fees (ProfitBooks $100, Big Ideas for Small Business $125, Startup Donut 300 GBP, StartupSavant $600), no published contact or no stated free policy (Bench, SELFMADE, SmallBusinessBC, Startups UK, Lumi, ASBN, IED, Mean CEO, Metrobi-type exposure-only pages, KC Source Link, Startup OG, Prowess). Near misses held back for lack of an explicit 'free' statement: Patriot Software (contributor email published, says it does not pay for posts), Botkeeper (marketing email and form, exposure-only benefit), Metrobi (talha@getmetrobi.com, exposure-only benefit). One fetch was blocked by a permission prompt and skipped (bizwitty.com.au).",
   "sites": [
     {
       "site": "StartupBros",
