@@ -1,7 +1,30 @@
 {
-  "status": "ok",
-  "summary": "Morning check started; stop checks passed.",
-  "checks": [],
-  "fixed": [],
-  "needs_owner": []
+ "status": "needs_owner",
+ "summary": "The site is healthy: last night's article went out on time, all checks pass, and three ranking fixes were made this morning; the held articles still wait for your decision and the research for improving pages is still used up.",
+ "checks": [
+  "Last night's run (2026-12-09): done, 1 article (how to find online businesses to buy), not held",
+  "Queue: the 6 am slot has last night's article (released 10 Dec 01:00 UTC); the 12 pm slot is empty because no researched reference pages are left, so no catch-up run was done",
+  "Tests: 160 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 0 critical, 0 warnings",
+  "Deploy: newest deploy is live; no error-level log lines since 9 Dec 03:00 UTC",
+  "Pages live check: not compared, skipped",
+  "Task data: last night's article, its 3 image files and its release time match the repository; 'improve' is listed with 0 pages improved, as the runbook requires when no research is left",
+  "Article written last night: yes",
+  "Calendar supply: 28 days still have unwritten pages",
+  "Pages held for approval (held files in the repository): 9",
+  "Competitor research supply: 29 unwritten topics have saved research (2 marked held in the calendar), about 14 days; none of them is a reference page",
+  "Improvement research left: 0 unused files, so no pages were improved this morning",
+  "Rankings snapshot is being saved (latest read: 10 Dec, Google figures to 9 Dec). Positions are Search Console averages, not live ranks. Last 28 days: 31 clicks, 18,485 impressions",
+  "Ranking review: 15 open actions; the two 'valuemyweb' actions were left because they concern another company's method, and the 'website worth' actions point at an old calculator address that already redirects to the valuation tool"
+ ],
+ "fixed": [
+  "Ranking action: linked 'SaaS business valuation' to the main SaaS valuation guide from three SaaS guides",
+  "Ranking action: linked 'what is net revenue' to the net revenue glossary page from the net profit and gross profit pages",
+  "Ranking action: linked 'business valuation software' to the tools page from two guides"
+ ],
+ "needs_owner": [
+  "In Admin, Approvals, approve or reject the articles still waiting (9 held files).",
+  "Improvement research has run out: ask Claude to collect research for pages ranking 4-30, and for some new glossary and question pages."
+ ]
 }

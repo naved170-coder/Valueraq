@@ -8,8 +8,8 @@ cluster: saas
 order: 2
 answer: Small SaaS businesses are usually valued as a multiple of annual recurring revenue (ARR) or of annual profit. The multiple rises with growth, low churn, high gross margin and a broad customer base, and falls with decline, high churn, thin margins and dependence on a few customers or on the founder.
 published: 2026-09-30
-keywords: how to value a saas business, saas valuation formula, valuing a saas company, saas company valuation metrics
-updated: 2026-11-25
+keywords: how to value a saas business, saas business valuation, saas valuation formula, valuing a saas company, saas company valuation metrics
+updated: 2026-12-10
 methodology_version: 1.0
 related: /tools/saas-valuation/, /calculators/saas-valuation-calculator/, /businesses-for-sale/saas/, /glossary/arr/, /glossary/churn/, /guides/website-vs-saas-valuation/
 cta: /tools/saas-valuation/

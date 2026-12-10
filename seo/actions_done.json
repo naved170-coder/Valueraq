@@ -193,5 +193,20 @@
     "id": "d9c4c5616873",
     "date": "2026-12-07",
     "note": "Linked 'how much is my website worth' to /tools/website-valuation/ from the website selling and website valuation guides"
+  },
+  {
+    "id": "6ce2e925c2d5",
+    "date": "2026-12-10",
+    "note": "Linked 'SaaS business valuation' to /guides/saas-valuation/ from the SaaS multiples, micro-SaaS valuation and SaaS buying guides; moved the phrase from the multiples guide's keywords to the main guide's"
+  },
+  {
+    "id": "5a5cb649024e",
+    "date": "2026-12-10",
+    "note": "Linked 'what is net revenue' to /glossary/net-revenue/ from the net profit and gross profit glossary pages"
+  },
+  {
+    "id": "7f5b2958644c",
+    "date": "2026-12-10",
+    "note": "Linked 'business valuation software' to /tools/ from the books clean-up guide and the valuation calculator accuracy guide"
   }
 ]

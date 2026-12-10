@@ -10,7 +10,7 @@ page_type: article
 answer: To clean up your books before selling an online business, reconcile every payment platform payout to your bank, move personal spending out of the business, record refunds, chargebacks and fees as their own lines, build a clean month-by-month profit and loss statement for the last 12 months, and list every add-back with proof. Buyers price what they can verify.
 keywords: clean up books before selling a business, prepare financials to sell a business, recast financial statements, bookkeeping before selling a business
 published: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-10
 publish_at: 2026-11-27T01:00Z
 image: /static/img/articles/how-to-clean-up-your-books-before-selling-an-online-business.png
 image_alt: Featured image for the guide How to Clean Up Your Books Before Selling an Online Business
@@ -233,7 +233,7 @@ You can do the first pass yourself: separating spending and building the sales-t
 
 ### Will clean books raise my price?
 
-They can, because buyers pay a multiple of the profit they can verify, as the worked example shows. They can also lower your profit if costs were missing, so treat cleanup as a way to know your real number. The [free valuation tools](/tools/) let you see how different profit figures change the range.
+They can, because buyers pay a multiple of the profit they can verify, as the worked example shows. They can also lower your profit if costs were missing, so treat cleanup as a way to know your real number. Free [business valuation software](/tools/) lets you see how different profit figures change the range.
 
 ### What if I cannot prove an add-back?
 

@@ -10,7 +10,7 @@ page_type: reference
 answer: A business valuation calculator gives a reasonable starting range, not an exact price. Its accuracy depends on how true your inputs are and how sound its multiples are. A 20% error in profit becomes a 20% error in value, and real sale prices also depend on the buyer, the deal terms and negotiation.
 keywords: how accurate is a business valuation calculator, business valuation calculator, valuation calculator accuracy, business value estimate
 published: 2026-11-08
-updated: 2026-12-05
+updated: 2026-12-10
 image: /static/img/articles/how-accurate-is-a-business-valuation-calculator.png
 image_alt: How Accurate Is a Business Valuation Calculator? (VALUERAQ quick answer)
 score: 8.5
@@ -102,7 +102,7 @@ For context only, BizBuySell reports a median sold earnings multiple of 3.28 for
 
 ## Why the result is a range, and why a sale price can differ
 
-{{BRAND}}'s valuation tools show a low, a midpoint and a high figure rather than one number. The tools start from a default range of multiples and move it for the risk factors you enter, as set out in the [methodology](/methodology/). A range does not remove the risk of a wrong input: if profit is overstated, all three figures are overstated.
+{{BRAND}}'s [business valuation software](/tools/) shows a low, a midpoint and a high figure rather than one number. The tools start from a default range of multiples and move it for the risk factors you enter, as set out in the [methodology](/methodology/). A range does not remove the risk of a wrong input: if profit is overstated, all three figures are overstated.
 
 An asking price is what a seller hopes for, and a sale price is what a buyer agrees to pay. The two can differ after due diligence, negotiation and changes to the terms. A calculator result is neither of them. It is a starting point to test against offers.
 

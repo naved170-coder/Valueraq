@@ -10,7 +10,7 @@ cluster: analysis
 page_type: reference
 keywords: gross profit, gross profit formula, what is gross profit, gross profit vs net profit
 related: /glossary/gross-margin/, /glossary/net-profit/, /glossary/sde/, /glossary/ebitda/, /glossary/profit-multiple/
-updated: 2026-11-26
+updated: 2026-12-10
 publish_at: 2026-10-10T19:00Z
 image: /static/img/articles/gross-profit.png
 image_alt: What Is Gross Profit? (VALUERAQ glossary)
@@ -19,7 +19,7 @@ score: 8.6
 
 ## How it works
 
-**Gross profit = revenue − direct costs.** Direct costs are the ones that rise and fall with each sale: the cost of the goods sold, hosting that serves customers, payment fees, and any contractor paid per order or per piece of content.
+**Gross profit = revenue − direct costs.** Use revenue after refunds, returns and discounts here; see [what is net revenue](/glossary/net-revenue/) for how that figure is worked out. Direct costs are the ones that rise and fall with each sale: the cost of the goods sold, hosting that serves customers, payment fees, and any contractor paid per order or per piece of content.
 
 Gross profit stops early on purpose. It does not subtract advertising, salaries, software used to run the business or taxes. Those come off later and leave [net profit](/glossary/net-profit/). Gross profit shows whether the product itself earns money before the rest of the business is counted.
 

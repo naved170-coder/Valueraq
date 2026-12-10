@@ -8,9 +8,9 @@ cluster: saas
 order: 60
 page_type: article
 answer: A SaaS valuation multiple is the number you multiply annual recurring revenue (ARR) by to estimate what a subscription software business is worth. VALUERAQ's default range for a small SaaS business is 2.0 to 5.0 times ARR, and growth, churn, gross margin, customer concentration, age and owner workload move a business up or down from there.
-keywords: saas valuation multiples, saas revenue multiples, saas company valuation multiples, saas ebitda multiples, saas valuation, fair price for a saas business, saas business valuation, saas company valuation, saas worth
+keywords: saas valuation multiples, saas revenue multiples, saas company valuation multiples, saas ebitda multiples, saas valuation, fair price for a saas business, saas company valuation, saas worth
 published: 2026-10-07
-updated: 2026-12-07
+updated: 2026-12-10
 publish_at: 2026-10-07T01:00Z
 image: /static/img/articles/saas-valuation-multiples.png
 image_alt: Featured image for the guide SaaS Valuation Multiples, What They Are and How to Use Them
@@ -140,7 +140,7 @@ Size, concentration and difficulty of selling all reduce what a buyer will pay. 
 4. **Divide the midpoint by yearly profit** and ask whether growth and retention support the answer.
 5. **If you are buying,** work backwards from an asking price with the [ARR multiple calculator](/calculators/saas-valuation-calculator/), then verify churn and MRR from the billing system. The guide to [buying a SaaS business](/guides/how-to-buy-a-saas-business/) covers the checks.
 
-Once you have a multiple, the [how to value a SaaS company guide](/guides/saas-valuation/) shows how to apply it, and the [valuation SaaS tool](/tools/saas-valuation/) runs a SaaS business valuation on your own ARR and churn.
+Once you have a multiple, the [SaaS business valuation](/guides/saas-valuation/) guide shows how to apply it step by step, and the [valuation SaaS tool](/tools/saas-valuation/) runs the numbers on your own ARR and churn.
 
 For how buyers judge an AI product, see [how AI helps buyers evaluate a business](/guides/ai-business-valuation/).
 

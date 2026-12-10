@@ -10,7 +10,7 @@ cluster: analysis
 page_type: reference
 keywords: net profit, net profit formula, what is net profit
 related: /glossary/sde/, /glossary/ebitda/, /glossary/add-backs/, /glossary/gross-margin/, /glossary/profit-multiple/
-updated: 2026-11-25
+updated: 2026-12-10
 publish_at: 2026-10-10T07:00Z
 image: /static/img/articles/net-profit.png
 image_alt: Featured image for the glossary entry What Is Net Profit
@@ -64,7 +64,7 @@ At {{BRAND}}'s default website range of 2.5× to 4.0×, that is $94,200 × 2.5 =
 
 ## Net profit vs revenue
 
-Revenue is the money coming in. Net profit is what stays. Two businesses with the same $120,000 of revenue can have very different net profit: one might keep $66,000 and the other $20,000, because their costs differ. That is why buyers of small digital businesses ask for profit records and not only sales figures, and why a listing should show both.
+Revenue is the money coming in. Net profit is what stays. Two businesses with the same $120,000 of revenue can have very different net profit: one might keep $66,000 and the other $20,000, because their costs differ. That is why buyers of small digital businesses ask for profit records and not only sales figures, and why a listing should show both. If refunds or discounts are large, start from net revenue rather than gross sales: see [what is net revenue](/glossary/net-revenue/).
 
 ## Frequently asked questions
 
