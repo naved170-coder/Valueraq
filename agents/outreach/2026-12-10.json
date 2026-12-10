@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-10",
+  "agent": "Irum Guestpost",
+  "topic_slice": "small business, small-business finance, accounting/bookkeeping for owners, entrepreneurship",
+  "status": "proposed",
+  "summary": "Thin day: 2 verified sites with a free guest-post route. Many candidates were rejected for a paid fee (ProfitBooks $100, Big Ideas $125, Startups UK GB300, StartupSavant $600, TRUiC, Startup Donut 300 GBP), no published contact, or no stated free policy. One fetch was blocked by a permission prompt and skipped (bizwitty.com.au).",
+  "sites": [
+    {
+      "site": "StartupBros",
+      "domain": "startupbros.com",
+      "url": "https://startupbros.com/guest-blogging",
+      "contact": "form: https://startupbros.com/guest-blogging",
+      "proof": "We don't offer sponsored posts and do not require payments to post.",
+      "link_type": "unknown",
+      "activity": "unclear",
+      "market": "US",
+      "topic_fit": "startup and entrepreneurship advice",
+      "approved": false
+    },
+    {
+      "site": "YFS Magazine (Young, Fabulous & Self-Employed)",
+      "domain": "yfsmedia.submittable.com",
+      "url": "https://yfsmedia.submittable.com/submit/355965/business-contributors-free",
+      "contact": "form: https://yfsmedia.submittable.com/submit/355965/business-contributors-free",
+      "proof": "To submit a complimentary guest post for editorial consideration, create your free Submittable account below.",
+      "link_type": "unknown",
+      "activity": "unclear",
+      "market": "unclear",
+      "topic_fit": "small business and self-employed women entrepreneurs",
+      "approved": false
+    }
+  ]
+}
