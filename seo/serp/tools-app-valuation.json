@@ -31,7 +31,8 @@
     "Name the five valuation methods Eqvista lists and say which one the tool uses, so readers who compare the two can see why the results differ. Do not quote Eqvista's 2.27x multiple, because its own table does not match it."
   ],
   "collected": "2026-12-10",
-  "applied": null,
+  "applied": "2026-12-11",
   "previous_applied": "2026-11-05: Improved by Claude in the owner session: value table, competitor rule-of-thumb gaps, factor tables, extra FAQs",
-  "note": "Results come from Claude's web search, which is not Google. Studied: the Eqvista page only. Apple App Store calculator listings, Product Hunt (EvalyMe and a valuation calculator), taylorsicard.com and approck.vc appeared in search but were not opened this run."
+  "note": "Results come from Claude's web search, which is not Google. Studied: the Eqvista page only. Apple App Store calculator listings, Product Hunt (EvalyMe and a valuation calculator), taylorsicard.com and approck.vc appeared in search but were not opened this run.",
+  "applied_note": "Added a one-input-at-a-time table of midpoint changes, a per-user price check with real arithmetic, a five-methods table naming the one the tool uses, owner-hours and trend rows in the factor table, and a revenue-model FAQ."
 }

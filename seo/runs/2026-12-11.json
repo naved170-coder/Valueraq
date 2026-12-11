@@ -1,0 +1,70 @@
+{
+  "summary": "Wrote 1 article (how to buy a dropshipping business), releasing 12 Dec 6 am Pakistan, not held, and improved the App Valuation Tool page; nothing needs your approval, but the tool's Google title and description live in app code, so see notes for a suggested rewrite.",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/how-to-buy-a-dropshipping-business/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.8,
+      "duplicate": "pass (closest: /glossary/dropshipping/, /guides/how-to-buy-an-ecommerce-business/, /guides/how-to-buy-a-shopify-store/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": [
+        "drop ship business for sale",
+        "dropshipping business for sale",
+        "buy a dropshipping business",
+        "dropshipping store for sale"
+      ],
+      "note": "Not held: no competitor named, no country tax or legal rules, no VALUERAQ prices or commission. Adds what the studied page lacked: starter store vs real business table, profit-multiple pricing with two worked examples from the app's own rules, six risks (chargebacks, processor holds, ad bans, supplier price rises, shipping times, product policy), a due-diligence checklist, a transfer table and a working-capital budget. Releases 2026-12-12T01:00Z."
+    },
+    {
+      "path": "/guides/buying-an-online-business-from-the-gulf/",
+      "action": "skipped",
+      "type": "Article",
+      "note": "Skipped again (needs official UAE/Saudi sources this run cannot open). Moved to the end of the calendar (day 114)."
+    },
+    {
+      "path": "/guides/flippa-alternatives/",
+      "action": "skipped",
+      "type": "Article",
+      "note": "Skipped again (needs competitor pricing pages opened on the day). Moved to the end of the calendar (day 114)."
+    },
+    {
+      "path": "/tools/app-valuation/",
+      "action": "improve",
+      "type": "Tool",
+      "score": 8.8,
+      "note": "From seo/serp/tools-app-valuation.json: added a table showing how each input moves the example's midpoint, a per-user price check with real arithmetic, a five-methods table saying which one the tool uses, owner-hours and trend rows in the factor table, and a revenue-model FAQ. All figures come from app/valuation.py. Meta title and description not changed (they are in app/catalog.py, which the run must not edit)."
+    }
+  ],
+  "tasks": [
+    "duplicate_check",
+    "research",
+    "article",
+    "images",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "link_check",
+    "serp_compare",
+    "improve",
+    "report"
+  ],
+  "checks": [
+    "Tests: 160 passed",
+    "SEO audit: 0 critical, 0 warnings (293 URLs)",
+    "seo-check: 0 problems",
+    "Internal links: all guide, glossary and tool links point to existing pages; other links are site routes (/methodology/, /businesses-for-sale/, /sell/, /data-sources/)",
+    "External links: all from the verified sources list (seo/sources.json), not reopened because web access is refused in this run"
+  ],
+  "improved": 1,
+  "notes": [
+    "Improvement research running out: only 1 unapplied file (tools-app-valuation) was left, so 1 page was improved instead of 10. Collect more in the next owner session (pages at positions 4-30 first).",
+    "No reference-page topics have saved research, so no reference pages were written. Glossary and question topics need research files.",
+    "Calendar: buying-an-online-business-from-the-gulf and flippa-alternatives were skipped in several runs and are now at the end of the calendar (day 114).",
+    "For you to change if you agree (app code, so the run did not touch it): in app/catalog.py, the App Valuation Tool title could become 'Free App Valuation Calculator: Value Table + 5 Methods' and the description 'Free: see what your iOS or Android app is worth from profit, with a value table, a per-user price check and how each input moves the price. No sign-up.' The runbook says tool titles start with 'Free'; the current one ends with it.",
+    "Rankings snapshot (Render logs, data to 9 Dec): 8 clicks from 4,540 impressions in the last 7 days, CTR 0.18%, average position 54.4. No dropshipping searches appear yet, so the calendar's keywords were used."
+  ],
+  "status": "done"
+}
