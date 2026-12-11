@@ -303,6 +303,10 @@ class Item36Calendar(Base):
         self.cal = json.load(open(os.path.join(ROOT, "seo", "calendar.json")))
         # The 19 Scout topics; on 2026-12-05 Naveed approved 4 competitor-named topics after them (days 110-113)
         self.new19 = [d for d in self.cal["days"] if d["pages"][0]["slug"] in NEW_TOPICS]
+        # The 23-day block (19 Scout topics + 4 competitor topics), found by slug: later runs may append days after it
+        days = self.cal["days"]
+        i = next(n for n, d in enumerate(days) if d["pages"][0]["slug"] == NEW_TOPICS[0])
+        self.block, self.before = days[i:i + 23], days[:i]
 
     def test_nineteen_new_days_follow_the_last_existing_day(self):
         days = self.cal["days"]
@@ -311,12 +315,12 @@ class Item36Calendar(Base):
             self.assertEqual(slugs.count(s), 1, s)
         new_days = [d for d in days if d["pages"][0]["slug"] in NEW_TOPICS]
         self.assertEqual(len(new_days), 19)
-        old_days = days[:-23]
+        old_days = self.before
         self.assertGreater(min(d["day"] for d in new_days), max(d["day"] for d in old_days))
         self.assertEqual([d["pages"][0]["slug"] for d in new_days], NEW_TOPICS)
         nums = [d["day"] for d in new_days]
         self.assertEqual(nums, list(range(nums[0], nums[0] + 19)))
-        self.assertEqual(days[-23:-4], new_days)
+        self.assertEqual(self.block[:19], new_days)
 
     def test_each_new_day_is_one_long_guide_in_the_existing_format(self):
         keys = {"kind", "type", "slug", "title", "primary_keyword", "secondary_keywords", "cluster", "section",
@@ -351,7 +355,7 @@ class Item36Calendar(Base):
             for kw in d.keywords or []:
                 owner[kw.lower()] = f"{kind}/{d.slug}"
         seen = {}
-        for d in self.cal["days"][-23:]:
+        for d in self.block:
             p = d["pages"][0]
             for kw in [p["primary_keyword"]] + p["secondary_keywords"]:
                 kw = kw.lower()
@@ -359,7 +363,7 @@ class Item36Calendar(Base):
                 self.assertNotIn(kw, seen, f"{p['slug']}: {kw} also on {seen.get(kw)}")
                 seen[kw] = p["slug"]
         older = {}
-        for d in self.cal["days"][:-23]:
+        for d in self.before:
             for p in d["pages"]:
                 for kw in [p["primary_keyword"]] + p.get("secondary_keywords", []):
                     older[kw.lower()] = p["slug"]
@@ -376,7 +380,7 @@ class Item36Calendar(Base):
         with self.app.app_context():
             seoauto.calendar.cache_clear()
             cal = seoauto.calendar()
-            last = cal["days"][-1]["pages"][0]
+            last = next(p for d in cal["days"] for p in d["pages"] if p["slug"] == "valueraq-vs-bizequity")
             self.assertFalse(last["written"])
             self.assertEqual(last["path"], "/guides/valueraq-vs-bizequity/")
 
