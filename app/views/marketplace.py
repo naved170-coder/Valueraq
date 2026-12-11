@@ -412,27 +412,38 @@ def _tool_key():
     return analytics.tool_context()
 
 
-def _inline_signup(data, min_password=8):
-    """Create the account for a signed-out visitor who is sending a listing.
-    Same checks as /signup/: rate limit, valid email, password length, disposable emails, bot check, terms.
-    Returns (user, error)."""
+def _inline_signup_refusal(min_password):
+    """(reason code, message) when the inline sign-up can't go ahead, else (None, None)."""
     if auth.rate_limited("signup", 5, 3600):
         current_app.logger.warning("signup blocked: rate limit")
-        return None, "Too many attempts from this connection. Wait a few minutes and try again."
+        return "rate_limit", "Too many attempts from this connection. Wait a few minutes and try again."
     email = (request.form.get("email") or "").strip().lower()
     pw = request.form.get("password") or ""
     if "@" not in email or "." not in email.split("@")[-1]:
-        return None, "Enter a valid email address."
+        return "email", "Enter a valid email address."
     if len(pw) < min_password:
-        return None, f"Use a password of at least {min_password} characters."
+        return "password", f"Use a password of at least {min_password} characters."
     if guard.disposable(email):
-        return None, "Please use your regular email address. Temporary inboxes can't be used for accounts."
+        return "disposable", "Please use your regular email address. Temporary inboxes can't be used for accounts."
     if not guard.turnstile_ok():
-        return None, "Please complete the quick check that you're not a robot, then try again."
+        return "bot_check", "Please complete the quick check that you're not a robot, then try again."
     if not request.form.get("agree"):
-        return None, "Accept the terms and privacy policy to create an account."
+        return "terms", "Accept the terms and privacy policy to create an account."
     if db.query("SELECT 1 FROM users WHERE email=?", (email,), one=True):
-        return None, "An account with this email already exists. Log in instead."
+        return "exists", "An account with this email already exists. Log in instead."
+    return None, None
+
+
+def _inline_signup(data, min_password=8):
+    """Create the account for a signed-out visitor who is sending a listing.
+    Same checks as /signup/: rate limit, valid email, password length, disposable emails, bot check, terms.
+    Returns (user, error). A refusal is counted as "signup_error" with its reason code only."""
+    reason, error = _inline_signup_refusal(min_password)
+    if reason:
+        analytics.signup_error(reason, via="sell_form")
+        return None, error
+    email = (request.form.get("email") or "").strip().lower()
+    pw = request.form.get("password") or ""
     uid = auth.create_user(email, pw, None)
     u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
     tool = _tool_key()

@@ -207,6 +207,9 @@ def check_csrf():
         return  # stateless calculations; keeps tool pages cacheable (no per-user token in HTML)
     sent = request.form.get("csrf") or request.headers.get("X-CSRF-Token")
     if not sent or not secrets.compare_digest(sent, session.get("csrf", "")):
+        if request.path == "/signup/" or (request.path == "/sell/" and request.form.get("password")):
+            from . import analytics
+            analytics.signup_error("csrf", via="signup_page" if request.path == "/signup/" else "sell_form")
         abort(400, description="Your form session expired. Reload the page and try again.")
 
 

@@ -23,7 +23,7 @@ EVENTS = {
     "signup", "trial_started", "subscription", "marketplace_search", "listing_viewed", "listing_inquiry",
     "seller_registration", "listing_created", "premium_listing", "affiliate_click",
     "result_click", "signup_started", "valuation_emailed", "lead_email_click",
-    "sell_form_started", "sell_form_error",
+    "sell_form_started", "sell_form_error", "signup_submitted", "signup_error",
 }
 
 # One completion event for every tool and calculator: "tool_completed" with props {"tool": key, "kind": "tool" or
@@ -100,11 +100,21 @@ def server_event(name, props=None):
         pass  # analytics must never break a request
 
 
+SIGNUP_ERRORS = ("rate_limit", "email", "password", "disposable", "bot_check", "terms", "exists", "csrf")
+
+
+def signup_error(reason, via="signup_page"):
+    """A sign-up that was refused: the reason code only, never the email or anything typed."""
+    if reason in SIGNUP_ERRORS:
+        server_event("signup_error", {"reason": reason, "via": via})
+
+
 def funnel(days=30, channel=None):
     since = db.now() - days * 86400
     steps = [("organic_landing", "Landing (organic)"), ("page_view", "Page views"), ("tool_started", "Tool started"),
              (COMPLETED_NAMES, "Tool completed"), ("result_click", "Result button clicked"),
-             ("signup_started", "Sign-up started"), ("signup", "Sign-up finished"),
+             ("signup_started", "Sign-up started"), ("signup_submitted", "Sign-up submitted"),
+             ("signup_error", "Sign-up refused"), ("signup", "Sign-up finished"),
              ("report_viewed", "Report viewed"), ("trial_started", "Trial started"), ("subscription", "Subscription")]
     market = [("marketplace_search", "Marketplace search"), ("listing_viewed", "Listing viewed"),
               ("listing_inquiry", "Buyer inquiry"), ("seller_registration", "Seller registration"),

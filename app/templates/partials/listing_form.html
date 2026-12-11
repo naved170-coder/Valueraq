@@ -123,7 +123,7 @@
   </details>
 
   {% if is_anon %}
-  <fieldset class="group signup-block" data-track-once="signup_started"{% if tool_key %} data-tool="{{ tool_key }}"{% endif %}><legend>5. Create your free account</legend>
+  <fieldset class="group signup-block" data-track-once="signup_started"{% if tool_key %} data-tool="{{ tool_key }}"{% endif %} data-track-submit="signup_submitted"><legend>5. Create your free account</legend>
     {% set gnext = request.full_path.rstrip('?') %}{% include "partials/google_button.html" %}
     <p class="hint">We save the listing to your new account. We email you a link to confirm your address. If you choose submit, your listing goes to our reviewers automatically once you confirm. A saved draft stays a draft until you submit it.</p>
     <div class="form-grid">

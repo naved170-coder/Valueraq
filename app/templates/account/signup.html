@@ -11,7 +11,7 @@
   </ul>
   {% if error %}<p class="alert bad" role="alert">{{ error }}</p>{% endif %}
   {% set gnext = next %}{% include "partials/google_button.html" %}
-  <form method="post" class="stack" data-track-once="signup_started"{% if tool_key %} data-tool="{{ tool_key }}"{% endif %}>
+  <form method="post" class="stack" data-track-once="signup_started"{% if tool_key %} data-tool="{{ tool_key }}"{% endif %} data-track-submit="signup_submitted">
     <input type="hidden" name="csrf" value="{{ csrf_token() }}">
     <input type="hidden" name="t0" value="{{ form_t0 }}">
     <input type="hidden" name="next" value="{{ next }}">

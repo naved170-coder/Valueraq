@@ -135,7 +135,8 @@ document.addEventListener("click", function (e) {
   update();
 })();
 /* Click tracking: any element with data-track="<button name>" (and optional data-tool) sends one result_click event.
-   A block with data-track-once="<event>" sends that event the first time someone types in it. */
+   A block with data-track-once="<event>" sends that event the first time someone types in it.
+   A form that is, or holds, a block with data-track-submit="<event>" sends that event each time it is submitted. */
 (function () {
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("[data-track]");
@@ -154,4 +155,12 @@ document.addEventListener("click", function (e) {
     var p = {}, t = b.getAttribute("data-tool"); if (t) p.tool = t;
     window.vqTrack(name, p);
   });
+  document.addEventListener("submit", function (e) {
+    var f = e.target;
+    if (!f || !f.matches || !window.vqTrack) return;
+    var b = f.matches("[data-track-submit]") ? f : f.querySelector("[data-track-submit]");
+    if (!b) return;
+    var p = {}, t = b.getAttribute("data-tool"); if (t) p.tool = t;
+    window.vqTrack(b.getAttribute("data-track-submit"), p);
+  }, true);
 })();

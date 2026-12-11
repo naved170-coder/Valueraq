@@ -31,22 +31,27 @@ def signup():
         # No hidden trap field here, so browser autofill works normally.
         if auth.rate_limited("signup", 5, 3600):
             current_app.logger.warning("signup blocked: rate limit")
+            analytics.signup_error("rate_limit")
             return _r("account/signup.html", next=_safe_next(""),
                       error="Too many attempts from this connection. Wait a few minutes and try again."), 429
         email = (request.form.get("email") or "").strip().lower()
         pw = request.form.get("password") or ""
+        reason = None
         if "@" not in email or "." not in email.split("@")[-1]:
-            error = "Enter a valid email address."
+            error, reason = "Enter a valid email address.", "email"
         elif len(pw) < 8:
-            error = "Use a password of at least 8 characters."
+            error, reason = "Use a password of at least 8 characters.", "password"
         elif guard.disposable(email):
             error = "Please use your regular email address. Temporary inboxes can't be used for accounts."
+            reason = "disposable"
         elif not guard.turnstile_ok():
-            error = "Please complete the quick check that you're not a robot, then try again."
+            error, reason = "Please complete the quick check that you're not a robot, then try again.", "bot_check"
         elif not request.form.get("agree"):
-            error = "Accept the terms and privacy policy to create an account."
+            error, reason = "Accept the terms and privacy policy to create an account.", "terms"
         elif db.query("SELECT 1 FROM users WHERE email=?", (email,), one=True):
-            error = "An account with this email already exists. Log in instead."
+            error, reason = "An account with this email already exists. Log in instead.", "exists"
+        if reason:
+            analytics.signup_error(reason)
         else:
             uid = auth.create_user(email, pw)
             u = db.query("SELECT * FROM users WHERE id=?", (uid,), one=True)
