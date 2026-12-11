@@ -40,3 +40,14 @@ class Funnel(Base):
             m = agents.metrics(1)
             self.assertEqual(m["visitors"], 2)
             self.assertEqual(m["referred"], 1)
+
+
+class SignupForm(Base):
+    def test_failed_signup_keeps_the_typed_email_and_tick(self):
+        r = self.client.post("/signup/", data=dict(csrf=self.csrf(), email="keep.me@example.com", password="short",
+                                                   agree="1"))
+        html = r.get_data(as_text=True)
+        self.assertIn("at least 8 characters", html)
+        self.assertIn('value="keep.me@example.com"', html)
+        self.assertRegex(html, r'name="agree" value="1" required checked')
+        self.assertNotIn('value="short"', html)
