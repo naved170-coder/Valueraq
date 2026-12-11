@@ -1,0 +1,61 @@
+{
+  "page": "guides/how-much-is-my-startup-worth",
+  "query": "how much is my startup worth",
+  "results": [
+    "hubspot.com",
+    "shopify.com",
+    "brex.com",
+    "svb.com",
+    "builtin.com",
+    "toptal.com"
+  ],
+  "studied": [
+    {
+      "url": "hubspot.com/startups/fundraising/calculating-startup-valuation",
+      "words": 3200,
+      "has": [
+        "ten methods, one section each: Berkus, Scorecard, Risk Factor Summation, Decision Tree, DCF, VC method, comparable transactions, earnings multiple, human capital plus market value, cost-to-duplicate",
+        "pre-revenue vs revenue-generating suitability",
+        "what to avoid when self-valuing",
+        "choosing the method"
+      ],
+      "figures": "Berkus up to $500K per factor, capping at $2M to $2.5M; decision tree 40% at $20M, 30% at $10M, 30% at $0 gives $11M; DCF at 20% on $200K, $300K, $400K gives $606,481; comparables 4x to 5x revenue on $1M ARR; earnings multiple $1.2M x 5 = $6M"
+    },
+    {
+      "url": "brex.com/journal/startup-valuation.md",
+      "words": 1400,
+      "has": [
+        "eight methods including Berkus, comparables, Scorecard, Risk Factor Summation, DCF and VC method",
+        "Berkus cap for pre-revenue and post-revenue startups",
+        "comparables with per-user and revenue-multiple examples",
+        "Risk Factor Summation step size"
+      ],
+      "figures": "Berkus caps at $2M pre-revenue and $2.5M post-revenue; comparables 5x to 7x previous year's net revenue for SaaS; Risk Factor Summation steps of $250K, with $500K per factor at the extremes"
+    },
+    {
+      "url": "shopify.com/blog/startup-valuation",
+      "words": 1500,
+      "has": [
+        "Berkus, comparable company analysis, Scorecard, book value, DCF, first Chicago",
+        "audience: early-stage founders seeking investor or lender money",
+        "caveats: valuation is art as well as science; book value poor when net worth near zero"
+      ],
+      "figures": "Berkus up to $500,000 per quality; comparable sales at four times sales; Scorecard $10M average, 80% traction at 15% weight gives $1.2M"
+    }
+  ],
+  "titles": [
+    "10 Methods To Calculate Your Startup's Valuation",
+    "How to do a startup valuation: 8 different methods",
+    "What's a company worth?"
+  ],
+  "gaps": [
+    "Add a method-by-method pre-revenue section: our page says there is no calculation without revenue, but Berkus, Scorecard and Risk Factor Summation are widely used with explicit dollar steps and caps",
+    "Add a comparables section: sellers often use a revenue multiple from recent closed deals (for example 4x to 5x revenue, or 5x to 7x prior-year net revenue for SaaS), and our page has no comparables method or source rule",
+    "Show a scenario-weighted method: a decision tree that weights outcomes (40% at $20M, 30% at $10M, 30% at $0) gives a single figure and is not covered on our page",
+    "Explain the bridge from a funding-round valuation to a sale price: the competitor pages all price for investors, and none explains how a buyer's price differs, which is our main edge",
+    "Link the DCF method to our discounted cash flow guide with the discount-rate example, since a 20% rate on three years of cash flow is a common illustration"
+  ],
+  "collected": "2026-12-11",
+  "applied": null,
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Method figures are the competitors' own illustrative examples, not market data. Results from the first search were all opened where possible."
+}

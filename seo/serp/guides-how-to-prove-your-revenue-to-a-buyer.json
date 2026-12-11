@@ -1,41 +1,65 @@
 {
- "page": "guides/how-to-prove-your-revenue-to-a-buyer",
- "query": "proof of revenue website",
- "results": [
-  "feinternational.com tracking finances",
-  "feinternational.com preparing site for sale",
-  "flippa.com due diligence checklist",
-  "flippa.com how to sell a website",
-  "bluehost.com sell your website"
- ],
- "studied": [
-  {
-   "url": "feinternational.com/blog/tracking-finances-and-preparing-online-business-accounts",
-   "words": 1300,
-   "has": [
-    "12 months P&L by month",
-    "bank, merchant, affiliate statements, invoices",
-    "accrual vs cash by model table",
-    "SDE add-back table",
-    "FAQs"
-   ],
-   "missing": "no step-by-step on giving read-only access, no screen-share verification, no matching revenue to bank deposits example"
-  }
- ],
- "gaps": [
-  "Proof by revenue type table: Stripe/PayPal, Shopify, Amazon, AdSense/ad networks, affiliate dashboards, app stores",
-  "How to give buyers read-only or view access safely (and what never to share: passwords)",
-  "Worked reconciliation: dashboard revenue vs bank deposits vs P&L, with fees and refunds",
-  "Why screenshots are not enough; live screen-share",
-  "FAQs"
- ],
- "titles": [
-  "Tracking Finances and Preparing Online Business Accounts",
-  "Preparing Your Site for Sale",
-  "Due Diligence Checklist"
- ],
- "collected": "2026-11-23",
- "applied": "2026-11-28",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added worked reconciliation, exports by income source, why screenshots fail, safe-access FAQs; new title/description."
+  "page": "guides/how-to-prove-your-revenue-to-a-buyer",
+  "query": "proof of revenue",
+  "results": [
+    "flippa.com",
+    "empireflippers.com",
+    "feinternational.com",
+    "indiehackers.com",
+    "help.aspireapp.com"
+  ],
+  "studied": [
+    {
+      "url": "flippa.com/blog/buyer-due-diligence-checklist/",
+      "words": 2500,
+      "has": [
+        "TTM financial trends check, asking the owner about spikes or drops",
+        "refund and chargeback rate, which should never exceed 2%",
+        "revenue account transferability (PayPal and Stripe named as examples)",
+        "Google Analytics read-only access and traffic-to-revenue cross-checks",
+        "live revenue verification by screenshare of Shopify Analytics, plugin or PayPal reports"
+      ],
+      "missing": "no bank statement matching or reconciliation step"
+    },
+    {
+      "url": "flippa.com/blog/due-diligence-checklist/",
+      "words": 600,
+      "has": [
+        "revenue claims checked against read-only access (analytics, AdMob, Seller Central)",
+        "reconciliation that revenue and cost amounts match the listing",
+        "AdSense not transferable, PayPal transferable; FBA account transfer question",
+        "tracking via Google Analytics or developer read-only access"
+      ],
+      "missing": "no figures, no document list"
+    },
+    {
+      "url": "empireflippers.com/rejection-rate-vetting-process/",
+      "words": 3200,
+      "has": [
+        "five-minute check against minimum earnings and criteria",
+        "preliminary P&L by revenue source with tracking IDs or SKUs",
+        "account access (Seller Central) or screenshots to verify revenue and traffic",
+        "at least three months of content-site analytics; 12-month earnings history",
+        "SaaS proof that four or more clients produce over 50% of revenue, with 12 months of financials",
+        "decline test: accepted only if revenue fell less than 50% over 12 months, excluding seasonality"
+      ],
+      "figures": "64% of submissions failed the five-minute check; 31% of rejections were ID verification; 6,413 submissions analyzed (July 2020 to June 2021)"
+    }
+  ],
+  "titles": [
+    "Buyer Due Diligence Checklist",
+    "Due Diligence Checklist",
+    "Why 91% of Businesses Don't Pass Our Vetting Process (and How to Improve Your Chances of Getting Sold With Us)"
+  ],
+  "gaps": [
+    "Add a refund and chargeback threshold: Flippa's checklist says the rate should never exceed 2%, and our reconciliation example only shows refunds as a line item with no benchmark",
+    "Add customer concentration proof for subscription income: Empire Flippers asks SaaS sellers to show that four or more clients produce over 50% of revenue, and our subscription row does not cover this",
+    "Add a traffic-to-revenue cross-check: buyers compare revenue with Google Analytics or dashboard traffic, and our proof table only covers money sources, not visitors",
+    "Say which revenue accounts can move to a new owner: AdSense cannot be transferred while PayPal can, so buyers ask before they pay for a payment account",
+    "Explain how to show a revenue decline: vetters accept a fall of under 50% over 12 months when it is not seasonal, and our page has no test for this"
+  ],
+  "collected": "2026-12-11",
+  "applied": null,
+  "previous_applied": "2026-11-28: Added worked reconciliation, exports by income source, why screenshots fail, safe-access FAQs; new title/description.",
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Flippa's new-feature page returned a blog archive with no requirements and was dropped. Shopify and feinternational pages from the earlier run were not reopened."
 }

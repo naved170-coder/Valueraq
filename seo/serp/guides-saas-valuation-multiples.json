@@ -2,37 +2,63 @@
   "page": "guides/saas-valuation-multiples",
   "query": "saas valuation multiples",
   "results": [
-    "ful.io saas valuation multiples 2025",
-    "cloudblue.com saas multiples",
-    "dodopayments.com saas valuation multiples",
-    "eqvista.com/saas-valuation-multiples",
-    "bigideasdb.com/saas-valuation-multiples-2026",
-    "aventis-advisors.com (could not open)"
+    "flippa.com",
+    "saas-capital.com",
+    "peony.ink",
+    "eqvista.com",
+    "tomtunguz.com"
   ],
   "studied": [
     {
-      "url": "bigideasdb.com/saas-valuation-multiples-2026",
-      "words": 2800,
+      "url": "flippa.com/blog/saas-multiples-2025/",
+      "words": 2300,
       "has": [
-        "one-number summary",
-        "revenue vs profit multiple",
-        "multiples by category table",
-        "multiples by price band table",
-        "asking vs closing",
-        "FAQ"
+        "revenue, ARR, EBITDA, gross margin, NRR and MRR multiples defined",
+        "private vs public ranges by ARR growth",
+        "sector and regional ARR ranges",
+        "key thresholds: growth 40%+, churn under about 10%, EBITDA margin over 20%, gross margin often above 75%",
+        "FAQ and 2024 Flippa sales examples"
       ],
-      "figures": "615 listings: 2.6x TTM revenue, 10.7x TTM profit; 1.4x (<$50k) to 3.5x ($1M+) revenue; closing 10-30% below asking"
+      "figures": "3x to 10x ARR for private companies, 7x to 12x for public; private by growth: under 20% 3x to 5x, 20 to 40% 5x to 7x, over 40% 7x to 10x; public median 7x to 8x ARR; North America 8x to 15x, Europe 5x to 10x, Asia-Pacific 4x to 8x; the article's FAQ gives a conflicting 3x to 8x for private"
+    },
+    {
+      "url": "saas-capital.com/blog/saas-valuation-multiples/",
+      "words": 2000,
+      "has": [
+        "SaaS Capital Index history by regime (2014 to 2025)",
+        "interquartile spread: low normal vs new normal",
+        "2021 peak percentiles versus normal",
+        "public vs private: private all else equal lower, no private figure given"
+      ],
+      "figures": "current SCI median 6.7x ARR (June 2025); 2014 to 2015 7x to 9x; 2016 to 2017 6x to 8x; 2018 to 2019 8x to 10x; 2023 to 2025 median 6x to 8x; 2021 75th percentile 25x vs 10x normal"
+    },
+    {
+      "url": "peony.ink/blog/saas-valuation-multiples",
+      "words": 4200,
+      "has": [
+        "private M&A multiples on EV to trailing revenue, quarterly",
+        "deal-size bands for smallest and largest deals",
+        "Rule of 40 premium for public SaaS",
+        "why published multiples disagree; public multiples are not deal multiples",
+        "AI-native range and 7 FAQ answers"
+      ],
+      "figures": "private median 4.0x EV/TTM revenue (2Q26, Software Equity Group, down from 4.2x); 3.1x median Q1 2026 (Aventis); 4.5x median 2015 to 2026, quartiles 2.4x and 8.1x; smallest deals ($0 to 5M) about 3.3x, largest ($500M+) about 6.2x (Aventis, April 2026); public Rule of 40 clearers 4.8x vs 2.7x (74% premium); AI-native 8x to 15x vs traditional 4x to 6x (FE International, broker estimate)"
     }
   ],
-  "gaps": [
-    "Add multiples-by-size table (small SaaS rises with ARR) - only with a citable source; otherwise describe the pattern",
-    "Explain asking vs closing price gap",
-    "Explain public-company multiples vs small private SaaS",
-    "Add revenue vs profit multiple for SaaS",
-    "Add FAQ"
+  "titles": [
+    "SaaS Valuation Multiples 2025",
+    "SaaS Valuation Multiples: Understanding the New Normal",
+    "SaaS Valuation Multiples in 2026: What Private Companies Actually Sell For"
   ],
-  "collected": "2026-11-04",
-  "applied": "2026-11-25",
-  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
-  "applied_note": "Added ARR value table, asking vs closing price section and FAQ; new title and description."
+  "gaps": [
+    "Show the growth bands beside our factor table: a published third-party guide gives private SaaS ranges by ARR growth (under 20%: 3x to 5x; 20 to 40%: 5x to 7x; over 40%: 7x to 10x), so a buyer can compare them with our percentage adjustments",
+    "Add deal-size context from a dated source: a secondary summary of Aventis data puts the smallest deals near 3.3x and the largest near 6.2x (April 2026); check the original before quoting, and note that our page has no size factor",
+    "Explain the ARR and trailing-revenue basis: published private deal medians use EV to trailing twelve-month revenue (4.0x median, 2Q26), so a seller comparing them with our ARR range needs a conversion note",
+    "Explain Rule of 40 and margin together: public SaaS that clear it trade at a higher revenue multiple, and our margin factor does not combine growth and margin",
+    "Cover net revenue retention: buyers screen for retention above 120%, and our churn section does not discuss expansion revenue"
+  ],
+  "collected": "2026-12-11",
+  "applied": null,
+  "previous_applied": "2026-11-25: Added ARR value table, asking vs closing price section and FAQ; new title and description.",
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Aventis figures were read through a secondary summary on peony.ink, not the Aventis original. Two of the three studied pages are dated 2025 or 2026."
 }

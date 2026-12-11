@@ -1,21 +1,62 @@
 {
- "page": "glossary/run-rate",
- "query": "run rate",
- "results": [
-  "accountingtools.com",
-  "shopify.com",
-  "bill.com",
-  "slash.com",
-  "supermoney.com"
- ],
- "studied": [],
- "gaps": [
-  "Ranking pages are general glossary or finance definitions (one search checked, pages not opened). Our edge is the online-business angle: why buyers distrust run-rate figures in listings (seasonality, spikes) and prefer trailing twelve months",
-  "Keep the first sentence a plain definition with the formula (if any), then a worked example using small online-business numbers",
-  "Add 2-3 FAQs that the ranking pages skip, and link to the related VALUERAQ tool or guide"
- ],
- "collected": "2026-11-04",
- "applied": "2026-12-01",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added seasonal run-rate vs TTM table and FAQs; new meta."
+  "page": "glossary/run-rate",
+  "query": "run rate definition",
+  "results": [
+    "accountingtools.com",
+    "bill.com",
+    "shopify.com",
+    "zendesk.com",
+    "slash.com"
+  ],
+  "studied": [
+    {
+      "url": "accountingtools.com/articles/what-is-run-rate.html",
+      "words": 800,
+      "has": [
+        "definition and quarterly example",
+        "risks: constant-growth assumption, seasonality, one-time sales, expiring contracts, front-loaded expense cuts, peak-season bases",
+        "best suited to short-term forecasting"
+      ],
+      "figures": "$5,000,000 quarter gives $20,000,000 annual run rate; a $15,000,000 full year is $5,000,000 below expectations"
+    },
+    {
+      "url": "bill.com/learning/run-rate",
+      "words": 1500,
+      "has": [
+        "general formula for any period length",
+        "run rate vs ARR, EBITDA and cash flow",
+        "seven strategies to mitigate run-rate risk",
+        "examples for SaaS, ecommerce and gym",
+        "seasonality adjustment using historical data"
+      ],
+      "figures": "revenue x (12 / months in period); $500k in Q1 gives $2 million; $50,000 x 12 = $600,000; $300,000 x 4 = $1.2 million; $10,000 x 52 = $520,000"
+    },
+    {
+      "url": "slash.com/blog/run-rate-business",
+      "words": 1900,
+      "has": [
+        "monthly x 12 and quarterly x 4, MRR = ARPA x active subscribers",
+        "use cases: forecasting, investor reporting, benchmarking, budgeting",
+        "limitations: growth or decline, churn, seasonal and one-time events",
+        "run rate vs TTM: TTM as seasonality-adjusted baseline"
+      ],
+      "figures": "$300K January gives $3.6M run rate; $800K Q1 gives $3.2M; 200 customers at $150 a month gives $30K MRR and $360K run rate"
+    }
+  ],
+  "titles": [
+    "What is Run Rate?",
+    "run rate",
+    "Run Rate: What It Means, How to Calculate It, and Why It's Important"
+  ],
+  "gaps": [
+    "Add a churn caveat: run rate assumes every current customer stays, so it overstates revenue when churn is high, and our page does not link this to the churn glossary entry",
+    "Show how to normalize the base month: remove one-time sales and adjust for seasonality using the prior year's pattern before multiplying, which our page only hints at",
+    "Name contract expiry and front-loaded cost cuts as risks in a run-rate projection, since the page covers revenue only",
+    "Give the general formula (revenue x 12 / months in the period) so a reader can use a quarter or a half-year base, not only a month or a quarter",
+    "Cover the Shopify-style ecommerce case: a store's peak month multiplied by 12 is the classic error, and the page's table already shows it, so add a sentence on why buyers ask for all twelve months"
+  ],
+  "collected": "2026-12-11",
+  "applied": null,
+  "previous_applied": "2026-12-01: Added seasonal run-rate vs TTM table and FAQs; new meta.",
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. The Shopify blog page could not be opened (permission request refused), so it is not in the studied list."
 }
