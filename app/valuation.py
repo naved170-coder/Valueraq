@@ -12,6 +12,9 @@ figures when a licensed or proprietary dataset exists.
 """
 from __future__ import annotations
 
+import math
+import re
+
 METHODOLOGY_VERSION = "1.0"
 METHODOLOGY_DATE = "2026-09-30"
 
@@ -154,18 +157,29 @@ class ValuationError(ValueError):
 # --------------------------------------------------------------------------
 # Parsing
 # --------------------------------------------------------------------------
+_SHORTHAND = {"k": 1e3, "m": 1e6}
+
+
 def _num(raw):
+    """A typed figure as a number. Accepts what people commonly type: "$5,000", "5 000", "USD 5000", "5k", "1.2m"."""
     if raw is None:
         return None
     if isinstance(raw, (int, float)):
         return float(raw)
-    s = str(raw).strip().replace(",", "").replace("$", "").replace("%", "")
+    s = re.sub(r"[\s,$%]", "", str(raw)).lower()
+    s = re.sub(r"^usd|usd$", "", s)
     if s == "":
         return None
+    scale = 1.0
+    if s[-1] in _SHORTHAND:
+        s, scale = s[:-1], _SHORTHAND[s[-1]]
     try:
-        return float(s)
+        v = float(s) * scale
     except ValueError:
         raise ValuationError("Enter numbers only, for example 4500.")
+    if not math.isfinite(v):
+        raise ValuationError("Enter numbers only, for example 4500.")
+    return v
 
 
 MIX_THRESHOLD = 0.60  # one source above this share of revenue is the "main" monetization

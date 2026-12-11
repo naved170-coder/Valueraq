@@ -125,6 +125,20 @@ class ValuationEngine(unittest.TestCase):
             V.parse_inputs("saas", {})
         self.assertIn("mrr", cm.exception.fields)
 
+    def test_figures_typed_the_common_ways(self):
+        for typed, want in (("$5,000", 5000), ("5 000", 5000), ("USD 5000", 5000), ("5k", 5000), ("2.5K", 2500),
+                            ("1.2m", 1200000), ("-300", -300), ("", None)):
+            self.assertEqual(V._num(typed), want, typed)
+        for bad in ("abc", "k", "nan", "inf"):
+            with self.assertRaises(V.ValuationError):
+                V._num(bad)
+
+    def test_shorthand_figures_value_the_app_tool(self):
+        x = V.parse_inputs("app", {"monthly_revenue": "8k", "monthly_profit": "$3,000"})
+        self.assertEqual((x["monthly_revenue"], x["monthly_profit"]), (8000, 3000))
+        x = V.parse_inputs("app", {"monthly_revenue": "8k", "monthly_profit": "", "monthly_costs": "5k"})
+        self.assertEqual(x["monthly_profit"], 3000)
+
     def test_inventory_added_for_ecommerce(self):
         r = V.value_business("ecommerce", {"monthly_revenue": 10000, "monthly_profit": 2000, "inventory_value": 5000})
         self.assertEqual(r["value_including_extras"]["mid"], r["value"]["mid"] + 5000)

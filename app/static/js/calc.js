@@ -2,6 +2,13 @@
    Without JavaScript the form posts normally and the server renders a (noindex) result page. */
 (function () {
   "use strict";
+  /* Same reading of a typed figure as the server: "$5,000", "5 000", "USD 5000", "5k" and "1.2m" all work. */
+  function num(v) {
+    var s = String(v || "").replace(/[\s,$%]/g, "").toLowerCase().replace(/^usd|usd$/g, ""), m = 1;
+    if (/[km]$/.test(s)) { m = s.slice(-1) === "k" ? 1e3 : 1e6; s = s.slice(0, -1); }
+    if (!/^[-+]?(\d+\.?\d*|\.\d+)$/.test(s)) return null;
+    return parseFloat(s) * m;
+  }
   var forms = document.querySelectorAll("form[data-calc]");
   Array.prototype.forEach.call(forms, function (form) {
     var out = document.getElementById(form.getAttribute("data-out"));
@@ -13,7 +20,7 @@
       if (!rows) return;
       var sum = 0;
       Array.prototype.forEach.call(rows.querySelectorAll("input[name=src_amount]"), function (i) {
-        var v = parseFloat(String(i.value).replace(/[,$\s]/g, "")); if (!isNaN(v) && v > 0) sum += v;
+        var v = num(i.value); if (v !== null && v > 0) sum += v;
       });
       form.querySelector("[data-src-total]").textContent = "$" + Math.round(sum).toLocaleString("en-US");
       var n = rows.children.length;
@@ -38,7 +45,6 @@
     var costs = form.querySelector("[name=monthly_costs]"), profit = form.querySelector("[name=monthly_profit]");
     if (costs && profit) {
       var note = form.querySelector("[data-costs-note]"), noteText = note ? note.textContent : "", manual = false;
-      var num = function (v) { var x = parseFloat(String(v || "").replace(/[,$\s]/g, "")); return isNaN(x) ? null : x; };
       var money = function (x) { return (x < 0 ? "−$" : "$") + Math.abs(Math.round(x)).toLocaleString("en-US"); };
       var revenue = function () {
         var el = form.querySelector("[name=monthly_revenue]") || form.querySelector("[name=mrr]");
