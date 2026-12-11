@@ -1,7 +1,7 @@
 ---
 title: Website Flipping: How It Works and What to Check
-meta_title: Website Flipping: How to Buy, Grow & Resell Sites for Profit
-meta_description: Website flipping means buying a site, improving it and reselling it for profit. See one flip worked out three ways, the risks and a 90-day plan. Free tool.
+meta_title: Website Flipping: Buy, Grow & Resell Sites (5-Stage Plan)
+meta_description: Website flipping means buying a site, improving it and reselling it for profit. See one flip worked out three ways, the 5 stages, the risks and a 90-day plan.
 h1: Website Flipping: How It Works and What to Check
 section: Buying
 cluster: website
@@ -10,7 +10,7 @@ page_type: article
 answer: Website flipping is buying an existing website, improving its profit or reducing its risk, and selling it for more than you paid. In the worked example below, a $45,000 purchase returns about 51% in the good case, roughly breaks even in the flat case and loses about 32% if traffic drops. The gain depends on the price you pay, not the work you do.
 keywords: website flipping, flipping websites, website flipping sites, how to flip a website, website flipping risks
 published: 2026-11-09
-updated: 2026-12-05
+updated: 2026-12-11
 publish_at: 2026-11-09T01:00Z
 image: /static/img/articles/website-flipping-guide.png
 image_alt: Website Flipping: How It Works and What to Check (VALUERAQ guide)
@@ -52,6 +52,18 @@ So there are two levers:
 2. **Raise the multiple.** Cleaner records, documented processes, income spread over several sources, and less dependence on one person. These make a buyer more comfortable paying more times profit. See [increase website value before selling](/guides/increase-website-value-before-selling/).
 
 VALUERAQ's default profit range for a website is 2.5x to 4.0x yearly profit, with 3.2x as the midpoint. That is VALUERAQ's own assumption, explained in the [methodology](/methodology/), not market data. Use it as a way to test a price, not as a promise of what a buyer will pay.
+
+## The five stages of a flip
+
+| Stage | What you do | What a later buyer sees |
+|---|---|---|
+| 1. Acquisition | Find, check and buy a site at a fair price | A clean purchase with every asset transferred |
+| 2. Optimization | Fix slow or broken pages, tidy costs, improve the pages that already get visitors | Steadier traffic and lower costs |
+| 3. Monetization | Improve how visits turn into income, or add a second income source | Higher profit from the same traffic |
+| 4. Scaling | Add new sales or traffic channels: an email list, a new product line, another marketplace, a second search topic | Income that no longer rests on one channel |
+| 5. Exit | Prepare records and sell | Twelve months of profit that proves the change lasted |
+
+Many flips stop after stage 3. Stage 4 is often where the multiple rises, because income from several channels is less risky for the next owner. It also takes longest, so budget time for it.
 
 ## A worked flip, step by step
 
@@ -117,6 +129,10 @@ A $37,800 gap between the low and high prices is larger than the whole gain in t
 
 Sites for sale are listed in marketplaces, with brokers, and in private deals between owners. VALUERAQ lists digital businesses on its [businesses for sale](/businesses-for-sale/) page, where you can filter by price, profit and age and message sellers privately. Whichever place you use, a listing is a seller's description, not a checked fact.
 
+### The 12-month stable-traffic test
+
+Look first for at least twelve months of steady traffic that earns less than it could. Stable traffic shows the audience is real; a low conversion rate or a neglected income source shows room to improve. That is the safest upside, because you improve how existing visitors earn rather than betting on growth. A site whose traffic rose sharply in the last two or three months is the opposite case: the price may already include growth that has not been proved.
+
 Look for sites where the price looks low for a reason you can fix, and be suspicious of a price that looks low for no reason. Common fixable reasons are a seller with no time, messy records, or a single neglected income source. Reasons you cannot easily fix include a site that lost its search rankings, or income that depends on one program that can change its rules.
 
 ## The risks, and how to check each
@@ -158,6 +174,8 @@ None of these is safer by default. They carry different risks.
 - **Non-compete:** the seller does not start a copy of the site. See [non-compete agreement](/glossary/non-compete-agreement/).
 - **Training period:** how long the seller answers questions, and how many hours.
 - **Escrow release:** exactly what must be working in your accounts before money is released.
+
+**Agree these terms before you sign the letter of intent.** Problems with a site usually come to light after the [letter of intent](/glossary/letter-of-intent/) is signed, when the buyer's due diligence starts. By then a seller is less willing to change terms, so settle the deposit amount and when it is refundable, the escrow release conditions, and the reasons you can walk away (for example, profit or traffic that cannot be verified) in the letter itself, not afterwards.
 
 ## Transfer: treat it as its own step
 
@@ -208,6 +226,10 @@ The example assumes about six months of improvement plus time to sell. Real time
 ### What is the biggest risk when flipping a website?
 
 Overpaying, followed by a fall in traffic or profit before you sell. Both can be reduced by checking records, testing the price at cautious figures and avoiding sites that depend on a single income source.
+
+### What should I look for in a site to flip?
+
+Twelve months of stable traffic, income you can match to bank records, and a fixable reason it earns less than it could.
 
 ### Do I need to pay tax on a flip?
 

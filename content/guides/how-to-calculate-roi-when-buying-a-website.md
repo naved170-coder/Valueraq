@@ -1,7 +1,7 @@
 ---
 title: How to Calculate ROI When Buying a Website
-meta_title: ROI of Buying a Website: How to Calculate It (Example)
-meta_description: ROI of buying a website: how to calculate it, with the formula, a worked example, payback time and what a profit drop does to it. Free calculator included.
+meta_title: ROI of Buying a Website: Formula, Example & Stress Test
+meta_description: ROI of buying a website is yearly profit ÷ total cost. See a worked example, payback time, a 50% and 80% profit-drop test and a starter-site case.
 h1: How to Calculate ROI When Buying a Website
 section: Buying
 cluster: buying
@@ -10,7 +10,7 @@ page_type: article
 answer: The ROI of buying a website is a year of net profit divided by the total cost of buying it, shown as a percentage. A site that earns $30,000 of profit a year and costs $90,000 returns 33.3% a year and pays itself back in 36 months, if profit holds steady. Use the profit you will really keep after paying for any help you must hire.
 keywords: roi of buying a website, website investment return, return on investment business, website payback period, how to calculate roi on a website
 published: 2026-11-04
-updated: 2026-11-16
+updated: 2026-12-11
 publish_at: 2026-11-05T01:00Z
 image: /static/img/articles/how-to-calculate-roi-when-buying-a-website.png
 image_alt: How to Calculate ROI When Buying a Website (VALUERAQ guide)
@@ -128,14 +128,33 @@ Take the simple example again: a $90,000 price and $30,000 of annual profit. The
 | Profit falls 10% | $27,000 | $2,250 | 30.0% | 40 months |
 | Profit falls 20% | $24,000 | $2,000 | 26.7% | 45 months |
 | Profit falls 30% | $21,000 | $1,750 | 23.3% | 51.4 months |
+| Severe case: profit falls 50% | $15,000 | $1,250 | 16.7% | 72 months |
+| Severe case: profit falls 80% | $6,000 | $500 | 6.7% | 180 months |
 
-The arithmetic for the last row is $30,000 × 0.70 = $21,000, then $21,000 ÷ $90,000 = 23.3%, and $90,000 ÷ $1,750 = 51.4 months.
+The arithmetic for the 30% row is $30,000 × 0.70 = $21,000, then $21,000 ÷ $90,000 = 23.3%, and $90,000 ÷ $1,750 = 51.4 months. For the 80% row: $30,000 × 0.20 = $6,000, $6,000 ÷ $90,000 = 6.7%, and $90,000 ÷ $500 = 180 months, or 15 years.
+
+The severe rows are there on purpose: a site that gets most of its visitors from search can lose half or more of its traffic after one search-engine update. At an 80% drop the purchase takes 15 years to pay back instead of 3. Decide whether you could live with that before you buy.
 
 ![Payback period if profit falls, in months (example): No drop 36 months, 10% drop 40 months, 20% drop 45 months, 30% drop 51.4 months](/static/img/articles/how-to-calculate-roi-when-buying-a-website-payback-by-profit-drop.svg){: width="720" height="272" loading="lazy" }
 
 A 30% fall in profit adds 15.4 months to payback (51.4 − 36). The table does not say a fall is likely. It shows how much room you have. If a 30% drop would still leave you able to cover your costs and still be comfortable, the purchase has a margin. If a 10% drop would hurt, the price may be too high for the risk, or the site may need a closer look.
 
 What could cause a fall? [Red flags when buying a website](/guides/red-flags-when-buying-a-website/) lists common warning signs, and [how to verify website traffic](/guides/how-to-verify-website-traffic/) and [how to verify website revenue](/guides/how-to-verify-website-revenue/) show how to check the figures behind the profit.
+
+## ROI on a starter site: a different calculation
+
+Everything above assumes an established site with a year of profit. A starter site is different: it is a new site with content and a domain but little or no income yet, and the price mostly pays for that content and setup. There is no profit to divide, so ROI depends entirely on what you expect it to earn later. Here is one invented case worked both ways:
+
+| Case | Total cost | Monthly profit from year two | Yearly ROI from year two | Payback |
+|---|---|---|---|---|
+| It grows as hoped | $5,000 | $300 | $3,600 ÷ $5,000 = 72% | about 17 months after income starts |
+| It never earns | $5,000 | $0 | −100% (the money is spent) | never |
+
+The upside percentage looks large because the price is small, but the second row is just as possible. Treat a starter site as paying for a project, not buying an income: budget only what you could lose, and value it on the content and assets you receive rather than a promised income.
+
+## What is the average ROI of a real estate website?
+
+There is no reliable published average, so work it out for the site in front of you. If you are buying a real estate content or listings site, use the same formula as any other site: yearly profit you will keep ÷ total cost of buying, then test it with lower profit as shown above. If it is your own agency's marketing site, its return is the commission from clients it brings in, less running costs, divided by what you spent building it.
 
 ## Comparing ROI with another use of the money
 
@@ -160,8 +179,6 @@ ROI is a good first filter and a poor final answer. Keep these limits in mind.
 **It ignores your time.** If the site needs 30 hours a week from you, the effective return per hour may be low even when the percentage looks high. Decide in advance what your time is worth, and include a paid replacement if you want a hands-off result.
 
 **It ignores what happens at the end.** You may be able to sell the site later, and the sale price counts as part of the return. That price cannot be known in advance, so treat it as an unknown, not a bonus to count on.
-
-**It ignores the choice of a different use of the money.** ROI helps most when you compare it against another option you are really considering. A figure on its own says little.
 
 ## A short checklist before you decide
 

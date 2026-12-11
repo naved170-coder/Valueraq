@@ -45,7 +45,8 @@
     "Cross-check against a second method: Microns uses six-month profit plus operating costs at 10x to 20x for newsletters, which is a useful sanity range to show next to our multiple."
   ],
   "collected": "2026-12-10",
-  "applied": null,
+  "applied": "2026-12-11",
   "previous_applied": "2026-11-24: Added list-size vs engagement section and income-model table",
-  "note": "Results come from Claude's web search, which is not Google. Studied pages are the two actually opened (Flippa 2026 and Microns 2024). Empire Flippers, Pelcro and Beehiiv appeared in search but were not opened this run."
+  "note": "Results come from Claude's web search, which is not Google. Studied pages are the two actually opened (Flippa 2026 and Microns 2024). Empire Flippers, Pelcro and Beehiiv appeared in search but were not opened this run.",
+  "applied_note": "Added monthly-profit equivalent table for the default multiples, a paid-subscriber churn section, sponsor-concentration bands with a second worked example at 45%, and a monthly-multiple FAQ; new title and description. Second-method figures from a studied site not used."
 }

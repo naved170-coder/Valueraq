@@ -44,7 +44,8 @@
     "Use Deibel's growth path (200%, 200%, 100%, 50%, 20% across years two to six) as an illustration of how a flip's profit should build over time, clearly labelled as an example and not a benchmark."
   ],
   "collected": "2026-12-10",
-  "applied": null,
+  "applied": "2026-12-11",
   "previous_applied": "2026-12-05: Added buy-side contract points, transfer checklist table, first 90 days plan and holding-period FAQ; new title and description",
-  "note": "Results come from Claude's web search, which is not Google. Studied: the FourWeekMBA and Website Closers pages. Quicksprout was studied in an earlier run and is not re-opened here. The Sitepoint and NichePursuits pages appeared in search but were not opened. The Website Closers page is a broker's marketing page, so its advice promotes brokerage services."
+  "note": "Results come from Claude's web search, which is not Google. Studied: the FourWeekMBA and Website Closers pages. Quicksprout was studied in an earlier run and is not re-opened here. The Sitepoint and NichePursuits pages appeared in search but were not opened. The Website Closers page is a broker's marketing page, so its advice promotes brokerage services.",
+  "applied_note": "Added five-stage flip table with a scaling stage, the 12-month stable-traffic test for choosing a site, the rule to agree deposit/escrow/walk-away terms before the letter of intent, and a site-selection FAQ; new title and description. The named growth-path figures were not used (competitor claim)."
 }

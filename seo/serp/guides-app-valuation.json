@@ -1,62 +1,63 @@
 {
- "page": "guides/app-valuation",
- "query": "app valuation",
- "results": [
-  "apps.apple.com",
-  "feinternational.com",
-  "flippa.com",
-  "buildfire.com",
-  "eqvista.com"
- ],
- "studied": [
-  {
-   "url": "https://flippa.com/blog/mobile-app-valuation-key-methods-metrics-and-multiples-for-2025/",
-   "words": 2200,
-   "has": [
-    "valuation factors (user metrics, monetization, platform and regulatory risk)",
-    "revenue, EBITDA, DCF and user-based methods",
-    "CLV, CAC, MRR and retention definitions",
-    "Flippa transaction multiples 2022 to 2024",
-    "preparing an app for sale and due diligence"
-   ],
-   "figures": "illustrative only: 3x revenue multiple on $1M revenue = $3M; 6x EBITDA on $500K = $3M; DCF of $200K a year for 5 years at 10% = about $758K; $10 per user on 50,000 MAU = $500K; Flippa profit multiples 9.92x (H2 2022) to 2.93x (H2 2024); revenue multiples 8.23x to 2.52x over the same period; 2022 figures inflated by a $35M app portfolio sale"
-  },
-  {
-   "url": "https://buildfire.com/mobile-app-value/",
-   "words": 1150,
-   "has": [
-    "SDE for apps under $5M, EBITDA above $5M",
-    "abandonment and loss of users after install",
-    "owner involvement above 20 hours a week flagged",
-    "code quality and documentation as drivers",
-    "concentration of earnings and platform risk"
-   ],
-   "figures": "SDE applies under $5M, EBITDA over $5M; about 1 in 4 apps abandoned after one use; 77% of daily active users lost within 3 days (third-party estimate as cited); no valuation multiple given"
-  },
-  {
-   "url": "https://eqvista.com/mobile-app-valuation/",
-   "words": 4000,
-   "has": [
-    "five valuation methods with formulas (income, market, cost, user-based, intangibles)",
-    "app valuation multiples table",
-    "hypothetical fitness app case study"
-   ],
-   "figures": "examples only: 5x revenue, 10x downloads, 20x active users; 100,000 users x $5 = $500K; the case study average revenue multiple is stated as 2.27x and the table works out to about 2.34x, so the article is internally inconsistent"
-  }
- ],
- "titles": [
-  "Mobile App Valuation and Multiples in 2025 - Flippa",
-  "How to Evaluate and Determine the Value of a Mobile App | Buildfire",
-  "Mobile App Valuation: How to Value an App in 2024? | Eqvista"
- ],
- "gaps": [
-  "Add a DCF cross-check row to the methods table with a worked figure (for example $200K a year over five years at 10% is about $758K), since Flippa shows it and our page only names profit multiples.",
-  "State the size split used for the earnings base: SDE for apps under $5M and EBITDA above $5M (Buildfire), with a link to the SDE guide, so buyers know which number a listing should show.",
-  "Add a CLV and CAC worked line for subscription apps (Flippa example: $15 ARPU over 12 months at 5% churn gives $3,600 CLV), tying the churn section to a value figure.",
-  "Flag owner involvement above 20 hours a week as a value discount (Buildfire), and note that the 2022 Flippa multiples were inflated by one large portfolio sale, so readers do not take peak multiples as typical."
- ],
- "collected": "2026-12-10",
- "applied": null,
- "previous_applied": "2026-11-07: Added methods comparison table, per-user cross-check, app-store transfer risks (Apple/Google sources), sale-prep checklist, FAQ and Sources.",
- "note": "Results come from Claude's web search, which is not Google. Studied pages are the ones actually opened: Flippa 2025, Buildfire and Eqvista. The Microns page appeared in search but was not opened this run. Two Apple App Store calculator listings and EvalyMe/approck.vc were seen in search but not opened."
+  "page": "guides/app-valuation",
+  "query": "app valuation",
+  "results": [
+    "apps.apple.com",
+    "feinternational.com",
+    "flippa.com",
+    "buildfire.com",
+    "eqvista.com"
+  ],
+  "studied": [
+    {
+      "url": "https://flippa.com/blog/mobile-app-valuation-key-methods-metrics-and-multiples-for-2025/",
+      "words": 2200,
+      "has": [
+        "valuation factors (user metrics, monetization, platform and regulatory risk)",
+        "revenue, EBITDA, DCF and user-based methods",
+        "CLV, CAC, MRR and retention definitions",
+        "Flippa transaction multiples 2022 to 2024",
+        "preparing an app for sale and due diligence"
+      ],
+      "figures": "illustrative only: 3x revenue multiple on $1M revenue = $3M; 6x EBITDA on $500K = $3M; DCF of $200K a year for 5 years at 10% = about $758K; $10 per user on 50,000 MAU = $500K; Flippa profit multiples 9.92x (H2 2022) to 2.93x (H2 2024); revenue multiples 8.23x to 2.52x over the same period; 2022 figures inflated by a $35M app portfolio sale"
+    },
+    {
+      "url": "https://buildfire.com/mobile-app-value/",
+      "words": 1150,
+      "has": [
+        "SDE for apps under $5M, EBITDA above $5M",
+        "abandonment and loss of users after install",
+        "owner involvement above 20 hours a week flagged",
+        "code quality and documentation as drivers",
+        "concentration of earnings and platform risk"
+      ],
+      "figures": "SDE applies under $5M, EBITDA over $5M; about 1 in 4 apps abandoned after one use; 77% of daily active users lost within 3 days (third-party estimate as cited); no valuation multiple given"
+    },
+    {
+      "url": "https://eqvista.com/mobile-app-valuation/",
+      "words": 4000,
+      "has": [
+        "five valuation methods with formulas (income, market, cost, user-based, intangibles)",
+        "app valuation multiples table",
+        "hypothetical fitness app case study"
+      ],
+      "figures": "examples only: 5x revenue, 10x downloads, 20x active users; 100,000 users x $5 = $500K; the case study average revenue multiple is stated as 2.27x and the table works out to about 2.34x, so the article is internally inconsistent"
+    }
+  ],
+  "titles": [
+    "Mobile App Valuation and Multiples in 2025 - Flippa",
+    "How to Evaluate and Determine the Value of a Mobile App | Buildfire",
+    "Mobile App Valuation: How to Value an App in 2024? | Eqvista"
+  ],
+  "gaps": [
+    "Add a DCF cross-check row to the methods table with a worked figure (for example $200K a year over five years at 10% is about $758K), since Flippa shows it and our page only names profit multiples.",
+    "State the size split used for the earnings base: SDE for apps under $5M and EBITDA above $5M (Buildfire), with a link to the SDE guide, so buyers know which number a listing should show.",
+    "Add a CLV and CAC worked line for subscription apps (Flippa example: $15 ARPU over 12 months at 5% churn gives $3,600 CLV), tying the churn section to a value figure.",
+    "Flag owner involvement above 20 hours a week as a value discount (Buildfire), and note that the 2022 Flippa multiples were inflated by one large portfolio sale, so readers do not take peak multiples as typical."
+  ],
+  "collected": "2026-12-10",
+  "applied": "2026-12-11",
+  "previous_applied": "2026-11-07: Added methods comparison table, per-user cross-check, app-store transfer risks (Apple/Google sources), sale-prep checklist, FAQ and Sources.",
+  "note": "Results come from Claude's web search, which is not Google. Studied pages are the ones actually opened: Flippa 2025, Buildfire and Eqvista. The Microns page appeared in search but was not opened this run. Two Apple App Store calculator listings and EvalyMe/approck.vc were seen in search but not opened.",
+  "applied_note": "Added SDE vs EBITDA note, DCF cross-check row and table on the worked example, churn-to-subscriber-value (CLV/CAC) worked line, owner-hours discount, warning on single-year average multiples, churn FAQ; new title and description. Competitor figures not used."
 }

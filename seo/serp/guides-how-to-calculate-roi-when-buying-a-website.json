@@ -32,7 +32,8 @@
     "Ahrefs' buying-a-website guide was in search results but its fetch was refused this run, so it is not studied. Re-check it before using it as a comparison."
   ],
   "collected": "2026-12-10",
-  "applied": null,
+  "applied": "2026-12-11",
   "previous_applied": "2026-11-16: Added comparison with another use of money (made-up rate), calculator link and a quick-ROI FAQ; new title and description.",
-  "note": "Results come from Claude's web search, which is not Google. Studied: the Flippa starter-site page only. The Ahrefs page was refused (not opened). A second search, 'what is the average roi of a real estate website?', returned mostly agent marketing ROI pages (realtybiznews, luxurypresence, agentfire, placester, avenuehq); none was opened and none was about buying a site."
+  "note": "Results come from Claude's web search, which is not Google. Studied: the Flippa starter-site page only. The Ahrefs page was refused (not opened). A second search, 'what is the average roi of a real estate website?', returned mostly agent marketing ROI pages (realtybiznews, luxurypresence, agentfire, placester, avenuehq); none was opened and none was about buying a site.",
+  "applied_note": "Added 50% and 80% profit-drop stress rows, a starter-site ROI section with up and down cases, a direct answer on real estate website ROI (no reliable average), and a traffic-drop FAQ; new title and description."
 }

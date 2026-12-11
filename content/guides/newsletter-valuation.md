@@ -1,7 +1,7 @@
 ---
 title: How to Value a Newsletter
-meta_title: Newsletter Valuation: Profit, Open Rate & Worked Examples
-meta_description: Newsletter valuation uses a profit multiple, engagement versus list size, income model and sponsor mix. Worked example and a free newsletter tool included.
+meta_title: Newsletter Valuation: Multiples, Churn & Worked Examples
+meta_description: Newsletters sell at a multiple of yearly profit. See it as a monthly multiple, plus churn and sponsor checks and two worked examples. Free tool included.
 h1: How to Value a Newsletter
 section: Valuation
 cluster: newsletter
@@ -9,7 +9,7 @@ order: 5
 answer: Most small newsletters are valued as a multiple of annual net profit. The multiple moves up or down with how engaged the readers are, whether revenue comes from paid subscriptions or sponsors, how much depends on one sponsor, the revenue trend, the newsletter's age and the hours the owner puts in. Subscriber count alone does not set the price.
 published: 2026-10-02
 keywords: newsletter valuation, how to value a newsletter, newsletter valuation formula
-updated: 2026-11-24
+updated: 2026-12-11
 methodology_version: 1.0
 related: /tools/newsletter-valuation/, /businesses-for-sale/newsletters/, /glossary/open-rate/, /glossary/sde/, /glossary/customer-concentration/, /guides/business-valuation/
 cta: /tools/newsletter-valuation/
@@ -38,7 +38,11 @@ Paid subscriptions are recurring and come directly from readers. Sponsorship rev
 
 ### Sponsor concentration
 
-If one sponsor pays a large share of the bills, losing them would cut profit sharply. This is a form of [customer concentration](/glossary/customer-concentration/), and buyers discount for it.
+If one sponsor pays a large share of the bills, losing them would cut profit sharply. This is a form of [customer concentration](/glossary/customer-concentration/), and buyers discount for it. The discount grows with the share: {{BRAND}}'s default takes 6% off the multiple when the largest sponsor pays over 15% to 30% of revenue and 12% off above 30%. A newsletter where one sponsor pays 40% or more is worth noticeably less, as the second worked example below shows.
+
+### Churn of paid subscribers
+
+For a paid newsletter, the monthly cancellation rate ([churn](/glossary/churn/)) shows how long income lasts. The average subscriber stays about 1 ÷ monthly churn: at 3% that is about 33 months, at 5% it is 20 months, and at 10% only 10 months. A list that loses a tenth of its payers each month must replace them constantly just to stand still, so buyers expect a lower multiple. {{BRAND}}'s tool does not adjust for churn directly; check it yourself and choose a figure toward the low end of the range when churn is high.
 
 ### Revenue trend and age
 
@@ -69,6 +73,18 @@ Revenue trend, age and owner hours are adjusted in the same way as for every oth
 
 4. **Range** = annual profit × the adjusted low, mid and high multiples.
 
+### The same range as a monthly multiple
+
+Some listings quote a multiple of monthly profit instead of annual profit. To compare them, multiply an annual multiple by 12, or divide a monthly multiple by 12:
+
+| Annual profit multiple | Monthly profit equivalent |
+|---|---|
+| 2.5× (default low) | 30× |
+| 3.2× (default midpoint) | about 38× |
+| 4.0× (default high) | 48× |
+
+So a newsletter listed at "40× monthly profit" is priced at 40 ÷ 12 = about 3.3× annual profit, just above {{BRAND}}'s default midpoint. Always check that both figures use the same profit, averaged over the same 12 months.
+
 ## Worked example
 
 A hypothetical sponsor-funded newsletter:
@@ -86,6 +102,17 @@ A hypothetical sponsor-funded newsletter:
 | Owner time | 15 hours a week |
 
 Steady growth adds 8% to the multiple. One sponsor providing 20% of revenue takes off 6%. Open rate, revenue model, age and owner time all sit in their baseline bands. Multiplied together (1.08 × 0.94), the combined adjustment is about +1.5%, giving an adjusted multiple of roughly 2.5× to 4.1× annual profit: around $183,000 to $292,000, with a midpoint near $234,000. The [Newsletter Valuation Tool](/tools/newsletter-valuation/) opens with these figures.
+
+### Second example: one sponsor pays 45%
+
+Keep everything the same, but suppose one sponsor now pays 45% of revenue instead of 20%. The sponsor adjustment moves from −6% to −12%, so the combined adjustment is 1.08 × 0.88 = 0.95, about −5%. The adjusted multiple becomes roughly 2.4× to 3.8×: around $171,000 to $274,000, with a midpoint near $219,000.
+
+| Largest sponsor | Combined adjustment | Midpoint value |
+|---|---|---|
+| 20% of revenue | about +1.5% | about $234,000 |
+| 45% of revenue | about −5% | about $219,000 |
+
+The same profit is worth about $15,000 less at the midpoint because more of it rests on one renewal. Signing a second or third sponsor before a sale is one of the quickest ways to protect the price.
 
 These numbers are illustrative, not market data.
 
@@ -131,6 +158,10 @@ There is no reliable per-subscriber figure, because what a subscriber is worth d
 ### Can a newsletter with no profit be valued?
 
 Not with an earnings method. A loss-making or unmonetized newsletter is usually priced on its audience or strategic value to a specific buyer, which the tool does not estimate.
+
+### What is a newsletter worth as a multiple of monthly profit?
+
+Multiply the annual multiple by 12. {{BRAND}}'s default range of 2.5× to 4.0× annual profit equals 30× to 48× monthly profit before adjustments. It is an editorial assumption, not market data.
 
 ### Does a high open rate raise the value?
 

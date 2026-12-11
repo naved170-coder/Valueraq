@@ -1,7 +1,27 @@
 {
-  "status": "ok",
-  "summary": "Morning check started; stop checks passed. Full results follow.",
-  "checks": [],
-  "fixed": [],
-  "needs_owner": []
+  "status": "needs_owner",
+  "summary": "The site is healthy: last night's article went out on time, all checks pass, and four existing guides were improved this morning from fresh competitor research; held articles still wait for your decision.",
+  "checks": [
+    "Last night's run (2026-12-10): done, 1 article (how to sell software), not held",
+    "Queue: the 6 am slot has last night's article (released 11 Dec 01:00 UTC); the 12 pm slot is empty because no researched reference pages are left, so no catch-up run was done",
+    "Tests: 160 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 10 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: last night's article, its 3 image files and its release time match the repository; 'improve' is listed with 0 pages improved, which was correct when the run started",
+    "Article written last night: yes",
+    "Calendar supply: 27 days still have unwritten pages",
+    "Pages held for approval (held files in the repository): 9",
+    "Competitor research supply: 28 unwritten topics have saved research (2 marked held in the calendar), about 14 days; none of them is a reference page",
+    "Improvement research: 5 new files were added yesterday; 4 guides improved this morning; the fifth (the app valuation tool page) is outside what this check may edit and is left for tonight's run",
+    "Rankings snapshot is being saved (latest read: 10 Dec 21:56 UTC, Google figures to 9 Dec). Positions are Search Console averages, not live ranks. Last 28 days: 31 clicks, 18,801 impressions",
+    "Ranking review: not due today (Mondays and Thursdays only)"
+  ],
+  "fixed": [
+    "Improved 4 pages from competitor research: /guides/app-valuation/, /guides/how-to-calculate-roi-when-buying-a-website/, /guides/newsletter-valuation/, /guides/website-flipping-guide/ (new sections, worked examples, FAQs, and new titles and descriptions; competitor figures were not used)"
+  ],
+  "needs_owner": [
+    "In Admin, Approvals, approve or reject the articles still waiting (9 held files)."
+  ]
 }

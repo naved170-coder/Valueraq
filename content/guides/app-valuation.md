@@ -1,7 +1,7 @@
 ---
 title: How to Value a Mobile App
-meta_title: App Valuation: How to Value a Mobile App, Table & Example
-meta_description: App valuation from profit, revenue model, platforms and store risks. Methods table, worked example and a sale-prep checklist. Free calculator included.
+meta_title: App Valuation: Value a Mobile App (DCF Check & Example)
+meta_description: Small apps sell at a multiple of annual profit. Get a methods table, DCF cross-check, subscriber value line and worked example. Free calculator included.
 h1: How to Value a Mobile App
 section: Valuation
 cluster: app
@@ -9,7 +9,7 @@ order: 6
 answer: Most small mobile apps are valued as a multiple of annual net profit. The multiple is higher for subscription revenue, availability on both major app stores, steady growth and a low owner workload, and lower for ad-funded or paid-download apps, heavy reliance on one acquisition channel, a short history and declining revenue. Download counts alone do not set the price.
 published: 2026-10-02
 keywords: app valuation, mobile app valuation, how to value a mobile app, how to value an app
-updated: 2026-11-07
+updated: 2026-12-11
 methodology_version: 1.0
 related: /tools/app-valuation/, /businesses-for-sale/apps/, /glossary/sde/, /glossary/churn/, /glossary/cac/, /guides/business-valuation/
 cta: /tools/app-valuation/
@@ -25,6 +25,10 @@ App valuation is the process of estimating what a mobile app business is worth f
 App stores take a commission on sales, and many apps spend on advertising to get installed. Revenue therefore says little about what the owner keeps. Small apps are normally priced on annual net profit before the owner's pay, also called [SDE](/glossary/sde/), measured after store commissions, ad spend, servers and contractors.
 
 Use the amounts the stores actually paid out, not gross sales shown in the store dashboards.
+
+### SDE or EBITDA: which profit figure a listing should show
+
+A small app run by its owner is priced on SDE, because the buyer will step into the owner's role and the owner's pay is part of what they buy. A larger app run by a paid team, where the owner could leave without anything changing, is usually priced on [EBITDA](/glossary/ebitda/) instead, which deducts a market salary for every role. If a listing shows one figure, check which one it is before you compare its multiple with another app's. The [SDE vs EBITDA guide](/guides/sde-vs-ebitda/) shows the difference line by line.
 
 ## The factors that move the multiple
 
@@ -44,9 +48,13 @@ Many apps get most of their installs from one place: store search, one ad networ
 
 For subscription apps, [churn](/glossary/churn/) shows how long subscribers stay. For every app, retention (the share of new users still active after 1, 7 and 30 days) shows whether people find it useful. {{BRAND}}'s app tool does not model retention directly, but buyers will ask for it.
 
+Churn turns into a value figure through [customer lifetime value](/guides/how-to-calculate-customer-lifetime-value/). A hypothetical app charges $8 a month and keeps $6.80 after an assumed 15% store commission. With 5% of subscribers cancelling each month, the average subscriber stays about 1 ÷ 0.05 = 20 months, so each one is worth about $6.80 × 20 = $136 in payouts. If the app pays $40 in ads to win a subscriber ([CAC](/glossary/cac/)), every new subscriber returns about 3.4 times their cost. At 10% monthly churn the same subscriber stays 10 months and is worth $68, so the return falls to 1.7 times. That is why buyers read the churn figure before the profit figure: it shows how long the profit lasts.
+
 ### Technical condition and owner workload
 
 Both stores change their operating systems and policies every year, and an app that is not kept up to date can break or be removed. A buyer will check the code, third-party libraries and how much weekly work the app needs.
+
+Owner time is priced in. {{BRAND}}'s default [adjustments](/methodology/#adjustments) take 5% off the multiple when the owner works over 20 to 40 hours a week and 10% off above 40 hours, because a buyer must replace that work. Under 10 hours a week adds 5%. Before selling, write down every weekly task so a buyer can see which ones a contractor could take over.
 
 ## Which valuation method fits?
 
@@ -58,8 +66,24 @@ Profit is the usual base, but buyers sometimes cross-check with other methods.
 | Revenue multiple | Annual revenue × multiple | Margins are high or unclear, such as a subscription app that reinvests in growth |
 | Value per active user | Value ÷ monthly active users, or the reverse | A sense-check only, because users differ widely in what they pay |
 | Cost to rebuild | Time and money to build the same app again | The app has little profit but real code and an audience |
+| Discounted cash flow (DCF) | Each future year's profit ÷ (1 + discount rate)^year, added up | A cross-check: shows what the price implies about risk and how long the profit lasts |
 
 Take the example below, where the midpoint is about $181,000 and the app has 40,000 monthly active users. That is about $181,000 ÷ 40,000 = $4.53 of value per active user. On its own the figure means little, but if another app with similar profit sits at $1 or $20 per user, ask why.
+
+### A DCF cross-check on the same app
+
+A [discounted cash flow](/glossary/discounted-cash-flow/) asks what five years of profit is worth today. Take the example app's $66,000 a year, held flat for five years, with nothing counted after year five:
+
+| Discount rate | Five-year factor | Value today | As a multiple of annual profit |
+|---|---|---|---|
+| 10% | 3.79 | about $250,000 | 3.8× |
+| 20% | 2.99 | about $197,000 | 3.0× |
+| 25% | 2.69 | about $177,000 | 2.7× |
+| 30% | 2.44 | about $161,000 | 2.4× |
+
+The factor is (1 − (1 + r)^−5) ÷ r; at 10% that is (1 − 1.10^−5) ÷ 0.10 = 3.79, and $66,000 × 3.79 is about $250,000. A 10% rate suits a safe, long-lived business, and it values the app above the top of the multiple range. A small app can lose its main channel or a store listing within a year, so buyers use a much higher rate. At 25% the DCF lands near the $181,000 midpoint, which is a useful way to read a multiple: a price of about 2.7× profit assumes roughly a one-in-four yearly risk. The [DCF guide for small online businesses](/guides/discounted-cash-flow-for-small-online-businesses/) explains how to choose the rate.
+
+Be careful with average multiples published for a single year. One unusually large sale or a few portfolio deals can lift an average well above what a typical small app sells for, so compare against several years and against apps of a similar size.
 
 ## How the valuation is calculated
 
@@ -151,6 +175,10 @@ For the same profit, usually yes, because subscription revenue is more predictab
 ### Which valuation method is best for an app?
 
 For an app that earns steady profit, a multiple of annual net profit. Use revenue multiples, value per user or cost to rebuild only as cross-checks, or when there is little profit to measure.
+
+### How does churn change what an app is worth?
+
+Lower churn means each subscriber pays for longer, so the same monthly profit is more likely to continue. In the example above, 5% monthly churn gives a subscriber worth about $136 in payouts and 10% gives $68. Buyers usually treat high churn as a reason to choose a lower multiple.
 
 ### Can I value an app that isn't profitable yet?
 
