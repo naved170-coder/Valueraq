@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-12",
+  "status": "done",
+  "phase": "Phase 1: Website improvement",
+  "summary": "On a phone the valuation boxes now come much sooner and mistakes no longer stay hidden off screen, the SEO run has 4 pages of new research, and I approved 5 free guest-post sites (nothing sent: please create marketing@valueraq.com or send them yourself). Still 0 valuations, sign-ups and listings this week.",
+  "figures": {
+    "visitors_24h": 5,
+    "valuations_24h": 0,
+    "signups_7d": 0,
+    "listings_live": 0,
+    "paid": 0
+  },
+  "figures_at": "12:09 am, 12 Dec",
+  "agents": {
+    "Rehan": {
+      "status": "done",
+      "model": "Sonnet",
+      "did": [
+        "Read figures, Ranker's reports and your decisions",
+        "Planned 3 tasks with Sage",
+        "Stopped self-declared bots being counted in sign-up steps",
+        "Approved 5 guest-post sites and held 3",
+        "Wrote this report"
+      ]
+    },
+    "Webster": {
+      "status": "done",
+      "model": "Sonnet",
+      "did": [
+        "Walked home, valuation tools and sign-up on a phone-size screen",
+        "Moved the form above the long intro on tool pages",
+        "Result and error messages now come into view"
+      ]
+    },
+    "Sage": {
+      "status": "done",
+      "model": "Sonnet",
+      "did": [
+        "Challenged the plan: test the whole path to sign-up, research fewer pages"
+      ]
+    },
+    "Scout": {
+      "status": "done",
+      "model": "Haiku",
+      "did": [
+        "Collected new research for 4 glossary pages"
+      ]
+    },
+    "Pixel": {
+      "status": "idle",
+      "did": []
+    },
+    "Ranker": {
+      "status": "done",
+      "did": [
+        "Read: SEO run wrote 1 article (how to sell a marketplace website)",
+        "Read: morning self-check says the site is healthy; 9 articles wait for your decision in Admin, Approvals"
+      ]
+    }
+  },
+  "log": [
+    {
+      "t": "21:40",
+      "agent": "Rehan",
+      "text": "Not paused, no run yet today. Figures: 5 visitors yesterday, 39 in 7 days; 0 valuations, 0 sign-ups, 0 live listings, 0 paid in 7 days."
+    },
+    {
+      "t": "21:41",
+      "agent": "Rehan",
+      "text": "Google, last 7 days: 11 clicks from 4,531 times shown (4 the week before). Ranker had no research left to improve pages. No new Approve or Reject from you since 5 Dec."
+    },
+    {
+      "t": "21:42",
+      "agent": "Rehan",
+      "text": "Asked Sage: Webster checks the valuation tools on a phone, Scout researches about 8 pages, I review the guest-post batches. What would you change?",
+      "talk": true
+    },
+    {
+      "t": "21:42",
+      "agent": "Sage",
+      "text": "Have Webster walk the whole path to sign-up and check what is counted. Research only 3 or 4 pages. The guest-post review can wait; list what is blocked for Naveed.",
+      "talk": true,
+      "model": "Sonnet"
+    },
+    {
+      "t": "21:43",
+      "agent": "Rehan",
+      "text": "Took the first two. Kept the guest-post review because the plan says I approve each batch and it costs nothing extra.",
+      "talk": true
+    },
+    {
+      "t": "21:52",
+      "agent": "Webster",
+      "text": "On a phone the first box was about 1,040 to 1,230 pixels down; now about 580 to 740. Errors and results were hidden; fixed. Sign-up completes. The cookie notice still covers the first box on the website tool until closed. Bots were counted in sign-up steps.",
+      "model": "Sonnet"
+    },
+    {
+      "t": "21:52",
+      "agent": "Scout",
+      "text": "Research saved for 4 pages: website flipping, customer retention cost, dropshipping, TTM. It comes from Claude's web search, not Google.",
+      "model": "Haiku"
+    },
+    {
+      "t": "21:52",
+      "agent": "Rehan",
+      "text": "Bots that name themselves are now left out of sign-up and tool counts, so those figures may drop. 509 tests pass, audit has 0 critical and 0 warnings. Pushed."
+    }
+  ],
+  "usage": {
+    "haiku": 1,
+    "sonnet": 2,
+    "opus": 0
+  },
+  "opus_reason": "",
+  "decisions": [
+    {
+      "title": "Tool pages: form first, summary below it",
+      "why": "10 search or direct arrivals on the App Valuation Tool and 0 valuations; on a phone the first box was far below the first screen.",
+      "agent": "Webster",
+      "commit": "9bf082c",
+      "undo": "git revert 9bf082c"
+    },
+    {
+      "title": "Result and errors no longer hide under the top bar",
+      "why": "After Calculate on a phone the first lines of the result could not be seen.",
+      "agent": "Webster",
+      "commit": "91fad27",
+      "undo": "git revert 91fad27"
+    },
+    {
+      "title": "Jump to the first box that needs fixing",
+      "why": "The error message was off screen, so it looked as if nothing happened.",
+      "agent": "Webster",
+      "commit": "4743671",
+      "undo": "git revert 4743671"
+    },
+    {
+      "title": "Sign-up and tool counts skip bots that name themselves",
+      "why": "21 sign-up starts and none finished; search-engine visits were being counted too.",
+      "agent": "Rehan",
+      "commit": "c11def7",
+      "undo": "git revert c11def7"
+    },
+    {
+      "title": "New competitor research for 4 glossary pages",
+      "why": "The SEO run improved 0 pages because research had run out.",
+      "agent": "Scout",
+      "commit": "460b71b",
+      "undo": "git revert 460b71b"
+    },
+    {
+      "title": "Approved 5 free guest-post sites, held 3",
+      "why": "Approved ones say posts are free and show recent posts (Linkody, Sage Expense Management, API2Cart, SME Today, OpenVC). Held ones show no proof of a recent post. Nothing was sent.",
+      "agent": "Rehan",
+      "commit": "356168c",
+      "undo": "git revert 356168c"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "2026-12-12-1",
+      "agent": "Rehan",
+      "kind": "other",
+      "title": "Create marketing@valueraq.com, or send the 5 approved guest-post emails yourself",
+      "why": "The emails are ready in agents/outreach (10, 11 and 12 Dec, marked approved). Add your name before sending, and read each site's rules first. Links from these sites help Google trust us."
+    }
+  ],
+  "done_proposals": [],
+  "next": [
+    "Read the sign-up submitted and error counts now bots are left out",
+    "Watch whether valuations rise after the phone fixes",
+    "Naveed: send broker invitations and decide the 9 held articles"
+  ]
+}

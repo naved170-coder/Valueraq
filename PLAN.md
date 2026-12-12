@@ -183,6 +183,7 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-08 — Rehan's run: sell form keeps ticked boxes after an error and lists each error at the top; valuation
   results show a "List this business free" link near the top; Admin → Agents report figures say when they were taken.
 - 2026-12-12 - Irum Guestpost daily run: 2 free guest-post sites prepared, 8 near misses held (agents/outreach/2026-12-12.json, status proposed); none sent.
+- 2026-12-12 - Rehan's run: tool pages show the form first on phones; results and errors come into view; self-named bots left out of sign-up and tool counts; research for 4 glossary pages; 5 free guest-post sites approved (not sent).
 
 ## 9. How to update this file
 
