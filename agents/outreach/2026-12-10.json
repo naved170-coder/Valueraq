@@ -6,7 +6,7 @@
   "counts": {
     "found": 4,
     "near_misses": 11,
-    "approved": 0,
+    "approved": 1,
     "sent": 0,
     "replies": 0,
     "accepted": 0,
@@ -29,10 +29,11 @@
       "pitch_title": "How backlinks and traffic quality change what a website sells for",
       "pitch": "A plain-English walk-through of how buyers value content sites, and why link profile and traffic sources move the price, with a worked example using a multiple of monthly profit.",
       "email_text": "Hi Linkody blog editors,\n\nI read your contributor guidelines and would like to pitch a free guest article for your readers who run content and affiliate sites.\n\nProposed title: \"How backlinks and traffic quality change what a website sells for\"\n\nA plain-English walk-through of how buyers value content sites, and why link profile and traffic sources move the price, with a worked example using a multiple of monthly profit. It would be original, written for your audience, with no promotional fluff; one link to VALUERAQ, a free business-valuation site and marketplace for online businesses, only where it genuinely helps the reader.\n\nHappy to adjust the angle to fit your editorial calendar.\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
-      "approved": false,
+      "approved": true,
       "sent": false,
       "replied": false,
-      "link_live": false
+      "link_live": false,
+      "review": "Approved by Rehan 2026-12-12"
     },
     {
       "site": "StartupBros",
@@ -51,7 +52,8 @@
       "approved": false,
       "sent": false,
       "replied": false,
-      "link_live": false
+      "link_live": false,
+      "review": "Held by Rehan 2026-12-12: no proof the site posted in the last 90 days"
     },
     {
       "site": "Mind the Product",
@@ -70,7 +72,8 @@
       "approved": false,
       "sent": false,
       "replied": false,
-      "link_live": false
+      "link_live": false,
+      "review": "Held by Rehan 2026-12-12: no proof the site posted in the last 90 days"
     },
     {
       "site": "YFS Magazine (Young, Fabulous & Self-Employed)",
@@ -89,7 +92,8 @@
       "approved": false,
       "sent": false,
       "replied": false,
-      "link_live": false
+      "link_live": false,
+      "review": "Held by Rehan 2026-12-12: no proof the site posted in the last 90 days"
     }
   ],
   "near_misses": [

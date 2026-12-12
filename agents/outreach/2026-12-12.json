@@ -6,7 +6,7 @@
  "counts": {
   "found": 2,
   "near_misses": 8,
-  "approved": 0,
+  "approved": 2,
   "sent": 0,
   "replies": 0,
   "accepted": 0,
@@ -30,10 +30,11 @@
    "pitch_title": "What is your small business worth? A worked example for UK owners",
    "pitch": "A plain-English guide to how buyers adjust profit and apply a multiple, what raises or lowers the price, and what to tidy up a year or two before selling, with a worked example owners can repeat.",
    "email_text": "Hi SME Today editors,\n\nI read your editorial submission guidelines and would like to offer an article for your free editorial consideration.\n\nProposed title: \"What is your small business worth? A worked example for UK owners\"\n\nA plain-English guide to how buyers adjust profit and apply a multiple, what raises or lowers the price, and what to tidy up a year or two before selling, with a worked example owners can repeat. It would be original and written for your audience, with no promotional fluff; one link to VALUERAQ, a free business-valuation site and marketplace for online businesses, only where it genuinely helps the reader.\n\nHappy to adjust the angle to fit your editorial calendar.\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
-   "approved": false,
+   "approved": true,
    "sent": false,
    "replied": false,
-   "link_live": false
+   "link_live": false,
+   "review": "Approved by Rehan 2026-12-12"
   },
   {
    "site": "OpenVC",
@@ -50,10 +51,11 @@
    "pitch_title": "What an acquirer would pay for your startup, and why it differs from your VC valuation",
    "pitch": "A founder-level comparison of funding-round valuations and sale prices for small software startups (recurring revenue, churn, growth, founder dependence), with a worked example.",
    "email_text": "Hi OpenVC team,\n\nI read your guest post guidelines and would like to suggest an article idea for founders.\n\nProposed title: \"What an acquirer would pay for your startup, and why it differs from your VC valuation\"\n\nA founder-level comparison of funding-round valuations and sale prices for small software startups (recurring revenue, churn, growth, founder dependence), with a worked example. It would be original and written for your audience, with no promotional fluff; one link to VALUERAQ, a free business-valuation site and marketplace for online businesses, only where it genuinely helps the reader.\n\nHappy to adjust the angle to fit your editorial calendar.\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
-   "approved": false,
+   "approved": true,
    "sent": false,
    "replied": false,
-   "link_live": false
+   "link_live": false,
+   "review": "Approved by Rehan 2026-12-12"
   }
  ],
  "near_misses": [

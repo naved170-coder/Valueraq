@@ -6,7 +6,7 @@
  "counts": {
   "found": 2,
   "near_misses": 15,
-  "approved": 0,
+  "approved": 2,
   "sent": 0,
   "replies": 0,
   "accepted": 0,
@@ -29,10 +29,11 @@
    "pitch_title": "How clean expense records raise what your business sells for",
    "pitch": "A practical guide showing how buyers adjust profit (add-backs, owner perks, one-off costs) when valuing a small business, with a worked example of how tidy expense records change the final price.",
    "email_text": "Hi Sage Expense Management editors,\n\nI read your guest post guidelines and would like to pitch a free article for your readers.\n\nProposed title: \"How clean expense records raise what your business sells for\"\n\nA practical guide showing how buyers adjust profit (add-backs, owner perks, one-off costs) when valuing a small business, with a worked example of how tidy expense records change the final price. It would be original and written for your audience, with no promotional fluff; one link to VALUERAQ, a free business-valuation site and marketplace for online businesses, only where it genuinely helps the reader.\n\nHappy to adjust the angle to fit your editorial calendar.\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
-   "approved": false,
+   "approved": true,
    "sent": false,
    "replied": false,
-   "link_live": false
+   "link_live": false,
+   "review": "Approved by Rehan 2026-12-12"
   },
   {
    "site": "API2Cart blog",
@@ -48,10 +49,11 @@
    "pitch_title": "What buyers pay for ecommerce SaaS and integration businesses",
    "pitch": "A plain-English look at how acquirers value small ecommerce software businesses (recurring revenue, churn, platform dependence on Shopify/Magento APIs) with a worked example using revenue and profit multiples.",
    "email_text": "Hi API2Cart team,\n\nI read your guest post guidelines and would like to pitch a free article for your readers.\n\nProposed title: \"What buyers pay for ecommerce SaaS and integration businesses\"\n\nA plain-English look at how acquirers value small ecommerce software businesses (recurring revenue, churn, platform dependence on Shopify/Magento APIs) with a worked example using revenue and profit multiples. It is written for B2B ecommerce software providers, in line with your audience note. It would be original and written for your audience, with no promotional fluff; one link to VALUERAQ, a free business-valuation site and marketplace for online businesses, only where it genuinely helps the reader.\n\nHappy to adjust the angle to fit your editorial calendar.\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
-   "approved": false,
+   "approved": true,
    "sent": false,
    "replied": false,
-   "link_live": false
+   "link_live": false,
+   "review": "Approved by Rehan 2026-12-12"
   }
  ],
  "near_misses": [
