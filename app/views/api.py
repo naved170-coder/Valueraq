@@ -12,6 +12,8 @@ bp = Blueprint("api", __name__, url_prefix="/api")
 def events():
     if auth.rate_limited("beacon", 120, 60):
         return "", 204
+    if analytics.is_bot(request.headers.get("User-Agent")):
+        return "", 204
     try:
         data = json.loads(request.get_data(as_text=True) or "{}")
     except ValueError:

@@ -54,6 +54,15 @@ def tool_context():
     return last.get("tool") if last.get("tool") in V.TOOL_INPUTS else None
 
 
+# Crawlers and scripts that say what they are. "Cubot" is a phone maker, not a bot.
+BOT_UA = re.compile(r"(?<!cu)bot\b|crawl|spider|slurp|headlesschrome|lighthouse|facebookexternalhit|"
+                    r"python-requests|python-urllib|curl/|wget/|go-http-client", re.I)
+
+
+def is_bot(user_agent):
+    return bool(BOT_UA.search(user_agent or ""))
+
+
 def classify(referrer, own_host, utm_medium=None):
     if utm_medium:
         m = utm_medium.lower()
@@ -90,8 +99,8 @@ def record(name, path=None, props=None, session_id=None, channel=None, landing=N
 def server_event(name, props=None):
     """Record an event from a server view, attributing it via first-party cookies."""
     try:
-        if request.headers.get("X-VQ-Audit"):
-            return  # internal crawler traffic is not analytics
+        if request.headers.get("X-VQ-Audit") or is_bot(request.headers.get("User-Agent")):
+            return  # internal crawler and search-engine bot traffic is not analytics
         u = g.get("user")
         record(name, path=request.path, props=props, session_id=request.cookies.get("vq_sid"),
                channel=request.cookies.get("vq_ch"), landing=request.cookies.get("vq_lp"),
