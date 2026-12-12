@@ -5,9 +5,6 @@
   <header class="page-head">
     <p class="eyebrow">Free valuation tool · Methodology v{{ example.methodology_version }}</p>
     <h1>{{ meta.h1 }}</h1>
-    {% if doc and doc.answer %}<p class="answer">{{ doc.answer }}</p>{% endif %}
-    {% if doc and doc.updated %}<p class="meta-line"><span>Last reviewed <time datetime="{{ doc.updated }}">{{ doc.updated|human_date }}</time></span><span>Base multiple {{ base.low|mult }}–{{ base.high|mult }} {{ 'annual profit' if base.method == 'profit' else 'ARR' }} (platform assumption)</span></p>{% endif %}
-    {{ reviewer_line() }}
   </header>
 </div>
 
@@ -49,6 +46,15 @@
     {% with ok_key=key %}{% include "partials/outside_panel.html" %}{% endwith %}
   </div>
 </section>
+
+{# The summary sits below the form so that a phone visitor can start typing without scrolling past it. #}
+<div class="wrap">
+  <div class="page-head">
+    {% if doc and doc.answer %}<p class="answer">{{ doc.answer }}</p>{% endif %}
+    {% if doc and doc.updated %}<p class="meta-line"><span>Last reviewed <time datetime="{{ doc.updated }}">{{ doc.updated|human_date }}</time></span><span>Base multiple {{ base.low|mult }}–{{ base.high|mult }} {{ 'annual profit' if base.method == 'profit' else 'ARR' }} (platform assumption)</span></p>{% endif %}
+    {{ reviewer_line() }}
+  </div>
+</div>
 
 <div class="wrap section">
   <div class="split">
