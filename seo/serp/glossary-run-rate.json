@@ -56,7 +56,8 @@
     "Cover the Shopify-style ecommerce case: a store's peak month multiplied by 12 is the classic error, and the page's table already shows it, so add a sentence on why buyers ask for all twelve months"
   ],
   "collected": "2026-12-11",
-  "applied": null,
+  "applied": "2026-12-12",
   "previous_applied": "2026-12-01: Added seasonal run-rate vs TTM table and FAQs; new meta.",
-  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. The Shopify blog page could not be opened (permission request refused), so it is not in the studied list."
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. The Shopify blog page could not be opened (permission request refused), so it is not in the studied list.",
+  "applied_note": "general formula, cleaning the base period (one-off, season, churn) with arithmetic, new title and description"
 }

@@ -56,6 +56,7 @@
     "Link the DCF method to our discounted cash flow guide with the discount-rate example, since a 20% rate on three years of cash flow is a common illustration"
   ],
   "collected": "2026-12-11",
-  "applied": null,
-  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Method figures are the competitors' own illustrative examples, not market data. Results from the first search were all opened where possible."
+  "applied": "2026-12-12",
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Method figures are the competitors' own illustrative examples, not market data. Results from the first search were all opened where possible.",
+  "applied_note": "pre-revenue methods, funding versus sale example, comparables, scenario and DCF cross-checks, new title and description"
 }

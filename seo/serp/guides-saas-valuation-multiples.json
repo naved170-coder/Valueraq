@@ -58,7 +58,8 @@
     "Cover net revenue retention: buyers screen for retention above 120%, and our churn section does not discuss expansion revenue"
   ],
   "collected": "2026-12-11",
-  "applied": null,
+  "applied": "2026-12-12",
   "previous_applied": "2026-11-25: Added ARR value table, asking vs closing price section and FAQ; new title and description.",
-  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Aventis figures were read through a secondary summary on peony.ink, not the Aventis original. Two of the three studied pages are dated 2025 or 2026."
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Aventis figures were read through a secondary summary on peony.ink, not the Aventis original. Two of the three studied pages are dated 2025 or 2026.",
+  "applied_note": "growth-band table, retention, Rule of 40 and size section, ARR versus trailing revenue example, new title and description"
 }

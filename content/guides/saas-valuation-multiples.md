@@ -1,7 +1,7 @@
 ---
 title: SaaS Valuation Multiples: What They Are and How to Use Them
-meta_title: SaaS Valuation Multiples: ARR Table & Examples
-meta_description: SaaS valuation multiples explained: the ARR multiple range, a value table at four revenue levels, worked examples and the asking-versus-closing gap.
+meta_title: SaaS Valuation Multiples: ARR Table by Growth Rate
+meta_description: SaaS valuation multiples by growth rate on ARR, with value tables, Rule of 40 and retention worked out. See where you sit. Free calculator included.
 h1: SaaS Valuation Multiples: What They Are and How to Use Them
 section: Valuation
 cluster: saas
@@ -10,7 +10,7 @@ page_type: article
 answer: A SaaS valuation multiple is the number you multiply annual recurring revenue (ARR) by to estimate what a subscription software business is worth. VALUERAQ's default range for a small SaaS business is 2.0 to 5.0 times ARR, and growth, churn, gross margin, customer concentration, age and owner workload move a business up or down from there.
 keywords: saas valuation multiples, saas revenue multiples, saas company valuation multiples, saas ebitda multiples, saas valuation, fair price for a saas business, saas company valuation, saas worth
 published: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-12
 publish_at: 2026-10-07T01:00Z
 image: /static/img/articles/saas-valuation-multiples.png
 image_alt: Featured image for the guide SaaS Valuation Multiples, What They Are and How to Use Them
@@ -52,6 +52,19 @@ The Corporate Finance Institute notes that revenue multiples are used when a com
 The percentages are multiplied together, and the total is limited to between 0.5 and 1.4. So the lowest possible range is 1.0 to 2.5 times ARR and the highest is 2.8 to 7.0.
 
 These are editorial assumptions set out in the [methodology](/methodology/). They are not averages from a transaction database.
+
+### Where each growth rate puts the midpoint
+
+If the other five factors sit at their baselines, the revenue trend alone gives these results on $120,000 of ARR.
+
+| Revenue trend, last 12 months | Effect | Midpoint multiple | Midpoint value |
+|---|---|---|---|
+| Down more than 20% | −25% | 2.63× | $315,000 |
+| Down 5% to 20% | −12% | 3.08× | $370,000 |
+| Flat (−5% to +5%) | 0% | 3.50× | $420,000 |
+| Up 5% to 25% | +8% | 3.78× | $454,000 |
+| Up 25% to 75% | +15% | 4.02× | $483,000 |
+| Up more than 75% | +20% | 4.20× | $504,000 |
 
 ## Three businesses, three multiples
 
@@ -111,6 +124,22 @@ Two practical rules follow:
 - **For a very small SaaS business, think in profit.** A buyer who plans to live on the income will price on what the business pays its owner. The [SaaS valuation methods guide](/guides/saas-valuation-methods/) compares the two approaches.
 - **If profit is negative, say why.** Losses from deliberate growth spending can be defended. Losses because the product costs more to run than it earns cannot.
 
+## What the six rules leave out: retention, Rule of 40 and size
+
+**Net revenue retention.** Stripe describes it as "the percentage of revenue that is retained from existing customers over a given period of time." It counts upgrades as well as losses, which churn alone does not. Say existing customers paid $10,000 a month a year ago. Since then $900 has been lost to cancellations and downgrades, and $1,200 added through upgrades. Retention is ($10,000 − $900 + $1,200) ÷ $10,000 = **103%**. The {{BRAND}} tool does not model this figure, so show it to a buyer alongside the estimate. See [net revenue retention](/glossary/net-revenue-retention/).
+
+**Rule of 40.** Add the revenue growth rate to the profit margin. The Corporate Finance Institute gives 40% or more as the target and warns that the rule oversimplifies by looking at only two figures. The {{BRAND}} rules score growth and gross margin separately and never combine growth with profit margin. Using yearly profit divided by ARR as a rough margin, the three examples score:
+
+| Example | Growth | Profit ÷ ARR | Sum |
+|---|---|---|---|
+| Steady | 15% | 40% | 55 |
+| Strong | 40% | 48% | 88 |
+| Leaky | −8% | 20% | 12 |
+
+The rule was designed with more mature companies in mind, so read it as a quick screen for a small business, not as a price.
+
+**Size.** None of the six rules looks at how large the business is. A $60,000 ARR business and a $480,000 one with identical answers get the same multiple here, although buyers may price them differently.
+
 ## Quick value table at the default range
 
 Multiplying ARR by the default 2.0 to 5.0 range gives the values below before any adjustment. Real results move up or down with the six factors above.
@@ -125,6 +154,12 @@ Multiplying ARR by the default 2.0 to 5.0 range gives the values below before an
 ## Asking price versus closing price
 
 A listing's asking price is a starting point, not a result. Sellers often ask for more than they expect to get, and buyers adjust after checking churn, billing records and customer concentration. For websites and ecommerce businesses, BizBuySell's sold-listing benchmark for 2021 to 2025 shows a median sale price of $825,000 against a median asking price of $850,000. That data is not for SaaS and skews to larger, broker-sold businesses, so treat it only as a sign that asking and closing prices differ, not as a discount to apply. When comparing a multiple from a listing, ask whether it is based on the asking price or a completed sale.
+
+## Check the base: ARR or past revenue?
+
+Two multiples can only be compared if they are applied to the same figure. ARR is today's monthly recurring revenue times 12. Trailing revenue is what was actually billed over the last twelve months. For a growing business the second is smaller.
+
+Suppose MRR is $10,000 today, so ARR is $120,000, but the last twelve months brought in $102,000 because the business started the year smaller. A price of $420,000 is 3.5× ARR and $420,000 ÷ $102,000 = **4.12× trailing revenue**. The price is the same. Only the label changed. Before comparing a quoted multiple with the range on this page, ask which revenue figure it uses.
 
 ## Why public-company multiples don't apply
 
@@ -207,6 +242,7 @@ Not directly. If yearly billing reduces cancellations in your business, that sho
 ## Sources
 
 - Stripe, [Essential SaaS metrics](https://stripe.com/resources/more/essential-saas-metrics): definitions of MRR, ARR, churn and net revenue retention.
+- Corporate Finance Institute, [Rule of 40](https://corporatefinanceinstitute.com/resources/valuation/rule-of-40): the formula, the 40% target and its limits.
 - Corporate Finance Institute, [Enterprise Value to Revenue Multiple](https://corporatefinanceinstitute.com/resources/valuation/ev-to-revenue-multiple): when revenue multiples are used and their limits.
 - BizBuySell, [Valuation benchmarks: Websites and ecommerce businesses](https://www.bizbuysell.com/learning-center/valuation-benchmarks/websites-ecommerce/): median sold and asking prices, 2021 to 2025 (not SaaS-specific).
 - {{BRAND}}, [Valuation methodology](/methodology/): the default ranges and every adjustment rule used in the examples.

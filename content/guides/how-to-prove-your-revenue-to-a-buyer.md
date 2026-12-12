@@ -1,7 +1,7 @@
 ---
 title: How to Prove Your Revenue to a Buyer
-meta_title: Proof of Revenue Website Checks: Reconciliation Example
-meta_description: Proof of revenue website buyers accept: a worked reconciliation of dashboard, bank and profit and loss, exports by income source and safe-sharing steps.
+meta_title: Proof of Revenue Website Checklist: Worked Reconciliation
+meta_description: Proof of revenue website buyers accept: reconcile dashboard and bank, check refunds, traffic and concentration, and export records. Free calculator included.
 h1: How to Prove Your Revenue to a Buyer
 section: Guides
 cluster: selling
@@ -10,7 +10,7 @@ page_type: article
 answer: To prove your revenue to a buyer, collect 12 months or more of records from the systems that first receive the money, such as the payment processor, ad network and affiliate dashboards, match every payout to a bank deposit, show the totals month by month on one reconciliation sheet, and offer read-only access so the buyer can check the records without relying on your summary.
 keywords: proof of revenue website, how to prove website revenue, prove revenue to a buyer, revenue proof when selling a website, sell a website revenue records
 published: 2026-11-13
-updated: 2026-11-28
+updated: 2026-12-12
 publish_at: 2026-11-13T01:00Z
 image: /static/img/articles/how-to-prove-your-revenue-to-a-buyer.png
 image_alt: Featured image for the guide on how to prove your revenue to a buyer
@@ -24,7 +24,7 @@ cta_text: Once your revenue is proven, enter it into the free Website Valuation 
 
 A buyer pays for revenue they can see, not revenue you describe. Proof means **12 months or more of records from the place the money first arrives, matched to your bank deposits, laid out month by month on one sheet**. Revenue you cannot prove is usually priced at zero, or argued down, so the work is worth doing before you list.
 
-This guide is written for sellers. It shows what to gather, how to reconcile it, how to handle each type of income, and what to do when the numbers do not match. If you are on the buying side, read [how to verify website revenue](/guides/how-to-verify-website-revenue/) instead. All figures in the worked example are made up for illustration. The multiple used comes from {{BRAND}}'s published default range, described in the [methodology](/methodology/), and is an assumption, not market data.
+This guide is for sellers. If you are on the buying side, read [how to verify website revenue](/guides/how-to-verify-website-revenue/) instead. All figures in the worked example are made up for illustration. The multiple used comes from {{BRAND}}'s published default range, described in the [methodology](/methodology/), and is an assumption, not market data.
 
 ## Why buyers ask for proof
 
@@ -32,7 +32,7 @@ Almost every listing is a claim until it is checked. The buyer is about to pay a
 
 The U.S. Small Business Administration advises anyone buying a business to carry out a ["thorough, objective investigation"](https://www.sba.gov/business-guide/plan-your-business/buy-existing-business-or-franchise). You can treat that as a description of what you will face. A seller who arrives with the investigation already half done tends to get faster, cleaner offers, because the buyer has less to dig for and less reason to suspect something is hidden.
 
-There is a second reason. Proof protects you. When a figure is written down with its source, a later dispute about what you said before the sale has an answer on paper.
+Proof also protects you: a figure written down with its source settles later disputes.
 
 ## What counts as proof (and what does not)
 
@@ -125,6 +125,43 @@ Two points matter most. First, use **cash received**, not income that is pending
 
 Revenue proof is the first half. Buyers who value on earnings also need proof of costs, because the multiple applies to profit. Gather invoices, card statements and subscriptions for every expense you intend to claim. Be especially careful with [add-backs](/glossary/add-backs/), which are personal or one-off costs you ask the buyer to ignore. BizBuySell notes that [some add-backs can unrealistically overvalue the company](https://www.bizbuysell.com/learning-center/article/add-backs-sde/). Each one should have a receipt and a plain reason. The [how to calculate SDE](/guides/how-to-calculate-sde/) guide walks through the arithmetic.
 
+## Four checks buyers run next
+
+### Refunds and chargebacks
+
+Work out both for each month and put them on the reconciliation sheet. Divide the amount returned by gross sales: $400 of refunds on $10,000 of sales is **4%**. A steady rate is easier to explain than a sudden jump, so note the reason for any spike.
+
+### Traffic against revenue
+
+Give read-only analytics access and add a visitors column. Illustrative figures:
+
+| Month | Visitors | Sales revenue | Revenue per 1,000 visitors |
+|---|---|---|---|
+| March | 20,000 | $3,600 | $180 |
+| April | 21,000 | $3,780 | $180 |
+| May | 12,000 | $3,600 | $300 |
+
+May earned the same from far fewer visitors. There may be a good reason, such as one large order or an email campaign, but write it down before the buyer asks. The guide to [verifying website traffic](/guides/how-to-verify-website-traffic/) shows what they look at.
+
+### Dependence on a few customers
+
+For subscription or sponsorship income, list revenue by customer for the last 12 months, with names replaced by codes. {{BRAND}}'s default rules lower the multiple by 6% when the largest customer provides over 15% to 30% of revenue, and by 12% above 30%. If one client pays $18,000 of $72,000, that is 25%, and it is better disclosed with the contract than discovered.
+
+### A falling trend
+
+Compare the latest three months with the same three months a year earlier. From $18,000 down to $16,200 is a fall of $1,800 ÷ $18,000 = 10%. Under the default rules, a fall of more than 5% and up to 20% lowers the multiple by 12%, and a fall of more than 20% lowers it by 25%. Show the monthly figures, say whether the dip is seasonal, and do not shorten the period to hide it.
+
+## Which records stay with you after the transfer
+
+Some platform histories do not follow the business, so export them before you hand anything over.
+
+| Platform | What the official help says | What to do |
+|---|---|---|
+| Google Play app transfer | Earnings reports do not transfer, and orders created before the transfer remain in the original account | Download earnings reports and keep them for the buyer |
+| Shopify store ownership | Shopify Payments has to be deactivated before the transfer | Export payout reports first |
+
+Agree who receives payouts still on the way at transfer.
+
 ## When your records do not match
 
 Records do not always agree, and that is fixable if you handle it openly.
@@ -162,7 +199,7 @@ If the bank shows $9,000 instead, a buyer will ask where $280 went. Common cause
 | Ad networks and affiliate programs | Monthly earnings and payment history |
 | Payment processor | Payout list matched to deposits |
 
-Names of reports differ by platform. Look for the report that shows money paid out, not only sales made.
+Look for the report that shows money paid out, not only sales made.
 
 ## Why screenshots are not enough
 
@@ -217,4 +254,7 @@ Move it into business records first, and explain the history. Income a buyer can
 ## Sources
 
 - U.S. Small Business Administration, [Buy an existing business or franchise](https://www.sba.gov/business-guide/plan-your-business/buy-existing-business-or-franchise).
+- Google Play Console Help, [Transfer apps to a different developer account](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en).
+- Shopify Help Center, [Change or transfer store ownership](https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership).
+- {{BRAND}}, [Valuation methodology](/methodology/): the concentration and revenue trend rules.
 - BizBuySell Learning Center, [Add-Backs for Seller's Discretionary Earnings](https://www.bizbuysell.com/learning-center/article/add-backs-sde/).

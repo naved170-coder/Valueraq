@@ -59,7 +59,8 @@
     "Explain how to show a revenue decline: vetters accept a fall of under 50% over 12 months when it is not seasonal, and our page has no test for this"
   ],
   "collected": "2026-12-11",
-  "applied": null,
+  "applied": "2026-12-12",
   "previous_applied": "2026-11-28: Added worked reconciliation, exports by income source, why screenshots fail, safe-access FAQs; new title/description.",
-  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Flippa's new-feature page returned a blog archive with no requirements and was dropped. Shopify and feinternational pages from the earlier run were not reopened."
+  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped. Flippa's new-feature page returned a blog archive with no requirements and was dropped. Shopify and feinternational pages from the earlier run were not reopened.",
+  "applied_note": "refund, traffic, concentration and revenue-decline checks, records to export before transfer, new title and description"
 }
