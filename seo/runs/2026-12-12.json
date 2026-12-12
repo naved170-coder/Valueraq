@@ -1,0 +1,32 @@
+{
+  "summary": "Wrote 1 article (how to sell a marketplace website), releasing 13 Dec 6 am Pakistan and not held; no existing pages could be improved because the improvement research is used up.",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/how-to-sell-a-marketplace-website/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.8,
+      "duplicate": "pass (closest: /glossary/marketplace/, /guides/how-to-choose-a-business-marketplace/, /guides/how-to-sell-a-website/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": ["marketplace website for sale", "marketplace business for sale", "sell a marketplace website"],
+      "note": "Not held: no competitor named, no country tax or legal rules, no VALUERAQ prices or commission. Adds what the studied page lacked: eight marketplace metrics with formulas and examples, take rate against GMV, a profit rebuild, three priced scenarios from the app's own rules, a due-diligence checklist, a 12-month preparation plan and a transfer table. Releases 2026-12-13T01:00Z."
+    }
+  ],
+  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 162 passed",
+    "SEO audit: 0 critical, 0 warnings (294 URLs)",
+    "seo-check: 0 problems",
+    "Internal links: all guide and glossary links point to existing pages; other links are site routes (/tools/, /methodology/, /sell/)",
+    "External links: all from the verified sources list (seo/sources.json), not reopened because web access is refused in this run"
+  ],
+  "improved": 0,
+  "notes": [
+    "Improvement research running out: no unapplied page research files are left, so 0 pages were improved instead of 10. Collect more in the next owner session (pages Google shows at positions 4-30 first).",
+    "No reference-page topics have saved research, so no reference pages were written. The 12 pm and 6 pm slots stay empty until glossary and question topics get research files.",
+    "Rankings snapshot (Render logs, data to 11 Dec): 11 clicks from 4,531 impressions in the last 7 days, CTR 0.24% (up from 0.08% the week before), average position 52.2. No marketplace-selling searches appear yet, so the calendar's keywords were used."
+  ],
+  "status": "done"
+}
