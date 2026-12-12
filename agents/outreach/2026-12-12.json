@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-12",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "2 new sites prepared that state guest posts are free and are active: SME Today (UK; free editorial submission, publication not guaranteed) and OpenVC (startup founders; check its application form in a browser). 8 more held in near_misses for Rehan. Sites from the 10 and 11 Dec batches are not repeated. Nothing was sent: no send has been approved and the marketing@valueraq.com mailbox is still needed. Sender name must be filled in before sending.",
+ "counts": {
+  "found": 2,
+  "near_misses": 8,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [
+  {
+   "site": "SME Today",
+   "domain": "smetoday.co.uk",
+   "url": "https://www.smetoday.co.uk/editorial-submission-guidelines/",
+   "contact": "email: editorial@smetoday.co.uk (free editorial route; info@smetoday.co.uk is the paid route, do not use it)",
+   "proof": "\"There is no charge for articles or press releases that our editors review and select for publication.\"",
+   "link_type": "unknown (links must already be in the submitted copy; follow status not stated)",
+   "activity": "recent (article dated 9 Dec 2026)",
+   "market": "UK",
+   "topic_fit": "UK small-business finance, tax and owner advice",
+   "free_status": "stated",
+   "note": "Free editorial submission, publication at the editors' discretion. They also sell guaranteed publication (not to be used). Send the full article, with the link in it, once approved.",
+   "pitch_title": "What is your small business worth? A worked example for UK owners",
+   "pitch": "A plain-English guide to how buyers adjust profit and apply a multiple, what raises or lowers the price, and what to tidy up a year or two before selling, with a worked example owners can repeat.",
+   "email_text": "Hi SME Today editors,\n\nI read your editorial submission guidelines and would like to offer an article for your free editorial consideration.\n\nProposed title: \"What is your small business worth? A worked example for UK owners\"\n\nA plain-English guide to how buyers adjust profit and apply a multiple, what raises or lowers the price, and what to tidy up a year or two before selling, with a worked example owners can repeat. It would be original and written for your audience, with no promotional fluff; one link to VALUERAQ, a free business-valuation site and marketplace for online businesses, only where it genuinely helps the reader.\n\nHappy to adjust the angle to fit your editorial calendar.\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
+   "approved": false,
+   "sent": false,
+   "replied": false,
+   "link_live": false
+  },
+  {
+   "site": "OpenVC",
+   "domain": "openvc.app",
+   "url": "https://www.openvc.app/blog/how-to-guest-post-on-openvc",
+   "contact": "apply on the guidelines page (the page says to submit a guest post idea 'below'; the form itself did not show in the text we could read, so check it in a browser)",
+   "proof": "\"No. This may change in the future, but so far, we don't take money for guest posts.\"",
+   "link_type": "unknown",
+   "activity": "recent (article dated 11 Nov 2026)",
+   "market": "global/US",
+   "topic_fit": "startup fundraising and founders",
+   "free_status": "stated",
+   "note": "Page says overly commercial posts are rejected and applicants must agree to all its terms first.",
+   "pitch_title": "What an acquirer would pay for your startup, and why it differs from your VC valuation",
+   "pitch": "A founder-level comparison of funding-round valuations and sale prices for small software startups (recurring revenue, churn, growth, founder dependence), with a worked example.",
+   "email_text": "Hi OpenVC team,\n\nI read your guest post guidelines and would like to suggest an article idea for founders.\n\nProposed title: \"What an acquirer would pay for your startup, and why it differs from your VC valuation\"\n\nA founder-level comparison of funding-round valuations and sale prices for small software startups (recurring revenue, churn, growth, founder dependence), with a worked example. It would be original and written for your audience, with no promotional fluff; one link to VALUERAQ, a free business-valuation site and marketplace for online businesses, only where it genuinely helps the reader.\n\nHappy to adjust the angle to fit your editorial calendar.\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
+   "approved": false,
+   "sent": false,
+   "replied": false,
+   "link_live": false
+  }
+ ],
+ "near_misses": [
+  {
+   "site": "Sitecentre",
+   "domain": "sitecentre.com.au",
+   "url": "https://www.sitecentre.com.au/write-for-us",
+   "contact": "email: hello@sitecentre.com.au",
+   "proof": "\"No Cost, No Hidden Fees, If you provide value to our website, posting is absolutely free.\"",
+   "market": "Australia",
+   "free_status": "stated",
+   "why_held": "Newest post seen was Dec 2025 (older than 90 days); marketing agency, weak fit.",
+   "approved": false
+  },
+  {
+   "site": "Prowess",
+   "domain": "prowess.org.uk",
+   "url": "https://prowess.org.uk/guest-blog",
+   "contact": "form: https://prowess.org.uk/contact/",
+   "proof": "no statement about cost",
+   "market": "UK",
+   "free_status": "not stated",
+   "why_held": "Active (posts Dec 2026) but says nothing about fees.",
+   "approved": false
+  },
+  {
+   "site": "Zentail",
+   "domain": "zentail.com",
+   "url": "https://www.zentail.com/blog/guest-blogging-guidelines",
+   "contact": "email: news@zentail.com",
+   "proof": "no statement about cost",
+   "market": "US",
+   "free_status": "not stated",
+   "why_held": "Active marketplace-seller blog; fees not mentioned.",
+   "approved": false
+  },
+  {
+   "site": "Prisync",
+   "domain": "prisync.com",
+   "url": "https://prisync.com/blog/contribute",
+   "contact": "form linked on the page",
+   "proof": "no statement about cost",
+   "market": "global",
+   "free_status": "not stated",
+   "why_held": "Active ecommerce blog; fees not mentioned.",
+   "approved": false
+  },
+  {
+   "site": "SmartCompany",
+   "domain": "smartcompany.com.au",
+   "url": "https://www.smartcompany.com.au/contribute/",
+   "contact": "email: ekeating@smartcompany.com.au",
+   "proof": "no statement about cost",
+   "market": "Australia",
+   "free_status": "not stated",
+   "why_held": "Fees not mentioned; generally only Australian founders.",
+   "approved": false
+  },
+  {
+   "site": "SmallBusiness.co.uk",
+   "domain": "smallbusiness.co.uk",
+   "url": "https://smallbusiness.co.uk/?p=2545092",
+   "contact": "email on page",
+   "proof": "\"We don't pay freelancers, but we're willing to republish blog posts or articles that you retain the rights to.\"",
+   "market": "UK",
+   "free_status": "not stated",
+   "why_held": "Does not pay writers; never says posting is free. No post date confirmed.",
+   "approved": false
+  },
+  {
+   "site": "Small Business UK Magazine",
+   "domain": "smallbusinessmag.co.uk",
+   "url": "https://smallbusinessmag.co.uk/write-for-us/",
+   "contact": "email: info@londonluxurymag.co.uk (a different domain)",
+   "proof": "no statement about cost",
+   "market": "UK",
+   "free_status": "not stated",
+   "why_held": "Fees not mentioned; contact belongs to another site and page dates look unreliable.",
+   "approved": false
+  },
+  {
+   "site": "Young Upstarts",
+   "domain": "youngupstarts.com",
+   "url": "https://www.youngupstarts.com/contact/guidelines-for-guest-post-submissions/",
+   "contact": "email: administrator@youngupstarts.com",
+   "proof": "\"We do add affiliate links and paid links to guest posts.\"",
+   "market": "global",
+   "free_status": "not stated",
+   "why_held": "Adds paid links to guest posts: recommend skipping.",
+   "approved": false
+  }
+ ],
+ "skipped": [
+  "ecommercemart.github.io, ecommercefastlane.com, bytestart.co.uk, tweakyourbiz.com (fee or paid option)",
+  "dodropshipping.com, ecommerceparadise.com (paid writing or sponsored posts)",
+  "techbusinessnews.com.au (guest editorial by invitation only)",
+  "arcweb.com (invitation only, off topic)",
+  "vibetrace.com (says it is not accepting guest posts)",
+  "newsmallbusinesscanada.com (does not say free; looks like a link-building page)"
+ ]
+}
