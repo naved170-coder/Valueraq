@@ -226,6 +226,8 @@ a.card:hover { border-color: var(--accent); }
 .example-note { font-size: var(--s-1); color: var(--warn); background: var(--warn-soft); padding: .5rem .7rem; border-radius: var(--r); }
 .result { border-top: 1px solid var(--rule); padding: 1.2rem 1.1rem; display: grid; gap: 1.1rem; background: linear-gradient(var(--surface), var(--paper)); }
 .result[hidden] { display: none !important; }
+/* Scrolling to a result or an error must not leave it under the sticky header. */
+.result, .calc .field, .calc .form-error { scroll-margin-top: 76px; }
 .result h3 { font-size: 1rem; }
 .result .summary { font-size: 1rem; }
 .alert { padding: .8rem 1rem; border-radius: var(--r); background: var(--warn-soft); color: var(--ink); border: 1px solid var(--rule); font-size: .93rem; }
