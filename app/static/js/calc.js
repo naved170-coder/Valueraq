@@ -115,5 +115,11 @@
       var dt = field.closest("details"); if (dt) dt.open = true;   // an error inside a fold-out must be visible
       var p = document.createElement("p"); p.className = "err js"; p.textContent = fields[k]; field.appendChild(p);
     });
+    /* On a phone the message is often off screen: go to the first box that needs fixing. */
+    var bad = form.querySelector(".field.error"), to = bad || g;
+    if (!to) return;
+    to.scrollIntoView({ block: "start" });
+    var box = bad && bad.querySelector("input, select");
+    if (box) box.focus({ preventScroll: true });
   }
 })();
