@@ -1,0 +1,46 @@
+{
+ "page": "glossary/website-flipping",
+ "query": "website flipping",
+ "results": [
+  "fourweekmba.com",
+  "websiteclosers.com",
+  "quicksprout.com",
+  "yaro.blog",
+  "wecantrack.com"
+ ],
+ "studied": [
+  {
+   "url": "https://fourweekmba.com/website-flipping/",
+   "words": 1300,
+   "has": [
+    "definition: buying existing web properties to grow and resell, like house flipping",
+    "steps that come after due diligence and the letter of intent",
+    "risks: lack of urgency, overweighting the seller's stated reason for selling, negatives surfacing after the letter of intent",
+    "six FAQs including acquisition entrepreneurship and the R Cubed model"
+   ],
+   "figures": "hypothetical growth path of 200%, 200%, 100%, 50%, then 20%; an unsourced claim that nine in ten businesses for sale are not sold because of a problem (do not copy)"
+  },
+  {
+   "url": "https://www.websiteclosers.com/how-to-successfully-navigate-website-flipping/",
+   "words": 1400,
+   "has": [
+    "five-stage table: acquisition, optimization, monetization, scaling, exit",
+    "acquisition target: 12+ months of stable traffic with low conversion",
+    "exit through a brokerage that vets buyers, values the site, markets it and negotiates",
+    "risks: shifting customer preferences, supplier or delivery problems, crowded markets, ongoing work",
+    "FAQs on profitability, skills needed, beginner risks and the broker's role"
+   ],
+   "figures": "12+ months of stable traffic; deal-size brackets from under $1M to above $10M in sales and under $25K to above $2M in profit; no percentages or multiples"
+  }
+ ],
+ "gaps": [
+  "Say how the exit is run: websiteclosers says a broker values the site, vets buyers, markets it and negotiates. Our exit stage says only 'prepare records and sell', so a reader does not know who does the selling or what a broker adds.",
+  "Competitors frame the target as a site with 12+ months of stable traffic but weak conversion (websiteclosers). Our 12-month stable-traffic test covers the stability part; the page could add the weak-conversion profile as the usual place a flipper adds value (stage 3 implies it, but no one says it plainly)."
+ ],
+ "titles": [
+  "Website Flipping: A Comprehensive Guide",
+  "how to successfully navigate website flipping"
+ ],
+ "collected": "2026-12-12",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Our page is content/guides/website-flipping-guide.md because no glossary file for website flipping exists yet."
+}

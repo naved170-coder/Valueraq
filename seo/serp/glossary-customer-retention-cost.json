@@ -1,0 +1,47 @@
+{
+ "page": "glossary/customer-retention-cost",
+ "query": "customer retention cost formula",
+ "results": [
+  "gocardless.com",
+  "chattermill.com",
+  "cloudzero.com",
+  "clevertap.com",
+  "joy.so"
+ ],
+ "studied": [
+  {
+   "url": "https://www.cloudzero.com/blog/customer-retention-cost",
+   "words": 1500,
+   "has": [
+    "average CRC per customer = total CRC of all customers / active customers in the period",
+    "average lifetime CRC per customer = average CRC per customer x average customer lifetime",
+    "warns that averaging is inaccurate for finding expensive accounts and suggests per-customer figures",
+    "included costs: training, professional services, support and success salaries, loyalty programs, account management, chatbots",
+    "CRC vs CAC: CAC wins the customer, CRC keeps them; CAC drives payback, CRC drives margin",
+    "CRC is too high when it grows faster than renewal value or when serving a customer costs more than they pay"
+   ],
+   "figures": "none; the page gives no worked example with numbers"
+  },
+  {
+   "url": "https://chattermill.com/blog/customer-retention-costs",
+   "words": 1900,
+   "has": [
+    "B2C and subscription formula: (retention marketing + customer support + CRM costs) divided by customers retained",
+    "retention marketing: email, loyalty programs, targeted offers; support: salaries, training, phone/chat/email; CRM: software and analytics",
+    "ties retention spend to LTV:CAC"
+   ],
+   "figures": "LTV:CAC above 5 means invest more in retention; 3 or lower means likely losing money per customer; an unsourced claim that a 5% retention gain can lift profit 25-95% (do not copy); 50% buy at least twice, 20% lost after first purchase (illustration)"
+  }
+ ],
+ "gaps": [
+  "Add the lifetime view. CloudZero gives average lifetime CRC = average CRC per customer x average customer lifetime. Our page gives only the per-period figure, so a reader cannot see the total retention cost of a customer over their life.",
+  "Say when retention cost is too high. CloudZero says it is too high when it grows faster than renewal value or when serving a customer costs more than they pay. Chattermill ties it to LTV:CAC (above 5 means invest more; 3 or lower means losing money per customer). Our page has no warning sign for a buyer to check.",
+  "Give the three-part breakdown for ecommerce and subscription businesses (retention marketing, customer support, CRM software), as Chattermill does. Our example lists the same items but not as a formula a reader can reuse."
+ ],
+ "titles": [
+  "customer retention cost",
+  "How To Calculate Customer Retention Costs"
+ ],
+ "collected": "2026-12-12",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
+}

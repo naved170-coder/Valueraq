@@ -1,21 +1,46 @@
 {
  "page": "glossary/trailing-twelve-months",
- "query": "trailing twelve months",
+ "query": "what does ttm mean",
  "results": [
-  "wikipedia",
-  "freshbooks.com",
-  "divestopedia.com",
-  "stockanalysis.com",
-  "seekingalpha.com"
+  "xero.com",
+  "fool.com",
+  "dictionary.com",
+  "masterclass.com",
+  "gocardless.com"
  ],
- "studied": [],
+ "studied": [
+  {
+   "url": "https://www.xero.com/au/glossary/ttm/",
+   "words": 1600,
+   "has": [
+    "definition: most recent 12 consecutive months, rolling forward rather than following a fiscal year; same as LTM",
+    "formula: latest fiscal year + current YTD - prior YTD",
+    "alternative: add the last four complete quarters",
+    "lenders and investors ask for TTM figures, for example for loan applications",
+    "TTM metrics include revenue, cash flow, EBITDA and receivables turnover"
+   ],
+   "figures": "worked example: full year $480,000 + YTD $390,000 - prior YTD $350,000 = TTM $520,000 (April 2025 to March 2026)"
+  },
+  {
+   "url": "https://www.masterclass.com/articles/what-does-ttm-mean",
+   "words": 450,
+   "has": [
+    "definition: last twelve consecutive months, counted from the date of the request; same as LTM",
+    "reasons to review TTM: currency, seasonality and normal fluctuation, long-term planning"
+   ],
+   "figures": "none; no formula and no example"
+  }
+ ],
  "gaps": [
-  "Ranking pages are general glossary or finance definitions (one search checked, pages not opened). Our edge is the online-business angle: TTM profit as the base for website and store valuations, with a monthly table example",
-  "Keep the first sentence a plain definition with the formula (if any), then a worked example using small online-business numbers",
-  "Add 2-3 FAQs that the ranking pages skip, and link to the related VALUERAQ tool or guide"
+  "Give the four-quarter method as a second way to build TTM (Xero: add the last four complete quarters). Our page gives only the YTD formula and the monthly roll-forward, which fails for a reader whose accounts are quarterly.",
+  "Add that TTM is also what lenders and investors ask for, for example in loan applications (Xero). Our page frames TTM only as a valuation input, so a seller applying for finance gets no guidance.",
+  "Say TTM works for other metrics too: cash flow, EBITDA and receivables turnover (Xero). Our page uses revenue and profit only, so a reader may not know the same method applies to cash."
  ],
- "collected": "2026-11-04",
- "applied": "2026-12-01",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added comparison table (TTM vs last year vs run rate), 4 FAQs; new title/description"
+ "titles": [
+  "TTM glossary (Xero, AU)",
+  "What Does TTM Mean? 3 Reasons to Review TTM Financials"
+ ],
+ "collected": "2026-12-12",
+ "previous_applied": "2026-12-01: Added comparison table (TTM vs last year vs run rate), 4 FAQs; new title/description",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
 }

@@ -1,21 +1,49 @@
 {
  "page": "glossary/dropshipping",
- "query": "dropshipping",
+ "query": "dropshipping business meaning",
  "results": [
-  "shopify.com",
-  "nerdwallet.com",
-  "fedex.com",
-  "fool.com",
-  "sell.amazon.com"
+  "help.shopify.com",
+  "techtarget.com",
+  "paypal.com",
+  "business.org",
+  "wise.com"
  ],
- "studied": [],
+ "studied": [
+  {
+   "url": "https://www.techtarget.com/whatis/definition/dropshipping",
+   "words": 900,
+   "has": [
+    "definition and four-step flow from order to supplier to customer",
+    "a dropshipping contract should cover cancellation, shipment problems, returns, billing and sales tax",
+    "advantages: low overhead, low risk, wide variety, no storage for bulky or frozen goods",
+    "disadvantages: lower profit, identical products from many sellers, less control of branding and packaging, seller still answers for quality"
+   ],
+   "figures": "none"
+  },
+  {
+   "url": "https://www.business.org/finance/inventory-management/what-is-dropshipping",
+   "words": 1500,
+   "has": [
+    "five-step process from supplier partnership to direct shipment",
+    "pros and cons: cost, supply chain, control of service, thin margins, shipping issues with overseas suppliers",
+    "legal liability: the seller is liable if a supplier sold stolen goods; recommends certified suppliers and a lawyer",
+    "marketplace rules: Amazon may need a special agreement; eBay requires delivery within 30 days",
+    "FAQs on startup money, legality, Amazon/eBay and Shopify"
+   ],
+   "figures": "target profit margin of about 20%, lower acceptable for high-volume or high-priced items"
+  }
+ ],
  "gaps": [
-  "Ranking pages are general glossary or finance definitions (one search checked, pages not opened). Our edge is the online-business angle: how dropshipping stores are valued and why buyers apply lower multiples (supplier risk, thin margins, ad dependence)",
-  "Keep the first sentence a plain definition with the formula (if any), then a worked example using small online-business numbers",
-  "Add 2-3 FAQs that the ranking pages skip, and link to the related VALUERAQ tool or guide"
+  "Add the supplier contract terms a buyer should check: cancellation, shipment problems, returns, billing and sales tax (TechTarget). Our buyer checklist covers prices, delivery times, refund rates and account transfer, but not these.",
+  "Add the seller's legal exposure: if a supplier sold stolen goods, the store owner can be liable (business.org). Our page does not mention it, and a buyer should ask for certified-supplier proof.",
+  "Mention marketplace rules for stores that sell through Amazon or eBay (business.org): Amazon may need a special agreement and eBay requires delivery within 30 days. A buyer of a marketplace dropshipping store needs these.",
+  "Give a margin benchmark. business.org cites a target of about 20%, lower for high-volume items. Our example shows 35% gross margin and $4 after ads, but no reference point for a reader to judge their own margin."
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-18",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added per-order profit example, comparison table, supplier risk checklist, FAQs."
+ "titles": [
+  "What Is Dropshipping?",
+  "dropshipping (TechTarget definition)"
+ ],
+ "collected": "2026-12-12",
+ "previous_applied": "2026-11-18: Added per-order profit example, comparison table, supplier risk checklist, FAQs.",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
 }
