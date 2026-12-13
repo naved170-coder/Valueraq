@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-13",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "1 new site prepared: MarketSizer (says it is free both ways; newest post 22 Nov 2026). It takes pitches only through its web form, from the person who will write the article, with a LinkedIn profile and two published pieces, so a batch email will not work. 9 more held in near_misses; the most on-topic is IBA Business Brokers (accepts articles about buying and selling businesses, posted 10 Dec, but says nothing about fees). Far below the 100 target: most pages charge, sell links, say nothing about cost or are stale. Some pages could not be opened because the fetch needed a permission nobody was there to give. Nothing was sent.",
+ "counts": {
+  "found": 1,
+  "near_misses": 9,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [
+  {
+   "site": "MarketSizer",
+   "domain": "marketsizer.io",
+   "url": "https://www.marketsizer.io/write-for-us",
+   "contact": "web form on the guidelines page only (the page says emailed pitches are deleted unread)",
+   "proof": "\"No, and we do not accept payment to publish either.\" (fees shown as \"£0 Fees, either way\")",
+   "link_type": "unknown (link rules for authors not stated)",
+   "activity": "recent (blog post dated 22 Nov 2026)",
+   "market": "UK/Ireland (asks for UK English; country not stated)",
+   "topic_fit": "B2B software: market analysis, retention and expansion",
+   "free_status": "stated",
+   "note": "Weaker topic fit (sales intelligence for software vendors). Needs a named human author with two published pieces; unedited AI drafts are rejected; 1,200 to 2,000 words, UK English, exclusive. Skip if no such author.",
+   "pitch_title": "How buyers value a B2B SaaS company: why retention moves the price more than new sales, with a worked example",
+   "pitch": "A buyer's view of retention, expansion and founder dependence, with a worked valuation example.",
+   "email_text": "Working title: \"How buyers value a B2B SaaS company: why retention moves the price more than new sales, with a worked example\"\n\n- How a buyer turns yearly recurring revenue or profit into a price.\n- A worked example: two companies with the same revenue but different churn and expansion, and why they are worth different amounts.\n- What a vendor can fix a year or two before selling: churn, customer concentration, founder dependence.\n\nI am writing from VALUERAQ (www.valueraq.com), a free business-valuation site and marketplace for online businesses. This would be an original article with sources for every figure, not a product pitch.\n\n[Author name, LinkedIn profile and two published pieces under that name: the author must add these]\nReply to: marketing@valueraq.com",
+   "approved": false,
+   "sent": false,
+   "replied": false,
+   "link_live": false
+  }
+ ],
+ "near_misses": [
+  {
+   "site": "IBA Business Brokers",
+   "domain": "ibainc.com",
+   "url": "https://ibainc.com/blog",
+   "contact": "'Submit Article' button on the blog page (no email shown)",
+   "proof": "\"Blog article submissions are welcome from the accounting, legal, banking, financial planning\" (and other fields tied to buying or selling businesses)",
+   "market": "US",
+   "free_status": "not stated",
+   "why_held": "Best topic fit and very active (10 Dec 2026), but no statement about cost. Recommend Rehan considers it.",
+   "approved": false
+  },
+  {
+   "site": "IBBAinsights (International Business Brokers Association)",
+   "domain": "ibba.org",
+   "url": "https://www.ibba.org/resource-center/news/ibbainsights-article-submission/",
+   "contact": "email on the page (hidden from our reader)",
+   "proof": "no statement about cost",
+   "market": "US",
+   "free_status": "not stated",
+   "why_held": "On topic (business brokers); fees not mentioned; latest issue date not shown.",
+   "approved": false
+  },
+  {
+   "site": "The White Coat Investor",
+   "domain": "whitecoatinvestor.com",
+   "url": "https://www.whitecoatinvestor.com/guest-post-policy/",
+   "contact": "'Submit Article' link on the policy page",
+   "proof": "\"if your guest post is selected to be published there is no charge\"; one do-follow link in the author bio",
+   "market": "US",
+   "free_status": "stated",
+   "why_held": "Active (13 Dec 2026) but for doctors' finances. Authors must be experts or readers, AI-written text is not published, copyright passes to them, and company mentions must be non-essential. Only if Naveed writes it himself.",
+   "approved": false
+  },
+  {
+   "site": "The Boston Report",
+   "domain": "thebostonreport.com",
+   "url": "https://thebostonreport.com/guest-post-guidelines",
+   "contact": "email: contact@thebostonreport.com",
+   "proof": "\"We do not accept payment for publication, and we do not pay for guest posts.\"",
+   "market": "US",
+   "free_status": "stated",
+   "why_held": "Local Boston news and commentary; business is a small part, so weak fit. Promotional links are removed or nofollowed.",
+   "approved": false
+  },
+  {
+   "site": "OfficeChai",
+   "domain": "officechai.com",
+   "url": "https://officechai.com/contact-us/write-for-us/",
+   "contact": "email on the page (hidden from our reader)",
+   "proof": "\"No. All contributions are gratis.\"",
+   "market": "India",
+   "free_status": "stated",
+   "why_held": "Outside the preferred markets; guidelines last changed 2020; recent posting not checked.",
+   "approved": false
+  },
+  {
+   "site": "Bizolaunch",
+   "domain": "bizolaunch.com",
+   "url": "https://bizolaunch.com/write-for-us-business/",
+   "contact": "form on the page",
+   "proof": "no statement about cost",
+   "market": "unknown",
+   "free_status": "not stated",
+   "why_held": "Active (12 Dec 2026), one bio link; fees not mentioned.",
+   "approved": false
+  },
+  {
+   "site": "ResourcefulFinancePro",
+   "domain": "resourcefulfinancepro.com",
+   "url": "https://www.resourcefulfinancepro.com/?p=2125",
+   "contact": "email: submissions@resourcefulfinancepro.com",
+   "proof": "no statement about cost",
+   "market": "US",
+   "free_status": "not stated",
+   "why_held": "Fees not mentioned; written for finance staff; recent posting not confirmed.",
+   "approved": false
+  },
+  {
+   "site": "HOME BUSINESS Magazine",
+   "domain": "homebusinessmag.com",
+   "url": "https://homebusinessmag.com/editorial-guidelines/",
+   "contact": "email: editor@homebusinessmag.com",
+   "proof": "no statement about cost to submit (says it does not pay for assigned work)",
+   "market": "US",
+   "free_status": "not stated",
+   "why_held": "Fees not mentioned; post dates not shown.",
+   "approved": false
+  },
+  {
+   "site": "Leave Dates",
+   "domain": "leavedates.com",
+   "url": "https://www.leavedates.com/write-for-us",
+   "contact": "form on the page",
+   "proof": "no statement about cost",
+   "market": "UK",
+   "free_status": "not stated",
+   "why_held": "Fees not mentioned; HR software blog, weak fit; post dates not shown.",
+   "approved": false
+  }
+ ],
+ "skipped": [
+  "worldbusinessesforsale.com, thefemaleceo.com, agilityportal.io, revolutionbusiness.com.au, launchory.app, millennialmoney.com (paid)",
+  "dodopayments.com (dofollow links sold), convert.com (no free statement, paid contributor programme)",
+  "blog.clickandinc.com, natfluence.com, femaleentrepreneurassociation.com (old or closed)",
+  "fee.org, fedsmith.com (free or unpaid but off topic)",
+  "smallbusinesscurrents, smartbrief, ied.eu, asbn, smallbiztrends, smartreach, usermaven, moosend, bizmanualz, brevo, theretailexec, fangwallet, wholesaleseeker, impactentrepreneur, thefinancialdiet (cost not stated, weak fit or stale)"
+ ]
+}
