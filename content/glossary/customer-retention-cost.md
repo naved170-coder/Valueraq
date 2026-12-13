@@ -2,15 +2,15 @@
 title: What Is Customer Retention Cost?
 term: Customer Retention Cost
 aliases: customer retention cost, CRC, retention cost, cost of retaining a customer
-meta_title: What Is Customer Retention Cost? Formula & Example
-meta_description: Customer retention cost is what you spend to keep an existing customer. See the formula, a worked example, CRC vs CAC and how buyers read it in a valuation.
+meta_title: Customer Retention Cost: Formula, Lifetime View & Example
+meta_description: Customer retention cost is retention spend divided by customers kept. See a worked example, the lifetime figure and warning signs to check before you buy.
 h1: Customer Retention Cost
 definition: Customer retention cost (CRC) is the money a business spends over a period to keep existing customers, such as on support, customer success, loyalty offers and renewal outreach, usually shown per customer.
 cluster: analysis
 page_type: reference
 keywords: customer retention cost, crc, customer retention cost formula, crc vs cac
 related: /glossary/cac/, /glossary/churn/, /glossary/retention-rate/, /glossary/ltv/, /glossary/unit-economics/, /guides/saas-metrics-buyers-check/
-updated: 2026-11-08
+updated: 2026-12-13
 publish_at: 2026-11-08T01:00Z
 image: /static/img/articles/customer-retention-cost.png
 image_alt: What Is Customer Retention Cost? (VALUERAQ glossary)
@@ -38,6 +38,43 @@ A subscription site has 500 paying customers. In one month it spends:
 | **Total retention spend** | **$6,000** |
 
 **CRC = $6,000 ÷ 500 = $12 per customer per month.** If each customer pays $40 a month, retention takes 30% of revenue ($12 ÷ $40). The figures are invented to show the arithmetic.
+
+## The formula in three parts
+
+For a subscription or ecommerce business, it helps to split the spend into three groups so nothing is left out:
+
+**CRC = (retention marketing + customer support + customer software) ÷ customers kept**
+
+Using the example above:
+
+| Group | What goes in | Amount |
+|---|---|---|
+| Retention marketing | Onboarding emails, customer success, loyalty discounts | $2,500 |
+| Customer support | Support staff and contractor time | $3,000 |
+| Customer software | Retention and help-desk tools | $500 |
+| **Total** | | **$6,000** |
+
+The result is the same $12. Use the same groups every month.
+
+## Retention cost over a customer's lifetime
+
+The monthly figure does not show what it costs to keep one customer for as long as they stay. Two steps give that number:
+
+1. **Average customer lifetime in months = 1 ÷ monthly churn.**
+2. **Lifetime CRC = monthly CRC × average lifetime.**
+
+Suppose the same site loses 4% of its customers each month. The average lifetime is 1 ÷ 0.04 = 25 months, so lifetime CRC is $12 × 25 = **$300**. At $40 a month, that customer pays $1,000 over the same period. Both figures are averages from invented numbers; a few demanding accounts can cost far more than the average.
+
+## When retention cost is too high
+
+No single figure is right for every business. These signs are worth a closer look:
+
+| Warning sign | What to check |
+|---|---|
+| Retention spend grows faster than renewal revenue | Compare both over the last 12 months |
+| Keeping some customers costs more than they pay | Work out the cost for the largest and the most demanding accounts |
+| Churn rises even though spend is flat or higher | Ask why customers are leaving, and whether the spend reaches them |
+| Churn is low only because of heavy discounts | Ask what renews at full price |
 
 ## CRC vs CAC
 

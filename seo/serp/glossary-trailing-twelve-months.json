@@ -42,5 +42,7 @@
  ],
  "collected": "2026-12-12",
  "previous_applied": "2026-12-01: Added comparison table (TTM vs last year vs run rate), 4 FAQs; new title/description",
- "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied.",
+ "applied": "2026-12-13",
+ "applied_note": "Added four-quarter method with arithmetic, other uses of TTM; new title and description."
 }

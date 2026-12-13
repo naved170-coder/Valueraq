@@ -43,5 +43,7 @@
   "How To Calculate Customer Retention Costs"
  ],
  "collected": "2026-12-12",
- "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied.",
+ "applied": "2026-12-13",
+ "applied_note": "Added three-part formula, lifetime cost with worked example, warning-sign table; new title and description."
 }

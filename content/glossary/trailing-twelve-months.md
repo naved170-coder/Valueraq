@@ -2,15 +2,15 @@
 title: What Is Trailing Twelve Months (TTM)?
 term: Trailing Twelve Months (TTM)
 aliases: trailing twelve months, TTM, last twelve months, trailing 12 months
-meta_title: What Does TTM Mean? Trailing Twelve Months Explained
-meta_description: TTM means trailing twelve months: a business's last 12 months of results. See the formula, a monthly example and why buyers price a sale on TTM figures.
+meta_title: What Does TTM Mean? Formula, Quarterly Method & Example
+meta_description: TTM means trailing twelve months, the latest 12 months of results. Add up four quarters or use the year-to-date formula, with a worked example for you.
 h1: Trailing Twelve Months (TTM)
 definition: Trailing twelve months (TTM) is the total of a business's revenue or profit over the most recent 12 months, whatever month that period ends in.
 cluster: analysis
 page_type: reference
 keywords: trailing twelve months, ttm, last twelve months, what is ttm
 related: /glossary/run-rate/, /glossary/sde/, /glossary/valuation-multiple/, /guides/business-valuation/, /guides/digital-business-due-diligence/
-updated: 2026-12-01
+updated: 2026-12-13
 publish_at: 2026-10-07T13:00Z
 image: /static/img/articles/trailing-twelve-months.png
 image_alt: Featured image for the glossary entry What Is Trailing Twelve Months
@@ -27,6 +27,8 @@ When you only have yearly and year-to-date accounts, the Corporate Finance Insti
 
 TTM is also written LTM, for last twelve months.
 
+With quarterly accounts, **add the last four complete quarters** instead.
+
 ## Example
 
 A newsletter is being valued at the end of September. Its monthly profit was:
@@ -40,6 +42,10 @@ A newsletter is being valued at the end of September. Its monthly profit was:
 Last calendar year's profit was $30,000. Valuing on that figure would understate what the newsletter earns now by a third.
 
 Using the formula: last full year $30,000 + this year to date $36,000 − January to September last year $21,000 = $45,000.
+
+By quarters, the newsletter's profit is $9,000 + $11,000 + $12,000 + $13,000 = $45,000.
+
+Lenders and investors often ask for TTM figures too. The method also works for revenue, cash flow, [EBITDA](/glossary/ebitda/) and ratios such as receivables turnover.
 
 ## Why it matters in a valuation
 

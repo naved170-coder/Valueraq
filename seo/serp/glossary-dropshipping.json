@@ -45,5 +45,7 @@
  ],
  "collected": "2026-12-12",
  "previous_applied": "2026-11-18: Added per-order profit example, comparison table, supplier risk checklist, FAQs.",
- "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied."
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied.",
+ "applied": "2026-12-13",
+ "applied_note": "Added break-even ad spend and supplier price-rise sentences, contract, liability and marketplace-rule checks; new title and description."
 }

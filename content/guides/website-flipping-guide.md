@@ -1,7 +1,7 @@
 ---
 title: Website Flipping: How It Works and What to Check
-meta_title: Website Flipping: Buy, Grow & Resell Sites (5-Stage Plan)
-meta_description: Website flipping means buying a site, improving it and reselling it for profit. See one flip worked out three ways, the 5 stages, the risks and a 90-day plan.
+meta_title: Website Flipping: 5 Stages and One Flip Worked 3 Ways
+meta_description: Website flipping means buying a site, improving it and reselling it. See one flip worked three ways, the 5 stages, who sells at exit and a 90-day plan.
 h1: Website Flipping: How It Works and What to Check
 section: Buying
 cluster: website
@@ -10,7 +10,7 @@ page_type: article
 answer: Website flipping is buying an existing website, improving its profit or reducing its risk, and selling it for more than you paid. In the worked example below, a $45,000 purchase returns about 51% in the good case, roughly breaks even in the flat case and loses about 32% if traffic drops. The gain depends on the price you pay, not the work you do.
 keywords: website flipping, flipping websites, website flipping sites, how to flip a website, website flipping risks
 published: 2026-11-09
-updated: 2026-12-11
+updated: 2026-12-13
 publish_at: 2026-11-09T01:00Z
 image: /static/img/articles/website-flipping-guide.png
 image_alt: Website Flipping: How It Works and What to Check (VALUERAQ guide)
@@ -30,9 +30,7 @@ This guide explains how a flip works, shows one flip with the arithmetic in thre
 
 ## What website flipping is
 
-A flipper buys an existing website, usually a small content, affiliate, ad-funded or ecommerce site, spends a few months improving it, and lists it for sale.
-
-It differs from related ideas in one important way:
+The target is usually a small content, affiliate, ad-funded or ecommerce site. Flipping differs from related ideas:
 
 | Approach | What you do | Where the return comes from | Main risk |
 |---|---|---|---|
@@ -40,7 +38,7 @@ It differs from related ideas in one important way:
 | Buy and hold | Buy and keep the site | The site's profit over the years | Profit falling for good |
 | Build from scratch | Create a site and grow it | Your time turns into profit later | Months of work with no income |
 
-A flip is the shortest of the three. That is also why mistakes hurt more: there is little time for the site to recover from a bad purchase.
+A flip is the shortest, so there is little time to recover from a bad purchase.
 
 ## How a flip makes money
 
@@ -64,6 +62,10 @@ VALUERAQ's default profit range for a website is 2.5x to 4.0x yearly profit, wit
 | 5. Exit | Prepare records and sell | Twelve months of profit that proves the change lasted |
 
 Many flips stop after stage 3. Stage 4 is often where the multiple rises, because income from several channels is less risky for the next owner. It also takes longest, so budget time for it.
+
+### Who does the selling at the exit
+
+You can sell to a buyer you know, list on a marketplace and negotiate yourself, or use a broker, who usually values the site, screens buyers and negotiates for a fee.
 
 ## A worked flip, step by step
 
@@ -165,7 +167,7 @@ A flip's costs go beyond the price and the repairs. Plan for these:
 - **Buy and hold** if you want the profit more than the resale, and can accept a lower, steadier return.
 - **Build** if you have more time than money and are comfortable with months of work before any income.
 
-None of these is safer by default. They carry different risks.
+None is safer by default.
 
 ## Contract points for the buy side
 
