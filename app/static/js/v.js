@@ -146,15 +146,18 @@ document.addEventListener("click", function (e) {
     window.vqTrack("result_click", p);
   }, true);
   var seen = {};
-  document.addEventListener("focusin", function (e) {
-    var b = e.target.closest && e.target.closest("[data-track-once]");
+  function typed(e) {
+    var b = e.isTrusted && e.target.closest && e.target.closest("[data-track-once]");
     if (!b || !window.vqTrack) return;
     var name = b.getAttribute("data-track-once");
     if (seen[name]) return;
     seen[name] = 1;
     var p = {}, t = b.getAttribute("data-tool"); if (t) p.tool = t;
     window.vqTrack(name, p);
-  });
+  }
+  /* Typing or choosing something, not just tapping into a box: the counts should mean a real start. */
+  document.addEventListener("input", typed);
+  document.addEventListener("change", typed);
   document.addEventListener("submit", function (e) {
     var f = e.target;
     if (!f || !f.matches || !window.vqTrack) return;
