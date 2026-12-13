@@ -1,0 +1,32 @@
+{
+  "summary": "Wrote 1 article (online businesses for sale under $5,000), releasing 14 Dec 6 am Pakistan and not held; no existing pages could be improved because the saved improvement research is used up.",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/online-businesses-for-sale-under-5000/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.8,
+      "duplicate": "pass (closest: /guides/how-to-buy-a-website/, /guides/how-much-does-it-cost-to-buy-an-existing-website/, /guides/turnkey-online-business/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": ["online businesses for sale under $5 000", "cheap online businesses for sale"],
+      "note": "Not held: no competitor named, no country tax or legal rules, no VALUERAQ prices or commission. Adds what the studied page lacked: price math by business type, a two-site worked example, a budget split, a small-deal checklist, safe payment and transfer steps. Releases 2026-12-14T01:00Z."
+    }
+  ],
+  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 162 passed",
+    "SEO audit: 0 critical, 0 warnings (295 URLs)",
+    "seo-check: 0 problems",
+    "Internal links: guide and glossary links point to existing pages; the rest are site routes",
+    "External links: 3, all from the verified sources list (seo/sources.json), not reopened because web access is refused in this run"
+  ],
+  "improved": 0,
+  "notes": [
+    "Improvement research running out: no unapplied page research files are left, so 0 pages were improved instead of 10. Collect more in the next owner session (pages Google shows at positions 4-30 first).",
+    "No reference-page topics have saved research, so no reference pages were written. The other three release slots stay empty until glossary and question topics get research files.",
+    "Rankings snapshot (Render logs, data to 12 Dec): 11 clicks from 4,578 impressions in the last 7 days, CTR 0.24% (0.04% the week before), average position 51.3."
+  ],
+  "status": "done"
+}
