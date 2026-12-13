@@ -37,7 +37,7 @@
         <div class="field"><label for="b-note">Anything else we should know? (optional)</label><textarea id="b-note" name="note" maxlength="1000">{{ values.note or '' }}</textarea></div>
         {% if anon %}
         <div class="field"><label for="b-pw">Choose a password</label><input id="b-pw" name="password" type="password" required minlength="10" autocomplete="new-password"><p class="hint">This creates your free {{ BRAND }} account. At least 10 characters. Already have one? <a href="/login/?next=/brokers/">Log in first</a>.</p></div>
-        <label class="checkbox"><input type="checkbox" name="agree" value="1" required> I agree to the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>
+        <label class="checkbox"><input type="checkbox" name="agree" value="1" required> <span>I agree to the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</span></label>
         {% include "partials/turnstile.html" %}
         {% endif %}
         <button class="btn" type="submit">Apply free</button>

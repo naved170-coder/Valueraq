@@ -33,7 +33,7 @@
     </div>
     <div class="field"><label for="cz-note">Anything we should know? <span class="muted">optional</span></label><textarea id="cz-note" name="note" rows="4" maxlength="1000">{{ form.get('note', '') }}</textarea></div>
     {% if not user %}{% include "partials/turnstile.html" %}{% endif %}
-    <div class="field{% if errors.agree %} error{% endif %}"><label class="checkbox"><input type="checkbox" name="agree" value="1" required {% if form.get('agree') %}checked{% endif %}> I own this business. I accept the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</label>{% if errors.agree %}<p class="err">{{ errors.agree }}</p>{% endif %}</div>
+    <div class="field{% if errors.agree %} error{% endif %}"><label class="checkbox"><input type="checkbox" name="agree" value="1" required {% if form.get('agree') %}checked{% endif %}> <span>I own this business. I accept the <a href="/terms/">terms</a> and <a href="/privacy/">privacy policy</a>.</span></label>{% if errors.agree %}<p class="err">{{ errors.agree }}</p>{% endif %}</div>
     <div class="row"><button class="btn" type="submit">Ask us to write my listing</button><a href="/sell/">I'll write it myself</a></div>
     <p class="hint">What happens next: within two business days we send you a draft listing to check. Nothing goes live until you confirm.</p>
   </form>
