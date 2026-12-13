@@ -195,7 +195,7 @@ def card_states(r):
 
 _PUBLIC_PATH = re.compile(r"^/(?:(?:tools|calculators|guides|glossary|businesses-for-sale|sell|pricing|brokers|about|"
                           r"methodology|blog|signup|login)(?:/[a-z0-9-]{1,80}){0,2}/?)?$")
-FUNNEL_EVENTS = ("tool_started", "tool_completed", "valuation_generated", "result_click", "signup_started",
+FUNNEL_EVENTS = ("tool_started", "tool_error", "tool_completed", "valuation_generated", "result_click", "signup_started",
                  "signup_submitted", "signup_error", "signup", "sell_form_started", "sell_form_error", "listing_created",
                  "listing_viewed", "listing_inquiry")
 
