@@ -138,6 +138,8 @@ def tool_result(key):
         r = V.value_business(key, x)
     except V.ValuationError as e:
         fields = getattr(e, "fields", {})
+        # Which boxes stopped the visitor: field names only, never what was typed. Empty = the figures were refused.
+        analytics.server_event("tool_error", {"tool": key, "fields": sorted(fields)})
         if wants_json:
             return jsonify(ok=False, error=str(e), fields=fields), 422
         return render_template("result_page.html", t=t, error=str(e), fields=fields, values=request.form,
