@@ -185,6 +185,7 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-12 - Irum Guestpost daily run: 2 free guest-post sites prepared, 8 near misses held (agents/outreach/2026-12-12.json, status proposed); none sent.
 - 2026-12-12 - Rehan's run: tool pages show the form first on phones; results and errors come into view; self-named bots left out of sign-up and tool counts; research for 4 glossary pages; 5 free guest-post sites approved (not sent).
 - 2026-12-13 - Irum Guestpost daily run: 1 free guest-post site prepared (needs a named human author), 9 near misses held (agents/outreach/2026-12-13.json, status proposed); none sent.
+- 2026-12-13 - Rehan's run: on phones the cookie notice no longer covers the form; website tool starts with one revenue box; tool errors say what to type; sign-up and sell-form "started" now count typing only (not comparable with earlier counts); the funnel log counts which tool box stops people (tool_error); research for 3 guides.
 
 ## 9. How to update this file
 

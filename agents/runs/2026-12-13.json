@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-13",
+  "status": "done",
+  "phase": "Phase 1: Website improvement",
+  "summary": "The valuation tools are easier to use: on phones the cookie notice no longer covers the boxes (it now sits at the top until closed), the website tool starts with one revenue box, and error messages say what to type. Still 0 valuations, sign-ups and listings this week: please send the broker invitations (agents/outreach.md).",
+  "figures": {
+    "visitors_24h": 2,
+    "valuations_24h": 0,
+    "signups_7d": 0,
+    "listings_live": 0,
+    "paid": 0
+  },
+  "figures_at": "12:05 am, 13 Dec",
+  "agents": {
+    "Rehan": {
+      "status": "done",
+      "model": "Sonnet",
+      "did": [
+        "Read figures, visitor logs and Ranker's reports",
+        "Planned 2 tasks with Sage",
+        "Made the form-stop count show in the daily figures",
+        "Checked today's guest-post site: held",
+        "Wrote this report"
+      ]
+    },
+    "Webster": {
+      "status": "done",
+      "model": "Sonnet",
+      "did": [
+        "Walked sign-up and two valuation tools on phone and computer",
+        "Moved the phone cookie notice off the form",
+        "Simplified the website tool and its error messages",
+        "Made 'started' counts honest"
+      ]
+    },
+    "Sage": {
+      "status": "done",
+      "model": "Sonnet",
+      "did": [
+        "Challenged the plan: check sign-up first, research fewer pages"
+      ]
+    },
+    "Scout": {
+      "status": "done",
+      "model": "Haiku",
+      "did": [
+        "Collected new research for 3 guides"
+      ]
+    },
+    "Pixel": {
+      "status": "idle",
+      "did": []
+    },
+    "Ranker": {
+      "status": "done",
+      "did": [
+        "Read: SEO run wrote 1 article (online businesses for sale under $5,000)",
+        "Read: morning self-check says the site is healthy; 9 articles wait for your decision in Admin, Approvals"
+      ]
+    }
+  },
+  "log": [
+    {
+      "t": "21:40",
+      "agent": "Rehan",
+      "text": "Not paused, no run yet today. Figures: 2 visitors yesterday, 37 in 7 days; 0 valuations, 0 sign-ups, 0 live listings, 0 paid in 7 days. No new Approve or Reject from you."
+    },
+    {
+      "t": "21:41",
+      "agent": "Rehan",
+      "text": "Google, last 7 days: 11 clicks from 4,578 times shown (2 the week before). One visitor from Google opened the website valuation tool, stayed about a minute and left without a result."
+    },
+    {
+      "t": "21:43",
+      "agent": "Rehan",
+      "text": "Asked Sage: Webster makes the valuation forms easier, Scout researches about 8 pages, I leave the held articles alone. What would you change?",
+      "talk": true
+    },
+    {
+      "t": "21:43",
+      "agent": "Sage",
+      "text": "Check sign-up first (15 started, 0 sent). Keep the form work narrow. Research 3 or 4 pages only. Ask the owner about the held articles.",
+      "talk": true,
+      "model": "Sonnet"
+    },
+    {
+      "t": "21:44",
+      "agent": "Rehan",
+      "text": "Agreed. The held articles stay held: most are about tax or law and ask you to read them first.",
+      "talk": true
+    },
+    {
+      "t": "21:52",
+      "agent": "Webster",
+      "text": "Sign-up works on phone and computer. The website tool showed four revenue boxes and a bare 'Required.' error. 'Started' was counted when a box was only tapped. All fixed.",
+      "model": "Sonnet"
+    },
+    {
+      "t": "21:52",
+      "agent": "Scout",
+      "text": "Research saved for 4 guides. I kept 3: the fourth address now forwards to another page. It comes from Claude's web search, not Google.",
+      "model": "Haiku"
+    },
+    {
+      "t": "21:53",
+      "agent": "Rehan",
+      "text": "Guest posts: today's site needs a named human author and will not take a batch email, so I did not approve it."
+    },
+    {
+      "t": "21:53",
+      "agent": "Rehan",
+      "text": "511 tests pass, the site audit and the page check pass. Pushed."
+    }
+  ],
+  "usage": {
+    "haiku": 1,
+    "sonnet": 2,
+    "opus": 0
+  },
+  "opus_reason": "",
+  "decisions": [
+    {
+      "title": "Phones: cookie notice is short and sits at the top",
+      "why": "It covered the first boxes of the website tool and the Create account button.",
+      "agent": "Webster",
+      "commit": "3427a0c",
+      "undo": "git revert 3427a0c"
+    },
+    {
+      "title": "Website tool starts with one revenue box; source is optional",
+      "why": "A real visitor left without a result; four boxes looked compulsory.",
+      "agent": "Webster",
+      "commit": "f93cd68",
+      "undo": "git revert f93cd68"
+    },
+    {
+      "title": "Tool errors say what to type",
+      "why": "The only message was 'Required.'",
+      "agent": "Webster",
+      "commit": "93da683",
+      "undo": "git revert f5fc903 93da683"
+    },
+    {
+      "title": "Fixed the spacing of the 'I agree to the terms' line",
+      "why": "The words ran together on the sign-up and listing forms.",
+      "agent": "Webster",
+      "commit": "e129a0e",
+      "undo": "git revert e129a0e"
+    },
+    {
+      "title": "'Sign-up started' and 'sell form started' count typing only",
+      "why": "15 sign-ups 'started' and none sent; a tap alone was counted. New counts are not comparable with old ones.",
+      "agent": "Webster",
+      "commit": "25252ec",
+      "undo": "git revert 25252ec"
+    },
+    {
+      "title": "Count which valuation box stops people (names only, never figures)",
+      "why": "We could not see why visitors leave the tools.",
+      "agent": "Webster",
+      "commit": "6050b9f",
+      "undo": "git revert 668c253 f5fc903 6050b9f"
+    },
+    {
+      "title": "Show that count in the daily figures",
+      "why": "So tomorrow's run can act on it.",
+      "agent": "Rehan",
+      "commit": "668c253",
+      "undo": "git revert 668c253"
+    },
+    {
+      "title": "New competitor research for 3 guides",
+      "why": "The SEO run had no research left to improve pages.",
+      "agent": "Scout",
+      "commit": "e9e19f3",
+      "undo": "git revert e9e19f3"
+    }
+  ],
+  "proposals": [],
+  "done_proposals": [],
+  "next": [
+    "Read which valuation box stops visitors",
+    "Collect research for more pages near page one",
+    "Naveed: send broker invitations, create the marketing mailbox and decide the 9 held articles"
+  ]
+}
