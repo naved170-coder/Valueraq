@@ -2,42 +2,56 @@
  "page": "guides/how-to-buy-an-app",
  "query": "how to buy an app",
  "results": [
-  "adapty.io how to buy a mobile app",
-  "flippa.com how to buy a mobile app",
-  "feinternational.com how to find apps for sale",
-  "revenuecat.com how to sell an app",
-  "designer-daily.com how to buy a profitable app"
+  "flippa.com how to buy an app",
+  "flippa.com iOS app buying guide",
+  "adapty.io how to buy a mobile app"
  ],
  "studied": [
   {
-   "url": "adapty.io/blog/how-to-buy-a-mobile-app/",
-   "words": 4500,
+   "url": "flippa.com/blog/how-to-buy-an-app/",
+   "words": null,
    "has": [
-    "revenue multiples by category",
-    "benchmarks: DAU/MAU >20%, churn <8-10%, refunds <5%",
-    "worked example",
-    "guest ad-account access",
-    "code review",
-    "subscriptions and reviews transfer with the app",
-    "FAQ: small apps $1k-$10k, 4-12 weeks to close"
+    "estimated downloads by category, store and country",
+    "visibility scores vs competing apps",
+    "clone risk",
+    "user reviews to find missing features",
+    "ranking spikes as possible manipulation",
+    "past performance before negotiating",
+    "consult a lawyer or tax advisor",
+    "no transfer procedure",
+    "no timing advice"
    ],
-   "figures": "benchmarks unsourced; vendor-promotional"
+   "figures": "about 1.5 million iOS App Store submissions (quoted); 'only 1 percent of apps generate revenue' (uncited)"
+  },
+  {
+   "url": "flippa.com/blog/ios-app-buying-guide/",
+   "words": null,
+   "has": [
+    "pick a niche you enjoy",
+    "early-stage vs late-stage apps",
+    "due diligence: analytics, using the app, bugs and crashes, user testing, seller's past sales",
+    "cost and ROI: price plus development, less ongoing costs",
+    "payback period",
+    "do not bid before due diligence"
+   ],
+   "figures": "no pricing multiples; quoted examples are not relevant to pricing"
   }
  ],
  "gaps": [
-  "Add a benchmarks box buyers can check against (retention, churn, refund rate, DAU/MAU), labelled as rules of thumb with sources where we have them",
-  "Add how active subscriptions behave after an App Store or Google Play transfer (they move with the app; payouts switch at transfer date) and the revenue cut-off date to agree in the contract",
-  "Add 'what doesn't transfer' (developer account history, some in-app purchase setups, third-party SDK accounts) and how to plan for it",
-  "Add typical time to close and budget for a small app in the Key takeaway",
-  "Keep Step 5 transfer rules; make sure Apple and Google differences are listed side by side"
+  "Try the app yourself for bugs and crashes, and run user tests with real people, recording engagement before you offer (Flippa iOS guide)",
+  "Competitor check: how many similar apps exist and how this app compares on visibility score; many clones can make a category a poor buy (Flippa)",
+  "Ranking history: a sudden jump in category rank can signal manipulation, so look at rank history, not one snapshot (Flippa)",
+  "Early-stage vs late-stage: early apps cost less but are riskier; flat or declining late-stage apps need a turnaround budget (Flippa iOS guide)",
+  "Payback period: total cost is price plus development, redesign and bug fixes, less ongoing costs, and the time to recover it (Flippa iOS guide)",
+  "Seller's track record of past app sales on the marketplace, checked before negotiating (Flippa iOS guide)"
  ],
  "titles": [
   "How to buy a mobile app: a complete guide",
   "How to Buy a Mobile App",
   "How to Find Apps for Sale"
  ],
- "collected": "2026-12-04",
- "applied": "2026-12-05",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant page was opened and studied, junk sites skipped.",
- "applied_note": "Added Apple vs Google transfer comparison, revenue cut-off section, third-party account handover and time-to-buy FAQ; new title and description"
+ "collected": "2026-12-13",
+ "applied": null,
+ "previous_applied": "2026-12-05: Added Apple vs Google transfer comparison, revenue cut-off section, third-party account handover and time-to-buy FAQ; new title and description",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
 }

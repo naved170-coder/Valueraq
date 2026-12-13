@@ -2,20 +2,61 @@
  "page": "guides/should-i-sell-my-online-business",
  "query": "should i sell my online business",
  "results": [
-  "medium.com when should you sell your business",
-  "entrepreneur.com panic is the worst reason",
-  "flippa.com 5 reasons to sell",
+  "flippa.com 5 reasons to sell your online business",
   "nichepursuits.com pros and cons of exiting",
-  "feinternational.com 5 questions to ask before selling"
+  "quietlight.com bad reasons to sell website",
+  "entrepreneur.com 5 reasons panic is the worst reason to sell your online business",
+  "medium.com when should you sell your business"
  ],
- "studied": [],
+ "studied": [
+  {
+   "url": "nichepursuits.com/sell-business-pros-cons-exiting-company/",
+   "words": null,
+   "has": [
+    "sell vs keep pros and cons table",
+    "reasons to sell",
+    "reasons to keep (growth options)",
+    "checklist for a higher sale price",
+    "worked profit numbers",
+    "no FAQ"
+   ],
+   "figures": "web property sold at 30x-40x average monthly profit (about 2.5x-3.5x yearly), per the page; author's own FBA sale about 2.5x annual profit"
+  },
+  {
+   "url": "flippa.com/blog/5-reasons-to-sell-your-online-business/",
+   "words": null,
+   "has": [
+    "5 reasons to sell",
+    "when not to sell",
+    "two questions before selling",
+    "no worked numbers",
+    "no FAQ"
+   ],
+   "figures": "none"
+  },
+  {
+   "url": "quietlight.com/bad-reasons-sell-website/",
+   "words": null,
+   "has": [
+    "bad reasons to sell",
+    "SWOT on competition",
+    "declining revenue: fix before listing",
+    "unpopular industry",
+    "good reasons to sell",
+    "no worked numbers",
+    "no FAQ"
+   ],
+   "figures": "none"
+  }
+ ],
  "gaps": [
-  "Add a sell-vs-keep worked comparison: sale price now vs 3 years of profit kept, with risk",
-  "Decision checklist (personal goals, trend, workload, market)",
-  "FAQ"
+  "Keep-side growth options: list the levers if you keep the business (new traffic channels, products, retail distribution, listing or SEO work) and what each costs",
+  "Competition check: run a SWOT and consider a sub-niche rebrand before selling when competitors are gaining",
+  "Unpopular or fading industry: selling is still possible but the valuation may take a hit, and winding down with the industry may pay more",
+  "Disclosure: selling a business you know is unviable can involve dishonesty and lawsuit risk, so fix the problem or disclose it first"
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-26",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added 3-year keep vs sell table; new title and description"
+ "collected": "2026-12-13",
+ "applied": null,
+ "previous_applied": "2026-11-26: Added 3-year keep vs sell table; new title and description",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
 }

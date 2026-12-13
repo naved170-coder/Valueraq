@@ -2,55 +2,51 @@
  "page": "guides/ai-business-valuation-methods",
  "query": "ai business valuation methods (studied with 'ai business valuation')",
  "results": [
-  "feinternational.com/blog/ai-business-valuation-model-2026",
-  "flippa.com/blog/how-to-value-an-ai-company-7-key-metrics",
-  "tomtunguz.com/valuing-ai-non-ai",
-  "bvresources.com",
-  "mondaq.com"
+  "flippa.com how to value an AI company: 7 key metrics",
+  "feinternational.com AI business valuation model 2026",
+  "quietlight.com AI business valuation: how to value an AI business to sell",
+  "websiteclosers.com how AI tools are changing the way buyers evaluate businesses",
+  "grantthornton.com buyers are asking questions about AI"
  ],
  "studied": [
   {
    "url": "feinternational.com/blog/ai-business-valuation-model-2026",
-   "words": 3000,
+   "words": null,
    "has": [
-    "what makes AI different",
-    "methods",
-    "AI-specific metrics",
-    "trends",
-    "risk factors",
-    "valuation steps",
-    "pitfalls",
-    "3 case studies",
-    "12-question FAQ",
-    "charts"
+    "DCF",
+    "comparable company analysis",
+    "precedent transactions",
+    "asset-based and IP-weighted",
+    "emerging models (model licensing, data monetisation)",
+    "six founder steps",
+    "technical and data due diligence",
+    "regulatory and privacy discounts",
+    "12-question FAQ"
    ],
-   "figures": "public AI 25-35x revenue; private deals 15-30x; DCF input example"
+   "figures": "public AI companies 25-35x revenue; top private deals 15-30x; Databricks $134B at 27.9x ARR; regulatory risk up to 30% discount, privacy 20%+ (stated without a source on the page); IP-exclusive models 15-20% higher multiples (stated without a source)"
   },
   {
-   "url": "flippa.com/blog/how-to-value-an-ai-company-7-key-metrics",
-   "words": 2500,
+   "url": "quietlight.com/ai-business-valuation-how-to-value-an-ai-business-to-sell/",
+   "words": null,
    "has": [
-    "key takeaways",
-    "why traditional methods fail",
-    "7 key metrics",
-    "methods",
-    "market benchmarks table",
-    "common mistakes",
-    "step-by-step",
-    "6 FAQs",
-    "worked examples"
+    "SDE multiple formula",
+    "four pillars of value (growth, risk, transferability, documentation)",
+    "AI documentation and knowledge transfer",
+    "team structure and retention",
+    "no buyer checklist",
+    "no multiples given"
    ],
-   "figures": "AI 25-30x revenue vs ~6x SaaS (venture-scale companies)"
+   "figures": "none beyond the formula"
   }
  ],
  "gaps": [
-  "Add a methods comparison table (risk-adjusted ARR, profit multiple, DCF, cost to rebuild, comparables) with when each fits",
-  "Explain why venture-scale AI multiples (15-35x revenue) don't apply to small AI tools",
-  "Apply all methods to one example",
-  "Add FAQ"
+  "Precedent-transaction (comparable deal) method and asset or IP-weighted method, neither of which our methods table lists (FE International)",
+  "Regulatory and privacy exposure as a discount factor, with the ranges shown as the competitor's unsourced figures (FE International)",
+  "Proprietary data or exclusive model access as a value premium (FE International)",
+  "Transferability and technical diligence before pricing: AI system documentation, knowledge transfer, team retention and IP ownership (QuietLight, FE International)"
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-06",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added why venture-scale multiples do not fit small AI tools, a which-method-to-start-with table, common mistakes and 3 more FAQs; new title and description."
+ "collected": "2026-12-13",
+ "applied": null,
+ "previous_applied": "2026-11-06: Added why venture-scale multiples do not fit small AI tools, a which-method-to-start-with table, common mistakes and 3 more FAQs; new title and description.",
+ "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
 }
