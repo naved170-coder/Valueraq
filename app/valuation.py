@@ -219,6 +219,19 @@ def combine_revenue_sources(types, amounts):
     return total, main, summary, errors
 
 
+# What to say when a needed box is empty, or holds 0.
+_MISSING = {
+    "monthly_revenue": "Type your average monthly revenue.",
+    "monthly_profit": "Type your average monthly profit. Don't know it? Enter your monthly costs just below instead.",
+    "mrr": "Type your monthly recurring revenue (MRR).",
+}
+_ZERO = {
+    "monthly_revenue": "Revenue needs to be above 0 to value this business.",
+    "monthly_profit": "Profit is 0. This tool values a business on its profit, so it needs a figure above 0.",
+    "mrr": "MRR needs to be above 0 to value this business.",
+}
+
+
 def parse_inputs(tool, form):
     if tool not in TOOL_INPUTS:
         raise ValuationError("Unknown tool.")
@@ -269,7 +282,7 @@ def parse_inputs(tool, form):
                 out["monthly_profit"] = rev - costs
     for key in REQUIRED[tool]:
         if out.get(key) in (None, 0) and key not in errors:
-            errors[key] = "Required."
+            errors[key] = _ZERO[key] if out.get(key) == 0 else _MISSING[key]
     if errors:
         err = ValuationError("Please check the highlighted fields.")
         err.fields = errors
