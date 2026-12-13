@@ -382,7 +382,7 @@ table.compare .no { color: var(--muted); }
 .sources { grid-column: 1 / -1; border: 1px solid var(--rule); border-radius: var(--r); padding: .8rem .9rem 1rem; margin: 0; min-width: 0; }
 .sources legend { font-weight: 600; padding: 0 .3rem; }
 .src-rows { display: grid; gap: .5rem; margin: .6rem 0; }
-.src-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 44px; gap: .5rem; align-items: center; }
+.src-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) 44px; gap: .5rem; align-items: center; }
 .src-row select { height: 44px; }
 .src-del { width: 44px; height: 44px; border: 1px solid var(--rule); border-radius: var(--r); background: var(--surface); color: var(--muted); font-size: 1.3rem; line-height: 1; cursor: pointer; }
 .src-del:hover { color: var(--bad); border-color: var(--bad); }
@@ -390,6 +390,7 @@ table.compare .no { color: var(--muted); }
 .src-foot { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; justify-content: space-between; }
 .src-total { margin: 0; }
 .sources.error { border-color: var(--bad); }
+.field.sources.error select { border-color: var(--rule); }
 @media (max-width: 560px) {
   .src-row { grid-template-columns: minmax(0, 1fr) 44px; }
   .src-row .input-affix { grid-column: 1; }

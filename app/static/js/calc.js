@@ -29,14 +29,14 @@
     if (rows) {
       form.querySelector("[data-src-add]").addEventListener("click", function () {
         rows.appendChild(tpl.content.cloneNode(true));
-        var sel = rows.lastElementChild.querySelector("select"); if (sel) sel.focus();
+        var amount = rows.lastElementChild.querySelector("input"); if (amount) amount.focus();
         total();
       });
       rows.addEventListener("click", function (e) {
         var b = e.target.closest("[data-src-del]"); if (!b) return;
         var r = b.closest(".src-row"), next = r.nextElementSibling || r.previousElementSibling;
         r.remove(); total();
-        if (next) next.querySelector("select").focus();
+        if (next) next.querySelector("input").focus();
       });
       rows.addEventListener("input", total);
       total();
@@ -119,7 +119,7 @@
     var bad = form.querySelector(".field.error"), to = bad || g;
     if (!to) return;
     to.scrollIntoView({ block: "start" });
-    var box = bad && bad.querySelector("input, select");
+    var box = bad && (bad.querySelector("input") || bad.querySelector("select"));
     if (box) box.focus({ preventScroll: true });
   }
 })();
