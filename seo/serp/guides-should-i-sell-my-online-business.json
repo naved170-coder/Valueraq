@@ -56,7 +56,8 @@
   "Disclosure: selling a business you know is unviable can involve dishonesty and lawsuit risk, so fix the problem or disclose it first"
  ],
  "collected": "2026-12-13",
- "applied": null,
+ "applied": "2026-12-14",
+ "applied_note": "Added keep-and-grow levers, competition check, fading-industry and known-problem disclosure sections; new title and description",
  "previous_applied": "2026-11-26: Added 3-year keep vs sell table; new title and description",
  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
 }

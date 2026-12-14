@@ -1,7 +1,7 @@
 ---
 title: AI Business Valuation Methods
-meta_title: AI Business Valuation Methods: 5 Compared + Worked Example
-meta_description: Five AI business valuation methods compared, with one example valued three ways and why big-company AI multiples do not fit small tools. Free tool.
+meta_title: AI Business Valuation Methods: 5 Compared + Checklist
+meta_description: Five AI business valuation methods compared, one example valued three ways, and a checklist for data, ownership and handover. Free calculator included.
 h1: AI Business Valuation Methods
 section: Valuation
 cluster: ai
@@ -9,7 +9,7 @@ order: 10
 answer: AI businesses are valued in five main ways: an ARR multiple discounted for gross margin and model-provider dependence, a profit multiple, the cost to rebuild the product, strategic or acquihire value to a specific buyer, and discounted cash flow. Small AI businesses with subscription revenue are usually priced on a discounted ARR multiple and checked against profit and rebuild cost.
 published: 2026-10-04
 keywords: ai business valuation methods, ai valuation methods, how to value an ai company
-updated: 2026-11-26
+updated: 2026-12-14
 methodology_version: 1.0
 related: /tools/ai-business-valuation/, /guides/ai-business-valuation/, /guides/saas-valuation-methods/, /guides/saas-valuation/, /guides/revenue-vs-profit-multiples/, /businesses-for-sale/ai-businesses/, /glossary/gross-margin/, /glossary/arr/
 cta: /tools/ai-business-valuation/
@@ -40,6 +40,17 @@ Each method below handles these problems differently, and none handles all four.
 | Cost to rebuild | What a competitor would spend to copy it | Thin products; setting a floor or ceiling | Ignores customers and distribution |
 | Strategic or acquihire value | What it's worth to one specific buyer | Products with unique data, team or users | Can't be estimated from the outside |
 | Discounted cash flow | Forecast cash flows | Larger AI businesses with long retention data | Forecasts are weakest where change is fastest |
+
+## Other approaches you may hear about
+
+Two more approaches come up in larger deals. Neither is one of the five above for a small AI tool, but a buyer or adviser may mention them.
+
+| Approach | How it works | What it needs | Why it is hard for a small AI tool |
+|---|---|---|---|
+| Comparable deals (precedent transactions) | Looks at what similar businesses actually sold for | Sale prices and financial figures for several similar deals | Private sale terms are often not published, and AI products differ widely |
+| Asset or IP-weighted value | Adds up what the business owns, such as code, data, models, domain and brand | Clear proof of ownership and some way to price each item | An asset can be worth little if it earns nothing and is easy to copy |
+
+If someone quotes a comparable deal, ask what the business earned, how fast it was growing, which model it depended on and how the price was paid. Without those, the number tells you little.
 
 ## 1. ARR multiple with a margin and dependence discount
 
@@ -122,6 +133,26 @@ Three methods give roughly $45,000, $72,000 to $120,000, and $121,000 to $362,00
 Headlines about AI company valuations usually describe venture-funded companies with very large revenue, large teams and investors pricing in years of expected growth. A small AI tool with a few thousand dollars of monthly revenue, one owner and one model provider is a different kind of asset. It is usually bought by an individual or a small company for the income it produces, so the price follows earnings and risk, not a funding-round narrative.
 
 That is why {{BRAND}}'s default range for AI businesses is 1.5x to 4.5x ARR, not a venture-scale figure. Treat any multiple quoted for a large AI company as a statement about that company. It is not a ceiling or a target for yours.
+
+## Check these before you pick a number
+
+A method only works if the business can be handed over and keeps working. These points can move a price up or down, and the tool does not score the last four for you.
+
+| Check | What helps the price | What hurts it |
+|---|---|---|
+| Model provider | You can switch providers, or run your own model | One provider, no tested fallback |
+| Data | Data the business has the right to use, that rivals cannot easily get | Data with unclear rights, or nothing a rival could not collect |
+| Privacy and regulation | A privacy policy that matches what the product does, and known rules for your field | Sensitive user data handled with no clear basis |
+| Ownership | Signed transfer of rights for code, prompts and fine-tuned models from everyone who built them | A contractor who may still own part of it |
+| Handover | Written documentation of prompts, pipelines, accounts and costs | Only the founder knows how it runs |
+
+**Checklist before you ask for a price:**
+
+- [ ] A second model provider tested, or a written plan for one
+- [ ] A list of every data source and your right to use it
+- [ ] Legal advice on privacy rules if the product handles personal or sensitive data
+- [ ] Signed ownership documents from contractors
+- [ ] A handover document another developer could follow
 
 ## Which method to start with
 

@@ -46,7 +46,8 @@
   "Transferability and technical diligence before pricing: AI system documentation, knowledge transfer, team retention and IP ownership (QuietLight, FE International)"
  ],
  "collected": "2026-12-13",
- "applied": null,
+ "applied": "2026-12-14",
+ "applied_note": "Added comparable-deal and asset/IP approaches, a data/ownership/handover check table and checklist; new title and description",
  "previous_applied": "2026-11-06: Added why venture-scale multiples do not fit small AI tools, a which-method-to-start-with table, common mistakes and 3 more FAQs; new title and description.",
  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
 }

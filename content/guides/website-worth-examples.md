@@ -10,7 +10,7 @@ page_type: article
 answer: A website that earns money is usually worth a multiple of its yearly profit. On VALUERAQ's default assumptions that is 2.5 to 4.0 times annual profit before adjustments, so a site that clears $2,400 a month starts at roughly $72,000 to $115,000. Age, growth, owner time and reliance on one traffic source then move the figure up or down.
 keywords: website worth examples, website valuation examples, website value examples
 published: 2026-10-06
-updated: 2026-11-19
+updated: 2026-12-14
 publish_at: 2026-10-06T01:00Z
 image: /static/img/articles/website-worth-examples.png
 image_alt: Featured image for the guide How Much Is My Website Worth, with seven worked examples
@@ -200,6 +200,8 @@ The same factors work in reverse. In the order most owners can act on them:
 The guide to [increasing website value before selling](/guides/increase-website-value-before-selling/) covers each step in more depth.
 
 ## How to get your own number
+
+For a fast first look at [website worth](/calculators/website-worth-calculator/), start with the free calculator.
 
 1. Add up net profit for the last 12 months and divide by 12. Leave your own pay out of the costs.
 2. Compare the latest three months of revenue with the same three months a year ago to get the trend.

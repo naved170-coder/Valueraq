@@ -9,7 +9,7 @@ order: 4
 answer: Most small digital businesses are valued with the market-multiple method, where a financial metric (usually annual profit, sometimes annual recurring revenue) is multiplied by a figure reflecting the business's risk and growth. Other methods, such as discounted cash flow or asset-based valuation, are used less often for small online businesses but help in specific cases.
 published: 2026-09-30
 keywords: digital business valuation, how to value an online business, how to value a digital business, online business valuation methods
-updated: 2026-12-07
+updated: 2026-12-14
 methodology_version: 1.0
 related: /tools/, /calculators/, /glossary/sde/, /glossary/ebitda/, /guides/revenue-vs-profit-multiples/, /tools/app-valuation/, /tools/newsletter-valuation/, /tools/ecommerce-valuation/
 cta: /tools/
@@ -19,6 +19,8 @@ cta_text: Choose the valuation tool for your type of business and see the method
 ## Key takeaway
 
 A digital business is any business that earns most of its revenue online: websites, SaaS, AI products, apps, newsletters and ecommerce stores. Small digital businesses are usually valued as **earnings × multiple**, where the multiple reflects how confident a buyer can be that earnings will continue and grow.
+
+For a quick [digital valuation](/tools/) from your own figures, pick the free tool that matches your business type.
 
 ## The three valuation methods
 

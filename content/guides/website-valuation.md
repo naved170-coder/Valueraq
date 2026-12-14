@@ -9,7 +9,7 @@ keywords: how to value a website, website valuation, website valuation formula, 
 order: 1
 answer: Most small websites are valued by multiplying their annual net profit by a multiple, typically a few times annual profit, and then moving that multiple up or down for the site's age, growth, traffic sources, monetization and the owner's workload. Traffic and revenue matter because they drive profit and signal risk, but profit is the number buyers pay for.
 published: 2026-09-30
-updated: 2026-12-07
+updated: 2026-12-14
 methodology_version: 1.0
 related: /tools/website-valuation/, /businesses-for-sale/websites/, /guides/digital-business-due-diligence/, /guides/revenue-vs-profit-multiples/
 cta: /tools/website-valuation/
@@ -19,6 +19,8 @@ cta_text: Estimate your website's value with the free Website Valuation Tool. It
 ## Key takeaway
 
 Website valuation is the process of estimating the economic value of a website or online business based on factors such as revenue, profit, traffic, growth, risk and business model. For a profitable site, the usual method is **value = annual net profit × multiple**. The skill lies in choosing the multiple: it should reflect how confident a buyer can be that today's profit will continue.
+
+For a quick estimate of your [website worth](/calculators/website-worth-calculator/) from monthly profit, use the free calculator.
 
 ## Why profit, not traffic, is the starting point
 

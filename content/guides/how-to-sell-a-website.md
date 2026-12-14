@@ -9,7 +9,7 @@ order: 21
 answer: To sell a content, affiliate or ad-funded website, gather 12 months of revenue, cost and traffic records, tidy the site and its accounts, price it from its average monthly profit, write a factual listing, answer buyer questions with read-only access to your data, agree terms in a letter of intent and a purchase agreement, and close through escrow while you transfer the domain, hosting, content and accounts in an agreed order.
 published: 2026-10-04
 keywords: how to sell a website, sell website, how to sell my website, steps to sell a website
-updated: 2026-12-07
+updated: 2026-12-14
 methodology_version: 1.0
 related: /tools/website-valuation/, /guides/website-valuation/, /guides/selling-digital-businesses/, /guides/ways-to-sell-a-digital-business/, /businesses-for-sale/websites/, /sell/, /glossary/escrow/, /glossary/letter-of-intent/
 cta: /tools/website-valuation/
@@ -85,6 +85,8 @@ If the tool's adjustments lower the multiple, for example because most visits co
 Look at which adjustments pull your multiple down. If 85% of your visits come from one search engine, or the site needs 30 hours of your week, a buyer will raise it. Decide whether to fix it before listing or to price it in.
 
 Set an asking price you can defend from your own sheet. A price inside the range the tool gives is easier to justify than one based on your best month.
+
+If you want more background first, see our guides on [how to value a website business](/guides/).
 
 ## Step 4: Write the listing
 

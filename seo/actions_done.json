@@ -208,5 +208,20 @@
     "id": "7f5b2958644c",
     "date": "2026-12-10",
     "note": "Linked 'business valuation software' to /tools/ from the books clean-up guide and the valuation calculator accuracy guide"
+  },
+  {
+    "id": "2ab1f8f2876f",
+    "date": "2026-12-14",
+    "note": "Linked 'how to value a website business' to /guides/ from the website valuation methods and website selling guides"
+  },
+  {
+    "id": "52c9d22372d1",
+    "date": "2026-12-14",
+    "note": "Linked 'digital valuation' to /tools/ from the business valuation and ways-to-sell guides"
+  },
+  {
+    "id": "010368379271",
+    "date": "2026-12-14",
+    "note": "Linked 'website worth' to /calculators/website-worth-calculator/ from the website valuation and worth-examples guides"
   }
 ]

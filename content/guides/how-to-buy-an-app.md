@@ -1,7 +1,7 @@
 ---
 title: How to Buy an App: What to Check Before You Pay
-meta_title: How to Buy an App: 12 Checks + Apple vs Google Transfer
-meta_description: How to buy an app: check payouts, subscribers, installs and transfer rules before you pay, with Apple vs Google compared and an example. Free calculator.
+meta_title: How to Buy an App: 12 Checks + Payback Example
+meta_description: How to buy an app: check payouts, subscribers, rank history and transfer rules, work out the payback period and compare Apple vs Google. Free calculator.
 h1: How to Buy an App: What to Check Before You Pay
 section: Buying
 cluster: app
@@ -10,7 +10,7 @@ page_type: article
 answer: To buy an app, ask for 12 months of store payout statements, check how much of the profit is subscriptions and how many subscribers leave, see where installs come from, price it with a profit multiple, agree terms in writing, pay through escrow and move ownership with Apple's or Google's own transfer process.
 keywords: how to buy an app, mobile apps for sale, buy an app business, buying an app checklist, app for sale
 published: 2026-11-11
-updated: 2026-12-05
+updated: 2026-12-14
 publish_at: 2026-11-11T01:00Z
 image: /static/img/articles/how-to-buy-an-app.png
 image_alt: Featured image for the guide How to Buy an App
@@ -55,6 +55,14 @@ Apps earn money in different ways, and the way changes how risky the profit is. 
 Platform matters too. An app available on both major stores adds 3% in the tool, because it is not tied to one store's rules. These adjustments are VALUERAQ's editorial assumptions, set out in the [methodology](/methodology/). They are not market data.
 
 Decide how much of the app you can run yourself. If you cannot read code, plan to hire a developer before you buy, or choose an app where the seller will stay on for a while.
+
+### Early-stage or established app?
+
+| Type | What you get | Main risk | Plan for |
+|---|---|---|---|
+| Early-stage | A lower price and room to grow | Little history, so profit is unproven | Time and money to find users |
+| Established and steady or growing | A record you can check | A higher price | Keeping what already works |
+| Established but flat or falling | A cheaper asking price | The decline may continue | A turnaround budget |
 
 ## Step 2: Find apps for sale
 
@@ -116,6 +124,25 @@ A subscription count alone tells you little. Ask how many people cancel each mon
 ### Look hard at where installs come from
 
 If most installs come from a single paid channel, the app depends on that channel's prices and rules. Ask what happens to installs and profit when ad spend is cut. Reading install sources is the same skill as judging [platform risk](/glossary/platform-risk/): the less one outside company controls the income, the safer it is.
+
+### Test the app and its market yourself
+
+- **Use it.** Install it on a real phone, sign up, pay and cancel. Note bugs, crashes and confusing screens.
+- **Watch others use it.** Ask a few people who fit the audience to try it, and see where they get stuck or give up.
+- **Read the reviews.** Repeated complaints show what you would have to fix, and repeated requests show what is missing.
+- **Count the rivals.** Search each store for what the app does. Many near-copies make it harder to keep installs.
+- **Look at rank history.** Ask for category rankings over 12 months. A sudden jump can be a real feature or promotion, or it can be bought or manipulated installs, so ask what caused it.
+- **Check the seller's past.** If the marketplace shows earlier sales, look at them, and ask the seller what happened to those apps.
+
+### Work out the payback period
+
+Count the full cost, not only the price. Using the example above, suppose you also expect to spend $12,000 on bug fixes and a redesign. That figure is invented for the example.
+
+**Total cost = $120,000 + $12,000 = $132,000**
+
+**Payback = $132,000 ÷ $48,000 a year = 2.75 years**
+
+This assumes profit holds and that $48,000 is what is left after running costs. If profit fell to $36,000 a year, payback would take about 3.7 years ($132,000 ÷ $36,000). It also ignores tax and the value of your own time.
 
 ## Step 5: Check the store transfer rules before you make an offer
 

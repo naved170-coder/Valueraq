@@ -1,7 +1,7 @@
 ---
 title: Should You Sell Your Online Business or Keep It?
-meta_title: Should I Sell My Online Business? Sell vs Keep
-meta_description: Should I sell my online business? Compare a sale price with three years of profit kept, then use the decision checklist. Check its value free.
+meta_title: Should I Sell My Online Business? Sell vs Keep Test
+meta_description: Should I sell my online business? Compare a sale price with three years of kept profit, then check growth options and competition. Free calculator included.
 h1: Should You Sell Your Online Business or Keep It?
 section: Quick answers
 cluster: selling
@@ -10,7 +10,7 @@ page_type: reference
 answer: Sell if the price you would receive is worth more to you than the profit you would earn by keeping the business, after counting your hours and the risks you carry. Keep it if the business pays you well, is stable, and you still want to run it.
 keywords: should i sell my online business, sell or keep a business, sell my website or keep it, selling an online business decision
 published: 2026-10-30
-updated: 2026-12-05
+updated: 2026-12-14
 image: /static/img/articles/should-i-sell-my-online-business.png
 image_alt: Featured image for the quick answer on whether to sell your online business or keep it
 score: 8.5
@@ -51,6 +51,29 @@ Using the example above, with invented profit paths (not forecasts):
 | Profit falls 20% a year | $97,600 | $30,400 less |
 
 Keeping only wins if profit grows. The sale price is paid now, with no traffic risk.
+
+## If you keep it: what would you actually do?
+
+"Keep and grow" is only worth something if you have a plan. Write down which of these you would do, and what each costs you.
+
+| Lever | What it costs | Sign it is worth trying |
+|---|---|---|
+| Add a second traffic channel (email, social, paid ads) | Weeks of work, plus any ad spend | Most visitors come from one source |
+| Add a product or service | Build time, stock or support | Customers already ask for something you do not sell |
+| Sell through another channel (marketplace or retail) | Fees, margin and new admin | The product sells well where you are now |
+| Improve listings, pages and search | Your time or a freelancer | Older pages are slipping or poorly written |
+
+If you would not really do any of these, do not count the growth when you compare keeping with selling.
+
+## Check the competition first
+
+If rivals are gaining, list your strengths, weaknesses, opportunities and threats (a SWOT) on one page. Then ask whether a narrower niche would let you stand out. A focused rebrand takes time and may not work, so set a date to judge it. If you cannot see a way to hold your position, selling sooner is worth considering.
+
+A fading industry does not make a sale impossible, but buyers are likely to offer less for income they expect to shrink. Compare the offer with what you could earn by running the business down: stop spending on growth, keep costs low and collect the profit while it lasts.
+
+## Selling a business with a known problem
+
+Do not hide it. Selling a business you know cannot keep earning, without saying so, can be dishonest and can lead to a legal claim. Fix the problem first, or disclose it clearly in writing and let the price reflect it. Ask an attorney what you must tell a buyer.
 
 ## What to weigh besides the price
 

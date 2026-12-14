@@ -51,7 +51,8 @@
   "How to Find Apps for Sale"
  ],
  "collected": "2026-12-13",
- "applied": null,
+ "applied": "2026-12-14",
+ "applied_note": "Added early vs established table, test-the-app and rank-history checks, payback example; new title and description",
  "previous_applied": "2026-12-05: Added Apple vs Google transfer comparison, revenue cut-off section, third-party account handover and time-to-buy FAQ; new title and description",
  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped."
 }

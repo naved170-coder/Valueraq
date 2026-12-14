@@ -3433,30 +3433,6 @@
     {
      "kind": "guides",
      "type": "Article",
-     "slug": "who-buys-online-businesses",
-     "title": "Who Buys Online Businesses? A Guide to Acquirers",
-     "primary_keyword": "who buys online businesses",
-     "secondary_keywords": [
-      "acquiring business"
-     ],
-     "cluster": "selling",
-     "section": "Selling",
-     "words": "1,500-2,500",
-     "tool_link": "/guides/how-to-sell-a-website/",
-     "brief": "Who acquires small online businesses (individual buyers, holding companies, strategic acquirers, marketplaces and brokers' clients), what each type pays attention to, and how a seller can reach each. Sellers see who is likely to buy; buyers see who they compete with.",
-     "hold": false,
-     "hold_reason": "",
-     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
-     "images": "1 featured image + 1 or 2 charts"
-    }
-   ]
-  },
-  {
-   "day": 92,
-   "pages": [
-    {
-     "kind": "guides",
-     "type": "Article",
      "slug": "where-to-buy-and-sell-websites",
      "title": "Where to Buy and Sell Websites: Top Sites Compared",
      "primary_keyword": "where to buy and sell websites",
@@ -3479,7 +3455,7 @@
    ]
   },
   {
-   "day": 93,
+   "day": 92,
    "pages": [
     {
      "kind": "guides",
@@ -3497,6 +3473,30 @@
      "words": "1,500-2,500",
      "tool_link": "/tools/website-valuation/",
      "brief": "Options for getting a formal number instead of a DIY estimate: calculator, broker opinion, accountant, professional appraiser. What each gives, what it usually costs (ask-for-a-quote only, no invented prices), when each is worth it. Distinct from /guides/how-accurate-is-a-business-valuation-calculator/; link to it.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 93,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "who-buys-online-businesses",
+     "title": "Who Buys Online Businesses? A Guide to Acquirers",
+     "primary_keyword": "who buys online businesses",
+     "secondary_keywords": [
+      "acquiring business"
+     ],
+     "cluster": "selling",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/guides/how-to-sell-a-website/",
+     "brief": "Who acquires small online businesses (individual buyers, holding companies, strategic acquirers, marketplaces and brokers' clients), what each type pays attention to, and how a seller can reach each. Sellers see who is likely to buy; buyers see who they compete with.",
      "hold": false,
      "hold_reason": "",
      "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
