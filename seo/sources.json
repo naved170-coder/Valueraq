@@ -382,6 +382,115 @@
    "facts": [
     "Registrars must provide a reasonable way for name holders to remove lock status."
    ]
+  },
+  {
+   "id": "flippa-sell",
+   "title": "Flippa, Sell your business",
+   "url": "https://flippa.com/sell-your-business/",
+   "verified": "2026-12-14",
+   "quotes": [
+    "As low as 3%",
+    "400,000+ Weekly Buyers",
+    "Deals done in 193 countries with 67% of them cross-border"
+   ]
+  },
+  {
+   "id": "flippa-pricing-help",
+   "title": "Flippa Help Center, Pricing, escrow fees and buyer verification",
+   "url": "https://support.flippa.com/hc/en-us/articles/360000774276",
+   "verified": "2026-12-14",
+   "quotes": [
+    "Their cost and availability depend on the asset type and your asking or reserve pricing",
+    "Our Success Fees are mandatory and charged depending on the final sale value"
+   ]
+  },
+  {
+   "id": "ef-requirements",
+   "title": "Empire Flippers, Business listing requirements",
+   "url": "https://empireflippers.com/business-listing-requirements/",
+   "verified": "2026-12-14",
+   "quotes": [
+    "To be eligible, your business must earn at least $24,000 per year in net profit",
+    "We require a minimum of 12 months of revenue history."
+   ]
+  },
+  {
+   "id": "ef-sell",
+   "title": "Empire Flippers, Sell your site",
+   "url": "https://empireflippers.com/sell-your-site",
+   "verified": "2026-12-14",
+   "quotes": [
+    "There is no listing fee. You pay a commission only when your business sells.",
+    "we ask for only 2 months of exclusivity"
+   ]
+  },
+  {
+   "id": "acquire-seller-pricing",
+   "title": "Acquire.com, Seller pricing",
+   "url": "https://acquire.com/seller-pricing",
+   "verified": "2026-12-14",
+   "quotes": [
+    "The closing fee is a percentage of the total purchase price (or transaction value) and is due in full at closing.",
+    "only pay the closing fee if you sell your business"
+   ]
+  },
+  {
+   "id": "bizbuysell-listing-faq",
+   "title": "BizBuySell, Create a listing FAQ",
+   "url": "https://www.bizbuysell.com/create-a-listing-FAQ/",
+   "verified": "2026-12-14",
+   "quotes": [
+    "Basic listings are $74.95/month",
+    "we only charge advertising fees",
+    "We are not a brokerage firm"
+   ]
+  },
+  {
+   "id": "bfs-us-faq",
+   "title": "BusinessesForSale.com US, Seller FAQs",
+   "url": "https://US.BusinessesForSale.com/us/sell/faqs.aspx",
+   "verified": "2026-12-14",
+   "quotes": [
+    "Prices start from $199 a month"
+   ]
+  },
+  {
+   "id": "bfs-uk-faq",
+   "title": "BusinessesForSale.com UK, Seller FAQs",
+   "url": "https://UK.BusinessesForSale.com/uk/sell/faqs.aspx",
+   "verified": "2026-12-14",
+   "quotes": [
+    "Prices start from £249 a month"
+   ]
+  },
+  {
+   "id": "seek-private-seller",
+   "title": "SEEK Business, Private seller information",
+   "url": "https://www.seekbusiness.com.au/private-seller-info",
+   "verified": "2026-12-14",
+   "quotes": [
+    "No, we do not charge commission and there are no hidden fees.",
+    "170,000+potential buyers visit every month"
+   ]
+  },
+  {
+   "id": "sedo-sell",
+   "title": "Sedo, It pays to sell at Sedo",
+   "url": "https://sedo.com/us/sell-domains/it-pays-to-sell-at-sedo",
+   "verified": "2026-12-14",
+   "quotes": [
+    "a competitive commission starting at just 10%, capped at 20%"
+   ]
+  },
+  {
+   "id": "quietlight-sell",
+   "title": "Quiet Light, Sell your business",
+   "url": "https://quietlight.com/sell/",
+   "verified": "2026-12-14",
+   "quotes": [
+    "90-day agreement",
+    "No long-term contracts or commitments."
+   ]
   }
  ]
 }

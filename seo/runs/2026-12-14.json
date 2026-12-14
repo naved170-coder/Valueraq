@@ -1,0 +1,33 @@
+{
+  "summary": "Wrote 1 article (where to buy and sell websites), held until you approve it because it names other marketplaces and their fees.",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/where-to-buy-and-sell-websites/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.8,
+      "duplicate": "pass (closest: /guides/how-to-choose-a-business-marketplace/, /guides/how-to-buy-a-website/, /guides/valueraq-vs-flippa/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": ["where to buy and sell websites", "sites to sell", "buy sites", "websites buying", "buy sites direct"],
+      "note": "Held for approval: names marketplaces and brokers with their fees and entry rules, taken from their own pages on 14 December. Releases 2026-12-15T01:00Z once approved."
+    }
+  ],
+  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 162 passed",
+    "SEO audit: 0 critical, 0 warnings (297 URLs)",
+    "seo-check: 0 problems",
+    "Internal links: 0 problems found by seo-check and audit",
+    "External links: 11 sources found by web search and read tonight (some as recent stored copies)"
+  ],
+  "improved": 0,
+  "notes": [
+    "Please review and approve the new article in Admin -> Approvals.",
+    "Improvement research running out: no unapplied page research files are left, so 0 pages were improved instead of 10. Collect more in the next owner session (pages Google shows at positions 4-30 first).",
+    "No reference-page topics have saved research, so no reference pages were written.",
+    "Rankings snapshot (data to 13 Dec): 12 clicks from 4,773 impressions in the last 7 days, CTR 0.25%, average position 49.9."
+  ],
+  "status": "done"
+}
