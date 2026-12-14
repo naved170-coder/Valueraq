@@ -1893,6 +1893,16 @@ Body text for the test page. It links to the [methodology](/methodology/).
         with self.app.app_context():
             self.assertNotIn("/guides/zz-test-held/", [d.path for d in self.seoauto.pending()])
 
+    def test_released_page_is_live_until_the_owner_rejects_it(self):
+        self.write("zz-test-held", "hold: yes\nreleased: yes\nhold_reason: Mentions a competitor price")
+        url = "/guides/zz-test-held/"
+        anon = self.app.test_client()
+        self.assertEqual(anon.get(url).status_code, 200)
+        tok = self.admin()
+        self.assertIn("Reject takes it off the site", self.client.get("/admin/approvals/").get_data(as_text=True))
+        self.client.post("/admin/approvals/", data=dict(csrf=tok, path=url, action="reject"))
+        self.assertEqual(anon.get(url).status_code, 404)
+
     def test_approvals_need_admin_and_a_real_held_page(self):
         self.assertIn(self.client.get("/admin/approvals/").status_code, (302, 403, 404))
         tok = self.admin()

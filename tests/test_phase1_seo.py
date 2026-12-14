@@ -292,7 +292,7 @@ class Item27ThinGuides(Base):
         for slug in EXPANDED:
             d = content.load("guides", slug)
             r = self.client.get(f"/guides/{slug}/")
-            self.assertEqual(r.status_code, 404 if d.held else 200, slug)
+            self.assertEqual(r.status_code, 404 if d.held and not d.released else 200, slug)
             if d.held:
                 self.assertTrue(d.hold_reason, slug)
 

@@ -80,7 +80,7 @@ def state(doc):
     decision = content.decisions().get(doc.path)
     if doc.held and decision == "rejected":
         return "rejected", "Rejected"
-    if doc.held and decision != "approved":
+    if doc.held and decision != "approved" and not doc.released:
         return "waiting", "Waiting for your approval"
     return "scheduled", f"Goes live {local_time(doc.publish_ts)}"
 
@@ -262,7 +262,7 @@ def validate():
                     bad(f"links to {href}, which does not exist")
                 elif target.publish_ts is not None and target.publish_ts > max(ts, time.time()):  # fine once both are live
                     bad(f"links to {href}, which goes live later than this page")
-                elif target.held and content.decisions().get(target.path) != "approved" and not d.held:
+                elif target.held and content.awaiting(target) and not d.held:
                     bad(f"links to {href}, which is waiting for approval")
     for day, paths in per_day.items():
         if len(paths) > MAX_PER_DAY:

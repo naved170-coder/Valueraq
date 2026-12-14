@@ -114,6 +114,11 @@ class Doc:
         return str(self.meta.get("hold", "")).strip().lower() in ("yes", "true", "1")
 
     @property
+    def released(self):
+        """A held page Rehan published on the owner's authority. The owner's Reject still takes it down."""
+        return str(self.meta.get("released", "")).strip().lower() in ("yes", "true", "1")
+
+    @property
     def author(self):
         return AUTHORS.get(self.meta.get("author", "editorial"), AUTHORS["editorial"])
 
@@ -211,9 +216,15 @@ def is_live(doc):
         return False  # unreadable timer: stay hidden rather than publish by accident
     if ts is not None and ts > _now():
         return False
-    if doc.held and decisions().get(doc.path) != "approved":
+    return not (doc.held and awaiting(doc))
+
+
+def awaiting(doc):
+    """True while a held page must stay off the site: rejected, or neither approved nor released."""
+    decision = decisions().get(doc.path)
+    if decision == "approved":
         return False
-    return True
+    return decision == "rejected" or not doc.released
 
 
 @lru_cache(maxsize=1)
