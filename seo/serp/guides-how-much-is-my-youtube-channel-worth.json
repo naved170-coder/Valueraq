@@ -1,0 +1,41 @@
+{
+ "page": "guides/how-much-is-my-youtube-channel-worth",
+ "query": "youtube channel valuation; what is my youtube channel worth",
+ "results": [
+  "flippa.com",
+  "vidiq.com",
+  "get.pelcro.com",
+  "collabpals.com",
+  "producthunt.com",
+  "blog.gamesight.io",
+  "empireflippers.com",
+  "overseeros.com"
+ ],
+ "studied": [
+  {
+   "url": "https://flippa.com/blog/how-much-is-my-youtube-channel-worth-a-complete-valuation-guide/",
+   "words": null,
+   "has": [
+    "valuation formula written as (monthly profit x 12-36 months) + engagement premium; says channels usually sell for about 1 to 3 years of monthly profit",
+    "says there is no one-size-fits-all formula; method is based on profit, audience engagement and niche strength",
+    "key factors: monthly views and engagement, subscriber growth and audience quality, niche and market demand, revenue streams, brand partnerships, original content and IP",
+    "section comparing YouTube niches on profitability and market demand",
+    "says channels passing 100K+ subscribers or 1M+ monthly views often sell for higher multiples",
+    "sections on increasing channel value, common valuation mistakes, and when to sell"
+   ],
+   "figures": "worked figures on the page: $2,000 monthly profit gives $24,000 to $72,000; $3,000 monthly profit gives $36,000 to $108,000; FAQ says most channels sell for 12 to 36 times monthly profit; a per-niche average RPM table (figures on page, not copied here)"
+  }
+ ],
+ "gaps": [
+  "Add an engagement and audience-quality factor. Our page prices the channel on profit and risk (platform, face, sponsor) but does not say how engagement or audience quality affects the price, which a buyer will ask about.",
+  "Add a niche factor. Our page covers RPM only as an explainer; it has no section on how the channel's niche or market demand changes the multiple, which is a key value driver on the competing page.",
+  "Add a section on what a higher price tier looks like (scale of subscribers or views) and how that changes the buyer's view, with a note that subscriber count alone does not set the price, as our FAQ already says."
+ ],
+ "titles": [
+  "how-much-is-my-youtube-channel-worth.md title: How Much Is My YouTube Channel Worth? Profit Multiples and Transfer Risks",
+  "Sell Your Online Business With Flippa (search title for the YouTube valuation guide page)"
+ ],
+ "collected": "2026-12-14",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied.",
+ "applied": null
+}

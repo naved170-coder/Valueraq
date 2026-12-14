@@ -1,34 +1,42 @@
 {
  "page": "guides/how-long-to-sell-an-online-business",
- "query": "how long does it take to sell an online business",
+ "query": "how long to sell an online business",
  "results": [
-  "quietlight.com how long to sell a website",
-  "flippa.com how long does it take to sell a business",
-  "websiteclosers.com length of time and confidentiality",
-  "exitbid.io timelines by route",
-  "intelligent.co.uk"
+  "quietlight.com",
+  "flippa.com",
+  "shopify.com",
+  "bizbuysell.com",
+  "empireflippers.com",
+  "websiteclosers.com",
+  "ecommerce-platforms.com",
+  "entrepreneur.com",
+  "exitbid.io"
  ],
  "studied": [
   {
-   "url": "quietlight.com/how-long-to-sell-a-website",
-   "words": 900,
+   "url": "https://exitbid.io/blog/how-long-does-it-take-to-sell-an-online-business",
+   "words": null,
    "has": [
-    "closing time data across 50 closings",
-    "double-hump pattern",
-    "adjustments after ~2 months",
-    "positioning impacts price"
+    "timeline is split into three parts per route: market phase (finding a buyer), close and transfer, and a realistic total",
+    "compares routes: full brokerage, traditional broker process, negotiation marketplaces, free classifieds with no deadline, and timed auction",
+    "says listings on negotiation marketplaces often sit before offers arrive; diligence, escrow and handover run about 30 to 60 days",
+    "notes a full brokerage has a minimum exclusivity period and a migration step after sale",
+    "covers what a deadline changes and steps that compress the clock",
+    "has a FAQ"
    ],
-   "figures": "30-90 days listing to close if well positioned; 120-150 days after adjustments (their data)"
+   "figures": "durations stated per route in weeks and months (totals on page, not copied here)"
   }
  ],
  "gaps": [
-  "Add timeline table by stage and by route (marketplace, broker, direct) as typical patterns",
-  "What speeds a sale up (ready data room, realistic price) and slows it (price changes, missing records)",
-  "Handover and earn-out time after closing",
-  "FAQ"
+  "Give a duration per route. Our route table lists where time is spent but says the numbers are patterns only, so a reader cannot compare how long a marketplace, broker or direct sale takes.",
+  "Cover time-boxed routes. Our route section has no timed auction or fixed-deadline option, and no route with no deadline, which change how long the sale can run.",
+  "Break the market phase out as its own stage estimate. Our page's stage 2 covers finding a buyer, but the competing page separates that phase from close and transfer when it gives a total."
  ],
- "collected": "2026-11-04",
- "applied": "2026-11-14",
- "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
- "applied_note": "Added route-by-route timeline table, post-closing handover/earnout section, speed-up checklist and FAQs."
+ "titles": [
+  "how-long-to-sell-an-online-business.md title: How Long Does It Take to Sell an Online Business?",
+  "How Long Does It Take to Sell an Online Business? (2026 Timelines by Route) (search title for the timeline page)"
+ ],
+ "collected": "2026-12-14",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied.",
+ "applied": null
 }

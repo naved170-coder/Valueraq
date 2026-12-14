@@ -1,21 +1,41 @@
 {
-  "page": "guides/when-to-sell-an-online-business",
-  "query": "when to sell my online business",
-  "results": [
-    "quietlight.com when is the best time to sell my online business",
-    "blackenterprise.com how to know when to sell",
-    "flippa.com when to sell a business",
-    "websiteclosers.com choose the right timing",
-    "flippa.com 3-phase exit timeline"
-  ],
-  "studied": [],
-  "gaps": [
-    "Signals table (rising trend = best time, before a known risk, before burnout) with how each affects the multiple in our method",
-    "12-24 month exit timeline",
-    "Worked example: selling during growth vs after a decline; FAQ"
-  ],
-  "collected": "2026-11-04",
-  "applied": "2026-11-25",
-  "note": "Search results come from Claude's web search, which is not Google; the strongest relevant pages were studied, junk sites skipped.",
-  "applied_note": "Added signals table, 12-24 month timeline, growth vs decline example, FAQ; new title and description."
+ "page": "guides/when-to-sell-an-online-business",
+ "query": "when to sell online business",
+ "results": [
+  "shopify.com",
+  "business.sparklight.com",
+  "quietlight.com",
+  "flippa.com",
+  "entrepreneur.com",
+  "blackenterprise.com",
+  "blog.payoneer.com",
+  "medium.com"
+ ],
+ "studied": [
+  {
+   "url": "https://flippa.com/blog/when-to-sell-a-business/",
+   "words": null,
+   "has": [
+    "five signs a business is ready to sell: numbers up and growing; market stability and clear demand; business or owner has outgrown each other; the right buyer has shown interest; legal loose ends are tied up",
+    "other personal reasons to sell: retirement, health issues, lifestyle change, or foreseen market shifts",
+    "advice to observe all five signs, or two or three if moving quickly",
+    "warns that taking too long to sell can lower value and not to wait until funding or management becomes hard",
+    "suggests judging buyers on ease of negotiation, payment terms and reputation",
+    "says hands-off owners typically warrant a higher multiple"
+   ],
+   "figures": "valuation formula (net profit x multiple) + assets; cites a BLS figure that 50% of small businesses close in year five and a 2021 CB Insights survey on founders shutting down for lack of cash (figures on page, not copied here)"
+  }
+ ],
+ "gaps": [
+  "Add the market and demand signal. Our signs-the-timing-is-good list covers profit, records, and choice to sell, but not market demand or whether a stable market favours a sale now.",
+  "Add the buyer and legal signals. Our page has no sign about the quality of interested buyers or about clearing legal loose ends before listing, both of which the competing page lists as readiness signs.",
+  "Add personal triggers such as retirement, health, burnout or losing motivation as a valid reason to sell, with a note on how that affects timing. Our page does not mention them."
+ ],
+ "titles": [
+  "when-to-sell-an-online-business.md title: When Is the Right Time to Sell an Online Business?",
+  "Sell Your Online Business With Flippa (search title for the timing guide page)"
+ ],
+ "collected": "2026-12-14",
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied.",
+ "applied": null
 }
