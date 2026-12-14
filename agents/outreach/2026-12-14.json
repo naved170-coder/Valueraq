@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-14",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "1 new site prepared: Tolodora (SaaS founder community; says posting is free; newest post 1 Dec 2026). Low priority: it needs a free account with VALUERAQ listed as a product. 8 near misses held for Rehan. Far below the 100 target: most pages read charge a fee, don't say, remove company links or are stale. Several pages could not be opened because the fetch asked for a permission nobody was there to give. Nothing was sent.",
+ "counts": {
+  "found": 1,
+  "near_misses": 8,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [
+  {
+   "site": "Tolodora",
+   "domain": "tolodora.com",
+   "url": "https://tolodora.com/blog/write-for-tolodora-guest-post-guide",
+   "contact": "email: hello@tolodora.com (for questions; the post itself is submitted from a Tolodora account)",
+   "proof": "\"Submitting and publishing a post is free. The only requirement is that it meets our quality bar.\"",
+   "link_type": "unknown (follow status not stated)",
+   "activity": "recent (newest listed post 1 Dec 2026)",
+   "market": "not stated",
+   "topic_fit": "SaaS and software founders; readers researching software tools",
+   "free_status": "stated",
+   "note": "Low priority. Needs a free Tolodora account and VALUERAQ listed there as a product, so someone must sign up. It is a product-launch community, not an editorial magazine; its authority was not checked.",
+   "pitch_title": "How buyers value a small SaaS product, with a worked example",
+   "pitch": "How a buyer turns a SaaS product's yearly profit or recurring revenue into a price, what churn and founder dependence do to it, and what a founder can fix before selling.",
+   "email_text": "Hi Tolodora team,\n\nI read your guest post guide and would like to write for the Community Blog.\n\nProposed title: \"How buyers value a small SaaS product, with a worked example\"\n\nHow a buyer turns a SaaS product's yearly profit or recurring revenue into a price, what churn and founder dependence do to it, and what a founder can fix before selling. It includes a worked example founders can repeat with their own numbers, and no invented figures.\n\nI am writing from VALUERAQ (www.valueraq.com), a free business-valuation site and marketplace for online businesses. Your guide says each post links to the writer's product listing. Before we create one, could you confirm that a valuation site fits, and whether links in posts are followed?\n\nBest regards,\n[Sender name, set by Naveed]\nVALUERAQ (www.valueraq.com)\nmarketing@valueraq.com",
+   "approved": false,
+   "sent": false,
+   "replied": false,
+   "link_live": false
+  }
+ ],
+ "near_misses": [
+  {
+   "site": "Chimpcharge",
+   "domain": "chimpcharge.com",
+   "url": "https://www.chimpcharge.com/write-for-us",
+   "contact": "email: pitches@chimpcharge.com",
+   "proof": "\"There is no price, no rate card\" (about sponsored posts); \"one followed link in their bio\"",
+   "market": "unknown",
+   "free_status": "stated",
+   "why_held": "Newest article seen was 22 May 2026, older than 90 days. Freelance finance, fair fit. Worth a recheck.",
+   "approved": false
+  },
+  {
+   "site": "Bizly",
+   "domain": "bizly.my",
+   "url": "https://www.bizly.my/write-for-us",
+   "contact": "email: support@bizly.my or form",
+   "proof": "\"We don't charge or pay for any article.\"",
+   "market": "Malaysia",
+   "free_status": "stated",
+   "why_held": "Recent posting could not be confirmed; outside preferred markets; may delete promotional links.",
+   "approved": false
+  },
+  {
+   "site": "Lets Ecommerce",
+   "domain": "letsecommerce.com",
+   "url": "https://www.letsecommerce.com/write-for-us/",
+   "contact": "email on page (a free Gmail address)",
+   "proof": "\"Currently we are accepting only free guest posts\"",
+   "market": "unknown",
+   "free_status": "stated",
+   "why_held": "Page last updated 2021; no recent post date seen.",
+   "approved": false
+  },
+  {
+   "site": "InvoPilot",
+   "domain": "invopilot.com",
+   "url": "https://invopilot.com/write-for-us/",
+   "contact": "email: hello@invopilot.com",
+   "proof": "No submission fee mentioned; one dofollow link",
+   "market": "unknown",
+   "free_status": "not stated",
+   "why_held": "Free to submit is not stated; post dates not shown. Invoicing and small-business finance.",
+   "approved": false
+  },
+  {
+   "site": "StartupOG",
+   "domain": "startupog.com",
+   "url": "https://startupog.com/write-for-us",
+   "contact": "email: support@startupog.com",
+   "proof": "No fee mentioned; one dofollow link",
+   "market": "unknown",
+   "free_status": "not stated",
+   "why_held": "Cost not stated; post dates not shown.",
+   "approved": false
+  },
+  {
+   "site": "Just Entrepreneurs",
+   "domain": "justentrepreneurs.co.uk",
+   "url": "https://justentrepreneurs.co.uk/contributor",
+   "contact": "emails on page or form",
+   "proof": "No fee mentioned; no links to your own product in the article body",
+   "market": "UK",
+   "free_status": "not stated",
+   "why_held": "Cost not stated; post date not confirmed.",
+   "approved": false
+  },
+  {
+   "site": "SmartCompany",
+   "domain": "smartcompany.com.au",
+   "url": "https://www.smartcompany.com.au/how-to-contribute-smartcompany/",
+   "contact": "email: ekeating@smartcompany.com.au",
+   "proof": "No fee mentioned; contributions cannot be promotional",
+   "market": "Australia",
+   "free_status": "not stated",
+   "why_held": "Already held on 12 Dec for the same reason.",
+   "approved": false
+  },
+  {
+   "site": "Flying Solo",
+   "domain": "flyingsolo.com.au",
+   "url": "https://www.flyingsolo.com.au/contributors/contributor-guidelines/article-guidelines/",
+   "contact": "contact page",
+   "proof": "Has free and paid memberships; does not say what contributing costs",
+   "market": "Australia",
+   "free_status": "not stated",
+   "why_held": "Active, but how to submit and the cost are not stated.",
+   "approved": false
+  }
+ ],
+ "skipped": [
+  "inspirepreneur.com.au ($499 fee)",
+  "allbusiness.com ($1,000 fee)",
+  "addicted2success.com (paid packages)",
+  "entrepreneurbusinessblog.com ($100 fee)",
+  "possiblewomanmagazine.com (free articles carry no links)",
+  "startupnation.com, smallbusinessbc.ca (remove links to own company)",
+  "generalfinanceblog.com (may charge)",
+  "ausbn.com.au (newest post seen 2024, cost not stated)",
+  "enterprisenation.com, blog.asmartbear.com (stale or cost not stated)",
+  "completeconnection.ca, graylinepost.com, topreq.com, lumi.com.au, webalive.com.au, upsumo.com (cost not stated, weak fit or recency unknown)",
+  "bizcover.com.au/bizwitty (page could not be opened)"
+ ]
+}
