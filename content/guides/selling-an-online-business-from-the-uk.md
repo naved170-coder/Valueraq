@@ -9,13 +9,14 @@ order: 60
 page_type: article
 answer: A UK seller follows the same sale process as anyone else: value the business, prepare records, find a buyer, agree a letter of intent, pass due diligence, close through escrow and hand over. What changes is the paperwork around it, such as currency, whether the business is a limited company or a sole trader, and the tax and legal questions a UK adviser must answer before you sign.
 keywords: sell online business uk, selling a website from the uk, uk website sale
-published: 2026-11-24
-updated: 2026-11-24
+published: 2026-12-14
+updated: 2026-12-14
 publish_at: 2026-11-24T01:00Z
 image: /static/img/articles/selling-an-online-business-from-the-uk.png
 image_alt: Featured image for the guide to selling an online business from the UK, showing the steps of a sale
 score: 8.6
 hold: yes
+released: yes
 hold_reason: Country-specific guide (UK). It lists UK legal and tax topics to ask an adviser about, with no rates or rules stated. Please read it before approving.
 related: /guides/how-to-sell-a-website/, /guides/ways-to-sell-a-digital-business/, /guides/how-escrow-works-for-website-sales/, /guides/data-room-checklist/, /guides/how-to-document-your-business-before-selling/, /guides/how-much-does-it-cost-to-sell-an-online-business/
 cta: /tools/website-valuation/

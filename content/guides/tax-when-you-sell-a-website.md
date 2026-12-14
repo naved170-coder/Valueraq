@@ -9,12 +9,13 @@ order: 70
 page_type: reference
 answer: Often yes: a profit from selling a website is usually taxable somewhere, but the rate, the rules and the deadline depend on your country, how you own the business and how the sale price is split between assets. Because it varies, get the figure from a qualified accountant before you agree a price.
 keywords: tax on selling a website, do you pay tax when you sell a website, tax on selling an online business
-published: 2026-11-24
-updated: 2026-12-05
+published: 2026-12-14
+updated: 2026-12-14
 image: /static/img/articles/tax-when-you-sell-a-website.png
 image_alt: Featured image for the quick answer on tax when you sell a website
 score: 8.6
 hold: yes
+released: yes
 hold_reason: Tax topic across US, UK, Canada and Australia. It states no rates or rules, only questions for an accountant, but the owner should read it before approving.
 related: /guides/how-much-does-it-cost-to-sell-an-online-business/, /guides/deal-structures-for-online-business-sales/, /glossary/asset-sale/, /glossary/purchase-price-allocation/, /guides/selling-an-online-business-from-the-uk/, /disclaimer/
 cta: /tools/website-valuation/

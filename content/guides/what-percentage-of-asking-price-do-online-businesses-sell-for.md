@@ -9,12 +9,13 @@ order: 70
 page_type: reference
 answer: One public benchmark of sold website and ecommerce listings shows a median sale price of $825,000 against a median asking price of $850,000, about 97%. That data skews to larger, broker-sold businesses, so smaller deals can differ.
 keywords: what percentage of asking price do businesses sell for, sale price vs asking price, how much below asking price to offer for a business
-published: 2026-11-29
-updated: 2026-12-05
+published: 2026-12-14
+updated: 2026-12-14
 image: /static/img/articles/what-percentage-of-asking-price-do-online-businesses-sell-for.png
 image_alt: What Percentage of Asking Price Do Online Businesses Sell For? (VALUERAQ quick answer)
 score: 8.5
 hold: yes
+released: yes
 hold_reason: Quotes BizBuySell benchmark figures read from a page summary and names that site; re-check the figures on the source page before approving.
 related: /calculators/business-multiple-calculator/, /glossary/asking-price/, /guides/how-to-negotiate-buying-an-online-business/, /guides/what-multiple-do-websites-sell-for/, /guides/how-to-buy-a-website/, /glossary/comparable-sales/
 cta: /calculators/business-multiple-calculator/

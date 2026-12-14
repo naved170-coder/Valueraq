@@ -9,12 +9,13 @@ order: 70
 page_type: reference
 answer: The cost of selling an online business is the sum of several separate items: a broker or marketplace commission if you use one, an escrow fee, legal and accounting advice, payment or transfer charges, and any tax on the sale. No single figure fits every sale, so work out the list for your route and subtract it from the price to see what you keep.
 keywords: cost to sell online business, cost of selling a website, fees to sell a business online
-published: 2026-11-24
-updated: 2026-12-05
+published: 2026-12-14
+updated: 2026-12-14
 image: /static/img/articles/how-much-does-it-cost-to-sell-an-online-business.png
 image_alt: Featured image for the quick answer on how much it costs to sell an online business
 score: 8.6
 hold: yes
+released: yes
 hold_reason: Mentions fees, including VALUERAQ's own fee policy (free listing, no commission). Please confirm that wording matches your current pricing before approving.
 related: /fees/, /guides/ways-to-sell-a-digital-business/, /guides/how-to-sell-your-online-business-without-a-broker/, /guides/how-escrow-works-for-website-sales/, /glossary/success-fee/, /glossary/business-broker/
 cta: /tools/website-valuation/

@@ -17,14 +17,17 @@ image_alt: Where to Buy and Sell Websites: Top Sites Compared (VALUERAQ guide)
 score: 8.8
 related: /guides/how-to-buy-a-website/, /guides/how-to-choose-a-business-marketplace/, /guides/how-to-sell-a-website/, /guides/how-escrow-works-for-website-sales/, /glossary/marketplace/, /glossary/business-broker/
 cta: /businesses-for-sale/websites/
-cta_text: Browse websites for sale, or value your own first so you know what a fair price looks like.
+cta_text: Value your own website first, then see the websites category, so you know what a fair price looks like.
 hold: yes
+released: yes
 hold_reason: Names other marketplaces and brokers and their fees and listing rules. Please check the figures and approve.
 ---
 
 ## Key takeaway
 
 The best place to buy or sell a website depends mostly on **how much it earns** and **how much help you want**. A new site with little profit usually belongs on an open or free listing site. A site earning at least $24,000 a year can also apply to a curated marketplace that does more of the work and charges more for it.
+
+VALUERAQ, listed below, is our own marketplace. It is new, so weigh it with that in mind.
 
 Every fee and rule below comes from the platform's own page, checked on December 14, 2026. Where a page did not state a number, the table says so. Fees change, so open the current page before you list.
 

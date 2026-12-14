@@ -9,13 +9,14 @@ order: 60
 page_type: article
 answer: Choose an online business broker who can show recent sales of businesses like yours, explains every fee in writing, including what you pay if nothing sells, and offers a contract you can leave. Compare at least three before you sign.
 keywords: how to choose an online business broker, broker vs marketplace for selling a website, questions to ask a business broker
-published: 2026-12-09
-updated: 2026-12-09
+published: 2026-12-14
+updated: 2026-12-14
 publish_at: 2026-12-09T01:00Z
 image: /static/img/articles/how-to-choose-an-online-business-broker.png
 image_alt: Featured image for the guide to choosing an online business broker, covering fees, questions and red flags
 score: 8.8
 hold: yes
+released: yes
 hold_reason: Marked for your approval in the content calendar. It compares broker, marketplace and direct sale and links to our fees page. No competitor is named and the example fees are made up.
 related: /guides/ways-to-sell-a-digital-business/, /guides/how-to-sell-your-online-business-without-a-broker/, /guides/how-much-does-it-cost-to-sell-an-online-business/, /glossary/business-broker/, /glossary/success-fee/, /glossary/exclusivity-period/
 cta: /tools/website-valuation/

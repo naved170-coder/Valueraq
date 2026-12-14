@@ -9,13 +9,14 @@ order: 60
 page_type: article
 answer: To sell a newsletter, price it from annual profit, prove your opens, clicks and sponsor income, agree what transfers (list, archive, brand, sponsor deals), close through escrow and hand over the email platform. Treat subscriber data carefully, because the list is personal information.
 keywords: how to sell a newsletter, sell my newsletter, newsletter for sale, sell a substack
-published: 2026-12-07
-updated: 2026-12-07
+published: 2026-12-14
+updated: 2026-12-14
 publish_at: 2026-12-07T01:00Z
 image: /static/img/articles/how-to-sell-a-newsletter.png
 image_alt: Featured image for the guide to selling a newsletter, covering price, buyers and platform transfer
 score: 8.7
 hold: yes
+released: yes
 hold_reason: Mentions Canada's privacy law (PIPEDA) on sharing subscriber data in a sale and points out that privacy and tax rules differ by country. Please read the subscriber-data section before approving.
 related: /guides/newsletter-valuation/, /guides/how-to-value-an-email-list/, /guides/deal-structures-for-online-business-sales/, /guides/data-room-checklist/, /guides/how-escrow-works-for-website-sales/, /guides/how-to-sell-a-website/
 cta: /tools/newsletter-valuation/

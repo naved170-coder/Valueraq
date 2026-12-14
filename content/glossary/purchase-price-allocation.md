@@ -10,12 +10,13 @@ cluster: buying
 page_type: reference
 keywords: purchase price allocation, what is purchase price allocation, price allocation asset sale
 related: /glossary/asset-sale/, /glossary/goodwill/, /glossary/purchase-agreement/, /glossary/working-capital/, /guides/deal-structures-for-online-business-sales/
-updated: 2026-12-02
+updated: 2026-12-14
 publish_at: 2026-11-12T13:00Z
 image: /static/img/articles/purchase-price-allocation.png
 image_alt: Featured image for the glossary entry What Is Purchase Price Allocation
 score: 8.6
 hold: yes
+released: yes
 hold_reason: Touches on how the split can affect tax; held so the owner can check the tax wording before it goes live.
 ---
 
