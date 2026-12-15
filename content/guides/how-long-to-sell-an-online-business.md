@@ -1,7 +1,7 @@
 ---
 title: How Long Does It Take to Sell an Online Business?
-meta_title: How Long Does It Take to Sell an Online Business? Timeline
-meta_description: How long does it take to sell an online business? Six stages, a timeline table, a 15 vs 25-week example and a speed-up checklist. List free, no commission.
+meta_title: How Long Does It Take to Sell an Online Business? 6 Stages
+meta_description: It takes as long as six stages add up to. See a 15 vs 25-week example in three phases, sale routes compared and a checklist. List free, no commission.
 h1: How Long Does It Take to Sell an Online Business?
 section: Selling
 cluster: selling
@@ -10,7 +10,7 @@ page_type: article
 answer: Selling an online business takes as long as its six stages add up to: preparing, finding a buyer, agreeing a letter of intent, due diligence, the contract and escrow, and handover. No single number fits every sale, because records, price and buyer funding change each stage. A seller with clean records and a price that matches the figures controls most of the delay.
 keywords: how long does it take to sell an online business, selling online business
 published: 2026-11-03
-updated: 2026-11-15
+updated: 2026-12-15
 publish_at: 2026-11-03T01:00Z
 image: /static/img/articles/how-long-to-sell-an-online-business.png
 image_alt: Featured image for the guide on how long it takes to sell an online business, showing the six stages of a sale
@@ -125,6 +125,19 @@ These are {{BRAND}}'s own default assumptions, not market data. The multiples ar
 
 ![Example plan: total weeks from start to handover: Prepared seller 15 wk, Records missing 19 wk, Records missing and price too high 25 wk](/static/img/articles/how-long-to-sell-an-online-business-total-weeks-by-scenario.svg){: width="720" height="226" loading="lazy" }
 
+### The same plans in three phases
+
+It helps to separate the wait for a buyer from the work of closing. Using the invented figures above:
+
+| Phase | Plan A | Plan B | Plan C |
+|---|---|---|---|
+| Prepare | 3 weeks | 5 weeks | 5 weeks |
+| Market phase (finding a buyer) | 4 weeks | 4 weeks | 10 weeks |
+| Close and transfer (letter of intent to handover) | 8 weeks | 10 weeks | 10 weeks |
+| **Total** | **15 weeks** | **19 weeks** | **25 weeks** |
+
+Finding a buyer is only part of the total. Even in Plan C, preparing and closing together take 15 of the 25 weeks. When someone quotes you a time to sell, ask whether it stops at the accepted offer or at the handover.
+
 The extra 10 weeks between Plan A and Plan C came from two things the seller could have settled before listing. Nothing here predicts how long your sale will take, but the pattern is the useful part: early gaps are passed down the line.
 
 ## How the route you choose changes the timeline
@@ -133,9 +146,17 @@ These are patterns, not numbers. How long each route takes depends on the busine
 
 | Route | Where time is usually spent | Where it can save time |
 |---|---|---|
-| Marketplace listing | Waiting for the right buyer to find the listing; listing review | Buyers can message you directly; you set your own pace |
+| Marketplace listing with no end date | Waiting for the right buyer to find the listing; listing review | Buyers can message you directly; you set your own pace |
+| Timed auction or fixed-deadline sale | A set window for bids, then the closing stages | The market phase has an end date |
 | Broker | Preparing a detailed sale pack and screening buyers | The broker handles enquiries and chases the paperwork |
 | Direct sale to someone you know | Agreeing a price without outside evidence | No search stage at all |
+
+### What ends the market phase on each route
+
+- **Open listing.** Nothing ends it by itself. Set your own review date, and decide in advance what you will change if no serious buyer has appeared.
+- **Timed auction or fixed deadline.** The window closes on a set date, which creates urgency. It can also close without an offer you want to accept, and you start again. A deadline does not remove due diligence, escrow or handover. {{BRAND}} does not run auctions.
+- **Broker.** The agreement sets how long the broker represents you. Read any minimum or exclusive period before you sign.
+- **Direct sale.** It ends when you and the other person agree a price, or one of you walks away.
 
 The stages after the letter of intent (due diligence, contract, escrow, handover) look much the same on every route. The route mainly changes stage 2.
 
