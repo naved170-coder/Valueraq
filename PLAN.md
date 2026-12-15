@@ -188,6 +188,7 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-13 - Rehan's run: on phones the cookie notice no longer covers the form; website tool starts with one revenue box; tool errors say what to type; sign-up and sell-form "started" now count typing only (not comparable with earlier counts); the funnel log counts which tool box stops people (tool_error); research for 3 guides.
 - 2026-12-14 - Irum Guestpost daily run: 1 free guest-post site prepared (low priority, needs an account), 8 near misses held (agents/outreach/2026-12-14.json, status proposed); none sent.
 - 2026-12-14 - Rehan's run: published 8 held pages (UK selling, tax when you sell, broker, cost to sell, newsletter, asking-price percentage, price allocation; where-to-buy-and-sell at 6 am 15 Dec) with `released: yes`, so Reject in Admin, Approvals still takes them down; Australia and Canada tax guides stay held; research for 3 guides.
+- 2026-12-15 - Irum Guestpost daily run: 1 free guest-post site prepared (low priority, contact route unconfirmed), 9 near misses held (agents/outreach/2026-12-15.json, status proposed); none sent.
 
 ## 9. How to update this file
 

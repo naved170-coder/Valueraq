@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-15",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "1 site prepared: NASE Selfmade (says there is no charge to publish; US audience). Low priority: no pitch address or post dates are published. 9 near misses held for Rehan. Far below the 100 target: most pages charge a fee, say nothing about cost, or only say writers are not paid. Nothing was sent.",
+ "counts": {
+  "found": 1,
+  "near_misses": 9,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [
+  {
+   "site": "NASE Selfmade",
+   "domain": "selfmade.nase.org",
+   "url": "https://selfmade.nase.org/posting-guidelines/",
+   "contact": "none published on the guidelines page; find the pitch route on the site's contact page before sending (do not guess an address)",
+   "proof": "\"does not accept payment for posts. There is no charge to publish in our blog.\"",
+   "link_type": "links allowed in the author profile; third-party links need editor approval; follow status not stated",
+   "activity": "not verified (no post dates shown; footer 2026)",
+   "market": "US (posts must be written for a U.S. audience, American spelling)",
+   "topic_fit": "self-employed and small business owners",
+   "free_status": "stated",
+   "note": "Low priority. Recency and contact route unconfirmed, so Rehan should decide before anything is sent.",
+   "pitch_title": "What a small online business is really worth: a worked example for owners thinking of selling",
+   "pitch": "How profit, age and growth turn into a price range, shown with a worked example an owner can repeat with their own numbers.",
+   "email_text": "Hi NASE Selfmade editors,\n\nI read your posting guidelines and would like to contribute a post for a U.S. audience.\n\nProposed title: \"What a small online business is really worth: a worked example for owners thinking of selling\"\n\nIt shows how profit, age and growth turn into a price range, with a worked example readers can repeat with their own numbers. No invented figures.\n\nI am writing from VALUERAQ (www.valueraq.com), a free business-valuation site and marketplace for online businesses. I would only use the author profile for a link.\n\nIf this fits, I can send the draft. If not, no problem and I will not follow up.\n\nThank you,\nVALUERAQ team\nmarmarketing@valueraq.com"
+  }
+ ],
+ "near_misses": [
+  {
+   "site": "Ecommerce CEO",
+   "domain": "ecommerceceo.com",
+   "url": "https://www.ecommerceceo.com/write-for-us/",
+   "why_held": "Cost not stated; no commercial links; form-only; page last updated Mar 2024."
+  },
+  {
+   "site": "Startup Savant",
+   "domain": "startupsavant.com",
+   "url": "https://startupsavant.com/write-for-us",
+   "why_held": "Charges $600 per article; paid links marked sponsored."
+  },
+  {
+   "site": "ProfitBooks",
+   "domain": "profitbooks.net",
+   "url": "https://profitbooks.net/guest-blogging-guidelines",
+   "why_held": "Charges $100 editorial fee."
+  },
+  {
+   "site": "Bench",
+   "domain": "bench.co",
+   "url": "https://www.bench.co/blog/bench-news/guest-post-guidelines",
+   "why_held": "Cost not stated; no dates; no sales call to action."
+  },
+  {
+   "site": "Shift4Shop",
+   "domain": "blog.shift4shop.com",
+   "url": "https://blog.shift4shop.com/guest-posts-application",
+   "why_held": "Cost not stated; asks for DA 40+ external links; no email."
+  },
+  {
+   "site": "SaleHoo",
+   "domain": "salehoo.com",
+   "url": "https://www.salehoo.com/blog/guest-post",
+   "why_held": "Cost not stated; no promotional links; no dates. Contact support@salehoo.com."
+  },
+  {
+   "site": "Smash.vc",
+   "domain": "smash.vc",
+   "url": "https://smash.vc/write-for-us/",
+   "why_held": "Content-partner arrangements, not a free guest-post page."
+  },
+  {
+   "site": "Big Ideas for Small Business",
+   "domain": "bigideasforsmallbusiness.com",
+   "url": "https://bigideasforsmallbusiness.com/guest-blogger-submission/",
+   "why_held": "Charges $125."
+  },
+  {
+   "site": "Patriot Software Small Business Blog",
+   "domain": "smallbusiness.patriotsoftware.com",
+   "url": "https://smallbusiness.patriotsoftware.com/guest-post-blog-guidelines-rules/",
+   "why_held": "Says only that writers are not paid; free not stated; no dates. Contact contributor@patriotsoftware.com; US audience."
+  }
+ ],
+ "skipped": [
+  "Debutify (https://debutify.com/guest-post/guest-blogging-program): writers not paid, fee not stated, competitor-linked rules; held",
+  "IdeaBuddy: free not stated",
+  "Metrobi: cost not stated; local delivery topic",
+  "Succeed As Your Own Boss: no policy on page",
+  "Side Hustle Nation: page blocked by bot check",
+  "Empire Flippers: direct competitor, not contacted"
+ ]
+}
