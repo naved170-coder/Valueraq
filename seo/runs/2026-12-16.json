@@ -1,0 +1,33 @@
+{
+  "summary": "Wrote 1 article (how to get your business valued), releasing 17 Dec 6 am Pakistan time and not held; no reference pages (no saved research) and 0 improvements (no unapplied research files).",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/how-to-get-your-business-valued/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/how-accurate-is-a-business-valuation-calculator/, /guides/business-valuation/, /glossary/fair-market-value/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": ["how to get a business valued", "how to get business valuation", "online business appraisal", "company valuation online"],
+      "note": "Uses only VALUERAQ default website multiples, worked arithmetic and quotes from the SBA, IRS and BizBuySell in seo/sources.json. No provider prices stated (ask-for-a-quote only). Releases 2026-12-17T01:00Z."
+    }
+  ],
+  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings (306 URLs)",
+    "seo-check: 0 problems",
+    "Internal links: 0 problems found by seo-check and audit",
+    "External links: 3 sources taken from seo/sources.json (web research not used tonight)"
+  ],
+  "improved": 0,
+  "notes": [
+    "Improvement research running out: no unapplied page research files are left, so 0 pages were improved instead of 10. Collect more in the next owner session (pages Google shows at positions 4-30 first).",
+    "No reference-page topics have saved research, so no reference pages were written.",
+    "Rankings snapshot not read tonight (Render logs not queried).",
+    "Package install was refused (network off), so the run used the packages already installed."
+  ],
+  "status": "done"
+}
