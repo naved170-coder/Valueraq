@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-16",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. Searches returned the same pages already reviewed on 10-15 Dec; the only new page (Lilach Bullock) does not say guest posts are free. Nothing was sent. Not padded.",
+ "counts": {
+  "found": 0,
+  "near_misses": 1,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "Lilach Bullock",
+   "domain": "lilachbullock.com",
+   "url": "https://www.lilachbullock.com/write-for-us-online-business/",
+   "reason": "Fee never stated; one relevant contextual link allowed, follow status not stated; contact form only; fits online business topics; page modified 2026-12-01. Held for Rehan."
+  }
+ ],
+ "skipped": [
+  "ninjateam.org (off topic WordPress, no longer replies to proposals, page last changed 2024, paid dofollow)"
+ ]
+}
