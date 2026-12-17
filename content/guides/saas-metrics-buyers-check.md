@@ -10,7 +10,7 @@ page_type: article
 answer: Before making an offer on a small SaaS business, buyers check monthly recurring revenue (MRR), growth, churn, net revenue retention, gross margin, customer concentration and profit. Churn, margin and concentration move the price most, because they show whether today's revenue will still be there next year.
 keywords: saas metrics, saas metrics buyers check, saas churn, net revenue retention, saas gross margin, saas due diligence
 published: 2026-10-25
-updated: 2026-11-26
+updated: 2026-12-17
 publish_at: 2026-10-25T01:00Z
 image: /static/img/articles/saas-metrics-buyers-check.png
 image_alt: Featured image for the guide The SaaS Metrics Buyers Check Before Making an Offer
@@ -180,7 +180,7 @@ More on documents is in [what documents buyers ask for](/guides/data-room-checkl
 
 ## How to use this on your own business
 
-Pull 12 months of MRR, count new, expansion, contraction and churned amounts, and work out churn, NRR and gross margin. Enter MRR, growth, churn, margin and customer concentration into the [SaaS Valuation Tool](/tools/saas-valuation/) to see each adjustment applied. For the full method read [how to value a SaaS business](/guides/saas-valuation/) and [SaaS valuation multiples](/guides/saas-valuation-multiples/). If you plan to sell, see [how to sell a SaaS business](/guides/how-to-sell-a-saas-business/), and if you plan to buy, [how to buy a SaaS business](/guides/how-to-buy-a-saas-business/).
+To turn these metrics into a price, read [how much your SaaS is worth](/guides/saas-valuation/). Pull 12 months of MRR, count new, expansion, contraction and churned amounts, and work out churn, NRR and gross margin. Enter MRR, growth, churn, margin and customer concentration into the [SaaS Valuation Tool](/tools/saas-valuation/) to see each adjustment applied. For the full method read [how to value a SaaS business](/guides/saas-valuation/) and [SaaS valuation multiples](/guides/saas-valuation-multiples/). If you plan to sell, see [how to sell a SaaS business](/guides/how-to-sell-a-saas-business/), and if you plan to buy, [how to buy a SaaS business](/guides/how-to-buy-a-saas-business/).
 
 ## Frequently asked questions
 

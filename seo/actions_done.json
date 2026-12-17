@@ -223,5 +223,20 @@
     "id": "010368379271",
     "date": "2026-12-14",
     "note": "Linked 'website worth' to /calculators/website-worth-calculator/ from the website valuation and worth-examples guides"
+  },
+  {
+    "id": "67c8b89f3632",
+    "date": "2026-12-17",
+    "note": "The ROI guide already answers 'average ROI of a real estate website'; linked to it with that wording from the how-to-buy-a-website and website-vs-saas-investment guides"
+  },
+  {
+    "id": "f02cc3c5318f",
+    "date": "2026-12-17",
+    "note": "Linked 'how much your SaaS is worth' to /guides/saas-valuation/ from the sell-a-SaaS-business and SaaS metrics guides"
+  },
+  {
+    "id": "a57aec41cd41",
+    "date": "2026-12-17",
+    "note": "Linked 'how much my site is worth' to /tools/website-valuation/ from the valuation mistakes and cost-to-buy-a-website guides"
   }
 ]

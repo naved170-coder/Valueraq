@@ -10,7 +10,7 @@ page_type: article
 answer: To sell a SaaS business, gather clean records of recurring revenue, churn and costs, set a price from annual recurring revenue (ARR), write a factual listing, answer buyer questions with read-only access to your data, agree terms in a letter of intent and a purchase agreement, then close through escrow while you transfer the code, hosting, domain, payment accounts and customers in an agreed order.
 keywords: sell saas business, sell your saas, saas business for sale, sell saas company, how to sell a saas
 published: 2026-10-11
-updated: 2026-11-19
+updated: 2026-12-17
 publish_at: 2026-10-11T01:00Z
 image: /static/img/articles/how-to-sell-a-saas-business.png
 image_alt: How to Sell a SaaS Business (VALUERAQ guide)
@@ -191,6 +191,8 @@ This plan is an example for you to adapt. It is not an average. Set your own dat
 | Due diligence | 2 to 4 weeks | Buyer has checked figures and product |
 | Terms and agreement | 1 to 3 weeks | Letter of intent and purchase agreement signed |
 | Closing and handover | 1 to 2 weeks plus support period | Assets moved, money released, buyer running the product |
+
+If you are asking how much your SaaS is worth before you list it, start with the guide to [how much your SaaS is worth](/guides/saas-valuation/).
 
 ## Frequently asked questions
 

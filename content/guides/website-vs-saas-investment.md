@@ -9,7 +9,7 @@ order: 32
 answer: Websites cost less per dollar of profit and need marketing skill; their main risk is a search-engine update removing traffic overnight. SaaS costs more per dollar of profit and needs technical capacity; its main risk is churn and competition, which arrive gradually rather than suddenly. Choose by which risk you can manage and which work you can actually do each week.
 published: 2026-10-02
 keywords: website vs saas investment, saas vs website as an investment, website or saas to buy
-updated: 2026-11-27
+updated: 2026-12-17
 related: /guides/website-vs-saas-valuation/, /guides/buying-digital-businesses/, /tools/website-valuation/, /tools/saas-valuation/, /businesses-for-sale/websites/
 cta: /businesses-for-sale/
 cta_text: Compare live listings in both categories.
@@ -76,7 +76,7 @@ Both need the standard work set out in [due diligence](/guides/digital-business-
 
 ## Worked example: the same $100,000
 
-Suppose you have $100,000 to invest. These figures are illustrative and use the default multiples; the 60% SaaS profit margin is an assumption, and neither business is assumed to grow.
+Suppose you have $100,000 to invest. To work out the return on a website purchase yourself, see [how to calculate ROI when buying a website](/guides/how-to-calculate-roi-when-buying-a-website/). These figures are illustrative and use the default multiples; the 60% SaaS profit margin is an assumption, and neither business is assumed to grow.
 
 | | Content website | SaaS product |
 |---|---|---|

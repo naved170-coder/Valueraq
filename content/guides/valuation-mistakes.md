@@ -10,7 +10,7 @@ page_type: article
 answer: Most bad valuations come from the same few errors: using revenue instead of profit, ignoring owner time, annualizing one strong month, applying a multiple to the wrong measure, accepting inflated add-backs, overlooking dependence on one channel, treating a default multiple as market data, ignoring age and trend, and quoting a single number instead of a range. Each one can move the result by tens of thousands of dollars.
 keywords: online business valuation, how much is my business worth, business valuation mistakes
 published: 2026-10-28
-updated: 2026-11-26
+updated: 2026-12-17
 publish_at: 2026-10-28T01:00Z
 image: /static/img/articles/valuation-mistakes.png
 image_alt: Nine Mistakes People Make When Valuing an Online Business (VALUERAQ guide)
@@ -155,7 +155,7 @@ For a reference point from real listings, BizBuySell's sold-listing data for web
 4. Have you adjusted for age, trend, owner hours and concentration, and written down why?
 5. Is the answer a **range**, and does the deal structure change what you would actually receive?
 
-To see these steps applied to different site types, read [website worth examples](/guides/website-worth-examples/), then try the matching [valuation tool](/tools/website-valuation/).
+To see these steps applied to different site types, read [website worth examples](/guides/website-worth-examples/), then try the matching [valuation tool](/tools/website-valuation/). If you only want a quick answer to "how much my site is worth", the [website valuation tool](/tools/website-valuation/) gives a range.
 
 ## Frequently asked questions
 

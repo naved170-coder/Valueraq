@@ -1,1 +1,30 @@
-{"status":"ok","summary":"Self-check started; stop checks passed, long checks in progress.","checks":[],"fixed":[],"needs_owner":[]}
+{
+ "status": "needs_owner",
+ "summary": "The site is healthy and last night's article was written; I carried out three ranking-review actions, but page-improvement research is still used up and held guides still wait for your decision.",
+ "checks": [
+  "Last night's run (2026-12-16): done, 1 article (how to get your business valued), releasing 17 Dec 01:00 UTC",
+  "Queue: no reference-page slots to fill (no saved reference research); nothing missing, so no catch-up run",
+  "Tests: 163 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 307 URLs, 0 critical, 0 warnings",
+  "Deploy: newest deploy live, no error-level log lines since 16 Dec 03:00 UTC",
+  "Pages live check: not compared, skipped",
+  "Task data: last night's report ticks match the repository as far as checked (article present, release time set)",
+  "Article written last night: yes",
+  "Calendar supply: 21 days still have unwritten pages (well above the 10-day minimum)",
+  "Pages with hold: yes in the repository: 10 files (the owner decides these in Admin, Approvals)",
+  "Competitor research supply: all unwritten topics have research files, roughly 10 days left at one article a night",
+  "Improvement research: no unapplied page-improvement files left, so 0 pages improved this morning",
+  "Search figures (snapshot to 15 Dec): 16 clicks from 5,104 impressions in the last 7 days against 5 clicks from 4,580 the week before; average position 49.7. Positions are Search Console averages, not live ranks",
+  "Ranking review (Thursday): 3 actions carried out; the other open actions (mostly cannibal for the website-worth and website-valuation pages, and the valuemyweb competitor-name searches) left for later runs",
+  "Package install not attempted (no network); checks ran with installed packages"
+ ],
+ "fixed": [
+  "Ranking action 67c8b89f3632: the ROI guide already answers the real estate website ROI question; added links to it from the how-to-buy-a-website and website-vs-saas-investment guides",
+  "Ranking action f02cc3c5318f: linked 'how much your SaaS is worth' to the SaaS valuation guide from the sell-a-SaaS-business and SaaS metrics guides",
+  "Ranking action a57aec41cd41: linked 'how much my site is worth' to the website valuation tool from the valuation mistakes and cost-to-buy-a-website guides"
+ ],
+ "needs_owner": [
+  "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+ ]
+}

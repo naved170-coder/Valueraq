@@ -10,7 +10,7 @@ page_type: reference
 answer: An existing website is priced on what it earns, not on what it cost to build. VALUERAQ's default range for a website is 2.5 to 4.0 times yearly net profit, so a site that earns $30,000 a year would start around $75,000 to $120,000, plus a budget for transfer and legal costs.
 keywords: how much does it cost to buy an existing website, cost of buying a website, price of an existing website
 published: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-17
 image: /static/img/articles/how-much-does-it-cost-to-buy-an-existing-website.png
 image_alt: How Much Does It Cost to Buy an Existing Website? (VALUERAQ quick answer)
 score: 8.6
@@ -70,7 +70,7 @@ The price is only part of what leaves your account. This example adds typical co
 | Working capital: three months of running costs at $2,000 a month | $6,000 |
 | **Total cash needed** | **$106,500** |
 
-The extras add $10,500, about 11% on top of the price ($10,500 ÷ $96,000). Dividing the total by the yearly profit gives a rough payback time: $106,500 ÷ $30,000 = 3.55 years. If you will run the site yourself, that profit is also your pay, so a buyer who needs a separate salary should work out the return on a lower figure. [How to calculate ROI when buying a website](/guides/how-to-calculate-roi-when-buying-a-website/) shows the steps.
+The extras add $10,500, about 11% on top of the price ($10,500 ÷ $96,000). Dividing the total by the yearly profit gives a rough payback time: $106,500 ÷ $30,000 = 3.55 years. If you will run the site yourself, that profit is also your pay, so a buyer who needs a separate salary should work out the return on a lower figure. [How to calculate ROI when buying a website](/guides/how-to-calculate-roi-when-buying-a-website/) shows the steps. To check how much a site is worth against its asking price, use the [website valuation tool](/tools/website-valuation/).
 
 ## Check the multiple behind the asking price
 

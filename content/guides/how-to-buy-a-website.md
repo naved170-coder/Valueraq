@@ -10,7 +10,7 @@ page_type: article
 answer: To buy a website, set a budget and decide what kind of site you can run, find listings, ask for proof of traffic and revenue, value the site on its profit, agree the terms in writing, pay through escrow and take over the domain, hosting and accounts in an agreed order.
 keywords: buy websites, websites for sale, website business for sale, buy and sell websites, buying a website
 published: 2026-10-12
-updated: 2026-11-16
+updated: 2026-12-17
 publish_at: 2026-10-12T13:00Z
 image: /static/img/articles/how-to-buy-a-website.png
 image_alt: How to Buy a Website - a first-time buyer's guide (VALUERAQ guide)
@@ -120,6 +120,7 @@ A $5,000 budget points to a site earning about $130 a month, which usually means
 
 This is the step that protects your money. Do not rely on screenshots, which can be edited.
 
+- **Return.** Once the profit is confirmed, divide a year of it by your total cost; the [ROI guide](/guides/how-to-calculate-roi-when-buying-a-website/) also answers the common question of the average ROI of a real estate website.
 - **Revenue.** Ask for read-only access to the ad, affiliate or payment dashboards, and match the totals to the seller's bank deposits. Our guide on [how to verify website revenue](/guides/how-to-verify-website-revenue/) shows how.
 - **Traffic.** Ask for read-only access to the analytics and search tools, and check that visits are steady and come from real sources. See [how to verify website traffic](/guides/how-to-verify-website-traffic/).
 - **Costs.** Ask for the hosting, software, writer and tool bills, and check for costs the seller has left out.
