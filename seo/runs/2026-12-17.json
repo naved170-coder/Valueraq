@@ -1,0 +1,38 @@
+{
+  "summary": "Wrote 1 article (who buys online businesses), releasing 18 Dec 6 am Pakistan time and not held; no reference pages (no unwritten reference topic has saved research) and 0 improvements (no unapplied research files).",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/who-buys-online-businesses/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.7,
+      "duplicate": "pass (closest: /guides/how-to-sell-a-website/, /guides/ways-to-sell-a-digital-business/, /glossary/owner-operator/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": ["who buys online businesses", "acquiring business", "types of business buyers", "online business buyers"],
+      "note": "Uses only VALUERAQ default website multiples (2.5x/3.2x/4.0x), worked arithmetic labelled as assumptions, and quotes from the SBA and BizBuySell in seo/sources.json. No competitor named, no prices, no country tax rules. States that no published buyer-share data was found. Releases 2026-12-18T01:00Z."
+    },
+    {
+      "path": "/guides/how-do-you-find-out-what-a-company-is-worth/",
+      "action": "skipped",
+      "note": "Duplicate of /guides/how-to-find-out-what-a-business-is-worth/ (same search); already parked and its research already applied."
+    }
+  ],
+  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings (307 URLs)",
+    "seo-check: 0 problems",
+    "Internal links: 0 problems found by seo-check and audit",
+    "External links: 2 sources taken from seo/sources.json (web research not used tonight)"
+  ],
+  "improved": 0,
+  "notes": [
+    "Improvement research running out: no unapplied page research files are left, so 0 pages were improved instead of 10. Collect more in the next owner session (pages Google shows at positions 4-30 first).",
+    "No reference-page topics have saved research (the only researched quick-answer topic is a duplicate), so no reference pages were written. Many researched articles are still unwritten, so tomorrow's article is covered.",
+    "Rankings snapshot not read tonight (Render logs not queried).",
+    "Package install was refused (network off), so the run used the packages already installed."
+  ],
+  "status": "done"
+}
