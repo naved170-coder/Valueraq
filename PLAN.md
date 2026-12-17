@@ -191,6 +191,7 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-15 - Irum Guestpost daily run: 1 free guest-post site prepared (low priority, contact route unconfirmed), 9 near misses held (agents/outreach/2026-12-15.json, status proposed); none sent.
 
 - 2026-12-16 - Irum Guestpost daily run: 0 free guest-post sites prepared (searches only returned pages already reviewed), 1 near miss held (agents/outreach/2026-12-16.json, status proposed); none sent.
+- 2026-12-17 - Irum Guestpost daily run: 0 free guest-post sites prepared (no new page states guest posts are free), 3 near misses held (agents/outreach/2026-12-17.json, status proposed); none sent.
 - 2026-12-15 - Rehan's run: no site change (about 10 visitors a day is too few to measure); report flags that broker invitations and the marketing mailbox, both Naveed's, are what unlock growth.
 
 ## 9. How to update this file

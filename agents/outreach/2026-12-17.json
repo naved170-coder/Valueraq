@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-17",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. Searches mostly returned pages already reviewed 10-16 Dec. New pages checked (Lumi, Succeed As Your Own Boss, Small Business BC, Small Business Trends, Ecommerce Fastlane, Ecommerce Paradise, Business West) none state that guest posts are free; two are paid or sponsored. Free-guest-post directory sites (visguesthub, freeguestposts and similar) skipped as link farms. Nothing was sent. Not padded.",
+ "counts": {"found": 0, "near_misses": 3, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {"site": "Lumi (Australia)", "domain": "lumi.com.au", "url": "https://www.lumi.com.au/blog/write-for-us/", "reason": "Small business finance, AU audience, max two body links allowed; fee and follow status not stated; contact address missing on page. Held for Rehan."},
+  {"site": "Small Business Trends", "domain": "smallbiztrends.com", "url": "https://smallbiztrends.com/submit-a-guest-post", "reason": "Strong US small-business site with contributor program; fee and follow status not stated; page text dated 2016/2021; contact form only. Held."},
+  {"site": "Small Business BC", "domain": "smallbusinessbc.ca", "url": "https://smallbusinessbc.ca/article/want-write-small-business-bc", "reason": "Canada; no promotional links allowed (author page link only); fee not stated. Held, low value."}
+ ],
+ "skipped": [
+  "ecommercefastlane.com (paid placements)",
+  "ecommerceparadise.com (sponsorship, no followed links sold)",
+  "succeedasyourownboss.com (no policy text, page from 2015)",
+  "businesswest.co.uk (access denied, no policy)",
+  "visguesthub.com, freeguestposts.com and similar directories (link farms)"
+ ]
+}
