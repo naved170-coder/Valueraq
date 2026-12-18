@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-18",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. Three searches mostly returned pages already reviewed 10-17 Dec. Two new pages checked (Startup Bonsai, SK Murphy) and neither qualifies. Nothing was sent. Not padded.",
+ "counts": {"found": 0, "near_misses": 1, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {"site": "SK Murphy (Bootstrapper Breakfast)", "domain": "skmurphy.com", "url": "https://www.skmurphy.com/?p=3341", "reason": "Startup audience; says 'We don't pay for content' and allows reference links, but does not say publishing is free, policy sits in a 2011 post, no submission address (general contact page only). Held, low value."}
+ ],
+ "skipped": [
+  "startupbonsai.com/contribute (redirects to ecommercebonsai.com, no policy found)"
+ ]
+}
