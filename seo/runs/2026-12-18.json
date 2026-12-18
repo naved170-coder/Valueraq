@@ -1,0 +1,39 @@
+{
+  "summary": "Wrote 1 article (seller due diligence checklist), releasing 19 Dec 6 am Pakistan time and not held; no reference pages (no unwritten reference topic exists in the calendar) and 0 improvements (no unapplied research files left).",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/seller-due-diligence-checklist/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/digital-business-due-diligence/, /guides/data-room-checklist/, /guides/financial-due-diligence-checklist/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": ["due diligence checklist for selling a business", "due diligence requirements checklist", "due diligence process checklist", "seller due diligence checklist"],
+      "note": "Seller-side 90-day plan with a worked example (illustrative numbers, VALUERAQ default 3.2x website multiple). Only quotes from SBA and BizBuySell in seo/sources.json; no competitor fees, no country tax rules, no prices. The secondary keyword 'due diligence checklist' was left out because several existing pages list longer phrases containing it. Releases 2026-12-19T01:00Z."
+    },
+    {
+      "path": "/guides/how-to-buy-an-ai-domain/",
+      "action": "skipped",
+      "note": "Research file exists, but it needs registry rules and current renewal prices that no source in seo/sources.json covers, and the studied pages' figures cannot be used. Skipped to avoid unsourced facts."
+    },
+    {
+      "path": "/guides/buying-and-selling-an-amazon-seller-account/",
+      "action": "skipped",
+      "note": "Needs Amazon's own transfer rules, opened on the day; web access was not available and no Amazon source is in seo/sources.json."
+    },
+    {
+      "path": "/guides/best-websites-to-sell-a-domain-name/",
+      "action": "skipped",
+      "note": "Needs fees and reach from each marketplace's own pages; only one such source (Sedo) is saved. Also names competitors, so it would be held."
+    }
+  ],
+  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": ["Tests: 163 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken", "External links: 3 from seo/sources.json (web access unavailable, not reopened)"],
+  "notes": [
+    "Reference pages: the calendar has no unwritten glossary or quick-answer topics left (days 94 to 114 are all articles), so none were written. The next monthly run should add reference topics with research.",
+    "Improvement step: 0 unapplied research files are left (all 242 non-new files are applied or deferred), so nothing to improve. The owner's next research session should collect more files, starting with pages Google already shows at positions 4 to 30.",
+    "Articles waiting for sources: how-to-buy-an-ai-domain, buying-and-selling-an-amazon-seller-account, best-websites-to-sell-a-domain-name (skipped once today). The Render ranking logs were not read in this run."
+  ]
+}
