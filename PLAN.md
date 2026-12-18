@@ -257,3 +257,4 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-10 - Rehan's run: sell form shows a live preview of the listing card buyers will see (listing-form priority stays open: progress steps, proof uploads); fresh research for 5 pages near page one.
 - 2026-12-10 - Irum Guestpost daily run: 4 free guest-post sites prepared, 11 near misses held (agents/outreach/2026-12-10.json, status proposed); none sent.
 - 2026-12-11 - Rehan's run: valuation tools accept 5k, 1.2m and similar; sign-up page keeps the email after an error; new daily counts for sign-ups submitted and refused; App Valuation Tool Google title starts with Free; research for 4 pages near page one.
+- 2026-12-18 - Rehan's run: no site change (about 20 visitors a day, nothing measurable); broker invitations and the marketing mailbox remain Naveed's.
