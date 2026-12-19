@@ -1,0 +1,27 @@
+{
+  "summary": "Wrote 1 article (sell your business online for free), releasing 21 Dec 6 am Pakistan time but held for your approval because it names other marketplaces and quotes their fees; no reference pages (no unwritten glossary or quick-answer topics remain) and 0 improvements (no unapplied research files left).",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "path": "/guides/sell-your-business-online-for-free/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/how-much-does-it-cost-to-sell-an-online-business/, /guides/how-to-sell-your-online-business-without-a-broker/, /guides/ways-to-sell-a-digital-business/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": ["sell your business online for free", "sell a business online free", "free way to sell a business", "list a business for sale free"],
+      "note": "Held: names marketplaces and quotes their listing prices and fee terms, taken only from exact quotes in seo/sources.json (checked 14 Dec 2026). Worked example uses invented, labelled costs and VALUERAQ's default 3.2x website multiple. No country tax rules. Releases 2026-12-21T01:00Z once approved."
+    },
+    {"path": "/guides/how-to-buy-an-ai-domain/", "action": "skipped", "note": "Needs registry rules and renewal prices that no source in seo/sources.json covers."},
+    {"path": "/guides/buying-and-selling-an-amazon-seller-account/", "action": "skipped", "note": "Needs Amazon's own transfer rules; no Amazon source is saved and web access was unavailable."},
+    {"path": "/guides/best-websites-to-sell-a-domain-name/", "action": "skipped", "note": "Needs fees from each marketplace's own pages; only Sedo is saved."}
+  ],
+  "tasks": ["duplicate_check", "research", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": ["Tests: 163 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken (checked by seo-check)", "External links: 12 from seo/sources.json (web access unavailable, not reopened)"],
+  "notes": [
+    "Reference pages: the calendar has no unwritten glossary or quick-answer topics left; only articles remain. Add new reference topics in the next calendar session.",
+    "Improvements: all research files in seo/serp/ are already applied, so 0 pages were improved. Collect more competitor research for existing pages at positions 4-30.",
+    "The new article is held: open Admin > Approvals to approve it. Check the quoted fees against each platform's page first."
+  ]
+}
