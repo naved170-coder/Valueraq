@@ -1,1 +1,26 @@
-{"status":"ok","summary":"Self-check started; code gates pass, remaining checks in progress.","checks":["Tests: 163 passed","seo-check: 0 problems","SEO audit: 309 URLs, 302 indexable, 0 critical, 0 warnings"],"fixed":[],"needs_owner":[]}
+{
+ "status": "needs_owner",
+ "summary": "The site is healthy and last night's article was written; page-improvement research is still used up and 10 held pages wait for your decision.",
+ "checks": [
+  "Last night's run (2026-12-18): done, 1 article (seller due diligence checklist), releasing 19 Dec 01:00 UTC, not held; no reference pages possible (none left in calendar)",
+  "Queue: nothing missing for today's slots up to 13:00 UTC; no catch-up run needed",
+  "Tests: 163 passed",
+  "seo-check: 0 problems",
+  "SEO audit: 309 URLs, 302 indexable, 0 critical, 0 warnings",
+  "Deploy: newest deploy live (18 Dec 16:41 UTC), no error-level log lines since 18 Dec 03:00 UTC",
+  "Pages live check: not compared, skipped",
+  "Task data: last night's report ticks match the repository as far as checked",
+  "Article written last night: yes",
+  "Calendar supply: 19 days still have unwritten pages (well above the 10-day minimum)",
+  "Pages with hold: yes in the repository: 10 files (the owner decides these in Admin, Approvals)",
+  "Competitor research supply: 20 unwritten topics have research files, roughly 10 days left at one article a night",
+  "Improvement research: all 30 unapplied research files are marked deferred (general accounting terms), so 0 pages improved this morning",
+  "Search figures (snapshot to 17 Dec): 15 clicks from 4,865 impressions in the last 7 days; average position 48.9. Positions are Search Console averages, not live ranks",
+  "Ranking review: not due today (Mondays and Thursdays only)",
+  "Package install not attempted (no network); checks ran with installed packages"
+ ],
+ "fixed": [],
+ "needs_owner": [
+  "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+ ]
+}
