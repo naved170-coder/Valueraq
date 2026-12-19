@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-19",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. Six searches mostly returned pages already reviewed 10-18 Dec. New pages checked (Fundbox, DocSend, ZonGuru, Invezz, Location Rebel, SaaS City) and none states that guest posts are free. Nothing was sent. Not padded.",
+ "counts": {"found": 0, "near_misses": 2, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {"site": "Fundbox blog", "domain": "fundbox.com", "url": "https://fundbox.com/blog/guest-contributor-guidelines", "reason": "Small-business finance audience, contributor form, but no statement that it is free, no link rules and no dates. Held."},
+  {"site": "Invezz", "domain": "invezz.com", "url": "https://invezz.com/about/write-for-us/", "reason": "Finance site, page updated May 2026, but cost not stated, needs one article a month, no submissions address. Held."}
+ ],
+ "skipped": [
+  "docsend.com (cost not stated, rejects freelancers and SMBs)",
+  "zonguru.com (no guest-post policy)",
+  "locationrebel.com (not accepting guest posts, page from 2018)",
+  "saascity.io (page could not be opened)"
+ ]
+}
