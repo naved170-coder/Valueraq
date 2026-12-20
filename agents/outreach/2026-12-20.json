@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. Four searches mostly returned pages already reviewed 10-19 Dec. New pages checked (business.com contributors, Gappsy, Gigwise, SaaS Growth Hacks on Medium) and none qualifies. Nothing was sent. Not padded.",
+ "counts": {
+  "found": 0,
+  "near_misses": 2,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "business.com contributor program",
+   "domain": "business.com",
+   "url": "https://branch.business.com/BDC-55/articles/join-business-com-contributor-program",
+   "reason": "Says \"It is completely free\" and allows one link, but the page is dated 2019 and the newest item 2021, so it fails the updated-in-90-days rule. Held."
+  },
+  {
+   "site": "Gigwise ecommerce",
+   "domain": "gigwise.com",
+   "url": "https://www.gigwise.com/ecommerce-write-for-us/",
+   "reason": "Active (updated 15 Dec 2026), allows 2 links, pitch address becky@gigwise.com, but cost is not stated. Held until free is confirmed."
+  }
+ ],
+ "skipped": [
+  "gappsy.com (says it does not publish free guest posts; placements are paid)",
+  "medium.com/saas-growth-hacks (last published 2017, cost not stated)"
+ ]
+}
