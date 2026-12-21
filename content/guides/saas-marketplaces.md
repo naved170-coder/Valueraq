@@ -19,6 +19,7 @@ related: /guides/how-to-buy-a-saas-business/, /guides/how-to-sell-a-saas-busines
 cta: /tools/saas-valuation/
 cta_text: Before you pick a marketplace, see what your SaaS might be worth with the free SaaS Valuation Tool.
 hold: yes
+released: yes
 hold_reason: Names other marketplaces and quotes their fees, entry rules and exclusivity terms, taken from quotes saved on 14 December 2026. Check each quoted line against the platform's page before approving.
 ---
 
@@ -30,14 +31,14 @@ This guide compares six places a software business can be listed, matches them t
 
 ## SaaS marketplaces compared
 
-Every entry below comes from the platform's own published text, checked on 14 December 2026. Terms change, so open the link before you decide. "Not in the text we checked" means exactly that, not that the rule does not exist.
+{{BRAND}} is our own site. Every entry below comes from the platform's own published text, checked between 14 and 21 December 2026. Terms change, so open the link before you decide. "Not in the text we checked" means exactly that, not that the rule does not exist.
 
 | Platform | What you pay | Entry requirement | Tie-in |
 |---|---|---|---|
 | [VALUERAQ](/businesses-for-sale/saas/) | No listing fee and [no commission](/fees/); optional paid extras | Listing is reviewed against the marketplace rules | Buyers and sellers agree the deal directly |
 | Flippa | Success fee ["As low as 3%"](https://flippa.com/sell-your-business/); [packages vary](https://support.flippa.com/hc/en-us/articles/360000774276) | Not in the text we checked | Not in the text we checked |
-| Acquire.com | [Closing fee](https://acquire.com/seller-pricing), only if you sell | Not in the text we checked | Not in the text we checked |
-| Empire Flippers | [No listing fee; commission when it sells](https://empireflippers.com/sell-your-site) | [$24,000 net profit a year and 12 months of revenue](https://empireflippers.com/business-listing-requirements/) | 2 months of exclusivity |
+| Acquire.com | [$25 to $100 a month to list, plus a 6% to 8% closing fee](https://acquire.com/seller-pricing) if you sell | Not in the text we checked | Not in the text we checked |
+| Empire Flippers | [No listing fee; commission when it sells](https://empireflippers.com/sell-your-site) | [$24,000 net profit a year and 12 months of revenue](https://empireflippers.com/sell-your-site) | 2 months of exclusivity |
 | Quiet Light | Not in the text we checked | Not in the text we checked | ["90-day agreement"](https://quietlight.com/sell/) |
 | BizBuySell | ["Basic listings are $74.95/month"](https://www.bizbuysell.com/create-a-listing-FAQ/) | General business listings, not SaaS only | Advertising fees only; says it is not a brokerage |
 
@@ -45,12 +46,12 @@ In the platforms' own words:
 
 - **Flippa** says its "Success Fees are mandatory and charged depending on the final sale value". Of its listing options it says "Their cost and availability depend on the asset type and your asking or reserve pricing". "As low as 3%" is the lowest advertised figure, so your rate may be higher.
 - **Acquire.com** says "The closing fee is a percentage of the total purchase price (or transaction value) and is due in full at closing."
-- **Empire Flippers** says "There is no listing fee. You pay a commission only when your business sells." It also says "we ask for only 2 months of exclusivity".
+- **Empire Flippers** says "There is no listing fee. You pay a commission only when your business sells." It also says "We ask for 2 months of exclusivity".
 - **Quiet Light** also says "No long-term contracts or commitments."
 
 ## Which marketplaces fit your MRR and profit?
 
-Monthly recurring revenue ([MRR](/glossary/mrr/)) is what most SaaS owners know first, but an entry rule may be written in profit. Empire Flippers is the one platform above with a stated profit floor: "To be eligible, your business must earn at least $24,000 per year in net profit", and "We require a minimum of 12 months of revenue history."
+Monthly recurring revenue ([MRR](/glossary/mrr/)) is what most SaaS owners know first, but an entry rule may be written in profit. Empire Flippers is the one platform above with a stated profit floor: it lists businesses that earn "at least $24,000 per year in net profit", with "at least 12 months of revenue and earnings".
 
 $24,000 a year is an average of $2,000 a month in net profit. Work out yours like this:
 
@@ -155,13 +156,12 @@ Verify revenue at the source, confirm the seller controls the domain and code, a
 
 ## Sources
 
-Fees and terms were read from each page as recorded on 14 December 2026.
+Fees and terms were read from each page between 14 and 21 December 2026.
 
 - [Flippa, Sell your business](https://flippa.com/sell-your-business/)
 - [Flippa Help Center, Pricing, escrow fees and buyer verification](https://support.flippa.com/hc/en-us/articles/360000774276)
 - [Acquire.com, Seller pricing](https://acquire.com/seller-pricing)
 - [Empire Flippers, Sell your site](https://empireflippers.com/sell-your-site)
-- [Empire Flippers, Business listing requirements](https://empireflippers.com/business-listing-requirements/)
 - [Quiet Light, Sell your business](https://quietlight.com/sell/)
 - [BizBuySell, Create a listing FAQ](https://www.bizbuysell.com/create-a-listing-FAQ/)
 - [Stripe, Essential SaaS metrics](https://stripe.com/resources/more/essential-saas-metrics)
