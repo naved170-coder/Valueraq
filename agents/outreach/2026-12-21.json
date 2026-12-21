@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-21",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "1 site prepared: Needle (useneedle.net), which states guest posts are free and gives a followed link in the author bio. It also sells sponsored placements, so Rehan should decide. 4 near misses held. Some new pages could not be opened because the fetch asked for a permission nobody was there to give. Nothing was sent. Not padded.",
+ "counts": {
+  "found": 1,
+  "near_misses": 4,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [
+  {
+   "site": "Needle",
+   "domain": "useneedle.net",
+   "url": "https://useneedle.net/write-for-us",
+   "contact": "email: support@useneedle.net, subject \"Guest post pitch\"",
+   "proof": "\"Guest posts are free and unpaid. There is no review, editing, or publishing fee.\"",
+   "link_type": "dofollow (page says editorial links are followed; one link, in the author bio only)",
+   "activity": "recent (a blog post by the founder updated 28 Oct 2026)",
+   "market": "not stated",
+   "topic_fit": "Small SaaS founders; pricing and founder-led sales",
+   "free_status": "stated",
+   "note": "Low to medium priority. The same page also sells sponsored placements ($149 and $299), so drop it if that counts as a link-selling page. Asks for a named author, a writing sample and first-hand experience, which must be real.",
+   "pitch_title": "What a buyer would pay for your small SaaS, and what founders can change first",
+   "pitch": "Worked valuation example for a small SaaS: price from profit or recurring revenue, effect of churn and founder-led sales, what to fix before selling.",
+   "email_text": "Hi Needle team,\n\nI read your guest post guidelines and would like to pitch a free article.\n\nWorking title: \"What a buyer would pay for your small SaaS, and what founders can change first\"\n\nThree things a reader will learn:\n1. How yearly profit or recurring revenue is turned into an asking price.\n2. How churn and founder-led sales move that price.\n3. What to fix in the months before a sale.\n\nBehind it: a worked example readers can repeat with their own numbers, using our free valuation calculator. The figures are illustrative and will be labelled that way.\n\nAbout us: VALUERAQ (www.valueraq.com) offers free business valuation tools and a marketplace for online businesses. The link would sit in the author bio only.\n\n[Before sending, add: author name and role, one writing sample link, and the author's real first-hand experience of the topic]\n\nBest regards,\n[Sender name, set by Naveed]\nmarketing@valueraq.com",
+   "approved": false,
+   "sent": false,
+   "replied": false,
+   "link_live": false
+  }
+ ],
+ "near_misses": [
+  {
+   "site": "Online Business Canada",
+   "domain": "canadiansinternet.com",
+   "url": "https://canadiansinternet.com/guest-posts/",
+   "contact": "email: business@canadiansinternet.com",
+   "proof": "No clear sentence saying guest posts are free was found. A page summary says paid and free links are both tagged nofollow (not checked word for word).",
+   "free_status": "not clearly stated",
+   "why_held": "Canadian audience, good topic fit, posts dated Nov and Dec 2026, but free is not clearly stated. Sells advertising and sponsored posts. Nofollow link.",
+   "approved": false
+  },
+  {
+   "site": "StackVerdict",
+   "domain": "stackverdict.org",
+   "url": "https://www.stackverdict.org/submit-guest-post/",
+   "contact": "form on the page",
+   "proof": "\"Money moves in neither direction: placement is free and we do not pay for guest posts.\"",
+   "free_status": "stated",
+   "why_held": "Newest blog post seen was 4 Sep 2026 (over 90 days). Mainly AI tools; also runs an affiliate-program directory.",
+   "approved": false
+  },
+  {
+   "site": "Maker's Row",
+   "domain": "makersrow.com",
+   "url": "https://makersrow.com/write-for-us",
+   "contact": "form on the page",
+   "proof": "No fee mentioned; offers an author bio with a backlink.",
+   "free_status": "not stated",
+   "why_held": "Free not stated; manufacturing focus.",
+   "approved": false
+  },
+  {
+   "site": "Shopney blog",
+   "domain": "shopney.co",
+   "url": "https://blog.shopney.co/shopney-guest-post-guidelines/",
+   "contact": "email: murat@shopney.co",
+   "proof": "No payment mentioned.",
+   "free_status": "not stated",
+   "why_held": "Free not stated; mobile app focus; no post dates.",
+   "approved": false
+  }
+ ],
+ "skipped": [
+  "worldbusinessesforsale.com (paid only)",
+  "dubsbusinessadvisor.com (page last edited 2019)",
+  "impactentrepreneur.com (off topic)",
+  "outsourceaccelerator.com (page last changed 2022, off topic)",
+  "allwork.space (off topic)",
+  "ecommercefastlane.com, launchory.app, bsscommerce.com (paid options or asks for a link swap)"
+ ]
+}
