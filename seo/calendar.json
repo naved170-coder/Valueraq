@@ -3505,80 +3505,6 @@
    ]
   },
   {
-   "day": 94,
-   "pages": [
-    {
-     "kind": "guides",
-     "type": "Article",
-     "slug": "how-to-buy-an-ai-domain",
-     "title": "How to Buy an AI Domain Name",
-     "primary_keyword": "buy an ai domain",
-     "secondary_keywords": [
-      "ai domains for sale"
-     ],
-     "cluster": "domains",
-     "section": "Buying",
-     "words": "1,500-2,500",
-     "tool_link": "/tools/website-valuation/",
-     "brief": "How to find, price and buy an AI-related domain name (for example .ai): registry rules to check, renewal price, appraisal, escrow, transfer. Link to /guides/how-to-buy-a-domain-name/ and /guides/domain-appraisal-explained/ without repeating them.",
-     "hold": false,
-     "hold_reason": "",
-     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
-     "images": "1 featured image + 1 or 2 charts"
-    }
-   ]
-  },
-  {
-   "day": 95,
-   "pages": [
-    {
-     "kind": "guides",
-     "type": "Article",
-     "slug": "buying-and-selling-an-amazon-seller-account",
-     "title": "Buying and Selling an Amazon Seller Account",
-     "primary_keyword": "amazon business seller account",
-     "secondary_keywords": [
-      "business seller account amazon",
-      "sell on amazon business",
-      "sell your amazon fba business"
-     ],
-     "cluster": "ecommerce",
-     "section": "Buying",
-     "words": "1,500-2,500",
-     "tool_link": "/tools/ecommerce-valuation/",
-     "brief": "How an Amazon seller account or FBA business changes hands, what can and cannot transfer, and what both sides check. Link to /guides/how-to-buy-an-amazon-fba-business/ and /guides/amazon-fba-business-valuation/ without repeating them. Only transfer rules from Amazon's own help pages, opened on the day.",
-     "hold": false,
-     "hold_reason": "",
-     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
-     "images": "1 featured image + 1 or 2 charts"
-    }
-   ]
-  },
-  {
-   "day": 96,
-   "pages": [
-    {
-     "kind": "guides",
-     "type": "Article",
-     "slug": "best-websites-to-sell-a-domain-name",
-     "title": "Best Websites to Sell a Domain Name",
-     "primary_keyword": "domain selling websites",
-     "secondary_keywords": [
-      "domain sales broker"
-     ],
-     "cluster": "domains",
-     "section": "Selling",
-     "words": "1,500-2,500",
-     "tool_link": "/tools/website-valuation/",
-     "brief": "Compare marketplaces and brokers for selling a domain by fees, buyer reach and speed, using only facts from each site's own public pages, opened on the day. Link to /glossary/domain-broker/ and /guides/domain-appraisal-explained/.",
-     "hold": false,
-     "hold_reason": "",
-     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
-     "images": "1 featured image + 1 or 2 charts"
-    }
-   ]
-  },
-  {
    "day": 97,
    "pages": [
     {
@@ -4044,6 +3970,65 @@
      "brief": "Fair comparison of marketplace types and named alternatives using only facts from each site's own public pages, opened on the day. Competitor content: always held for approval.",
      "hold": true,
      "hold_reason": "Names competitors and their fees",
+     "images": "1 featured image + 1 or 2 charts"
+    },
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-buy-an-ai-domain",
+     "title": "How to Buy an AI Domain Name",
+     "primary_keyword": "buy an ai domain",
+     "secondary_keywords": [
+      "ai domains for sale"
+     ],
+     "cluster": "domains",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "How to find, price and buy an AI-related domain name (for example .ai): registry rules to check, renewal price, appraisal, escrow, transfer. Link to /guides/how-to-buy-a-domain-name/ and /guides/domain-appraisal-explained/ without repeating them.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    },
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "buying-and-selling-an-amazon-seller-account",
+     "title": "Buying and Selling an Amazon Seller Account",
+     "primary_keyword": "amazon business seller account",
+     "secondary_keywords": [
+      "business seller account amazon",
+      "sell on amazon business",
+      "sell your amazon fba business"
+     ],
+     "cluster": "ecommerce",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/ecommerce-valuation/",
+     "brief": "How an Amazon seller account or FBA business changes hands, what can and cannot transfer, and what both sides check. Link to /guides/how-to-buy-an-amazon-fba-business/ and /guides/amazon-fba-business-valuation/ without repeating them. Only transfer rules from Amazon's own help pages, opened on the day.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
+     "images": "1 featured image + 1 or 2 charts"
+    },
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "best-websites-to-sell-a-domain-name",
+     "title": "Best Websites to Sell a Domain Name",
+     "primary_keyword": "domain selling websites",
+     "secondary_keywords": [
+      "domain sales broker"
+     ],
+     "cluster": "domains",
+     "section": "Selling",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "Compare marketplaces and brokers for selling a domain by fees, buyer reach and speed, using only facts from each site's own public pages, opened on the day. Link to /glossary/domain-broker/ and /guides/domain-appraisal-explained/.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-05 scout topics, duplicate check passed)",
      "images": "1 featured image + 1 or 2 charts"
     }
    ],
