@@ -238,5 +238,20 @@
     "id": "a57aec41cd41",
     "date": "2026-12-17",
     "note": "Linked 'how much my site is worth' to /tools/website-valuation/ from the valuation mistakes and cost-to-buy-a-website guides"
+  },
+  {
+    "id": "4eba527b9c5f",
+    "date": "2026-12-21",
+    "note": "Linked 'free SaaS valuation calculator' to /tools/saas-valuation/ from the micro-SaaS valuation guide and the MRR glossary page"
+  },
+  {
+    "id": "d60b5668881b",
+    "date": "2026-12-21",
+    "note": "Linked 'website worth calculator' to /calculators/website-worth-calculator/ from the AdSense and affiliate website valuation guides"
+  },
+  {
+    "id": "30198ce918b8",
+    "date": "2026-12-21",
+    "note": "Linked 'how much your website is worth' to /calculators/website-worth-calculator/ from the sell-a-website and increase-website-value guides"
   }
 ]

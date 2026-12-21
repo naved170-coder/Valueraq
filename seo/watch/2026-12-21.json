@@ -1,7 +1,45 @@
 {
-  "status": "ok",
-  "summary": "Morning self-check started; checks in progress.",
-  "checks": [],
-  "fixed": [],
-  "needs_owner": []
+  "status": "needs_owner",
+  "summary": "The site is healthy and three ranking actions are done; page-improvement research is still used up.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-20 exists (it was written on the evening of 19 Dec), so no catch-up was done. No new article was written on the evening of 20 Dec, probably because that run found the date already reported; tonight's run has its own date",
+    "Queue: today's 01:00 UTC article is in place (held for approval); tonight's slots are for tonight's run",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 309 URLs, 302 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy live; no error-level log lines since 20 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: last report's ticks were checked by the 20 Dec self-check; no new report since",
+    "Article written: the last report includes one",
+    "Calendar supply: 18 days still have unwritten pages (minimum 10)",
+    "Pages with hold: yes in the repository: 11 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 19 unwritten topics have research files, 9 days by the watchdog's count",
+    "Improvement research: no unapplied files are left (30 deferred), so 0 pages improved",
+    "Search figures (data to 20 Dec, Search Console averages, not live ranks): 11 clicks from 3,938 impressions in the last 7 days; average position 50.0",
+    "Ranking actions naming 'valuemyweb' were not carried out because it appears to be another site's name",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [
+    "Ranking action 4eba527b9c5f: linked 'free SaaS valuation calculator' to the SaaS valuation tool from the micro-SaaS guide and the MRR glossary page",
+    "Ranking action d60b5668881b: linked 'website worth calculator' to the calculator from the AdSense and affiliate valuation guides",
+    "Ranking action 30198ce918b8: linked 'how much your website is worth' to the calculator from the sell-a-website and increase-website-value guides"
+  ],
+  "needs_owner": [
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ],
+  "weekly": {
+    "summary": "Four new long articles went public in the last 7 days, two more wait for approval, and one day had no new article.",
+    "lines": [
+      "Pages dated 15 to 21 December: 6 long articles and 0 reference pages; 4 are public and 2 are held (where to buy and sell websites, and selling your business online for free).",
+      "11 pages in the repository are marked as held for your approval.",
+      "One day had no new article: nothing was released on 20 December.",
+      "Repairs this week were internal links and improvements to existing pages; seo-check finds 0 broken links.",
+      "18 calendar days still have unwritten pages.",
+      "Next in the calendar are: how to buy an AI domain, buying and selling an Amazon seller account, and best websites to sell a domain name. Recent evening runs skipped all three because the sources they need are not saved, so later topics may be written first.",
+      "Last 28 days: 36 clicks from 18,743 impressions (click rate 0.19%, average position 53.9), with 140 pages appearing in Google. The snapshot has no figures for the 28 days before.",
+      "Last 7 days against the 7 before: 11 clicks against 13, and 3,938 impressions against 5,004.",
+      "Searches near the first page include 'business appraisal' (average position 13.3); 'buy and sell websites' averages 7.0. The snapshot does not list the five biggest searches or low click-rate pages.",
+      "Calendar order was not changed: no unwritten topic clearly matched the new searches."
+    ]
+  }
 }

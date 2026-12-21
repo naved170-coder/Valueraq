@@ -10,7 +10,7 @@ page_type: article
 answer: To increase a website's value before you sell, work on what buyers weigh beyond profit: spread traffic across more than one source, cut the hours you personally work, show steady revenue growth, mix your income sources, and keep clean records. In VALUERAQ's worked example these changes lift the midpoint value from about $114,000 to $165,000.
 keywords: increase website value, website value before selling, raise website sale price
 published: 2026-10-23
-updated: 2026-11-24
+updated: 2026-12-21
 publish_at: 2026-10-23T01:00Z
 image: /static/img/articles/increase-website-value-before-selling.png
 image_alt: Featured image for the guide How to Increase the Value of a Website Before You Sell
@@ -146,6 +146,8 @@ Buyers look at the last twelve months, so changes made in the final weeks help t
 | 5 | Add a second income stream | 3 to 12 months |
 
 These time ranges are rough planning guides, not measured figures. Run the [Website Valuation Tool](/tools/website-valuation/) today and again after each change to see its effect. When you are ready, follow [how to sell a website](/guides/how-to-sell-a-website/), and plan the handover using [how to transfer a website to a new owner](/guides/how-to-transfer-a-website-to-a-new-owner/).
+
+To see [how much your website is worth](/calculators/website-worth-calculator/) after these changes, enter your new monthly profit in the calculator.
 
 ## Frequently asked questions
 

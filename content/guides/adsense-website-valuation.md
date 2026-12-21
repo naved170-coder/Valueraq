@@ -10,7 +10,7 @@ page_type: article
 answer: A website that earns from display ads is usually valued as a multiple of its annual profit, not its ad revenue. Buyers then adjust the multiple for traffic stability, RPM, the share of visits from one source and how many years of records you can show.
 keywords: adsense website valuation, how to value a website with ads, value of a website with display ads, website value estimate, how to value website
 published: 2026-10-26
-updated: 2026-11-05
+updated: 2026-12-21
 publish_at: 2026-10-26T01:00Z
 image: /static/img/articles/adsense-website-valuation.png
 image_alt: How to Value a Website That Earns from Display Ads (VALUERAQ guide)
@@ -155,7 +155,7 @@ More ideas are in [how to increase website value before selling](/guides/increas
 
 ## How to use this on your own site
 
-Collect 12 months of ad revenue, costs and visits. Work out annual profit and RPM by month. Then enter profit, revenue change, the largest traffic source and your weekly hours into the [Website Valuation Tool](/tools/website-valuation/), which shows each adjustment and the resulting range. For the broader picture, read [website valuation methods](/guides/website-valuation-methods/) and [how to value a blog](/guides/how-to-value-a-blog/). When you are ready to talk to buyers, expect them to ask for the records listed in [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
+Collect 12 months of ad revenue, costs and visits. Work out annual profit and RPM by month. Then enter profit, revenue change, the largest traffic source and your weekly hours into the [Website Valuation Tool](/tools/website-valuation/), which shows each adjustment and the resulting range. For a faster first figure from monthly profit, try the [website worth calculator](/calculators/website-worth-calculator/). For the broader picture, read [website valuation methods](/guides/website-valuation-methods/) and [how to value a blog](/guides/how-to-value-a-blog/). When you are ready to talk to buyers, expect them to ask for the records listed in [what documents buyers ask for](/guides/data-room-checklist/#documents-buyers-ask-for-and-where-to-get-each).
 
 {{BRAND}}'s estimate is a starting range, not an appraisal and not a guaranteed price. For a large sale, the U.S. Small Business Administration suggests that buyers consider hiring an attorney and an accountant ([SBA](https://www.sba.gov/business-guide/plan-your-business/buy-existing-business-or-franchise)).
 

@@ -9,7 +9,7 @@ order: 21
 answer: To sell a content, affiliate or ad-funded website, gather 12 months of revenue, cost and traffic records, tidy the site and its accounts, price it from its average monthly profit, write a factual listing, answer buyer questions with read-only access to your data, agree terms in a letter of intent and a purchase agreement, and close through escrow while you transfer the domain, hosting, content and accounts in an agreed order.
 published: 2026-10-04
 keywords: how to sell a website, sell website, how to sell my website, steps to sell a website
-updated: 2026-12-14
+updated: 2026-12-21
 methodology_version: 1.0
 related: /tools/website-valuation/, /guides/website-valuation/, /guides/selling-digital-businesses/, /guides/ways-to-sell-a-digital-business/, /businesses-for-sale/websites/, /sell/, /glossary/escrow/, /glossary/letter-of-intent/
 cta: /tools/website-valuation/
@@ -68,6 +68,8 @@ Fix the things a buyer will find anyway:
 Avoid big changes just before you list. A redesign or a new monetization method makes recent figures harder to compare with the past year, and buyers discount what they can't compare.
 
 ## Step 3: Price it with the tool
+
+To see roughly [how much your website is worth](/calculators/website-worth-calculator/) from its monthly profit, start with the calculator, then check the detail below.
 
 Enter your average monthly revenue and profit in the [Website Valuation Tool](/tools/website-valuation/). {{BRAND}}'s default assumption for a website is 2.5× to 4.0× annual net profit, then adjusted for age, revenue trend, how much traffic comes from one channel, monetization type and your weekly hours. The adjustments multiply together and are capped at −50% and +40%. The range is a published platform assumption, not a measured market average; the reasoning is in the [methodology](/methodology/) and the [how-to guide on website valuation](/guides/website-valuation/).
 

@@ -10,7 +10,7 @@ page_type: article
 answer: To value an affiliate website, take its yearly net profit and multiply it by a multiple. VALUERAQ's default range for websites is 2.5 to 4.0 times profit, and affiliate income takes 3% off the multiple because programs can cut commissions or close. Traffic concentration and the revenue trend then move the result more than the affiliate label does.
 keywords: affiliate website valuation, how to value an affiliate website, affiliate site multiple
 published: 2026-10-24
-updated: 2026-11-05
+updated: 2026-12-21
 publish_at: 2026-10-24T01:00Z
 image: /static/img/articles/affiliate-website-valuation.png
 image_alt: Featured image for the guide How to Value an Affiliate Website
@@ -165,7 +165,7 @@ If traffic is already falling, find out why before you list. See [how to value a
 
 ## How to use this on your own site
 
-Gather your last 12 months of revenue and costs, the share of visits from your biggest source, your revenue change over the year and your weekly hours. Enter them into the [Website Valuation Tool](/tools/website-valuation/), and you will see each adjustment applied. For more examples of different site types, read [website worth examples](/guides/website-worth-examples/), and for the general process see [website valuation](/guides/website-valuation/).
+Gather your last 12 months of revenue and costs, the share of visits from your biggest source, your revenue change over the year and your weekly hours. Enter them into the [Website Valuation Tool](/tools/website-valuation/), and you will see each adjustment applied. For a quicker first figure from monthly profit, use the [website worth calculator](/calculators/website-worth-calculator/). For more examples of different site types, read [website worth examples](/guides/website-worth-examples/), and for the general process see [website valuation](/guides/website-valuation/).
 
 ## Frequently asked questions
 
