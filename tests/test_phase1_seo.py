@@ -298,30 +298,27 @@ class Item27ThinGuides(Base):
 
 
 class Item36Calendar(Base):
+    COMPETITOR = ["shopify-exchange-guide", "how-to-sell-a-website-on-flippa", "flippa-website-buying-checklist",
+                  "valueraq-vs-bizequity"]
+
     def setUp(self):
         super().setUp()
         self.cal = json.load(open(os.path.join(ROOT, "seo", "calendar.json")))
-        # The 19 Scout topics; on 2026-12-05 Naveed approved 4 competitor-named topics after them (days 110-113)
-        self.new19 = [d for d in self.cal["days"] if d["pages"][0]["slug"] in NEW_TOPICS]
-        # The 23-day block (19 Scout topics + 4 competitor topics), found by slug: later runs may append days after it
-        days = self.cal["days"]
-        # The SEO self-check may reorder topics inside the block, so take the earliest of them, whichever it is
-        i = next(n for n, d in enumerate(days) if d["pages"][0]["slug"] in NEW_TOPICS)
-        self.block, self.before = days[i:i + 23], days[:i]
+        # The daily SEO run moves a topic skipped twice to the end of the calendar (seo/RUNBOOK.md), sometimes into a
+        # shared last day, so topics are found by slug wherever they are: one entry per page.
+        entries = [{"day": d["day"], "pages": [p]} for d in self.cal["days"] for p in d["pages"]]
+        self.new19 = [d for d in entries if d["pages"][0]["slug"] in NEW_TOPICS]
+        self.block = [d for d in entries if d["pages"][0]["slug"] in NEW_TOPICS + self.COMPETITOR]
+        i = next(n for n, d in enumerate(self.cal["days"]) if d["pages"][0]["slug"] in NEW_TOPICS)
+        self.before = self.cal["days"][:i]
 
     def test_nineteen_new_days_follow_the_last_existing_day(self):
         days = self.cal["days"]
         slugs = [p["slug"] for d in days for p in d["pages"]]
         for s in NEW_TOPICS:
             self.assertEqual(slugs.count(s), 1, s)
-        new_days = [d for d in days if d["pages"][0]["slug"] in NEW_TOPICS]
-        self.assertEqual(len(new_days), 19)
-        old_days = self.before
-        self.assertGreater(min(d["day"] for d in new_days), max(d["day"] for d in old_days))
-        self.assertEqual(sorted(d["pages"][0]["slug"] for d in new_days), sorted(NEW_TOPICS))
-        nums = [d["day"] for d in new_days]
-        self.assertEqual(nums, list(range(nums[0], nums[0] + 19)))
-        self.assertEqual(self.block[:19], new_days)
+        self.assertEqual(len(self.new19), 19)
+        self.assertGreater(min(d["day"] for d in self.new19), max(d["day"] for d in self.before))
 
     def test_each_new_day_is_one_long_guide_in_the_existing_format(self):
         keys = {"kind", "type", "slug", "title", "primary_keyword", "secondary_keywords", "cluster", "section",

@@ -10,7 +10,7 @@ page_type: reference
 answer: The best time to sell an online business is when its profit is steady or rising, its records cover at least twelve months and are clean, and you are choosing to sell rather than being forced to. Waiting for a decline usually lowers the price a buyer will pay.
 keywords: when to sell my online business, right time to sell a business, when to sell a website, sell online business timing
 published: 2026-10-19
-updated: 2026-12-15
+updated: 2026-12-21
 publish_at: 2026-10-19T13:00Z
 image: /static/img/articles/when-to-sell-an-online-business.png
 image_alt: Featured image for the quick answer When Is the Right Time to Sell an Online Business
@@ -74,6 +74,10 @@ Buyers look at a full year, not one month. A record month helps only if the tren
 ### Is it better to sell while growing?
 
 Usually yes. A growing business supports a higher multiple. No outcome is guaranteed, and prices vary from deal to deal.
+
+### What if profit is already falling?
+
+Find the cause first and fix it if you can, then build up a few months of steady figures. If you must sell now, explain why profit fell and show the monthly numbers.
 
 ### How long does a sale take?
 
