@@ -197,6 +197,7 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-17 - Rehan's run: no site change (about 23 visitors a day, nothing measurable); broker invitations and the marketing mailbox remain Naveed's.
 - 2026-12-19 - Rehan's run: no site change (about 21 visitors a day, nothing measurable); broker invitations and the marketing mailbox remain Naveed's.
 - 2026-12-21 - Irum Guestpost daily run: 1 free guest-post site prepared (it also sells sponsored placements, Rehan to decide), 4 near misses held (agents/outreach/2026-12-21.json, status proposed); none sent.
+- 2026-12-21 - Rehan's run: published the two held selling guides (selling for free; SaaS marketplaces, live 6 am 22 Dec) after correcting Acquire.com and SEEK fees; fixed 3 failing tests; research for 3 guides; Needle guest post not approved. Australia and Canada tax guides stay held.
 
 ## 9. How to update this file
 

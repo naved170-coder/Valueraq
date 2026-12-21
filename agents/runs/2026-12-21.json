@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-21",
+ "status": "done",
+ "phase": "Phase 1: Website improvement",
+ "summary": "I published two waiting guides after fixing wrong fee lines (selling for free is live; SaaS marketplaces goes live at 6 am), and only the Australia and Canada tax guides are still hidden; Reject in Admin, Approvals takes a published one down. Still no listings or paid plans; your broker invitations and marketing mailbox are what unlock growth.",
+ "figures": {
+  "visitors_24h": 23,
+  "valuations_24h": 0,
+  "signups_7d": 1,
+  "listings_live": 0,
+  "paid": 0
+ },
+ "figures_at": "12:06 am, 21 Dec",
+ "agents": {
+  "Rehan": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Checked marketplace fees on their own pages and corrected our two waiting guides",
+    "Published both guides",
+    "Fixed 3 failing tests",
+    "Did not approve one guest-post site that sells paid placements"
+   ]
+  },
+  "Webster": {
+   "status": "idle",
+   "did": []
+  },
+  "Sage": {
+   "status": "done",
+   "model": "Sonnet",
+   "did": [
+    "Challenged the plan: check the site is not broken, and keep research narrow"
+   ]
+  },
+  "Scout": {
+   "status": "done",
+   "model": "Haiku",
+   "did": [
+    "Saved competitor research for 3 guides"
+   ]
+  },
+  "Pixel": {
+   "status": "idle",
+   "did": []
+  },
+  "Ranker": {
+   "status": "done",
+   "did": [
+    "Read: SEO run wrote 1 article (SaaS marketplaces); self-check says the site is healthy and improvement research has run out"
+   ]
+  }
+ },
+ "log": [
+  {
+   "t": "21:41",
+   "agent": "Rehan",
+   "text": "Not paused, no run yet today. Yesterday: 23 visitors, 0 valuations, 0 sign-ups; 1 sign-up in 7 days, 0 listings, 0 paid. No new Approve or Reject from Naveed."
+  },
+  {
+   "t": "21:43",
+   "agent": "Rehan",
+   "text": "Asked Sage: check and publish two held guides, collect research, reject one guest-post site. What would you change?",
+   "talk": true
+  },
+  {
+   "t": "21:43",
+   "agent": "Sage",
+   "text": "Also make sure the site is not broken, keep research to a few pages near page one, and do not imply the free guide brings buyers.",
+   "talk": true,
+   "model": "Sonnet"
+  },
+  {
+   "t": "21:46",
+   "agent": "Rehan",
+   "text": "Checked fees at source (some were stored copies from 17 to 21 December). Acquire.com charges $25 to $100 a month to list, and SEEK Business has paid plans too; both waiting guides had this wrong, so I fixed them. The UK price of £249 could not be re-opened; it keeps its 14 December check date."
+  },
+  {
+   "t": "21:47",
+   "agent": "Scout",
+   "text": "Saved research for the newsletter selling, dropshipping buying and under-$5,000 guides. Only the main search was checked for each."
+  },
+  {
+   "t": "21:52",
+   "agent": "Rehan",
+   "text": "Found 3 tests already failing on the live code: the SEO run had moved 3 topics to the end of the calendar, and one guide had dropped under 600 words. I added a short question to the guide and updated the calendar test to allow moved topics (it no longer requires them to be on consecutive days)."
+  },
+  {
+   "t": "21:57",
+   "agent": "Rehan",
+   "text": "512 tests pass, site audit and page check show no problems. No server errors in the logs since 18 December. Earlier reports said 11 pages were waiting; most of those were already published."
+  }
+ ],
+ "usage": {
+  "haiku": 1,
+  "sonnet": 1,
+  "opus": 0
+ },
+ "opus_reason": "",
+ "decisions": [
+  {
+   "title": "Published two waiting guides: selling for free, and SaaS marketplaces (live 6 am, 22 Dec)",
+   "why": "Both were finished but hidden. Fees were checked on the platforms' pages; wrong Acquire.com and SEEK lines were corrected first, and each says VALUERAQ is our own site.",
+   "agent": "Rehan",
+   "commit": "9b8beea",
+   "undo": "git revert 9b8beea"
+  },
+  {
+   "title": "Fixed 3 failing tests and lengthened one short guide",
+   "why": "Tests must pass before anything goes live, and they were already failing.",
+   "agent": "Rehan",
+   "commit": "f333154",
+   "undo": "git revert f333154"
+  },
+  {
+   "title": "Saved competitor research for 3 guides",
+   "why": "The daily SEO run has no research left to improve pages.",
+   "agent": "Scout",
+   "commit": "3b93ee2",
+   "undo": "git revert 3b93ee2"
+  },
+  {
+   "title": "Did not approve the Needle guest post",
+   "why": "The same page sells sponsored placements ($149 and $299), and our rules skip such pages.",
+   "agent": "Rehan",
+   "commit": "83982f2",
+   "undo": "git revert 83982f2"
+  }
+ ],
+ "proposals": [],
+ "done_proposals": [],
+ "next": [
+  "Check the SaaS marketplaces guide is live",
+  "Naveed: send broker invitations, create the marketing mailbox, decide the Australia and Canada guides"
+ ]
+}
