@@ -1,0 +1,49 @@
+{
+ "page": "guides/online-businesses-for-sale-under-5000",
+ "query": "online businesses for sale under $5,000",
+ "results": [
+  "nichepursuits.com",
+  "onlinebusiness.com",
+  "microns.io",
+  "producthunt.com",
+  "flippa.com"
+ ],
+ "studied": [
+  {
+   "url": "https://www.nichepursuits.com/online-businesses-for-sale-under-5000/",
+   "words": null,
+   "has": [
+    "types under $5,000: affiliate, content sites, ecommerce, SaaS, dropshipping, Amazon FBA, subscription, membership, apps, plugins, domains, franchises",
+    "marketplaces: Motion Invest, Flippa, Exchange Marketplace, Side Projectors, BusinessesForSale.com, Facebook groups",
+    "buying checklist: revenue, traffic, keywords, backlinks, seasonality, proof of income from payment platforms",
+    "asking price is not always the selling price; negotiate"
+   ],
+   "figures": "price ceiling $5,000; Motion Invest content sites about $20 to $7,000 a month; Amazon FBA founder from $0 to $4,399 in 30 days; article last updated June 2022 and partly affiliate-supported"
+  },
+  {
+   "url": "https://www.letstalkshop.com/buy-a-business/under-10k",
+   "words": null,
+   "has": [
+    "live analytics checks (GA4, Search Console, Stripe, YouTube Studio) before funding escrow",
+    "escrow with an inspection window",
+    "warnings on newly registered domains and template stores with projected revenue",
+    "confirm domains, code, social handles and content transfer",
+    "budget $500 to $1,500 after closing"
+   ],
+   "figures": "marketplace listing page with 15,054 listings at $10,000 or less from 29 sources (SideProjectors, Flippa, TrustMRR, IndieMaker); page-1 examples: $50 to $9,971 asking prices, profit from $384 to $42,360 a year; stated multiples 12x to 20x monthly for listings under $5K and 18x to 30x monthly for $5K to $10K, which is far below our 3.2x yearly midpoint"
+  }
+ ],
+ "gaps": [
+  "Name marketplaces where small businesses are listed. nichepursuits.com names Side Projectors, Flippa, Exchange Marketplace and BusinessesForSale.com; our Where to look section names only VALUERAQ and other marketplaces in general.",
+  "Add Amazon FBA and affiliate sites to the types table. nichepursuits.com lists both at this price; our table has a niche content site, starter store, newsletter, micro-SaaS and domain only.",
+  "Recommend an inspection window before escrow funds are released. letstalkshop.com advises escrow with an inspection window; our escrow section says only to use an independent service that holds money until assets have moved.",
+  "Tell readers asking prices are negotiable. nichepursuits.com says the asking price is not always the selling price; our page sets a price ceiling and tests the ask but never mentions negotiation."
+ ],
+ "titles": [
+  "Find Online Businesses For Sale Under $5000 On These Top Marketplaces",
+  "under 10k"
+ ],
+ "collected": "2026-12-21",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. The onlinebusiness.com result was opened but is a homepage with no prices, so it is not studied. letstalkshop.com is a listing page rather than an article. Word counts were not visible in the fetched text, so they are null. Its monthly multiples conflict with the yearly midpoint used on our page and should be checked before any figure is quoted."
+}

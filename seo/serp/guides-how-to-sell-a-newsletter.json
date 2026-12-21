@@ -1,0 +1,62 @@
+{
+ "page": "guides/how-to-sell-a-newsletter",
+ "query": "newsletter sell",
+ "results": [
+  "flippa.com",
+  "beehiiv.com",
+  "empireflippers.com",
+  "paved.com",
+  "acquire.com"
+ ],
+ "studied": [
+  {
+   "url": "https://www.beehiiv.com/blog/sell-email-newsletter-business",
+   "words": null,
+   "has": [
+    "valuation formula: average net profit x business multiple",
+    "buyer types: same-industry businesses, investors, media companies, agencies",
+    "suggests networking and hiring a broker"
+   ],
+   "figures": "typical sale multiple 5 to 10 times annual revenue; $100,000/year example sells for $500,000 to $1,000,000; no subscriber list, platform transfer or escrow coverage; promotional for beehiiv"
+  },
+  {
+   "url": "https://flippa.com/blog/how-to-sell-your-newsletter/",
+   "words": null,
+   "has": [
+    "valuation factors: subscriber base, engagement, revenue streams, platform",
+    "buyers should have organized financial records",
+    "five-step selling strategy",
+    "one short paragraph on buyers"
+   ],
+   "figures": "no multiples, deal prices or deal-term percentages; market figures only (Substack valued at $650M in 2022 per NYT); promotional for Flippa's valuation tool"
+  },
+  {
+   "url": "https://empireflippers.com/selling-your-newsletter/",
+   "words": null,
+   "has": [
+    "valuation formula and multiple factors (CAC, LTV, CTR, churn, niche)",
+    "raise value by writing SOPs and outsourcing to cut owner involvement",
+    "broker versus private sale",
+    "P&L with three years of accrual accounts",
+    "email provider terms may bar selling addresses; GDPR for European subscribers",
+    "earnout and third-party escrow for private deals"
+  ],
+  "figures": "formula Average Net Profit x Business Multiple with no multiple range; cites 12.5% of newsletter submissions inactive in the year submitted (Inboxreads); 2022 post by a brokerage, promotional"
+  }
+ ],
+ "gaps": [
+  "Ask for three years of accrual-basis accounts, not only the last 12 months of exports and P&L. Empire Flippers asks for a P&L with three years of accrual accounts; our Step 2 asks for 12 months.",
+  "Warn that the email platform's terms may prohibit selling subscriber addresses. Empire Flippers flags this; our Step 4 and platform checklist do not mention provider terms.",
+  "Cover GDPR for European subscribers. Empire Flippers raises it; our Step 4 names PIPEDA, the US, the UK and Australia but not the EU.",
+  "Explain how a seller can cut owner involvement with written procedures (SOPs) and outsourcing. Empire Flippers says this raises value; our page adjusts for owner hours but gives no way to reduce them. Our site has a documentation guide that the page does not link to.",
+  "Answer why the price uses profit rather than revenue. beehiiv quotes 5 to 10 times annual revenue; our page prices on annual net profit and never addresses the revenue rule of thumb."
+ ],
+ "titles": [
+  "Sell Your Online Business With Flippa",
+  "sell email newsletter business",
+  "How to Sell Your 7-Figure Newsletter"
+ ],
+ "collected": "2026-12-21",
+ "applied": null,
+ "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Only the main query 'newsletter sell' was searched; 'sell newsletter' was not. Word counts were not visible in the fetched text, so they are null. Figures are the competitors' own claims and are not verified."
+}
