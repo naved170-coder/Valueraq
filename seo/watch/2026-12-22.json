@@ -1,6 +1,6 @@
 {
-  "status": "fixed",
-  "summary": "The site is healthy; three guides were improved from saved competitor research and nothing needs the owner.",
+  "status": "needs_owner",
+  "summary": "The site is healthy; three guides were improved from saved competitor research and one request is waiting for you.",
   "checks": [
     "Last night's run: the report dated 2026-12-21 exists, so no catch-up was done",
     "Queue: tonight's slots are written by tonight's run; nothing missing for this morning",
