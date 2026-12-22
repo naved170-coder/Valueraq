@@ -1,6 +1,6 @@
 ---
 title: How to Buy a Dropshipping Business
-meta_title: Drop Ship Business for Sale? Checks, Price Example & Risks
+meta_title: Drop Ship Business for Sale? Moat Test, Price & Risks
 meta_description: Buying a drop ship business? See how it is priced, a worked example, the 6 risks most guides skip and a due-diligence checklist. Free calculator included.
 h1: How to Buy a Dropshipping Business
 section: Buying
@@ -10,7 +10,7 @@ page_type: article
 answer: Buy a dropshipping business only if it has at least a year of real sales you can verify in the store and payment accounts. Price it on yearly profit, expect a lower multiple than a store that holds its own stock because suppliers and ad accounts are outside your control, and keep cash aside for ad spend and refunds on top of the price.
 keywords: drop ship business for sale, dropshipping business for sale, buy a dropshipping business, dropshipping store for sale
 published: 2026-12-12
-updated: 2026-12-11
+updated: 2026-12-22
 publish_at: 2026-12-12T01:00Z
 image: /static/img/articles/how-to-buy-a-dropshipping-business.png
 image_alt: Featured image for the guide to buying a dropshipping business, with checks, pricing and risks
@@ -148,6 +148,7 @@ Make a transfer list part of the purchase agreement, so nothing is left to memor
 | Supplier accounts | New account or handover, as the supplier allows | Prices may change for a new account |
 | Ad accounts and pixels | Add you as admin, or rebuild | Some accounts cannot change owner |
 | Email list and customer data | Export and import | Privacy rules in each country |
+| Apps and automation tools | New subscriptions or a handover of the account | Order-routing, review and email apps are often tied to the seller's own login or plan |
 | Brand assets and social pages | Admin access and logins | Pages tied to the seller's personal profile |
 
 For a Shopify store, Shopify's help center says to deactivate Shopify Payments before a transfer, and that a store cannot be transferred while Shopify Capital or Shopify Credit is active. Our [Shopify transfer guide](/guides/how-to-transfer-a-shopify-store/) walks through it. For domains, ICANN notes that "An Auth-Code is required for a domain holder to transfer a domain name from one registrar to another."
@@ -161,6 +162,26 @@ Dropshipping needs cash after closing. You pay for ads before customers pay you,
 Using Store B from the example: ad spend is $6,000 a month and refunds $500. A buffer of two months of both is 2 × ($6,000 + $500) = **$13,000**. On a $104,000 price, that means planning for about $117,000 in total.
 
 Two months is a planning example, not a rule. Choose your buffer from the store's own payout timing and ad billing.
+
+## Can the store be copied? A quick moat test
+
+A dropshipping store sells products that other stores can often source from the same suppliers, and a competitor can see which ads a store runs. Before you pay for the brand, ask what keeps customers coming back to this store and not another one:
+
+- **Exclusive supplier terms.** Is there a written agreement that stops the supplier selling the same product to others, or only an informal habit?
+- **Own branding or product.** Does the store sell unbranded items anyone can list, or products with its own name, packaging or design?
+- **Repeat customers.** What share of orders come from people who bought before, and is that share visible in the store's reports?
+- **Higher-ticket items.** Larger orders can leave room for better margins and customer service, but check refund and chargeback rates before assuming so.
+- **Delivery times.** Ask for the store's real average delivery time and compare it with what its product pages promise. Slow delivery drives refunds and bad reviews.
+
+A store that fails most of these may still earn money today. It is just easier for a rival to take that income away, so ask for a lower price or walk away.
+
+## How to pay for the store
+
+Buyers do not have to pay the full price in cash on day one. Common structures are paying part of the price later through seller financing, bringing in a partner or investor who shares the cost and the profit, or tying part of the price to results after closing. Each one needs a written agreement, and a seller who is paid over time still needs to be protected by the terms you agree. Read our guide to [deal structures for online business sales](/guides/deal-structures-for-online-business-sales/) before you propose one.
+
+## Where to find stores for sale
+
+Stores for sale are listed on online-business marketplaces, in communities of store owners and by owners who sell directly. Prices and checks differ between them, so apply the same checklist wherever you find a store. You can also browse [businesses for sale](/businesses-for-sale/) on VALUERAQ.
 
 ## Step-by-step: buying a dropshipping business
 

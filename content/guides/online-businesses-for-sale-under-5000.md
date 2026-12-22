@@ -1,6 +1,6 @@
 ---
 title: "Online Businesses for Sale Under $5,000: What to Expect"
-meta_title: "Online Businesses for Sale Under $5,000: What You Get"
+meta_title: "Online Businesses for Sale Under $5,000: Price Math"
 meta_description: "Online businesses for sale under $5,000 usually earn about $100 to $210 a month. See price math, a checklist and hidden costs. Free calculator included."
 h1: "Online Businesses for Sale Under $5,000: What to Expect"
 section: Buying
@@ -10,7 +10,7 @@ page_type: article
 answer: "Under $5,000 you can expect a small or young business: a niche content site, a starter online store, a small newsletter or a very small software product. At VALUERAQ's default midpoints, a $5,000 price matches roughly $130 a month of profit for a website and $154 a month for an ecommerce store."
 keywords: online businesses for sale under $5 000, cheap online businesses for sale
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-22
 publish_at: 2026-12-14T01:00Z
 image: /static/img/articles/online-businesses-for-sale-under-5000.png
 image_alt: Featured image for the guide to online businesses for sale under $5,000
@@ -32,6 +32,8 @@ Small budgets tend to meet these kinds of business. The descriptions are general
 |---|---|---|
 | Niche content site | A domain, articles and some search visitors | Traffic that depends on one search engine |
 | Starter online store | A store theme, product pages, supplier contacts | Sales that stop when ads stop |
+| Amazon FBA store (a small seller account) | A product listing, reviews and supplier details | Account health, and stock you may have to buy on top of the price |
+| Affiliate site | Articles that earn commission when readers click through | Income that depends on one or two partner programs |
 | Small newsletter | A subscriber list and past issues | Low opens, or a list that cannot be moved properly |
 | Very small software product (micro-SaaS) | Code, a few paying users | Code you cannot maintain |
 | Domain with a basic site | A name and a few pages | Little or no income at all |
@@ -141,7 +143,9 @@ The U.S. Small Business Administration describes due diligence as a "thorough, o
 
 ## Pay safely and take over properly
 
-Use an independent [escrow](/glossary/escrow/) service, which holds your money until the assets have moved. Check the service yourself by typing its address into your browser rather than clicking a link the seller sends. Never pay a stranger by gift card or cryptocurrency, and be wary of anyone who rushes you or asks to move off the platform to pay directly. Our guide to [how escrow works for website sales](/guides/how-escrow-works-for-website-sales/) walks through the steps.
+Asking prices are an opening position, not a fixed price, so negotiation is normal at this size. Back your offer with the profit you have verified and the hours the business needs, and be ready to walk away.
+
+Use an independent [escrow](/glossary/escrow/) service, which holds your money until the assets have moved. Ask for an inspection window: a few days after the handover in which you can check that the domain, accounts and files work as described, and during which the money is not yet released to the seller. Check the service yourself by typing its address into your browser rather than clicking a link the seller sends. Never pay a stranger by gift card or cryptocurrency, and be wary of anyone who rushes you or asks to move off the platform to pay directly. Our guide to [how escrow works for website sales](/guides/how-escrow-works-for-website-sales/) walks through the steps.
 
 For the transfer itself:
 
@@ -152,6 +156,10 @@ For the transfer itself:
 ## Where to look
 
 You can browse [businesses for sale](/businesses-for-sale/) on VALUERAQ; browsing and messaging sellers are free, and the [fees page](/fees/) lists what is paid. You can also look at other online marketplaces, niche communities and owners you contact directly. Wherever you search, filter by proven profit first and asking price second. Our guide to [finding online businesses to buy](/guides/how-to-find-online-businesses-to-buy/) covers each route, and [how to buy a website](/guides/how-to-buy-a-website/) takes you from first search to handover.
+
+### What kinds of places list small businesses
+
+Businesses under $5,000 turn up in a few kinds of places: general online-business marketplaces, small-business classifieds, communities of site owners and direct contact with owners. Each differs in how much it checks listings, so treat every listing the same way: ask for proof of profit and run the checklist above before you pay.
 
 ## Is it worth buying at this size?
 

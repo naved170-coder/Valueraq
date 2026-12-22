@@ -1,6 +1,6 @@
 ---
 title: How to Sell a Newsletter: Price, Buyers and Platform Transfer
-meta_title: How to Sell a Newsletter: Price, Buyers, Transfer (Example)
+meta_title: How to Sell a Newsletter: Price, Data Rules, Transfer
 meta_description: How to sell a newsletter: price it from profit, protect the list, handle sponsors and move the platform. Two worked examples. List free, no commission.
 h1: How to Sell a Newsletter: Price, Buyers and Platform Transfer
 section: Selling
@@ -10,7 +10,7 @@ page_type: article
 answer: To sell a newsletter, price it from annual profit, prove your opens, clicks and sponsor income, agree what transfers (list, archive, brand, sponsor deals), close through escrow and hand over the email platform. Treat subscriber data carefully, because the list is personal information.
 keywords: how to sell a newsletter, sell my newsletter, newsletter for sale, sell a substack
 published: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-22
 publish_at: 2026-12-07T01:00Z
 image: /static/img/articles/how-to-sell-a-newsletter.png
 image_alt: Featured image for the guide to selling a newsletter, covering price, buyers and platform transfer
@@ -51,6 +51,8 @@ The calculation is short:
 3. **Adjust** for open rate, revenue model, growth, age, owner hours and sponsor concentration. The full list of adjustments is in the [newsletter valuation guide](/guides/newsletter-valuation/).
 4. **Range** = annual profit × the adjusted low, mid and high multiples.
 
+**Why profit and not revenue?** You may see rules of thumb that price a newsletter as a multiple of yearly revenue. Revenue ignores what it costs to earn it: two newsletters with the same revenue can leave very different amounts after writers, tools, ads and platform fees. Buyers who check the books price from profit, so use revenue only as a quick sanity check and expect the buyer to ask for profit.
+
 Add back only costs that really are the owner's choice, such as your own salary. Buyers push back on add-backs that look inflated, and [BizBuySell's guide to add-backs](https://www.bizbuysell.com/learning-center/article/add-backs-sde/) warns that "some add-backs can unrealistically overvalue the company".
 
 ### Two worked examples
@@ -86,6 +88,7 @@ The lesson for a seller: before you list, work on the factors you can still chan
 
 A buyer cannot check a claim that has no record behind it. Prepare these before you list, using the [data room checklist](/guides/data-room-checklist/) as the full version:
 
+- **Accounts for as many years as you have them, ideally three, on an accrual basis** (income and costs counted when earned or incurred, not when cash moves), alongside the last 12 months. Longer records show whether the income is stable or a recent spike. If you only have cash records, say so up front.
 - **Email platform exports** for the last 12 months: list size, new signups, unsubscribes, opens and clicks by issue.
 - **A profit and loss statement** that reconciles to bank deposits and payment-processor payouts.
 - **Subscriber sources:** organic signups, referrals, paid ads, list swaps or recommendation networks.
@@ -112,11 +115,19 @@ Write down what the buyer is buying. Unclear scope is the most common reason a n
 
 A newsletter named after you is hard to separate from you. Buyers often ask for a [transition period](/glossary/transition-period/), and some ask for a [non-compete agreement](/glossary/non-compete-agreement/). Both have a price, so agree the scope and length in the offer.
 
+### Reduce how much depends on you
+
+Buyers pay more for a newsletter that does not collapse when the owner steps away. Before you list, write down how each issue is produced (sourcing, drafting, editing, scheduling, sponsor outreach) as short written procedures, and hand parts of the work to freelancers or tools where you can. Every hour you remove from the owner's week is an hour a buyer does not have to price in. Our guide to [documenting your business before selling](/guides/how-to-document-your-business-before-selling/) shows how.
+
 ## Step 4: Handle the subscriber list with care
 
 A subscriber list is personal information. The rules on sharing it in a sale differ by country, and this guide cannot cover them all.
 
 As one example, Canada's federal privacy law lets parties to a business transaction share personal information without consent only when conditions are met. Section 7.2 of [PIPEDA](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/section-7.2.html) sets out the conditions, and it does not cover deals mainly about acquiring personal information. In the United States, the United Kingdom and Australia, different rules apply and no summary here replaces local advice.
+
+If you have subscribers in the European Union, the EU's General Data Protection Regulation (GDPR) is likely to apply to how their data is shared and used, so take advice from a privacy lawyer before you hand any list over.
+
+Check the terms of your email platform as well. Some providers restrict exporting or transferring subscriber addresses, or selling them, and the buyer may have to collect fresh consent or move the list in a way the provider allows. Read the terms before you promise a buyer a list transfer.
 
 Practical steps that help in any country:
 

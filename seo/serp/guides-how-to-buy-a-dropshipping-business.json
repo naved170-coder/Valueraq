@@ -1,64 +1,65 @@
 {
- "page": "guides/how-to-buy-a-dropshipping-business",
- "query": "buy dropshipping business",
- "results": [
-  "crazyegg.com",
-  "ecommerce-platforms.com",
-  "acquire.com",
-  "flippa.com",
-  "dropshipzone.com.au"
- ],
- "studied": [
-  {
-   "url": "https://ecommerce-platforms.com/articles/how-to-buy-a-dropshipping-business",
-   "words": null,
-   "has": [
-    "budget well above the purchase price for operating costs, ads and inventory",
-    "seller financing, partners or investors as funding options",
-    "supplier agreements; avoid dependence on one supplier",
-    "due diligence in operational, financial and legal parts; hire accountant and attorney",
-    "marketplace price ranges"
-   ],
-   "figures": "90% of ecommerce businesses fail within four months (cited); Flippa from about $400 to over $5M; Empire Flippers from $100,000 to over $3M; Acquire median asking price about $70,000; SideProjectors median about $500; no multiples"
-  },
-  {
-   "url": "https://www.crazyegg.com/blog/buying-a-dropshipping-business",
-   "words": null,
-   "has": [
-    "listing valuations may be inaccurate; verify yourself",
-    "traffic source sustainability; single-source (e.g. Facebook ads) is a red flag",
-    "review order history and financials",
-    "supplier agreements; avoid single-supplier businesses",
-    "automation software",
-    "seller financing, investors or partners"
-   ],
-   "figures": "90% of ecommerce stores fail within 120 days (cited); budget examples for a $50,000 and a $5,000 business; no valuation multiples"
-  },
-  {
-   "url": "https://empireflippers.com/before-you-buy-a-dropshipping-store-watch-this-first/",
-   "words": null,
-   "has": [
-    "store moat: competitors can clone a store using public ad libraries",
-    "sellable traits: exclusive vendor contracts, high-ticket products, strong brand and email list",
-    "shipping times compared with traditional DTC",
-    "buyer strategy: move to own products"
-   ],
-   "figures": "dropshipping shipping can exceed 15 days versus 2 to 7 days for traditional DTC; example $200k store sold about $1.5M later; example multiples about 2x buy and 3.5x sell SDE after 12 months; 30,000-person list as brand example; video transcript, Nov 2025, updated Apr 2026; promotional for a brokerage"
-  }
- ],
- "gaps": [
-  "Add seller financing and partner or investor funding as ways to pay for the store. ecommerce-platforms.com and crazyegg.com both list them; our page covers escrow and cash reserves but no payment structures.",
-  "Explain the store's moat. Empire Flippers says competitors can clone a dropshipping store from public ad libraries; our page never asks whether a store can be copied, and does not check for exclusive vendor contracts or high-ticket products.",
-  "Add a where-to-find-stores section. ecommerce-platforms.com names Flippa, Empire Flippers, Acquire and SideProjectors with price ranges; our page only says to browse VALUERAQ.",
-  "Give a shipping-time benchmark. Empire Flippers says dropshipping often takes over 15 days against 2 to 7 days for traditional DTC; our checklist asks for delivery times but gives no yardstick.",
-  "Include automation and app tools in the transfer list. crazyegg.com calls automation software important; our transfer table has no row for apps or automation tools."
- ],
- "titles": [
-  "buying a dropshipping business",
-  "How to Buy a Dropshipping Business in 2024",
-  "before you buy a dropshipping store watch this first"
- ],
- "collected": "2026-12-21",
- "applied": null,
- "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Word counts were not visible in the fetched text, so they are null. Figures are the competitors' own claims and are not verified. The ecommerce-platforms.com article may be dated (it cites 2024 in its title)."
+  "page": "guides/how-to-buy-a-dropshipping-business",
+  "query": "buy dropshipping business",
+  "results": [
+    "crazyegg.com",
+    "ecommerce-platforms.com",
+    "acquire.com",
+    "flippa.com",
+    "dropshipzone.com.au"
+  ],
+  "studied": [
+    {
+      "url": "https://ecommerce-platforms.com/articles/how-to-buy-a-dropshipping-business",
+      "words": null,
+      "has": [
+        "budget well above the purchase price for operating costs, ads and inventory",
+        "seller financing, partners or investors as funding options",
+        "supplier agreements; avoid dependence on one supplier",
+        "due diligence in operational, financial and legal parts; hire accountant and attorney",
+        "marketplace price ranges"
+      ],
+      "figures": "90% of ecommerce businesses fail within four months (cited); Flippa from about $400 to over $5M; Empire Flippers from $100,000 to over $3M; Acquire median asking price about $70,000; SideProjectors median about $500; no multiples"
+    },
+    {
+      "url": "https://www.crazyegg.com/blog/buying-a-dropshipping-business",
+      "words": null,
+      "has": [
+        "listing valuations may be inaccurate; verify yourself",
+        "traffic source sustainability; single-source (e.g. Facebook ads) is a red flag",
+        "review order history and financials",
+        "supplier agreements; avoid single-supplier businesses",
+        "automation software",
+        "seller financing, investors or partners"
+      ],
+      "figures": "90% of ecommerce stores fail within 120 days (cited); budget examples for a $50,000 and a $5,000 business; no valuation multiples"
+    },
+    {
+      "url": "https://empireflippers.com/before-you-buy-a-dropshipping-store-watch-this-first/",
+      "words": null,
+      "has": [
+        "store moat: competitors can clone a store using public ad libraries",
+        "sellable traits: exclusive vendor contracts, high-ticket products, strong brand and email list",
+        "shipping times compared with traditional DTC",
+        "buyer strategy: move to own products"
+      ],
+      "figures": "dropshipping shipping can exceed 15 days versus 2 to 7 days for traditional DTC; example $200k store sold about $1.5M later; example multiples about 2x buy and 3.5x sell SDE after 12 months; 30,000-person list as brand example; video transcript, Nov 2025, updated Apr 2026; promotional for a brokerage"
+    }
+  ],
+  "gaps": [
+    "Add seller financing and partner or investor funding as ways to pay for the store. ecommerce-platforms.com and crazyegg.com both list them; our page covers escrow and cash reserves but no payment structures.",
+    "Explain the store's moat. Empire Flippers says competitors can clone a dropshipping store from public ad libraries; our page never asks whether a store can be copied, and does not check for exclusive vendor contracts or high-ticket products.",
+    "Add a where-to-find-stores section. ecommerce-platforms.com names Flippa, Empire Flippers, Acquire and SideProjectors with price ranges; our page only says to browse VALUERAQ.",
+    "Give a shipping-time benchmark. Empire Flippers says dropshipping often takes over 15 days against 2 to 7 days for traditional DTC; our checklist asks for delivery times but gives no yardstick.",
+    "Include automation and app tools in the transfer list. crazyegg.com calls automation software important; our transfer table has no row for apps or automation tools."
+  ],
+  "titles": [
+    "buying a dropshipping business",
+    "How to Buy a Dropshipping Business in 2024",
+    "before you buy a dropshipping store watch this first"
+  ],
+  "collected": "2026-12-21",
+  "applied": "2026-12-22",
+  "note": "Search results come from Claude's web search, which is not Google; only pages actually opened are listed under studied. Word counts were not visible in the fetched text, so they are null. Figures are the competitors' own claims and are not verified. The ecommerce-platforms.com article may be dated (it cites 2024 in its title).",
+  "applied_note": "Added moat test, payment structures, where-to-find section and an apps row in the transfer table; new title."
 }

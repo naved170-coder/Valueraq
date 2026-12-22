@@ -1,1 +1,28 @@
-{"status":"ok","summary":"Self-check started; stop checks passed, checks in progress.","checks":[],"fixed":[],"needs_owner":[]}
+{
+  "status": "fixed",
+  "summary": "The site is healthy; three guides were improved from saved competitor research and nothing needs the owner.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-21 exists, so no catch-up was done",
+    "Queue: tonight's slots are written by tonight's run; nothing missing for this morning",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 311 URLs, 304 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy before this check was live; no error-level log lines since 21 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: last report lists one Article, which is in the repository",
+    "Article written: the last report includes one",
+    "Calendar supply: 14 days still have unwritten pages (minimum 10)",
+    "Pages with hold: yes in the repository: 12 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 18 unwritten topics have research files, 9 days of writing left",
+    "Improvement research: only 3 unapplied files were left (all done); the others are already applied or deferred",
+    "Search figures (data to 20 Dec, Search Console averages, not live ranks): 11 clicks from 4,206 impressions in the last 7 days; average position 50.3",
+    "Ranking review: not run (it is only done on Mondays and Thursdays)",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [
+    "Improved 3 pages from competitor research: content/guides/online-businesses-for-sale-under-5000.md, content/guides/how-to-buy-a-dropshipping-business.md, content/guides/how-to-sell-a-newsletter.md (the newsletter guide stays held for approval)"
+  ],
+  "needs_owner": [
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}
