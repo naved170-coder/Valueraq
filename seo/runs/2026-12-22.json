@@ -1,0 +1,19 @@
+{
+  "summary": "Wrote 1 article (automated businesses for sale), releasing 23 Dec 6 am Pakistan time; no reference pages (no researched glossary or quick-answer topics left) and 0 improvements (no unapplied research files left).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {"path": "/guides/automated-businesses-for-sale/", "action": "new", "type": "Article", "score": 8.7,
+     "duplicate": "pass (closest: /guides/turnkey-online-business/, /guides/digital-business-due-diligence/, /glossary/owner-operator/)",
+     "images": "1 featured, 2 charts", "serp": "used",
+     "keywords": ["automated business for sale", "automated businesses for sale", "digital business for sale", "internet business for sale"],
+     "note": "Not held: names no competitor and states no tax or legal rule. Worked examples are invented and use VALUERAQ's default website range and owner-hours adjustment from app/valuation.py; the $20 an hour is labelled as an assumption. External facts come only from seo/sources.json (SBA, BizBuySell add-backs, Shopify transfer help). Releases 2026-12-23T01:00Z."}
+  ],
+  "tasks": ["duplicate_check", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": ["Tests: 163 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken (seo-check)", "External links: taken from seo/sources.json (web access unavailable, not reopened)"],
+  "notes": [
+    "Improvements: every research file in seo/serp/ is already applied or set aside as deferred, so 0 pages were improved. Improvement research running out: collect more for pages at positions 4-30.",
+    "Reference pages: no unwritten glossary or quick-answer topic in the calendar has saved research. Add more in the next calendar and research session.",
+    "Calendar topics with research still waiting (the article slot takes one a day): best-small-businesses-to-invest-in, online-business-for-sale-by-owner, companies-that-buy-apps, ecommerce-businesses-for-sale-uk, one-word-domains-for-sale, domain-flipping and others."
+  ]
+}
