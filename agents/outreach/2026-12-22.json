@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-22",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared: searches returned mostly pages already reviewed, and the few new pages did not state that guest posts are free. 1 near miss held. Some pages could not be opened because the fetch asked for a permission nobody was there to give. Nothing was sent. Not padded.",
+ "counts": {"found": 0, "near_misses": 1, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "DomainSherpa",
+   "domain": "domainsherpa.com",
+   "url": "https://domainsherpa.com/submit/",
+   "contact": "executive editor via https://domainsherpa.com/contact/?dept=5",
+   "proof": "\"Articles submissions are unpaid.\" (this means writers are not paid; the page does not say submitting is free)",
+   "free_status": "not clearly stated",
+   "why_held": "Active (episode dated 3 Dec 2026), topic fits domain and website sales. Articles must be non-promotional; link only in a 20-word by-line, link type not stated. Free to submit is not stated.",
+   "approved": false
+  }
+ ],
+ "skipped": [
+  {"site": "Entrepreneur.com", "url": "https://help.entrepreneur.com/en/knowledge/do-you-accept-guest-posts", "reason": "does not accept guest posts; no dofollow; sells sponsored posts"},
+  {"site": "Succeed As Your Own Boss", "url": "https://succeedasyourownboss.com/?p=9830", "reason": "no guest-post policy on the page"},
+  {"site": "Startup Bonsai / Ecommerce Bonsai", "url": "https://startupbonsai.com/contribute/", "reason": "redirects to another site; page could not be read"}
+ ]
+}
