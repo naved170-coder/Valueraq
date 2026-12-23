@@ -1,0 +1,20 @@
+{
+  "summary": "Wrote 1 article (best small businesses to buy as an investment), releasing 24 Dec 6 am Pakistan time; no reference pages (no researched glossary or quick-answer topics left) and 0 improvements (every unapplied research file is deferred).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {"path": "/guides/best-small-businesses-to-invest-in/", "action": "new", "type": "Article", "score": 8.6,
+     "duplicate": "pass (closest: /guides/what-to-look-for-in-an-online-business-to-buy/, /guides/how-to-calculate-roi-when-buying-a-website/, /guides/website-vs-saas-investment/)",
+     "images": "1 featured, 2 charts", "serp": "used",
+     "keywords": ["best business to invest", "small business to invest in", "good business to invest in", "investment business opportunities"],
+     "note": "Not held: names no competitor and states no tax or legal rule (tax is left to a local accountant). Three listings are invented; their ranges and multiples were produced by app/valuation.py; the $20 an hour, $5,000 set-up cost and 40% bad-year fall are labelled as assumptions. External facts come only from seo/sources.json (SBA, BizBuySell add-backs and benchmark). Releases 2026-12-24T01:00Z."}
+  ],
+  "tasks": ["duplicate_check", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": ["Tests: 163 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken (seo-check)", "External links: taken from seo/sources.json (web access unavailable, not reopened)"],
+  "notes": [
+    "Improvements: all 30 research files in seo/serp/ with applied null are marked deferred (general accounting terms), so 0 pages were improved. Improvement research running out: collect more for pages at positions 4-30.",
+    "Reference pages: no unwritten glossary or quick-answer topic in the calendar has saved research. Add more in the next calendar and research session.",
+    "Rankings snapshot from Render logs was not read in this run; keywords come from the calendar and saved research.",
+    "Calendar topics with research still waiting: online-business-for-sale-by-owner, companies-that-buy-apps, ecommerce-businesses-for-sale-uk, one-word-domains-for-sale, domain-flipping and others."
+  ]
+}
