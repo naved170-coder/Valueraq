@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "summary": "Stop checks passed and gates are green; check in progress.",
+  "checks": ["Tests: 163 passed", "seo-check: 0 problems", "SEO audit: 312 URLs, 305 indexable, 0 critical, 0 warnings"],
+  "fixed": [],
+  "needs_owner": []
+}
