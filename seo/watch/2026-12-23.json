@@ -1,7 +1,26 @@
 {
-  "status": "ok",
-  "summary": "Stop checks passed and gates are green; check in progress.",
-  "checks": ["Tests: 163 passed", "seo-check: 0 problems", "SEO audit: 312 URLs, 305 indexable, 0 critical, 0 warnings"],
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order; the only open item is that the saved research for improving existing pages has run out.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-22 exists (1 article), so no catch-up was done",
+    "Queue: tonight's slots are written by tonight's run; nothing missing for this morning",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 312 URLs, 305 indexable, 0 critical, 0 warnings",
+    "Deploy: the previous deploy was live; no error-level log lines since 22 Dec 03:00 UTC (the newest deploy is this check's own push, still building when read)",
+    "Pages live check: not compared, skipped",
+    "Task data: the report lists one Article (automated-businesses-for-sale), its page and two images are in the repository, release time 23 Dec 01:00Z is set",
+    "Article written: the last report includes one",
+    "Calendar supply: 13 days still have unwritten pages (minimum 10)",
+    "Pages with hold: yes in the repository: 12 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 17 unwritten topics have research files, 8.5 days of writing left",
+    "Improvement research: every research file is already applied or deferred (general accounting terms), so no pages were improved this morning",
+    "Search figures (data to 21 Dec, Search Console averages, not live ranks): 9 clicks from 4,109 impressions in the last 7 days against 16 clicks from 5,161 the week before; average position 50.5",
+    "Ranking review: not run (it is only done on Mondays and Thursdays)",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
   "fixed": [],
-  "needs_owner": []
+  "needs_owner": [
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
 }
