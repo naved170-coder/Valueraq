@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-23",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. Searches turned up new pages (Lumi, ProfitBooks, Startup Donut, Smash VC, eCommerce Fastlane, Do Dropshipping, TargetBay, Startup Savant) but none states that guest posts are free: several charge ($100, $600, GBP 300) or pay writers, the rest are silent on cost. Not padded. Nothing was sent.",
+ "counts": {"found": 0, "near_misses": 0, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [],
+ "skipped": [
+  {"site": "ProfitBooks", "url": "https://profitbooks.net/guest-blogging-guidelines", "reason": "$100 editorial fee"},
+  {"site": "Startup Savant", "url": "https://startupsavant.com/write-for-us", "reason": "paid placement ($600), sponsored links"},
+  {"site": "Startup Donut", "url": "https://startupdonut.co.uk/node/120438", "reason": "paid (GBP 300 + VAT)"},
+  {"site": "Smash VC", "url": "https://smash.vc/write-for-us/", "reason": "no cold submissions; no published contact"},
+  {"site": "Do Dropshipping", "url": "https://dodropshipping.com/write-with-us/", "reason": "paid freelance work; not expanding team"},
+  {"site": "eCommerce Fastlane", "url": "https://ecommercefastlane.com/write-for-us-ecommerce/", "reason": "free not stated; offers paid link insertion; no email"},
+  {"site": "TargetBay", "url": "https://targetbay.com/guest-post-guidelines/", "reason": "free not stated; no recent post dates"},
+  {"site": "Lumi", "url": "https://www.lumi.com.au/blog/write-for-us/", "reason": "free not stated; no contact shown; lending-focused"},
+  {"site": "Growth Scribe", "url": "https://growthscribe.com/write-for-us/", "reason": "page could not be fetched"}
+ ]
+}
