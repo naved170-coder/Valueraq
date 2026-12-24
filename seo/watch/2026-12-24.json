@@ -1,1 +1,29 @@
-{"status":"ok","summary":"Morning check started; stop checks passed, full results follow later today.","checks":["Started"],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order; the only open item is that the saved research for improving existing pages has run out.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-23 exists (1 article), so no catch-up was done",
+    "Queue: tonight's slots are written by tonight's run; nothing missing for this morning",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 313 URLs, 306 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 23 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: the report's article page, images and release time (24 Dec 01:00Z) are in the repository",
+    "Article written: the last report includes one",
+    "Calendar supply: 12 days still have unwritten pages (minimum 10)",
+    "Pages with hold: yes in the repository: 12 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 16 unwritten topics have research files, 8 days of writing left",
+    "Improvement research: all 30 unapplied research files are deferred (general accounting terms), so no pages were improved this morning",
+    "Search figures (data to 22 Dec, Search Console averages, not live ranks): 7 clicks from 4,014 impressions in the last 7 days; average position 51.3",
+    "Ranking review (Thursday): 16 open actions, mostly high-priority cannibal items on tool pages and brand-style searches (valuemyweb); only the ones on guides could be done within the allowed folders; the tool-page and calculator pages are outside my limits",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [
+    "Ranking action 0b8a77077a0e: linked 'website value calculator' to /tools/website-valuation/ from the website valuation methods and website valuation guides",
+    "Ranking action e7831d4be9a1: added 'how much is a site worth' wording linking to /tools/website-valuation/ from the website valuation guide"
+  ],
+  "needs_owner": [
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}

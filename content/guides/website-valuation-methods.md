@@ -9,7 +9,7 @@ order: 8
 answer: There are six common ways to value a website: a multiple of annual profit, a multiple of revenue, a value per visitor, the cost to rebuild it, discounted cash flow, and comparison with similar sites that have sold. For a profitable site, the profit multiple is the method most buyers use, and the others serve as cross-checks or as fallbacks when there is little or no profit.
 published: 2026-10-04
 keywords: website valuation methods, ways to value a website, website valuation methods compared
-updated: 2026-12-14
+updated: 2026-12-24
 methodology_version: 1.0
 related: /tools/website-valuation/, /guides/website-valuation/, /guides/revenue-vs-profit-multiples/, /guides/business-valuation/, /businesses-for-sale/websites/, /glossary/sde/, /glossary/profit-multiple/
 cta: /tools/website-valuation/
@@ -170,7 +170,7 @@ Use replacement cost and a cautious traffic-based estimate, and expect a low fig
 
 ### Why do online website value calculators give such different numbers?
 
-They use different methods. A calculator working from estimated traffic will rarely agree with one working from profit. Check what a calculator asks for: if it never asks for profit, it can't be measuring it.
+They use different methods. A calculator working from estimated traffic will rarely agree with one working from profit. Check what a calculator asks for: if it never asks for profit, it can't be measuring it. To see how profit-based figures work out, try the free [website value calculator](/tools/website-valuation/).
 
 ### Which method should an individual buyer use?
 
