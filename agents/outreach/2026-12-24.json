@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-24",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. New pages checked (Shift4Shop, ExportYourStore, ZonGuru, EcomCrew, Lilach Bullock, Small Business Trends, Tech Buzz, Startup Bonsai) none states guest posts are free; Tech Buzz charges $998. Not padded. Nothing was sent.",
+ "counts": {
+  "found": 0,
+  "near_misses": 0,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [],
+ "skipped": [
+  {
+   "site": "Shift4Shop blog",
+   "url": "https://blog.shift4shop.com/guest-posts-application",
+   "reason": "free not stated; no email"
+  },
+  {
+   "site": "ExportYourStore",
+   "url": "https://exportyourstore.com/ecommerce-guest-post",
+   "reason": "free not stated; form only"
+  },
+  {
+   "site": "ZonGuru",
+   "url": "https://www.zonguru.com/contribute",
+   "reason": "no guest post policy on page"
+  },
+  {
+   "site": "EcomCrew",
+   "url": "https://www.ecomcrew.com/wp-content/uploads/2023/05/EcomCrew-Editorial-Guidelines-for-Guest-Posts-1.pdf",
+   "reason": "free not stated"
+  },
+  {
+   "site": "Lilach Bullock",
+   "url": "https://www.lilachbullock.com/write-for-us-small-business/",
+   "reason": "free not stated; sells sponsored placements"
+  },
+  {
+   "site": "Small Business Trends",
+   "url": "https://smallbiztrends.com/?p=2585",
+   "reason": "free not stated; no email"
+  },
+  {
+   "site": "Tech Buzz",
+   "url": "https://www.techbuzz.ai/write-for-us/faq",
+   "reason": "paid ($998, sponsored links)"
+  },
+  {
+   "site": "Startup Bonsai",
+   "url": "https://startupbonsai.com/contribute/",
+   "reason": "redirects to another site; no guest policy"
+  }
+ ]
+}
