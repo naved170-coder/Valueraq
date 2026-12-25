@@ -1,0 +1,19 @@
+{
+  "summary": "Wrote 1 article (companies that buy apps), releasing 26 Dec 6:00 am Pakistan time; no reference pages (no researched glossary or quick-answer topics left) and 0 improvements (every unapplied research file is deferred).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {"path": "/guides/companies-that-buy-apps/", "action": "new", "type": "Article", "score": 8.6,
+     "duplicate": "pass (closest: /guides/how-to-sell-an-app/, /guides/how-to-transfer-an-app-to-a-new-owner/, /guides/how-to-buy-an-app/)",
+     "images": "1 featured, 2 charts", "serp": "used",
+     "keywords": ["companies that buy apps", "buy apps and websites", "buy profitable apps", "web apps for sale", "sell web apps"],
+     "note": "Not held: names no competitor or company buyer and states no country-specific tax or legal rule (lawyer review advised). Describes three buyer types instead of naming buyers. The 2,000-subscriber app, $8 price, 15% fee assumption and costs are invented and labelled as examples; multiples come from app/valuation.py (app 2.0x/2.7x/3.5x). External facts come only from seo/sources.json (Apple and Google transfer pages, SBA, BizBuySell add-backs). Releases 2026-12-26T01:00Z."}
+  ],
+  "tasks": ["duplicate_check", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": ["Tests: 163 passed", "SEO audit: 0 critical, 0 warnings", "seo-check: 0 problems", "Internal links: 0 broken (seo-check)", "External links: taken from seo/sources.json (web access unavailable, not reopened)"],
+  "notes": [
+    "Improvements: every research file in seo/serp/ with applied null (30) is marked deferred (general accounting terms), so 0 pages were improved. Improvement research is running out: the next research session should collect pages Google already shows at positions 4-30.",
+    "Reference pages: no glossary or quick-answer topic has saved research; the remaining researched calendar topics are all articles (only one article is written per run). Next in the queue: ecommerce-businesses-for-sale-uk and the rest of days 104-114.",
+    "Search figures: Render rankings-snapshot read (last 2026-12-24: 6 clicks, 3,888 impressions in 7 days, average position 54.1). Secondary keywords chosen from the saved research; real searches such as 'buy websites' and 'website buy and sell' already overlap pages that exist."
+  ]
+}
