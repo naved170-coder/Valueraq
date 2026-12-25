@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-25",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. 13 new pages checked; none passes all criteria (free stated + real contact + recent). NASE Self-Made says free but lists no contact and no dates, kept as a near miss. Not padded. Nothing was sent.",
+ "counts": {
+  "found": 0,
+  "near_misses": 1,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "NASE Self-Made",
+   "url": "https://selfmade.nase.org/posting-guidelines/",
+   "proof": "\"There is no charge to publish in our blog.\"",
+   "missing": "no contact address on the page; no post dates; links only in author profile",
+   "link_type": "unknown"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "Smash.vc",
+   "url": "https://smash.vc/write-for-us/",
+   "reason": "free not stated; no cold submissions"
+  },
+  {
+   "site": "ProfitBooks",
+   "url": "https://profitbooks.net/guest-blogging-guidelines",
+   "reason": "paid ($100 fee)"
+  },
+  {
+   "site": "Omniconvert",
+   "url": "https://www.omniconvert.com/blog/write-for-us-guest-blogging/",
+   "reason": "free stated but partners only; no contact"
+  },
+  {
+   "site": "ContactPigeon",
+   "url": "https://blog.contactpigeon.com/write-for-us/",
+   "reason": "free not stated"
+  },
+  {
+   "site": "Bay Leaf Digital",
+   "url": "https://www.bayleafdigital.com/write-for-us",
+   "reason": "free not stated; form only"
+  },
+  {
+   "site": "Patriot Software",
+   "url": "https://smallbusiness.patriotsoftware.com/guest-post-blog-guidelines-rules/",
+   "reason": "free not stated; no fee mentioned only"
+  },
+  {
+   "site": "Startup Savant",
+   "url": "https://startupsavant.com/write-for-us",
+   "reason": "paid ($600)"
+  },
+  {
+   "site": "IdeaBuddy",
+   "url": "https://ideabuddy.com/write-for-us/",
+   "reason": "free not stated; no link policy"
+  },
+  {
+   "site": "Bench",
+   "url": "https://www.bench.co/blog/bench-news/guest-post-guidelines",
+   "reason": "free not stated"
+  },
+  {
+   "site": "Lilach Bullock",
+   "url": "https://www.lilachbullock.com/write-for-us/",
+   "reason": "sells sponsored placements (past runs)"
+  }
+ ]
+}
