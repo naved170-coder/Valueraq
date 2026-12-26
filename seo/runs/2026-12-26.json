@@ -43,6 +43,6 @@
   "notes": [
     "Improvements: every research file in seo/serp/ with applied null (30) is marked deferred (general accounting terms), so 0 pages were improved. Improvement research is running out: the next research session should collect pages Google already shows at positions 4-30.",
     "Reference pages: no glossary or quick-answer topic has saved research; remaining researched calendar topics are all articles (one article per run). Next in the queue: one-word-domains-for-sale and the rest of days 105-114.",
-    "Rankings snapshot not read this run (see final message if it was)."
+    "Search figures: Render rankings-snapshot read after writing (last 2026-12-25: 6 clicks, 3,734 impressions in 7 days, average position 54.9). Real searches like 'website buy and sell' and 'how to price a business for sale' already overlap existing pages; the many 'cannibal' actions (e.g. 'how to buy an online business', 'app valuation') need the owner's decision on which page leads."
   ]
 }
