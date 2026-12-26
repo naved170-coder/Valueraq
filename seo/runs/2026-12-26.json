@@ -1,0 +1,48 @@
+{
+  "summary": "Wrote 1 article (ecommerce businesses for sale in the UK), releasing 27 Dec 6:00 am Pakistan time; no reference pages (no researched glossary or quick-answer topics left) and 0 improvements (every unapplied research file is deferred).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {
+      "path": "/guides/ecommerce-businesses-for-sale-uk/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/how-to-buy-an-ecommerce-business/, /guides/selling-an-online-business-from-the-uk/, /guides/how-to-buy-a-shopify-store/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": [
+        "ecommerce business for sale uk",
+        "buy ecommerce business uk",
+        "shopify stores for sale uk",
+        "amazon business for sale uk",
+        "small online business for sale uk"
+      ],
+      "note": "Not held: names no competitor, states no UK tax or legal rule (lawyer and accountant review advised) and quotes no VALUERAQ price. The $1.25 per pound rate, the store, the price and all profit and stock figures are invented and labelled as examples; the 2.0x/2.7x/3.5x range and the 12%, 8% and 3% adjustments come from app/valuation.py. External facts come only from seo/sources.json (SBA buy guide, Shopify transfer page, CFI trailing twelve months). Releases 2026-12-27T01:00Z."
+    }
+  ],
+  "tasks": [
+    "duplicate_check",
+    "article",
+    "images",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "link_check",
+    "serp_compare",
+    "improve",
+    "report"
+  ],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken (seo-check)",
+    "External links: taken from seo/sources.json (web access unavailable, not reopened)"
+  ],
+  "notes": [
+    "Improvements: every research file in seo/serp/ with applied null (30) is marked deferred (general accounting terms), so 0 pages were improved. Improvement research is running out: the next research session should collect pages Google already shows at positions 4-30.",
+    "Reference pages: no glossary or quick-answer topic has saved research; remaining researched calendar topics are all articles (one article per run). Next in the queue: one-word-domains-for-sale and the rest of days 105-114.",
+    "Rankings snapshot not read this run (see final message if it was)."
+  ]
+}
