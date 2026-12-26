@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-26",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. 9 new pages checked; none states guest posts are free with a real contact and recent posts. Business Age has a contact but never says free. Not padded. Nothing was sent.",
+ "counts": {
+  "found": 0,
+  "near_misses": 2,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "Business Age",
+   "url": "https://businessage.com/contributorsguide",
+   "proof": "\"Business Age will provide a link to your website or product page.\" Contact editor@businessage.com",
+   "missing": "free not stated; no dates",
+   "link_type": "unknown"
+  },
+  {
+   "site": "MarketingProfs",
+   "url": "https://www.marketingprofs.com/about/article_submissions.asp",
+   "proof": "\"We do not pay guest contributors for their articles.\" Contact WriteForUs@marketingprofs.com",
+   "missing": "free not stated; also runs sponsored articles; marketing topic",
+   "link_type": "unknown"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "Side Hustle Nation",
+   "url": "https://www.sidehustlenation.com/guest-posts/",
+   "reason": "page blocked by bot check, could not read"
+  },
+  {
+   "site": "Tomba",
+   "url": "https://tomba.io/contribute",
+   "reason": "page empty"
+  },
+  {
+   "site": "Finextra list",
+   "url": "https://www.finextra.com/blogposting/26592/top-12-write-for-us-business-guest-post-sites",
+   "reason": "list of big brands, no fee info"
+  },
+  {
+   "site": "Shopify",
+   "url": "https://www.shopify.com/blog/contributor-guidelines",
+   "reason": "not open to cold guest posts"
+  }
+ ]
+}
