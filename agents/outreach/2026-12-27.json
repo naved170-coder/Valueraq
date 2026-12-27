@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-27",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. 9 new pages checked; none states guest posts are free with a real contact and recent posts. Not padded. Nothing was sent.",
+ "counts": {
+  "found": 0,
+  "near_misses": 2,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "ConvertFlow",
+   "url": "https://www.convertflow.com/write-for-us",
+   "proof": "Lists \"2x editorial 'follow' backlinks per post\"; contact content@convertflow.com",
+   "missing": "free not stated; no dates; only ecommerce conversion teardowns",
+   "link_type": "dofollow"
+  },
+  {
+   "site": "Small Business Expo",
+   "url": "https://www.jotform.com/form/231414182876155",
+   "proof": "\"I understand that there is no monetary compensation for my content\"",
+   "missing": "cost to submit not stated; form only, no email; no dates",
+   "link_type": "unknown"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "Fiverr Workspace",
+   "url": "https://workspace.fiverr.com/blog/contribute-to-the-blog",
+   "reason": "free not stated; page from 2020"
+  },
+  {
+   "site": "Webnames",
+   "url": "https://blog.webnames.ca/?p=18436",
+   "reason": "free not stated; page from 2019; hosting topic"
+  },
+  {
+   "site": "Land Investing (Retipster)",
+   "url": "https://retipster.com/write-for-retipster",
+   "reason": "free not stated; real estate topic"
+  },
+  {
+   "site": "GoDaddy",
+   "url": "https://www.godaddy.com/resources/ae/contribute",
+   "reason": "free not stated; page from 2016; may not reply"
+  },
+  {
+   "site": "Satori Studio",
+   "url": "https://satoristudio.net/write-for-us/",
+   "reason": "free not stated; page from 2020"
+  },
+  {
+   "site": "DayTradingz",
+   "url": "https://daytradingz.com/write-for-us/",
+   "reason": "no guest posts; site for sale"
+  },
+  {
+   "site": "guest-post list sites (guestpostlive, elitelinkagency, etc.)",
+   "url": "https://guestpostlive.com/free-guest-post-sites-2026/",
+   "reason": "link-selling or list pages, not publishers"
+  }
+ ]
+}
