@@ -1,0 +1,31 @@
+{
+  "summary": "Wrote 1 article (one-word domains for sale), releasing 28 Dec 6:00 am Pakistan time; no reference pages (no researched glossary or quick-answer topics) and 0 improvements (every unapplied research file is deferred).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {
+      "path": "/guides/one-word-domains-for-sale/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/how-to-buy-a-domain-name/, /guides/domain-appraisal-explained/, /glossary/premium-domain/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": ["one word domains for sale", "single word domains for sale", "short domains for sale", "buy one word domains", "1 word domains for sale", "top domains for sale"],
+      "note": "Not held: names no competitor or fee, states no country-specific legal rule (lawyer advised) and quotes no VALUERAQ price. Prices, broker 10% and escrow 3% rates and renewal are invented and labelled as examples. Only external source is ICANN transfer FAQ from seo/sources.json. Releases 2026-12-28T01:00Z."
+    }
+  ],
+  "tasks": ["duplicate_check", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken (seo-check)",
+    "External links: taken from seo/sources.json (web access unavailable, not reopened)"
+  ],
+  "notes": [
+    "Improvements: no research file with applied null and no deferred field is left, so 0 pages were improved. Improvement research is running out: the next research session should collect pages Google already shows at positions 4-30.",
+    "Reference pages: no glossary or quick-answer topic has saved research; all remaining researched calendar topics are articles (one per run). Next: domain-flipping, online-service-businesses-for-sale, kdp-business-for-sale. Days 115-116 (added by the morning self-check) have no research yet.",
+    "Search figures: the Render rankings-snapshot was not read this run (skipped to finish on time)."
+  ]
+}
