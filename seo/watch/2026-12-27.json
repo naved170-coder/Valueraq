@@ -1,1 +1,29 @@
-{"status":"ok","summary":"Self-check started; checks in progress.","checks":[],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order; two things need you: research for new pages runs out in about 6 days, and research for improving existing pages is used up.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-26 exists (1 article), so no catch-up was done",
+    "Queue: today's page (ecommerce-businesses-for-sale-uk, release 27 Dec 01:00Z) is written, image files present; tonight's slots are written by tonight's run",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 316 URLs, 309 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 26 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: the report's article, images and release time match the repository",
+    "Article written: the last report includes one",
+    "Calendar supply: 9 days had unwritten pages (minimum 10), so 2 days were added (now 11)",
+    "Pages with hold: yes in the repository: 12 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 13 unwritten topics have research files, about 6.5 days of writing left (until around 2 Jan 2027)",
+    "Improvement research: all 30 unapplied research files are deferred (general accounting terms), so no pages were improved this morning",
+    "Search figures (data to 25 Dec, Search Console averages, not live ranks): 6 clicks from 4,013 impressions in the last 7 days; average position 55.4",
+    "Ranking review and weekly report: not due today (Mondays and Thursdays / Mondays)",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [
+    "Added 2 days to the calendar (check-website-value guide, company-valuation-determined guide) after the duplicate check; both wait for research before they are written"
+  ],
+  "needs_owner": [
+    "Competitor research runs out in 6 days (around 2 Jan 2027): ask Claude to collect the next pages.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}

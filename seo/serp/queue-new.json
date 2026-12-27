@@ -851,5 +851,17 @@
   "query": "bizequity alternative",
   "day": 113,
   "collected": "2026-12-05"
+ },
+ {
+  "slug": "how-to-check-a-website-value",
+  "kind": "guides",
+  "query": "check website value",
+  "day": 115
+ },
+ {
+  "slug": "how-is-a-company-valuation-determined",
+  "kind": "guides",
+  "query": "how is company valuation determined",
+  "day": 116
  }
 ]

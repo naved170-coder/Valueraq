@@ -4033,6 +4033,57 @@
     }
    ],
    "note": "Moved from day 87 on 2026-12-11: skipped in several runs (needs official UAE/Saudi sources and competitor pricing pages opened on the day)."
+  },
+  {
+   "day": 115,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-check-a-website-value",
+     "title": "How to Check a Website's Value: Free Checkers and What They Miss",
+     "primary_keyword": "check website value",
+     "secondary_keywords": [
+      "website worth checker",
+      "check my website value",
+      "site worth checker"
+     ],
+     "cluster": "website",
+     "section": "Valuation",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/website-valuation/",
+     "brief": "What free website value checkers measure (traffic, domain metrics, revenue), why they disagree, and how to turn their output into a real earnings-based valuation. Must not repeat /guides/website-valuation/ or the worked examples page; link to both and to the tool.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-27 self-check; duplicate check against content/ passed; re-check before writing)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 116,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-is-a-company-valuation-determined",
+     "title": "How Is a Company's Valuation Determined? A Plain Guide",
+     "primary_keyword": "how is company valuation determined",
+     "secondary_keywords": [
+      "how do you determine what a company is worth",
+      "how to determine valuation"
+     ],
+     "cluster": "analysis",
+     "section": "Valuation",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/",
+     "brief": "Who sets a valuation and how: earnings multiples, comparable sales, discounted cash flow, and what buyers negotiate. Focus on small online businesses; link to /guides/how-to-find-out-what-a-business-is-worth/ and the valuation methods guides without repeating them.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-27 self-check; duplicate check against content/ passed; re-check before writing)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
   }
  ],
  "parked": [
