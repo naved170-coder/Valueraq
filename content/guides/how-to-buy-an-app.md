@@ -10,7 +10,7 @@ page_type: article
 answer: To buy an app, ask for 12 months of store payout statements, check how much of the profit is subscriptions and how many subscribers leave, see where installs come from, price it with a profit multiple, agree terms in writing, pay through escrow and move ownership with Apple's or Google's own transfer process.
 keywords: how to buy an app, mobile apps for sale, buy an app business, buying an app checklist, app for sale
 published: 2026-11-11
-updated: 2026-12-14
+updated: 2026-12-28
 publish_at: 2026-11-11T01:00Z
 image: /static/img/articles/how-to-buy-an-app.png
 image_alt: Featured image for the guide How to Buy an App
@@ -26,7 +26,7 @@ Buying an app is buying a stream of store payouts, a user base and a code base t
 
 In the worked example below, an app priced at $120,000 earns $48,000 a year in profit, so the seller is asking 2.5 times profit. VALUERAQ's default range for a small app is 2.0 to 3.5 times profit, so that ask sits inside the range. Whether it is a good price depends on the checks in this guide, not on the multiple alone.
 
-This guide covers what is specific to apps. For the process that applies to any online business, see [buying digital businesses](/guides/buying-digital-businesses/).
+This guide covers what is specific to apps. For the process that applies to any online business, see [how to buy an online business](/guides/buying-digital-businesses/).
 
 ## What you are actually buying
 

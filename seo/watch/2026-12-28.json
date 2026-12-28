@@ -1,1 +1,44 @@
-{"status":"ok","summary":"Morning check started; stop checks passed, checks in progress.","checks":["Started"],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order; research for new pages runs out in about 6 days and research for improving existing pages is used up.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-27 exists (1 article, one-word domains for sale)",
+    "Queue: today's page (release 28 Dec 01:00Z) is written; tonight's slots are written by tonight's run",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 317 URLs, 310 indexable, 0 critical, 0 warnings (re-run after edits)",
+    "Deploy: newest deploy is live; no error-level log lines since 27 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: the report's article and release time match the repository",
+    "Article written: the last report includes one",
+    "Calendar supply: 10 days with unwritten pages (minimum 10), no days added",
+    "Pages with hold: yes in the repository: 12 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 12 unwritten topics have research files, about 6 days of writing left (until around 3 Jan 2027)",
+    "Improvement research: all unapplied research files are deferred (general accounting terms), so no pages were improved this morning",
+    "Search figures (Search Console averages to 26 Dec, not live ranks): 6 clicks from 3,940 impressions in the last 7 days against 14 clicks from 4,676 the week before; average position 55.8 (49.9 the week before)",
+    "Rankings: 28 days to 26 Dec: 33 clicks, 18,116 impressions, 130 pages shown in Google; position groups 1-3: 30, 4-10: 158, 11-20: 96 searches",
+    "Top searches by impressions and pages with a click rate under 1% are not in the snapshot, so they are not listed",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [
+    "Ranking review: carried out 1 of the open actions (95bc66b01ad5): the how-to-buy-a-website and how-to-buy-an-app guides now link to the main 'how to buy an online business' guide with that phrase",
+    "Left the 'valuemyweb method' actions alone: they would mean naming another company, which needs the owner's approval; the other open actions change tool or calculator pages that this check may not edit"
+  ],
+  "needs_owner": [
+    "Competitor research runs out in 6 days (around 3 Jan 2027): ask Claude to collect the next pages.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ],
+  "weekly": {
+    "summary": "Steady week: one article published a day, no missed runs, no broken links; clicks fell to 6 from 14 as the week before, so Google visibility is still low (average position about 56).",
+    "lines": [
+      "Pages published in the last 7 days: 7 articles (0 reference pages); runs recorded for every day.",
+      "Pages held and still waiting for approval: 12.",
+      "Days with a missed run: none. Repairs made: 1 link-text improvement on 2 guides. Broken links found: 0.",
+      "Unwritten days left in the calendar: 10; 12 topics have research, about 6 days of writing.",
+      "Coming next: domain flipping, online service businesses for sale, KDP business for sale.",
+      "Search Console, 28 days to 26 Dec against the previous period: 33 clicks from 18,116 impressions; last 7 days 6 clicks from 3,940 impressions against 14 from 4,676. Positions are Search Console averages, not live ranks.",
+      "130 pages appeared in Google in the last 28 days.",
+      "Search-level targets (positions 8-20) and moved calendar topics: the snapshot gives no such list, so nothing was moved."
+    ]
+  }
+}
