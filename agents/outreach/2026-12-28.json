@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-28",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. 9 new pages checked; none states guest posts are free with a real contact and recent posts. Not padded. Nothing was sent.",
+ "counts": {
+  "found": 0,
+  "near_misses": 2,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "G2 Learning Hub (Contributor Network)",
+   "url": "https://learn.g2.com/contributor-network-guidelines",
+   "proof": "\"We do not offer paid posts or sponsorships.\"; two do-follow links to the writer's site; contact contributors@g2.com",
+   "missing": "free to writers not stated; no dates; 10-12 week process; bans pricing and promotional pieces",
+   "link_type": "dofollow"
+  },
+  {
+   "site": "Omnisend",
+   "url": "https://www.omnisend.com/guest-post-guidelines/",
+   "proof": "Page last modified 2026-01-05; up to 2 dofollow links to relevant non-promotional blog content",
+   "missing": "free not stated; no contact email; product and homepage links removed; ecommerce email topic only",
+   "link_type": "dofollow"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "BestCompany",
+   "url": "https://bestcompany.com/write-for-us",
+   "reason": "free not stated; Google Form only; no dates"
+  },
+  {
+   "site": "StoreHippo",
+   "url": "https://www.storehippo.com/page/guest-blogger",
+   "reason": "no guest-post policy on page"
+  },
+  {
+   "site": "Flippa blog",
+   "url": "https://flippa.com/blog/our-expert-writers/",
+   "reason": "free not stated; email unreadable; page last updated 2024; competitor marketplace"
+  },
+  {
+   "site": "Process Street",
+   "url": "https://www.process.st/write-for-process-street/",
+   "reason": "free not stated; off topic (workflows, HR)"
+  },
+  {
+   "site": "YFS Magazine (second submission page)",
+   "url": "https://yfsmedia.submittable.com/submit/18886/business-contributors-submit-a-guest-post-free",
+   "reason": "same site Rehan held on 2026-12-12: no dates, no email, paid priority option"
+  },
+  {
+   "site": "guest-post list sites (linkforce, autobacklinks, nwave, adziohub, etc.)",
+   "url": "https://guestpostlive.com/free-guest-post-sites-2026/",
+   "reason": "link-selling or list pages, not publishers"
+  }
+ ]
+}
