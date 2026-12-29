@@ -4084,6 +4084,56 @@
      "images": "1 featured image + 1 or 2 charts"
     }
    ]
+  },
+  {
+   "day": 117,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "questions-to-ask-when-buying-an-online-business",
+     "title": "Questions to Ask When Buying an Online Business (and What Good Answers Look Like)",
+     "primary_keyword": "questions to ask when buying a business",
+     "secondary_keywords": [
+      "questions to ask when buying an online business",
+      "questions to ask a seller"
+     ],
+     "cluster": "buying",
+     "section": "Buying",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/",
+     "brief": "Buyer's question list for the seller call: revenue, traffic, owner time, risks, handover; what a good and a bad answer sounds like. Link to /guides/digital-business-due-diligence/ and /guides/red-flags-when-buying-a-website/ without repeating them.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-29 self-check; duplicate check against content/ and calendar passed; re-check before writing)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
+  },
+  {
+   "day": 118,
+   "pages": [
+    {
+     "kind": "guides",
+     "type": "Article",
+     "slug": "how-to-value-a-small-online-business",
+     "title": "How to Value a Small Online Business: A Simple Formula With Examples",
+     "primary_keyword": "how to value small business",
+     "secondary_keywords": [
+      "small business valuation formula multiples",
+      "how to value a small online business"
+     ],
+     "cluster": "analysis",
+     "section": "Valuation",
+     "words": "1,500-2,500",
+     "tool_link": "/tools/",
+     "brief": "Plain step-by-step for owners with under $100k profit: normalise earnings, pick a multiple, adjust. Short worked examples; link to /guides/how-to-find-out-what-a-business-is-worth/ and /guides/website-valuation-methods/ without repeating them.",
+     "hold": false,
+     "hold_reason": "",
+     "priority": "valuable keyword (2026-12-29 self-check; duplicate check against content/ and calendar passed; re-check before writing)",
+     "images": "1 featured image + 1 or 2 charts"
+    }
+   ]
   }
  ],
  "parked": [

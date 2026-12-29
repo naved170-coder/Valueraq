@@ -1,1 +1,29 @@
-{"status":"ok","summary":"Self-check started; stop checks passed, long work in progress.","checks":["Started"],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order; two days were added to the calendar, but research for new pages runs out in about 5 days and research for improving existing pages is used up.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-28 exists (1 article, domain flipping, releasing 29 Dec 01:00Z)",
+    "Queue: today's page is written; tonight's slots are written by tonight's run",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 318 URLs, 311 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 28 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: the report's article, images and release time match the repository",
+    "Article written: the last report includes one",
+    "Calendar supply: 9 days with unwritten pages (below 10), so 2 days were added (now 11)",
+    "Pages with hold: yes in the repository: 12 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 11 unwritten topics have research files, about 5 days of writing left (until around 3 Jan 2027)",
+    "Improvement research: all remaining unapplied research files are deferred (general accounting terms), so no pages were improved this morning",
+    "Search figures (Search Console averages to 27 Dec, not live ranks): last 7 days 7 clicks from 4,008 impressions, average position 56.6, 81 pages shown",
+    "Not a Monday or Thursday: no ranking review today",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [
+    "Added 2 days to the calendar after the duplicate check: questions to ask when buying an online business, and how to value a small online business (both waiting for competitor research)"
+  ],
+  "needs_owner": [
+    "Competitor research runs out in about 5 days (around 3 Jan 2027): ask Claude to collect the next pages, including the 2 newly added topics.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}
