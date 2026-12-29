@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-29",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. 10 new pages checked; none states guest posts are free with a real contact address and a recent date. Not padded. Nothing was sent.",
+ "counts": {"found": 0, "near_misses": 2, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {"site": "TargetBay", "url": "https://targetbay.com/guest-post-guidelines/", "proof": "Contact marketing@targetbay.com; up to two company links allowed; no fee mentioned; last modified 2025-07-07", "missing": "free not stated; page older than 90 days; ecommerce professionals only", "link_type": "dofollow/unknown"},
+  {"site": "NASE Self-Made", "url": "https://selfmade.nase.org/posting-guidelines/", "proof": "\"does not accept payment for posts. There is no charge to publish in our blog.\"", "missing": "no contact email; no dates; links only in author profile", "link_type": "unknown"}
+ ],
+ "skipped": [
+  {"site": "Smash.vc", "url": "https://smash.vc/write-for-us/", "reason": "no cold submissions; form only; free not stated"},
+  {"site": "Startup Savant", "url": "https://startupsavant.com/write-for-us", "reason": "charges $600 per article; sponsored links"},
+  {"site": "Lumi", "url": "https://www.lumi.com.au/blog/write-for-us/", "reason": "free not stated; email missing; no dates"},
+  {"site": "ProfitBooks", "url": "https://profitbooks.net/guest-blogging-guidelines", "reason": "charges a $100 editorial fee"},
+  {"site": "ZonGuru", "url": "https://www.zonguru.com/contribute", "reason": "no guest-post policy on page"},
+  {"site": "Export Your Store", "url": "https://exportyourstore.com/ecommerce-guest-post", "reason": "free not stated; form only; no dates"},
+  {"site": "WebAppick", "url": "https://webappick.com/write-for-us/", "reason": "free not stated; form only; last updated 2024"},
+  {"site": "Gappsy", "url": "https://www.gappsy.com/write-for/saas/", "reason": "page could not be opened"}
+ ]
+}
