@@ -1,0 +1,31 @@
+{
+  "summary": "Wrote 1 article (online service businesses for sale), releasing 30 Dec 6:00 am Pakistan time; no reference pages (no researched glossary or quick-answer topic) and 0 improvements (no unapplied, non-deferred research file is left).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {
+      "path": "/guides/online-service-businesses-for-sale/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.7,
+      "duplicate": "pass (closest: /guides/how-to-value-a-marketing-agency/, /guides/digital-business-due-diligence/, /guides/red-flags-when-buying-a-website/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": ["online service business for sale", "online service businesses for sale", "buy an online agency", "service business for sale", "buying a done-for-you service business"],
+      "note": "Not held: names no competitor or fee, states no country-specific legal rule (lawyer advised) and quotes no VALUERAQ price. All client, price and handover figures are invented and labelled as examples; the 3.0x multiple is an example, not market data. External sources are from seo/sources.json (SBA, CFI, add-backs guide). Competitor figures from the research file were not used. Releases 2026-12-30T01:00Z."
+    }
+  ],
+  "tasks": ["duplicate_check", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken (seo-check)",
+    "External links: taken from seo/sources.json (web access unavailable, not reopened)"
+  ],
+  "notes": [
+    "Improvements: no research file with applied null and no deferred field is left, so 0 pages were improved. Improvement research running out: the next research session should collect pages Google already shows at positions 4-30.",
+    "Reference pages: no glossary or quick-answer topic has saved research; remaining researched calendar topics are all articles (one per run). Next: kdp-business-for-sale, shopify-exchange-guide, how-to-sell-a-website-on-flippa (competitor-naming, will be held).",
+    "Search figures: the Render rankings-snapshot was not read this run (skipped to finish on time)."
+  ]
+}
