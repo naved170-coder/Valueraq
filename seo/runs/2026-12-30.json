@@ -1,0 +1,32 @@
+{
+  "summary": "Wrote 1 article (how to sell a website on Flippa), held for your approval because it names competitors and their fees; no reference pages (no researched glossary or quick-answer topic) and 0 improvements (no unapplied research file is left).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {
+      "path": "/guides/how-to-sell-a-website-on-flippa/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/valueraq-vs-flippa/, /guides/where-to-buy-and-sell-websites/, /guides/how-to-sell-a-website/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": ["sell website on flippa", "flippa sell website", "selling on flippa"],
+      "note": "HELD: names Flippa and four other marketplaces and quotes their fees. Every figure about them is an exact quote from seo/sources.json (checked 14 Dec 2026); the fee example ($60,000 sale at assumed 3%, 8%, 15%) is invented and labelled as not Flippa's fees. Flippa's own 10% and $29 figures in the research file were not used because they are not in sources.json. Releases 2026-12-31T01:00Z once approved."
+    }
+  ],
+  "tasks": ["duplicate_check", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken (seo-check)",
+    "External links: taken from seo/sources.json (web access unavailable, not reopened)"
+  ],
+  "notes": [
+    "Skipped kdp-business-for-sale: the needed Amazon KDP help page is not in seo/sources.json and could not be opened (web fetch refused). Also skipped for lack of a verified source: shopify-exchange-guide, valueraq-vs-bizequity, how-to-buy-an-ai-domain, buying-and-selling-an-amazon-seller-account, best-websites-to-sell-a-domain-name. To unblock them, add the Amazon KDP, Shopify Exchange, BizEquity, .ai registry, Amazon seller and Sedo/domain-marketplace pages to seo/sources.json in the next research session.",
+    "Improvements: no research file with applied null and no deferred field is left, so 0 pages were improved. Improvement research running out: the next research session should collect pages Google already shows at positions 4-30.",
+    "Reference pages: only articles have saved research left. Collect glossary and quick-answer research in seo/serp/.",
+    "Search figures: the Render rankings-snapshot was not read this run."
+  ]
+}
