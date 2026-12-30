@@ -1,1 +1,27 @@
-{"status":"ok","summary":"Self-check started; stop checks passed.","checks":["started"],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order, but research for new pages runs out in about 5 days and research for improving existing pages is used up.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-29 exists (1 article, online service businesses for sale, releasing 30 Dec 01:00Z)",
+    "Queue: today's page is written; tonight's slots are written by tonight's run",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 319 URLs, 312 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 29 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: the report's article, images and release time match the repository",
+    "Article written: the last report includes one",
+    "Calendar supply: 10 days with unwritten pages (not below 10), nothing added",
+    "Pages with hold: yes in the repository: 12 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 10 unwritten topics have research files, about 5 days of writing left (until around 3 Jan 2027)",
+    "Improvement research: no unapplied, non-deferred research file is left, so no pages were improved this morning",
+    "Search figures (Search Console averages to 28 Dec, not live ranks): last 7 days 6 clicks from 3,898 impressions, average position 57.9, 82 pages shown",
+    "Not a Monday or Thursday: no ranking review today",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [],
+  "needs_owner": [
+    "Competitor research runs out in about 5 days (around 3 Jan 2027): ask Claude to collect the next pages, including the 2 recently added topics.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}
