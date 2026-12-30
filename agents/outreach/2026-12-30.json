@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-30",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. 5 new pages checked; none passes the criteria (free stated, real contact, not sponsored, active). Most search results were already reviewed on earlier days. Not padded. Nothing was sent.",
+ "counts": {"found": 0, "near_misses": 1, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {"site": "TrustFirms", "url": "https://www.trustfirms.com/write-for-us", "proof": "\"Completely Free for SaaS, Technology, AI Agents, SEO, B2B, CRM, ERP, Sales & Marketing\"; updated 2026-01-30; contact info@trustfirms.com; free posts get up to two nofollow links", "missing": "page also sells sponsored articles (criteria skip paid or sponsored link pages); directory-style site, weak topic fit", "link_type": "nofollow"}
+ ],
+ "skipped": [
+  {"site": "Entrepreneur Business Blog", "url": "https://www.entrepreneurbusinessblog.com/write-for-us/", "reason": "charges a $100 editorial review fee"},
+  {"site": "Blog Arena 360", "url": "https://blogarena360.com/write-for-us/", "reason": "generic multi-topic guest-post site; not opened, link-farm type"},
+  {"site": "Gigwise business", "url": "https://www.gigwise.com/write-for-us-business-and-entrepreneurship/", "reason": "music site selling business guest posts; link-farm type"},
+  {"site": "SmallBizClub, The Startup Magazine, Tweak Your Biz, Entrepreneurs HQ", "url": "", "reason": "pages not returned by search, so they could not be opened this run; retry if a search returns them"}
+ ]
+}
