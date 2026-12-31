@@ -1,1 +1,27 @@
-{"status":"ok","summary":"Morning check started; stop checks passed, long work in progress.","checks":[],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order, but the supply of new topics and research is nearly used up: 9 calendar days are left, and about 4 days of researched topics.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-30 exists (1 article, how to sell a website on Flippa, held for approval, releases 31 Dec 01:00Z once approved)",
+    "Queue: tonight's slots are written by tonight's run, no gap",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 319 URLs, 312 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 30 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: the report's tasks match the repository (article, images and release time present)",
+    "Article written: the last report includes one",
+    "Calendar supply: 9 days with unwritten pages (below 10); I looked for new topics in the keyword list but every remaining buyer/seller keyword is already covered by an existing page or calendar entry (for example SaaS valuation multiples, selling an app, business marketplaces), so I added none rather than risk duplicate pages",
+    "Pages with hold: yes in the repository: 13 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 9 unwritten topics have research files, about 4 days of writing left (until around 4 Jan 2027)",
+    "Improvement research: no unapplied, non-deferred research file is left, so no pages were improved this morning",
+    "Search figures (Search Console averages to 29 Dec, not live ranks): last 7 days 9 clicks from 3,774 impressions, average position 58.3, 82 pages shown; previous 7 days 7 clicks from 4,014 impressions",
+    "Thursday ranking review: 15 open actions, all high priority; I carried out none. Most are about the 'valuemyweb' phrases, which I cannot answer honestly from our own material, or about tool and main pages in app code that I may not change. The 'net revenue' action is already met: the net profit page links to the net revenue page. The newsletter valuation action points at the wrong main page (the dedicated newsletter valuation guide is already linked from the selling guide)",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [],
+  "needs_owner": [
+    "New-page research runs out in about 4 days (around 4 Jan 2027) and the calendar has 9 days left: ask Claude to collect the next pages and a fresh keyword export, because the current keyword list has no unused buyer or seller topics left.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}
