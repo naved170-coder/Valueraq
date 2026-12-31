@@ -1,0 +1,48 @@
+{
+  "summary": "Wrote 1 article (buying a website on Flippa: due diligence checklist), held for your approval because it names Flippa; no reference pages (no researched glossary or quick-answer topic) and 0 improvements (no unapplied research file is left).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {
+      "path": "/guides/flippa-website-buying-checklist/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/how-to-sell-a-website-on-flippa/, /guides/red-flags-when-buying-a-website/, /guides/how-to-buy-a-website/)",
+      "images": "1 featured, 2 charts",
+      "serp": "used",
+      "keywords": [
+        "flippa websites for sale",
+        "buy website on flippa",
+        "flippa due diligence"
+      ],
+      "note": "HELD: names Flippa. Flippa figures are exact quotes from seo/sources.json (checked 14 Dec 2026); the revenue and traffic examples are invented and labelled as such. The research file's request to describe what Flippa's verification badge checks was not met because no source in sources.json says it; the FAQ tells readers to read the platform's own description. Releases 2027-01-01T01:00Z once approved."
+    }
+  ],
+  "tasks": [
+    "duplicate_check",
+    "article",
+    "images",
+    "editorial_review",
+    "gates",
+    "scheduled",
+    "link_check",
+    "serp_compare",
+    "improve",
+    "report"
+  ],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken (seo-check)",
+    "External links: taken from seo/sources.json (web access unavailable, not reopened)"
+  ],
+  "notes": [
+    "Skipped for lack of a verified source or because it needs a legal source: kdp-business-for-sale, shopify-exchange-guide, valueraq-vs-bizequity, how-to-buy-an-ai-domain, buying-and-selling-an-amazon-seller-account, best-websites-to-sell-a-domain-name, buying-an-online-business-from-the-gulf (needs an official UAE source and approval). flippa-alternatives is researched and can be written next; it is a hold topic.",
+    "Improvements: no research file with applied null and no deferred field is left, so 0 pages were improved. Improvement research running out: the next research session should collect pages Google already shows at positions 4-30.",
+    "Reference pages: only articles have saved research left. Collect glossary and quick-answer research in seo/serp/.",
+    "Search figures: the Render rankings-snapshot was not read this run.",
+    "External links: taken from seo/sources.json (web access unavailable, not reopened)."
+  ]
+}
