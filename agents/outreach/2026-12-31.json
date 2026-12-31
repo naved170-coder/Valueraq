@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-31",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. About 12 pages checked; most were already reviewed on earlier days and none passes every criterion (free stated, real contact, not sponsored, recent). Not padded. Nothing was sent.",
+ "counts": {"found": 0, "near_misses": 1, "approved": 0, "sent": 0, "replies": 0, "accepted": 0, "links_live_dofollow": 0, "links_live_nofollow": 0},
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {"site": "Needle", "url": "https://useneedle.net/write-for-us", "proof": "\"Guest posts are free and unpaid. There is no review, editing, or publishing fee.\"; contact support@useneedle.net; one link in the author bio", "missing": "page also sells sponsored placements ($149 / $299), which the criteria skip; no dates; topic is startup growth and launches, not buying or selling businesses", "link_type": "unknown"}
+ ],
+ "skipped": [
+  {"site": "Solution Suggest", "url": "https://solutionsuggest.com/contribute-articles/", "reason": "free not stated; guidelines last updated 2023; allows promotion, weak fit"},
+  {"site": "Divestopedia, Empire Flippers, Bench, Dynamic Business, Prowess Journal", "url": "", "reason": "reviewed again; free not stated, no email or form only, no recent dates (Prowess has no guest-post policy)"},
+  {"site": "guest-post list and agency pages (guestpostlive, autobacklinks, elitelinkagency, linkbuilder, etc.)", "url": "", "reason": "link-selling or list pages, not publishers"}
+ ]
+}
