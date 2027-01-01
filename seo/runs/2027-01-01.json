@@ -1,0 +1,33 @@
+{
+  "summary": "Wrote 1 article (Flippa alternatives, compared by deal size), held for your approval because it names competitors and their fees; no reference pages (no researched glossary or quick-answer topic) and 0 improvements (no unapplied research file is left).",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {
+      "path": "/guides/flippa-alternatives/",
+      "action": "new",
+      "type": "Article",
+      "score": 8.6,
+      "duplicate": "pass (closest: /guides/where-to-buy-and-sell-websites/, /guides/valueraq-vs-flippa/, /guides/saas-marketplaces/)",
+      "images": "1 featured, 1 chart",
+      "serp": "used",
+      "keywords": ["sites like flippa", "websites like flippa", "flippa alternatives", "other sites like flippa"],
+      "note": "HELD: names Flippa, Empire Flippers, Acquire.com, BizBuySell and Quiet Light and quotes their fees. Every statement about them is an exact quote from seo/sources.json (checked 14 Dec 2026); the seller examples are invented and labelled as such. Only fixed fees are totalled; no percentage fee figure is stated beyond Flippa's 'as low as 3%'. Please reopen each pricing page before approving. Releases 2027-01-02T01:00Z once approved."
+    }
+  ],
+  "tasks": ["duplicate_check", "article", "images", "editorial_review", "gates", "scheduled", "link_check", "serp_compare", "improve", "report"],
+  "checks": [
+    "Tests: 163 passed",
+    "SEO audit: 0 critical, 0 warnings",
+    "seo-check: 0 problems",
+    "Internal links: 0 broken (seo-check)",
+    "External links: taken from seo/sources.json (web access unavailable, not reopened)"
+  ],
+  "notes": [
+    "Improvements: no research file with applied null and no deferred field is left, so 0 pages were improved. Improvement research is running out: the next research session should collect pages Google already shows at positions 4-30.",
+    "Reference pages: only articles have saved research left. Collect glossary and quick-answer research in seo/serp/.",
+    "Remaining researched topics not written (no verified source or legal source needed): kdp-business-for-sale, shopify-exchange-guide, valueraq-vs-bizequity, how-to-buy-an-ai-domain, buying-and-selling-an-amazon-seller-account, best-websites-to-sell-a-domain-name, buying-an-online-business-from-the-gulf. Topics not in the calendar but with research: how-long-does-due-diligence-take, website-flipping.",
+    "Search figures: the Render rankings-snapshot was not read this run.",
+    "Calendar and research supply are nearly used up: ask Claude for a new keyword export and a research session."
+  ]
+}
