@@ -277,3 +277,4 @@ Full dated history before 2026-12-04 is in Naveed's Claude notes; summary:
 - 2026-12-20 - Rehan's run: no site change (about 20 visitors a day, nothing measurable); broker invitations and the marketing mailbox remain Naveed's.
 - 2026-12-28 - Rehan's run: no site change (about 27 visitors a day, nothing measurable); listing review, broker invitations and the marketing mailbox remain Naveed's; Ranker's new-page research lasts until about 3 Jan.
 - 2026-12-31 - Rehan's run: no site change (about 35 visitors a day, nothing measurable); listing review, held Flippa articles, broker invitations and the marketing mailbox remain Naveed's; Ranker's new-page research lasts until about 4 Jan.
+- 2027-01-01 - Rehan's run: no site change (about 36 visitors a day, nothing measurable); listing review, held Flippa articles, broker invitations and the marketing mailbox remain Naveed's; Ranker's new-page research lasts until about 5 Jan.
