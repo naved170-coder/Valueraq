@@ -1,0 +1,59 @@
+{
+ "date": "2027-01-01",
+ "agent": "Irum Guestpost",
+ "status": "proposed",
+ "summary": "0 sites prepared. Two searches returned mostly pages already reviewed 10-31 Dec. New pages checked (SaleHoo, Startup Savant/TRUiC, Debutify, Metrobi, MageComp, Making Business Matter); none passes every criterion (free stated + real contact + recent activity confirmed + not sponsored). Not padded. Nothing was sent.",
+ "counts": {
+  "found": 0,
+  "near_misses": 1,
+  "approved": 0,
+  "sent": 0,
+  "replies": 0,
+  "accepted": 0,
+  "links_live_dofollow": 0,
+  "links_live_nofollow": 0
+ },
+ "sender": "marketing@valueraq.com",
+ "sites": [],
+ "near_misses": [
+  {
+   "site": "Making Business Matter (UK)",
+   "url": "https://makingbusinessmatter.co.uk/?p=110881",
+   "proof": "\"Our budget or price is ZERO DOLLARS!\" and \"NO editorial Fee or Price\"; contact helpme@makingbusinessmatter.co.uk plus application form",
+   "missing": "could not confirm a post in the last 90 days (homepage not reachable this run); dofollow only for sites with DA/DR 75+, nofollow at 25-74, usually no link below 25, so VALUERAQ likely gets no link",
+   "link_type": "nofollow or none at our current authority"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "SaleHoo",
+   "url": "https://www.salehoo.com/blog/guest-post",
+   "reason": "free not stated; no post dates; contact support@salehoo.com"
+  },
+  {
+   "site": "Startup Savant (TRUiC)",
+   "url": "https://startupsavant.com/write-for-us",
+   "reason": "paid: $600 per guest article"
+  },
+  {
+   "site": "Debutify",
+   "url": "https://debutify.com/guest-post",
+   "reason": "free not stated; requires 3-5 links to their pages; held again"
+  },
+  {
+   "site": "Metrobi",
+   "url": "https://metrobi.com/write-for-us",
+   "reason": "free not stated; delivery/logistics topic"
+  },
+  {
+   "site": "MageComp",
+   "url": "https://magecomp.com/blog/write-for-us/",
+   "reason": "free not stated; Magento topic; page last modified 2024"
+  },
+  {
+   "site": "Lilach Bullock, Smash VC, ProfitBooks, Gigwise, Shift4Shop, TargetBay, Bench and other repeat results",
+   "url": "",
+   "reason": "already reviewed on earlier days, unchanged"
+  }
+ ]
+}
