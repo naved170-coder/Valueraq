@@ -1,1 +1,27 @@
-{"status":"ok","summary":"Self-check started; stop checks passed.","checks":[],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order, but the supply of new topics and research is nearly used up: 8 calendar days are left, about 4 days of researched topics, and no improvement research.",
+  "checks": [
+    "Last night's run: the report dated 2026-12-31 exists (1 article, buying a website on Flippa checklist, held for approval, releases 1 Jan 01:00Z once approved)",
+    "Queue: the only page for today's slots is the held Flippa article (01:00Z); the current runbook writes one article per run, so no other pages were due and none were written by me",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 319 URLs, 312 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 31 Dec 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: the report's tasks match the repository (article, image and release time present)",
+    "Article written: the last report includes one",
+    "Calendar supply: 8 days with unwritten pages (below 10). I added none: yesterday's check found every remaining buyer/seller keyword already covered, and no new keyword export has arrived since",
+    "Pages with hold: yes in the repository: 14 (the owner decides these in Admin, Approvals)",
+    "Competitor research supply: 8 unwritten topics have research files, about 4 days of writing left (until around 5 Jan 2027)",
+    "Improvement research: no unapplied, non-deferred research file is left, so no pages were improved this morning",
+    "Search figures (Search Console averages to 31 Dec, not live ranks): last 7 days 9 clicks from 3,407 impressions, average position 58.6, 75 pages shown; previous 7 days 6 clicks from 4,033 impressions; last 28 days 38 clicks from 16,826 impressions",
+    "Friday: no ranking review or weekly report due",
+    "Package install not attempted (no network); checks ran with installed packages"
+  ],
+  "fixed": [],
+  "needs_owner": [
+    "New-page research runs out in about 4 days (around 5 Jan 2027) and the calendar has 8 days left: ask Claude to collect the next pages and a fresh keyword export, because the current keyword list has no unused buyer or seller topics left.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}
