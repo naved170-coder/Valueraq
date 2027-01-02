@@ -1,0 +1,27 @@
+{
+  "summary": "Wrote no new pages and improved 0 pages: every remaining researched calendar topic needs a source that is not in seo/sources.json, and no unapplied research file is left. The owner needs to run a new research session.",
+  "model": "claude-sonnet-5-5",
+  "improved": 0,
+  "items": [
+    {"path": "/guides/how-do-you-find-out-what-a-company-is-worth/", "action": "skipped", "type": "Article", "note": "Duplicate: its research was already applied to /guides/how-to-find-out-what-a-business-is-worth/ on 2026-12-05."},
+    {"path": "/guides/shopify-exchange-guide/", "action": "skipped", "type": "Article", "note": "Research says Shopify's own notice about Exchange could not be confirmed and no Shopify source for it is in seo/sources.json. Not written."},
+    {"path": "/guides/best-websites-to-sell-a-domain-name/", "action": "skipped", "type": "Article", "note": "Needs each marketplace's fees from its own dated pricing page; only some are in seo/sources.json, and the page names competitors. Not written."},
+    {"path": "/guides/how-to-buy-an-ai-domain/", "action": "skipped", "type": "Article", "note": "Needs .ai registry rules and renewal prices; no verified source in seo/sources.json."},
+    {"path": "/guides/kdp-business-for-sale/", "action": "skipped", "type": "Article", "note": "No verified Amazon KDP source in seo/sources.json."},
+    {"path": "/guides/buying-and-selling-an-amazon-seller-account/", "action": "skipped", "type": "Article", "note": "No verified Amazon source in seo/sources.json."},
+    {"path": "/guides/valueraq-vs-bizequity/", "action": "skipped", "type": "Article", "note": "Names a competitor and its fees; needs its pricing page opened, which is not possible in this run."},
+    {"path": "/guides/buying-an-online-business-from-the-gulf/", "action": "skipped", "type": "Article", "note": "Marked hold in the calendar and needs country legal sources that are not available."}
+  ],
+  "tasks": ["duplicate_check", "improve", "report"],
+  "checks": [
+    "No pages or content files changed, only this report",
+    "Improvement research: 0 of 245 files have applied null and no deferred field",
+    "Web research unavailable; only seo/sources.json could be used"
+  ],
+  "notes": [
+    "Calendar and research supply are used up. Please start a research session: collect competitor research for new topics (including glossary and quick-answer pages) and for existing pages Google shows at positions 4 to 30.",
+    "Unwritten calendar topics with no research yet: how-to-check-a-website-value, how-is-a-company-valuation-determined, questions-to-ask-when-buying-an-online-business, how-to-value-a-small-online-business, how-to-value-a-newsletter-business, tangible-assets, earnings-per-share, price-to-book-ratio, dividend-yield, retained-earnings, price-to-sales-ratio.",
+    "Search figures: the Render rankings-snapshot was not read this run.",
+    "Yesterday's held article /guides/flippa-alternatives/ still waits for your approval in Admin, Approvals."
+  ]
+}
