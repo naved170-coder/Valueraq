@@ -1,1 +1,27 @@
-{"status":"ok","summary":"Self-check started; stop checks passed.","checks":[],"fixed":[],"needs_owner":[]}
+{
+  "status": "needs_owner",
+  "summary": "The site is healthy and last night's run is in order, but new-page research (about 3 days left) and improvement research are used up, and the calendar has 8 days left.",
+  "checks": [
+    "Last night's run: report dated 2027-01-01 exists (1 article, held for approval)",
+    "Queue: no other pages were due; nothing written by me",
+    "Tests: 163 passed",
+    "seo-check: 0 problems",
+    "SEO audit: 319 URLs, 312 indexable, 0 critical, 0 warnings",
+    "Deploy: newest deploy is live; no error-level log lines since 1 Jan 03:00 UTC",
+    "Pages live check: not compared, skipped",
+    "Task data: not re-audited beyond yesterday's report; no discrepancy noticed",
+    "Article written: last report includes one",
+    "Calendar supply: 8 days with unwritten pages (11 pages), below 10; none added because the keyword list has no unused buyer or seller topics left",
+    "Pages with hold: yes in content: 15",
+    "Competitor research supply: 7 unwritten topics have research files, about 3 days of writing left (until around 5 Jan 2027)",
+    "Improvement research: 0 unapplied, non-deferred research files, so no pages were improved this morning",
+    "Search figures (Search Console averages to 31 Dec, not live ranks): last 7 days 14 clicks from 3,609 impressions, average position 58.2, 77 pages shown; previous 7 days 6 clicks from 4,033 impressions; last 28 days 43 clicks from 17,028 impressions",
+    "Saturday: no ranking review or weekly report due",
+    "Package install not attempted (no network)"
+  ],
+  "fixed": [],
+  "needs_owner": [
+    "New-page research runs out in about 3 days (around 5 Jan 2027) and the calendar has 8 days left: ask Claude to collect the next pages and a fresh keyword export, because the current keyword list has no unused buyer or seller topics left.",
+    "Improvement research has run out: ask Claude to collect research for pages ranking 4-30."
+  ]
+}
